@@ -227,7 +227,7 @@ Personal details (local file paths) are removed from quotes.
 - Words: "To note, it has Telugu cinema, tamil, kannada, then why it does not have Gujarati movies upscale which is big
   screen now and getting famous?"
 - Status: in progress: the topic is live with its first 13 verified questions (2026-12-06), more are coming from the
-  bulk pilot, and its icon is being redrawn (feedback #15).
+  bulk pilot, and its icon shows dandiya sticks (feedback #15).
 
 ## 29. A fun, animated World of Trivia logo
 - Asked: 2026-12-06

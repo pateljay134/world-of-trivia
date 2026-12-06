@@ -146,9 +146,12 @@ Feedback on what has been built, numbered, with the date, the words, what change
 ## 15. The Gujarati Cinema icon is not recognizable
 - Given: 2026-12-06, on the home page topic list
 - Words: "what does gujarati icon/logo represents here? Because me being gujarati could not recognize it myself."
-- Change: the icon showed Rani ki Vav, the stepwell at Patan, in a film frame. It will be redrawn with a symbol Jay
-  picks as instantly Gujarati.
-- Status: open
+- Then (2026-12-06), picking from dandiya sticks, a kite, garba or a Gir lion: "And you can update Gujarat Icon to
+  Dandiya ... and change the icon now"
+- Change: the icon showed Rani ki Vav, the stepwell at Patan, in a film frame. It now shows two crossed dandiya sticks
+  with gold bands, tassels and a strike mark, in the same film frame as the other regional cinemas; checked on the
+  topic colour at 96, 46 and 26 px in all three themes.
+- Status: fixed
 
 ## 16. Home groups as cards that open into a tree of sections
 - Given: 2026-12-06, on the local preview of the folded home groups
@@ -168,4 +171,4 @@ Feedback on what has been built, numbered, with the date, the words, what change
   questions, whether they are verified or coming soon things. They can understand just by looking at it."
 - Change: the note is gone, and so is the custom setup's line about topics still waiting for verified questions. The
   cards keep their counts and "Coming soon".
-- Status: in progress
+- Status: fixed
