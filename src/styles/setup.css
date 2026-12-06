@@ -27,6 +27,42 @@
   font-size: 1.25rem;
 }
 
+.cat-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cat-group summary {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 6px 2px;
+  list-style: none;
+  cursor: pointer;
+}
+
+.cat-group summary::-webkit-details-marker {
+  display: none;
+}
+
+.cat-group summary::before {
+  content: '\25B8';
+  color: var(--muted);
+}
+
+.cat-group[open] > summary::before {
+  content: '\25BE';
+}
+
+.cat-group-name {
+  font-weight: 800;
+}
+
+.cat-group[open] > summary {
+  margin-bottom: 6px;
+}
+
 .cat-toggles {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));

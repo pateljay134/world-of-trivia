@@ -123,13 +123,14 @@
     },
     {
       "id": "india-gk", "code": "igk", "wave": 1,
-      "name": "India GK", "subtitle": "States, rivers, monuments, symbols",
-      "blurb": "Geography, landmarks, UNESCO sites, languages and national symbols.",
+      "name": "India GK", "subtitle": "Symbols, firsts and a bit of everything",
+      "blurb": "National symbols, firsts, currency, railways and a mix of places and languages.",
       "domain": "knowledge", "regions": ["IN"],
       "formats": ["qa"], "art": "compass", "color": "#0369a1", "ink": "#ffffff",
       "rules": [
-        "Geography, states and capitals, rivers, monuments, UNESCO sites, national symbols and languages.",
-        "No questions about disputed borders.",
+        "General knowledge about India: national symbols, firsts and records, currency, railways, awards, and a mix of geography, landmarks and languages.",
+        "Detailed questions on states, monuments, nature and languages belong to their own topics: States & Cities, Monuments & Heritage, Nature & Wildlife, Languages & Words.",
+        "No questions about disputed borders or party politics.",
         "Numbers such as areas or populations carry the year of their source."
       ]
     },
@@ -202,12 +203,14 @@
     },
     {
       "id": "sports-india", "code": "spo", "wave": 2,
-      "name": "Sports Beyond Cricket", "subtitle": "Indian athletes and teams",
-      "blurb": "Olympic sports, hockey, badminton, chess, kabaddi, athletics and more.",
+      "name": "Olympics & More", "subtitle": "Shooting, wrestling, boxing and every other sport",
+      "blurb": "India at the Olympics, Paralympics, Asian and Commonwealth Games, and every sport without its own topic.",
       "domain": "sport", "regions": ["IN"],
       "formats": ["qa"], "art": "trophy", "color": "#166534", "ink": "#ffffff",
       "rules": [
-        "Indian athletes and teams in Olympic sports, hockey, badminton, chess, kabaddi, athletics, wrestling, shooting, football and tennis.",
+        "India at the Olympics, Paralympics, Asian Games and Commonwealth Games, and sports without their own topic: shooting, wrestling, boxing, weightlifting, archery, gymnastics, golf, squash, swimming, cycling, motorsport, polo, mountaineering and para sports.",
+        "Cricket, tennis, badminton, chess, table tennis, hockey, football, kabaddi, kho kho and athletics have their own topics; use them here only for India's medal tallies and multi-sport firsts.",
+        "No questions about doping cases, selection disputes or protests.",
         "Records carry an as-of date and a recheck date."
       ]
     },
@@ -235,23 +238,25 @@
     },
     {
       "id": "science-space", "code": "sci", "wave": 3,
-      "name": "Science & Space", "subtitle": "Discoveries, inventors, ISRO, the night sky",
-      "blurb": "General science, Indian scientists, Nobel laureates and space missions.",
+      "name": "Science & Space", "subtitle": "Discoveries, inventions, the night sky",
+      "blurb": "General science, inventions, Nobel prizes and space exploration around the world.",
       "domain": "knowledge", "regions": ["GLOBAL", "IN"],
       "formats": ["qa"], "art": "rocket", "color": "#1d4ed8", "ink": "#ffffff",
       "rules": [
-        "General science, inventions, Indian scientists, Nobel laureates, ISRO and space exploration.",
+        "General science (physics, chemistry, biology, the human body, the night sky), inventions, Nobel laureates and space exploration around the world.",
+        "Indian scientists and India's space programme have their own topics (Indian Scientists, ISRO & Space); use them here only as part of a world story.",
         "Numbers carry units and, where they change, an as-of date."
       ]
     },
     {
       "id": "indian-brands", "code": "brd", "wave": 3,
-      "name": "Indian Brands", "subtitle": "Founders, origins, mascots, taglines",
+      "name": "Indian Brands", "subtitle": "Household names and where they came from",
       "blurb": "The stories behind household names.",
       "domain": "business", "regions": ["IN"],
       "formats": ["qa"], "art": "tag", "color": "#0e7490", "ink": "#ffffff",
       "rules": [
-        "Indian companies and brands: founders, origins, mascots and short taglines.",
+        "Indian brands and household products: where they came from, who started them, what they make, and their logos.",
+        "Taglines, jingles and mascots belong to Ads, Jingles & Mascots; company histories and business people belong to Business & Startups.",
         "Ownership and market facts carry an as-of date."
       ]
     },
@@ -264,6 +269,320 @@
       "rules": [
         "Countries, capitals, flags described in words, rivers, mountains and landmarks worldwide.",
         "No questions about disputed territories."
+      ]
+    },
+    {
+      "id": "tennis", "code": "ten", "wave": 4,
+      "name": "Tennis", "subtitle": "Grand Slams, Indian and world stars",
+      "blurb": "Wimbledon to the Davis Cup: Indian players and the world stars India watches.",
+      "domain": "sport", "regions": ["IN", "GLOBAL"],
+      "formats": ["qa"], "art": "trophy", "color": "#9a3412", "ink": "#ffffff",
+      "rules": [
+        "Tennis worldwide: the Grand Slams, the Davis Cup and Billie Jean King Cup, the Olympics, rules and terms, and famous players.",
+        "Indian players, in singles and doubles, men and women, make up at least a third of each batch.",
+        "Records and rankings carry an as-of date and a recheck date; finished tournaments are preferred to ones still running."
+      ]
+    },
+    {
+      "id": "badminton", "code": "bad", "wave": 4,
+      "name": "Badminton", "subtitle": "Shuttle stars, India and the world",
+      "blurb": "From Prakash Padukone to Sindhu, Lakshya and the doubles champions.",
+      "domain": "sport", "regions": ["IN", "GLOBAL"],
+      "formats": ["qa"], "art": "trophy", "color": "#155e75", "ink": "#ffffff",
+      "rules": [
+        "Badminton worldwide: the Olympics, World Championships, the All England, the Thomas and Uber Cups, rules and terms, and famous players.",
+        "Indian players make up at least half of each batch.",
+        "Records and rankings carry an as-of date and a recheck date."
+      ]
+    },
+    {
+      "id": "chess", "code": "chs", "wave": 4,
+      "name": "Chess", "subtitle": "Grandmasters, India and the world",
+      "blurb": "From chaturanga to Anand, Gukesh and India's new generation of grandmasters.",
+      "domain": "sport", "regions": ["IN", "GLOBAL"],
+      "formats": ["qa"], "art": "trophy", "color": "#3f3f46", "ink": "#ffffff",
+      "rules": [
+        "Chess worldwide: its history (including chaturanga), rules and terms, world champions, Olympiads, famous games and players.",
+        "Indian players and events make up at least half of each batch.",
+        "Ratings and rankings carry an as-of date and a recheck date."
+      ]
+    },
+    {
+      "id": "table-tennis", "code": "ttn", "wave": 4,
+      "name": "Table Tennis", "subtitle": "Ping pong, India and the world",
+      "blurb": "Sharath Kamal, Manika Batra and the world's best paddlers.",
+      "domain": "sport", "regions": ["IN", "GLOBAL"],
+      "formats": ["qa"], "art": "trophy", "color": "#b45309", "ink": "#ffffff",
+      "rules": [
+        "Table tennis worldwide: rules, equipment and terms, the Olympics, World Championships, Commonwealth and Asian Games, and famous players.",
+        "Indian players make up at least half of each batch.",
+        "Records carry an as-of date and a recheck date."
+      ]
+    },
+    {
+      "id": "hockey", "code": "hoc", "wave": 4,
+      "name": "Hockey", "subtitle": "India's Olympic story",
+      "blurb": "Eight Olympic golds, Dhyan Chand, and the men's and women's teams of today.",
+      "domain": "sport", "regions": ["IN"],
+      "formats": ["qa"], "art": "trophy", "color": "#1e40af", "ink": "#ffffff",
+      "rules": [
+        "Field hockey: India's men's and women's teams, the Olympics, World Cups, the Hockey India League, famous players and coaches, and the rules of the game.",
+        "Ice hockey is out of scope.",
+        "Records carry an as-of date and a recheck date."
+      ]
+    },
+    {
+      "id": "football", "code": "fbl", "wave": 4,
+      "name": "Football", "subtitle": "Indian and world football",
+      "blurb": "Sunil Chhetri to Messi: the ISL, historic clubs, World Cups and the leagues India follows.",
+      "domain": "sport", "regions": ["IN", "GLOBAL"],
+      "formats": ["qa"], "art": "trophy", "color": "#3f6212", "ink": "#ffffff",
+      "rules": [
+        "Association football: Indian football (the national teams, the ISL and I-League, the Durand Cup and Santosh Trophy, historic clubs such as Mohun Bagan and East Bengal) and the world football Indian fans follow (World Cups, the Premier League, the Champions League and famous players).",
+        "Indian football makes up at least a third of each batch.",
+        "Transfers, records and current squads carry an as-of date and a recheck date."
+      ]
+    },
+    {
+      "id": "kabaddi-kho-kho", "code": "kab", "wave": 4,
+      "name": "Kabaddi & Kho Kho", "subtitle": "India's own team sports",
+      "blurb": "Pro Kabaddi raiders, World Cups, the Asian Games and the rules of the mat.",
+      "domain": "sport", "regions": ["IN"],
+      "formats": ["qa"], "art": "trophy", "color": "#9f1239", "ink": "#ffffff",
+      "rules": [
+        "Kabaddi and kho kho: rules and terms, the Pro Kabaddi League and Ultimate Kho Kho, World Cups, the Asian Games, and famous players and teams.",
+        "League records carry an as-of date and a recheck date."
+      ]
+    },
+    {
+      "id": "athletics", "code": "ath", "wave": 4,
+      "name": "Athletics", "subtitle": "Track and field",
+      "blurb": "Milkha Singh, P. T. Usha, Neeraj Chopra and the world's fastest.",
+      "domain": "sport", "regions": ["IN", "GLOBAL"],
+      "formats": ["qa"], "art": "trophy", "color": "#a21caf", "ink": "#ffffff",
+      "rules": [
+        "Athletics (track and field, road running and race walking): Indian athletes, the Olympics, World Championships, Asian and Commonwealth Games, famous world athletes, events and rules.",
+        "Indian athletes make up at least half of each batch.",
+        "No questions about doping cases.",
+        "Records and personal bests carry an as-of date and a recheck date."
+      ]
+    },
+    {
+      "id": "traditional-games", "code": "trg", "wave": 4,
+      "name": "Traditional Games", "subtitle": "Regional sports and games of India",
+      "blurb": "Kalaripayattu, mallakhamb, snake-boat races, gilli-danda, pachisi and the games India gave the world.",
+      "domain": "sport", "regions": ["IN"],
+      "formats": ["qa"], "art": "trophy", "color": "#854d0e", "ink": "#ffffff",
+      "rules": [
+        "Traditional and regional sports and games of India: martial arts (kalaripayattu, silambam, gatka, thang-ta), mallakhamb, kushti, boat races such as vallam kali, polo and sagol kangjei, kite flying, and games such as gilli-danda, lagori, kancha, pachisi, chaupar, moksha patam and carrom.",
+        "Where a game spread abroad (chess from chaturanga, Ludo from pachisi, Snakes and Ladders from moksha patam), the question may cover that history.",
+        "Kabaddi and kho kho have their own topic.",
+        "No questions about bans, court cases or injuries, including at animal sports such as jallikattu and kambala."
+      ]
+    },
+    {
+      "id": "famous-indians", "code": "fin", "wave": 4,
+      "name": "Famous Indians", "subtitle": "Achievers from every field",
+      "blurb": "Reformers, artists, adventurers, founders and trailblazers who shaped India.",
+      "domain": "people", "regions": ["IN"],
+      "formats": ["qa"], "art": "star", "color": "#6d28d9", "ink": "#ffffff",
+      "rules": [
+        "Indians and people of Indian origin known for their work in any field: social reform, science, the arts, literature, business, sport, exploration, public service and the armed forces.",
+        "Living politicians and party roles are out of scope; historical leaders appear only for what they did, never for party politics.",
+        "Birthplaces, home states and the places people worked are kept apart and never confused.",
+        "No questions about deaths, illnesses or private lives."
+      ]
+    },
+    {
+      "id": "indian-scientists", "code": "isc", "wave": 4,
+      "name": "Indian Scientists", "subtitle": "Scientists, mathematicians and inventors",
+      "blurb": "Aryabhata to Ramanujan, C. V. Raman to the women behind India's missions.",
+      "domain": "people", "regions": ["IN"],
+      "formats": ["qa"], "art": "rocket", "color": "#1e3a8a", "ink": "#ffffff",
+      "rules": [
+        "Scientists, mathematicians, doctors, engineers and inventors from India or of Indian origin, from ancient times to today, and what they discovered or built.",
+        "Ancient discoveries are worded as what a text or scholar described, following the scholarly view, never as an unqualified first.",
+        "Awards and firsts need two sources, one outside Wikipedia and Wikidata."
+      ]
+    },
+    {
+      "id": "business-india", "code": "biz", "wave": 5,
+      "name": "Business & Startups", "subtitle": "Companies, founders and CEOs",
+      "blurb": "From the Tatas to today's startups and the Indian-born leaders of global companies.",
+      "domain": "business", "regions": ["IN"],
+      "formats": ["qa"], "art": "tag", "color": "#0c4a6e", "ink": "#ffffff",
+      "rules": [
+        "Indian companies and business people: founders, company histories, startups and unicorns, Indian-born leaders of global companies, stock exchanges and business terms.",
+        "Valuations, ownership and current job titles carry an as-of date and a recheck date.",
+        "No questions about fraud cases, lawsuits or political donations."
+      ]
+    },
+    {
+      "id": "ads-jingles", "code": "ads", "wave": 5,
+      "name": "Ads, Jingles & Mascots", "subtitle": "Taglines and mascots India grew up with",
+      "blurb": "Name the brand from its tagline, jingle or mascot.",
+      "domain": "business", "regions": ["IN"],
+      "formats": ["qa"], "art": "smile", "color": "#be123c", "ink": "#ffffff",
+      "rules": [
+        "Indian advertising: taglines, jingles, mascots and famous campaigns, and the brands behind them.",
+        "Quote at most a short tagline, never more than one line of a jingle.",
+        "Say when a tagline or campaign ran, since brands change them."
+      ]
+    },
+    {
+      "id": "bengali-cinema", "code": "ben", "wave": 5,
+      "name": "Bengali Cinema", "subtitle": "Films in Bengali",
+      "blurb": "Satyajit Ray, Uttam Kumar and Tollygunge, from the classics to today.",
+      "domain": "film", "regions": ["IN"], "industry": "bn",
+      "formats": ["qa", "plot"], "art": "reel", "color": "#7c2d12", "ink": "#ffffff",
+      "rules": [
+        "Films whose original language is Bengali and that were made in India.",
+        "Remakes count in their own language. Dubbed versions never count.",
+        "Give a film's year only when Wikipedia's year and its first theatrical release year agree; otherwise leave the year out."
+      ]
+    },
+    {
+      "id": "marathi-cinema", "code": "mar", "wave": 5,
+      "name": "Marathi Cinema", "subtitle": "Films in Marathi",
+      "blurb": "From the pioneers of Indian film to Sairat and beyond.",
+      "domain": "film", "regions": ["IN"], "industry": "mr",
+      "formats": ["qa", "plot"], "art": "clapper", "color": "#4d7c0f", "ink": "#ffffff",
+      "rules": [
+        "Films whose original language is Marathi. Silent films count when Wikipedia describes them as Marathi productions.",
+        "Remakes count in their own language. Dubbed versions never count.",
+        "Give a film's year only when Wikipedia's year and its first theatrical release year agree; otherwise leave the year out."
+      ]
+    },
+    {
+      "id": "indian-tv", "code": "itv", "wave": 5,
+      "name": "Indian TV Shows", "subtitle": "Serials, reality shows and Doordarshan classics",
+      "blurb": "From Hum Log and Ramayan to KBC, Taarak Mehta and Indian Idol.",
+      "domain": "tv", "regions": ["IN"],
+      "formats": ["qa"], "art": "tv", "color": "#5b21b6", "ink": "#ffffff",
+      "rules": [
+        "Indian television: Doordarshan classics, Hindi and regional serials, reality and quiz shows, comedy shows, and their hosts, characters and title songs.",
+        "Web series and streaming originals belong to Indian Web Series.",
+        "Hosts, judges and winners carry an as-of date when they could change.",
+        "No questions about contestants' private lives or controversies."
+      ]
+    },
+    {
+      "id": "cartoons-comics", "code": "cmc", "wave": 5,
+      "name": "Cartoons & Comics", "subtitle": "Kids' TV and comics India loves",
+      "blurb": "Chhota Bheem, Motu Patlu, Chacha Chaudhary, Amar Chitra Katha and Tinkle.",
+      "domain": "tv", "regions": ["IN"],
+      "formats": ["qa"], "art": "smile", "color": "#86198f", "ink": "#ffffff",
+      "rules": [
+        "Indian animated shows and films, Indian comics and their characters and creators, and the cartoons most watched by children in India, including dubbed ones.",
+        "Questions suit children as well as adults."
+      ]
+    },
+    {
+      "id": "classical-arts", "code": "cls", "wave": 5,
+      "name": "Classical Music & Dance", "subtitle": "Ragas, instruments, maestros and dance forms",
+      "blurb": "Hindustani and Carnatic music, the great instruments and India's classical dances.",
+      "domain": "music", "regions": ["IN"],
+      "formats": ["qa"], "art": "note", "color": "#9d174d", "ink": "#ffffff",
+      "rules": [
+        "Indian classical music (Hindustani and Carnatic): ragas, talas, instruments, gharanas, composers and performers; and the classical dance forms, their home states, gurus and dancers.",
+        "Folk music and dance belong to Indie, Pop & Folk.",
+        "Name the tradition a fact comes from; never rank one tradition above another."
+      ]
+    },
+    {
+      "id": "indie-pop-folk", "code": "pop", "wave": 5,
+      "name": "Indie, Pop & Folk", "subtitle": "Music beyond the films",
+      "blurb": "Indipop hits, Punjabi pop, bands, folk songs and the folk dances of every state.",
+      "domain": "music", "regions": ["IN"],
+      "formats": ["qa"], "art": "note", "color": "#6b21a8", "ink": "#ffffff",
+      "rules": [
+        "Indian music outside films: Indipop, Punjabi and regional pop, bands, Coke Studio and MTV Unplugged, folk music, and folk dances from every state.",
+        "No lyric lines beyond a song's title.",
+        "Chart positions, streams and awards carry an as-of date when they could change.",
+        "No questions about deaths or feuds."
+      ]
+    },
+    {
+      "id": "states-cities", "code": "stc", "wave": 5,
+      "name": "States & Cities", "subtitle": "Capitals, nicknames and what each place is known for",
+      "blurb": "From the Pink City to the City of Joy: India's states, union territories and cities.",
+      "domain": "knowledge", "regions": ["IN"],
+      "formats": ["qa"], "art": "compass", "color": "#075985", "ink": "#ffffff",
+      "rules": [
+        "India's states, union territories and cities: capitals, nicknames, formation, official languages, state symbols, and the foods, crafts and festivals they are known for.",
+        "No questions about disputed borders or statehood demands.",
+        "Counts such as the number of states or districts carry an as-of date."
+      ]
+    },
+    {
+      "id": "monuments-heritage", "code": "mon", "wave": 5,
+      "name": "Monuments & Heritage", "subtitle": "Forts, temples, palaces and UNESCO sites",
+      "blurb": "Who built it, where it stands, and the stories behind India's landmarks.",
+      "domain": "knowledge", "regions": ["IN"],
+      "formats": ["qa"], "art": "scroll", "color": "#78350f", "ink": "#ffffff",
+      "rules": [
+        "Monuments, forts, palaces, temples, mosques, churches, gurdwaras, stepwells, caves and UNESCO World Heritage Sites in India: who built them, when, where, and what they are known for.",
+        "No questions about disputes over religious sites.",
+        "The number of UNESCO sites carries an as-of date."
+      ]
+    },
+    {
+      "id": "nature-wildlife", "code": "nat", "wave": 5,
+      "name": "Nature & Wildlife", "subtitle": "Animals, national parks, rivers and mountains",
+      "blurb": "Tigers, rhinos and lions, the Himalayas, the Western Ghats and India's great rivers.",
+      "domain": "knowledge", "regions": ["IN"],
+      "formats": ["qa"], "art": "globe", "color": "#14532d", "ink": "#ffffff",
+      "rules": [
+        "India's animals, birds, plants, national parks and reserves, rivers, mountains, deserts, islands and climate.",
+        "Animal counts carry the year of the census they come from.",
+        "No questions about disputed borders."
+      ]
+    },
+    {
+      "id": "space-isro", "code": "isr", "wave": 5,
+      "name": "ISRO & Space", "subtitle": "India's space missions and astronauts",
+      "blurb": "Aryabhata to Chandrayaan, Mangalyaan, Aditya-L1 and India's astronauts.",
+      "domain": "knowledge", "regions": ["IN"],
+      "formats": ["qa"], "art": "rocket", "color": "#312e81", "ink": "#ffffff",
+      "rules": [
+        "India's space programme: ISRO and its history, satellites, launch vehicles, Moon, Mars and Sun missions, launch sites, and Indian and Indian-origin astronauts.",
+        "Missions still under way carry an as-of date and a recheck date; nothing about events less than 14 days old."
+      ]
+    },
+    {
+      "id": "languages-words", "code": "lng", "wave": 5,
+      "name": "Languages & Words", "subtitle": "Scripts, languages and the words India gave English",
+      "blurb": "Shampoo, jungle and pyjamas: India's languages, scripts and the words they lent the world.",
+      "domain": "culture", "regions": ["IN"],
+      "formats": ["qa", "translate"], "art": "translate", "color": "#134e4a", "ink": "#ffffff",
+      "rules": [
+        "India's languages and scripts, the Eighth Schedule, word origins (including English words from Indian languages), common sayings and their meanings, and the names of things in different Indian languages.",
+        "Word origins cite a dictionary or Wikipedia's etymology section.",
+        "Counts of speakers carry the year of the census they come from.",
+        "No questions ranking languages or about language disputes."
+      ]
+    },
+    {
+      "id": "literature-books", "code": "lit", "wave": 5,
+      "name": "Books & Writers", "subtitle": "Authors, poets and stories",
+      "blurb": "Tagore, Premchand, R. K. Narayan, Ruskin Bond and the books India reads.",
+      "domain": "culture", "regions": ["IN"],
+      "formats": ["qa"], "art": "book", "color": "#713f12", "ink": "#ffffff",
+      "rules": [
+        "Indian literature in every language and Indian writing in English: authors, poets, novels, short stories, children's books, characters and literary awards.",
+        "The epics and scripture belong to Myths & Epics.",
+        "No questions about banned books or legal cases."
+      ]
+    },
+    {
+      "id": "art-crafts", "code": "art", "wave": 5,
+      "name": "Art, Crafts & Textiles", "subtitle": "Paintings, sarees and handicrafts",
+      "blurb": "Madhubani to Warli, Banarasi to Kanjeevaram: the art and crafts of every state.",
+      "domain": "culture", "regions": ["IN"],
+      "formats": ["qa"], "art": "lantern", "color": "#881337", "ink": "#ffffff",
+      "rules": [
+        "Indian painting traditions and artists, sculpture, handicrafts, textiles, sarees and weaves, embroidery, jewellery crafts and GI-tagged products, and the states they come from.",
+        "Name the region a craft comes from; never rank one above another."
       ]
     }
   ]

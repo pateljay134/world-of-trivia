@@ -6,11 +6,11 @@ import { go } from '../router.js';
 import { t, plural } from '../strings.js';
 import { state, category, theme, themes, setTheme, questionCount } from '../state.js';
 import { page, notReady } from '../components/chrome.js';
-import { catBubble } from '../components/cats.js';
+import { catBubble, groupTopics } from '../components/cats.js';
 import { teamEditor, defaultTeams } from '../components/teams.js';
 import { startGame } from '../game/session.js';
 
-const LEVELS = { easy: [1, 3], full: [1, 5], hard: [3, 5] };
+const LEVELS = { easy: [1, 3], medium: [2, 4], hard: [3, 5], full: [1, 5] };
 const MIN_CATS = 3;
 const MAX_CATS = 6;
 const MAX_ROUNDS = 4;
@@ -18,10 +18,12 @@ const MINUTES_PER_TILE = 1.5;
 
 let draft = null;
 
+// Topics with verified questions come first, then wave 1, then the rest.
 function startingCats(skip) {
   const all = state.data.categories.filter((c) => skip.indexOf(c.id) === -1);
   const ready = all.filter((c) => questionCount(c.id) > 0);
-  const pool = ready.length >= 5 ? ready : all.filter((c) => c.wave === 1).concat(all.filter((c) => c.wave !== 1));
+  const rest = all.filter((c) => ready.indexOf(c) === -1);
+  const pool = ready.concat(rest.filter((c) => c.wave === 1), rest.filter((c) => c.wave !== 1));
   return pool.slice(0, 5).map((c) => c.id);
 }
 
@@ -97,27 +99,39 @@ function roundSection(d, i, refresh) {
       h('span', { class: 'muted small', text: t('custom.topicCount', { n: picked, min: MIN_CATS, max: MAX_CATS }) }),
       h('button', { class: 'btn small', type: 'button', onClick: () => { r.cats = shuffleCats(d, i); draw(); refresh(); } }, t('custom.shuffle')),
       d.rounds.length > 1 ? h('button', { class: 'btn small', type: 'button', onClick: () => { d.rounds.splice(i, 1); refresh(true); } }, t('custom.removeRound')) : null));
-    box.appendChild(h('div', { class: 'cat-toggles' }, state.data.categories.map((cat) => {
-      const on = r.cats.indexOf(cat.id) !== -1;
-      const n = questionCount(cat.id);
-      return h('button', {
-        class: 'cat-toggle' + (on ? ' on' : ''),
-        type: 'button',
-        'aria-pressed': String(on),
-        disabled: !on && picked >= MAX_CATS,
-        onClick: () => {
-          if (on) r.cats.splice(r.cats.indexOf(cat.id), 1);
-          else r.cats.push(cat.id);
-          draw();
-          refresh();
-        },
-      }, catBubble(cat, 28), h('span', { class: 'cat-toggle-name', text: cat.name }), h('small', { class: 'muted', text: n ? t('cat.count', { n }) : t('custom.samples') }));
+    box.appendChild(h('div', { class: 'cat-groups' }, groupTopics(state.data.categories).map((g) => {
+      const inGroup = g.cats.filter((cat) => r.cats.indexOf(cat.id) !== -1).length;
+      // Groups with a picked topic start open; after that each group stays as the host left it.
+      if (!r.open) r.open = {};
+      if (!(g.id in r.open)) r.open[g.id] = inGroup > 0;
+      const group = h('details', { class: 'cat-group', open: r.open[g.id] },
+        h('summary', null, h('span', { class: 'cat-group-name', text: t('group.' + g.id) }),
+          h('small', { class: 'muted', text: inGroup ? t('custom.groupPicked', { n: inGroup }) : t('custom.groupCount', { n: g.cats.length }) })),
+        h('div', { class: 'cat-toggles' }, g.cats.map((cat) => {
+          const on = r.cats.indexOf(cat.id) !== -1;
+          const n = questionCount(cat.id);
+          return h('button', {
+            class: 'cat-toggle' + (on ? ' on' : ''),
+            type: 'button',
+            'aria-pressed': String(on),
+            disabled: !on && picked >= MAX_CATS,
+            onClick: () => {
+              if (on) r.cats.splice(r.cats.indexOf(cat.id), 1);
+              else r.cats.push(cat.id);
+              draw();
+              refresh();
+            },
+          }, catBubble(cat, 28), h('span', { class: 'cat-toggle-name', text: cat.name }), h('small', { class: 'muted', text: n ? t('cat.count', { n }) : t('custom.samples') }));
+        })));
+      group.addEventListener('toggle', () => { r.open[g.id] = group.open; });
+      return group;
     })));
     box.appendChild(segmented(t('custom.rows'), [3, 4, 5].map((v) => ({ value: v, label: String(v) })), r.rows, (v) => { r.rows = v; draw(); refresh(); }));
     box.appendChild(segmented(t('custom.level'), [
       { value: 'easy', label: t('custom.easy') },
-      { value: 'full', label: t('custom.full') },
+      { value: 'medium', label: t('custom.medium') },
       { value: 'hard', label: t('custom.hard') },
+      { value: 'full', label: t('custom.full') },
     ], r.level, (v) => { r.level = v; draw(); refresh(); }));
     box.appendChild(segmented(t('custom.points'), [1, 2, 3].map((v) => ({ value: v, label: t('custom.pointsValue', { low: 100 * v, high: r.rows * 100 * v }) })), r.mult, (v) => { r.mult = v; draw(); refresh(); }));
     box.appendChild(segmented(t('custom.doubles'), [0, 1, 2].map((v) => ({ value: v, label: String(v) })), r.doubles, (v) => { r.doubles = v; draw(); refresh(); }));

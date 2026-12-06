@@ -32,10 +32,22 @@ Facts that change, such as records, carry an "as of" date and are checked again 
 
 ## Topics
 
-India first, other countries next. 23 topics in three waves: Bollywood across the decades, famous film lines, emoji
-movies, film titles in English, Telugu, Tamil, Malayalam and Kannada cinema, Indian web series, Netflix originals,
-cricket and other sports, festivals, myths and epics, food, India GK, history, science and space, brands, and world
-geography. Each topic's rules are in [`data/categories.json`](data/categories.json).
+India first, other countries next. 49 topics in eight groups:
+
+- **Films:** Bollywood across the decades, famous film lines, emoji movies, film titles in English, and Telugu, Tamil,
+  Malayalam, Kannada, Bengali and Marathi cinema.
+- **TV and streaming:** Indian web series, Netflix originals, Indian TV shows, cartoons and comics.
+- **Music:** film songs, classical music and dance, indie, pop and folk.
+- **Sport:** cricket, tennis, badminton, chess, table tennis, hockey, football, kabaddi and kho kho, athletics,
+  traditional games, and the Olympics and every other sport.
+- **People:** famous Indians and Indian scientists.
+- **Places, history and science:** India GK, history, states and cities, monuments, nature and wildlife, ISRO, science,
+  and world geography.
+- **Culture and food:** festivals, myths and epics, food, languages and words, books and writers, art and crafts.
+- **Business and ads:** brands, business and startups, ads, jingles and mascots.
+
+The target is at least 150 verified questions per topic, and 300 to 500 for the biggest (cricket, Bollywood, tennis,
+football). Each topic's rules are in [`data/categories.json`](data/categories.json).
 
 ## How it is built
 

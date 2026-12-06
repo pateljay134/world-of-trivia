@@ -20,7 +20,7 @@ import { planRun, ingestRun, mergeRun } from './lib/runs.mjs';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const REGIONS = ['IN', 'US', 'UK', 'GLOBAL'];
-const DOMAINS = ['film', 'tv', 'music', 'sport', 'culture', 'food', 'knowledge', 'business'];
+const DOMAINS = ['film', 'tv', 'music', 'sport', 'people', 'culture', 'food', 'knowledge', 'business'];
 
 const rel = (p) => path.join(ROOT, p);
 const shortHash = (text) => createHash('sha256').update(text).digest('hex').slice(0, 12);
@@ -144,7 +144,7 @@ function checkCategories(list, icons) {
     for (const key of ['name', 'subtitle', 'blurb']) {
       if (typeof c[key] !== 'string' || !c[key].trim()) errors.push(`${where}: ${key} is missing`);
     }
-    if (![1, 2, 3].includes(c.wave)) errors.push(`${where}: wave must be 1, 2 or 3`);
+    if (![1, 2, 3, 4, 5].includes(c.wave)) errors.push(`${where}: wave must be 1 to 5`);
     if (!DOMAINS.includes(c.domain)) errors.push(`${where}: domain must be one of ${DOMAINS.join(', ')}`);
     if (!Array.isArray(c.regions) || !c.regions.length || !c.regions.every((r) => REGIONS.includes(r))) {
       errors.push(`${where}: regions must use ${REGIONS.join(', ')}`);

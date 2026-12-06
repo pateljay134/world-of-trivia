@@ -3,7 +3,7 @@
 // check every fact; these are only pointers.
 
 const UA = 'WorldOfTriviaBot/1.0 (+https://github.com/pateljay134/world-of-trivia)';
-const LANGUAGES = { hi: 'Hindi', te: 'Telugu', ta: 'Tamil', ml: 'Malayalam', kn: 'Kannada' };
+const LANGUAGES = { hi: 'Hindi', te: 'Telugu', ta: 'Tamil', ml: 'Malayalam', kn: 'Kannada', bn: 'Bengali', mr: 'Marathi' };
 const SKIP = /^(\.|Main_Page|Special:|Wikipedia:|File:|Portal:|Help:|Category:|Template:|Talk:|User:|Deaths_in|List_of|XXX|Pornhub|xHamster|XNXX|XVideos)|election|politic|party_\(|_party$/i;
 
 async function getJSON(url) {
@@ -52,7 +52,7 @@ export async function freshFor(cat, today) {
       }
     }
   }
-  if (['tv', 'sport', 'culture', 'film', 'music'].includes(cat.domain)) {
+  if (['tv', 'sport', 'people', 'culture', 'film', 'music'].includes(cat.domain)) {
     try {
       const prev = month === 1 ? [year - 1, 12] : [year, month - 1];
       const top = await topArticles(prev[0], prev[1]);

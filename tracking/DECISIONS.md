@@ -40,3 +40,26 @@ These are defaults or engine rules picked during the build. Any of them can chan
 | Final question topic | "Pick for me" draws from the game's own topics, preferring questions this device has not seen |
 | Final wagers | Up to the team's score, or up to the last round's top tile value when the score is 0 or below, so every team can play |
 | Newer questions | Within unseen questions, the newest batch is twice as likely to be picked |
+
+## Topics, targets and difficulty, 2026-12-05
+
+From Jay's asks #22 to #25 in `FEATURE_REQUESTS.md`.
+
+- **49 topics in eight groups.** New: tennis, badminton, chess, table tennis, hockey, football, kabaddi and kho kho,
+  athletics, traditional games, famous Indians, Indian scientists, business and startups, ads and jingles, Bengali and
+  Marathi cinema, Indian TV, cartoons and comics, classical music and dance, indie, pop and folk, states and cities,
+  monuments, nature and wildlife, ISRO, languages and words, books and writers, art and crafts. "Sports Beyond
+  Cricket" became "Olympics & More" (India at multi-sport games and every sport without its own topic).
+- **Targets.** At least 150 verified questions per topic (30 per level). The biggest topics go to 300 to 500:
+  cricket and New Bollywood 500; Bollywood 90s and 2000s 400; Bollywood Retro, tennis, football, food, India GK,
+  history, famous Indians, Indian TV, film songs, Telugu and Tamil cinema 300.
+- **Order of work.** First every topic gets enough questions to play without sample cards (3 per level), then all
+  topics grow together towards 50, then 150, then the big ones.
+- **Difficulty.** Every question has a level from 1 to 5 by how many people in a mixed Indian family room would know
+  it (1: about 80%, 2: 60%, 3: 35 to 50%, 4: 15 to 30%, 5: 5 to 15%). The board's rows follow the levels, so bigger
+  tiles are harder. Easy is levels 1 to 3, Medium 2 to 4, Hard 3 to 5, Mixed 1 to 5; custom games offer all four.
+  The writer sets the level and a separate quality checker re-rates it; its level wins when the two differ by one,
+  and a bigger gap sends the question back for repair.
+- **Other quiz material** (KBC, TV and college quizzes, quiz sites) is used like the friend's questions: for ideas
+  only. Each idea is rewritten, re-sourced and verified like a new question, near copies are rejected, and the
+  collected material stays out of the public repo. Sites are fetched only where robots.txt and their terms allow.

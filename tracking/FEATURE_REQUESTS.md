@@ -43,7 +43,7 @@ Personal details (local file paths) are removed from quotes.
 - Asked: 2026-12-05
 - Words: "add categories like bollywood (new/classic movies) + south Indian (*wood) + netflix + culture +festival +
   food + sports + science + .... or etc like things to start trivia with"
-- Status: planned (23 categories defined in three waves)
+- Status: built (49 topics in eight groups, waves 1 to 5; see #22)
 
 ## 8. Choice of boards with art, easy for anyone
 - Asked: 2026-12-05
@@ -160,3 +160,12 @@ Personal details (local file paths) are removed from quotes.
   to keep it this way as long as we know which question is hard and medium vs easy to make sure game is fair"
 - Status: in progress (every question already has a level from 1 to 5 by how many people in a family room would
   know it, and tile rows follow the levels; setup gets a Medium choice next to Easy and Hard)
+
+## 25. Gather question ideas from existing quiz material (KBC, college and TV quizzes, quiz sites)
+- Asked: 2026-12-05, after the calibration run
+- Words: "You can refer and find thousands of websites and events like Kaun Banega Crorepati (KBC) questions and other
+  such college/university/tv events etc which have India or specifc topic related trivia or question answer or
+  other details as you need to collect first while you are still investigating deeper by your own with multiple
+  agents."
+- Status: in progress (two research agents are surveying sources; ideas are used the way the friend's questions
+  were: facts only, rewritten, re-sourced and verified, never copied, kept out of the public repo)

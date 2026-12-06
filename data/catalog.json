@@ -307,10 +307,348 @@
       "files": [],
       "hash": null,
       "newest": null
+    },
+    "tennis": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "badminton": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "chess": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "table-tennis": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "hockey": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "football": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "kabaddi-kho-kho": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "athletics": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "traditional-games": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "famous-indians": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "indian-scientists": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "business-india": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "ads-jingles": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "bengali-cinema": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "marathi-cinema": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "indian-tv": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "cartoons-comics": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "classical-arts": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "indie-pop-folk": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "states-cities": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "monuments-heritage": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "nature-wildlife": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "space-isro": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "languages-words": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "literature-books": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "art-crafts": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
     }
   },
   "shared": {
-    "categories": "aeb57600e7ed",
+    "categories": "347e124c35c0",
     "editions": "d5158e2310c0",
     "art": "321018e2061d",
     "themes": "9ee95b5c8de2"
