@@ -14,13 +14,13 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import path from 'node:path';
 import { checkTheme, CONTRAST_PAIRS } from '../src/core/theme.js';
 import { contrast } from '../src/core/color.js';
+import { GROUPS, DOMAINS } from '../src/core/groups.js';
 import { FORMATS, TIERS, isLive, packQuestion, verifyHash } from './lib/question.mjs';
 import { normText } from './lib/checks.mjs';
 import { planRun, ingestRun, mergeRun } from './lib/runs.mjs';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const REGIONS = ['IN', 'US', 'UK', 'GLOBAL'];
-const DOMAINS = ['film', 'tv', 'music', 'sport', 'people', 'culture', 'food', 'knowledge', 'business'];
 
 const rel = (p) => path.join(ROOT, p);
 const shortHash = (text) => createHash('sha256').update(text).digest('hex').slice(0, 12);
@@ -163,6 +163,39 @@ function checkCategories(list, icons) {
   return errors;
 }
 
+// Sections (Jay's request #26) group topics under one picker entry and one board column: each has a slug id that is
+// no topic's id, a known primary group, art, readable ink on its colour, and known topics of that group; every topic
+// is in exactly one section.
+function checkSections(sections, categories, icons) {
+  const errors = [];
+  const byId = new Map(categories.map((c) => [c.id, c]));
+  const inSection = new Map();
+  const ids = new Set();
+  for (const s of sections) {
+    const where = `section "${s.id}"`;
+    if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(s.id || '')) errors.push(`${where}: id must be a lowercase slug`);
+    if (ids.has(s.id)) errors.push(`${where}: duplicate id`);
+    if (byId.has(s.id)) errors.push(`${where}: id is also a topic's id`);
+    ids.add(s.id);
+    if (typeof s.name !== 'string' || !s.name.trim()) errors.push(`${where}: name is missing`);
+    if (!GROUPS.some((g) => g.id === s.group)) errors.push(`${where}: group must be one of ${GROUPS.map((g) => g.id).join(', ')}`);
+    if (!icons[s.art]) errors.push(`${where}: art "${s.art}" has no file in data/art`);
+    if (!/^#[0-9a-f]{6}$/i.test(s.color || '') || !/^#[0-9a-f]{6}$/i.test(s.ink || '')) errors.push(`${where}: color and ink must be #rrggbb`);
+    else if (contrast(s.ink, s.color) < 4.5) errors.push(`${where}: ink on color contrast is ${contrast(s.ink, s.color).toFixed(2)}, needs 4.5`);
+    if (!Array.isArray(s.topics) || !s.topics.length) errors.push(`${where}: topics must be a non-empty list`);
+    for (const t of s.topics || []) {
+      const cat = byId.get(t);
+      if (!cat) errors.push(`${where}: unknown topic "${t}"`);
+      else if (!GROUPS.some((g) => g.id === s.group && g.domains.includes(cat.domain))) errors.push(`${where}: topic "${t}" is not in group "${s.group}"`);
+      if (inSection.has(t)) errors.push(`topic "${t}" is in sections "${inSection.get(t)}" and "${s.id}"`);
+      inSection.set(t, s.id);
+    }
+  }
+  for (const c of categories) if (!inSection.has(c.id)) errors.push(`topic "${c.id}" is in no section`);
+  return errors;
+}
+
+// catIds: the ids a round or a final may name, topics and sections (a section becomes one pooled column).
 function checkEditions(data, catIds) {
   const errors = [];
   const editionIds = new Set((data.editions || []).map((e) => e.id));
@@ -240,7 +273,9 @@ export async function validateAll({ strict = false } = {}) {
   errors.push(...checkArt(icons));
   errors.push(...checkCategories(categories, icons));
   const catIds = new Set(categories.map((c) => c.id));
-  errors.push(...checkEditions(await readJSON('data/editions.json'), catIds));
+  const sections = (await readJSON('data/categories.json')).sections || [];
+  errors.push(...checkSections(sections, categories, icons));
+  errors.push(...checkEditions(await readJSON('data/editions.json'), new Set([...catIds, ...sections.map((s) => s.id)])));
   errors.push(...checkThemes(await readThemes()));
   const bank = await readBank();
   const seenIds = new Set();

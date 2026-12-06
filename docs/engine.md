@@ -24,8 +24,9 @@ Config = {
   seed: uint32,
   theme: 'classic',
   screen: 'shared' | 'host',            // shared: everyone sees the screen; host: only the host does
-  rounds: [{ name, cats: catId[3..6], rows: 3..5, range: [lo, hi] (tiers, lo < hi), mult: 1..5, doubles: 0..2 }],
-  final: { on: boolean, cat: catId | 'auto' },
+  rounds: [{ name, cats: columnId[3..6], rows: 3..5, range: [lo, hi] (tiers, lo < hi), mult: 1..5, doubles: 0..2 }],
+  final: { on: boolean, cat: columnId | 'auto' },
+  columns: { [columnId]: { name, art, color, ink, section, topics: catId[] } },   // pooled columns, see below
   rules: {
     timer: { open: 0|30|45|60, swap: 30, hint: 15 },   // open: 0 turns the timer off
     hintFactor: 0.5,          // a hint multiplies the tile value (also for steals)
@@ -43,6 +44,15 @@ Config = {
 
 `rules.js` exports `DEFAULT_RULES` and `normalizeConfig(partial)` (fills defaults, clamps ranges).
 
+A round's column id is a topic id, or the id of a pooled column in `columns` (Jay's request #26). A pooled column
+shows a section's name, icon and colours, and its questions come from any of its `topics`. `topicsOf(config, id)`
+gives a column's topics. Sections live in `data/categories.json` (`sections: [{ id, group, name, art, color, ink,
+topics }]`, every topic in exactly one; `tools/bank.mjs` checks them). A quick start may name a section in a round; the
+session turns it into a pooled column with all of the section's topics. Custom setup builds columns with
+`boardColumns` (`src/core/columns.js`): with 3 or more sections picked, each section with 2 or more picked topics is
+one pooled column; with fewer, every picked topic is its own column. Each round shows up to 6, taking turns through
+more (`roundColumns`).
+
 Row to tier: row `i` of `rows` maps to `round(lo + i * (hi - lo) / (rows - 1))`. Row points: `(i + 1) * 100 * mult`.
 All awarded values are rounded to the nearest 50, with a minimum of 50 when the unrounded value is above 0.
 
@@ -50,19 +60,21 @@ All awarded values are rounded to the nearest 50, with a minimum of 50 when the 
 
 ```js
 Save = {
-  kind: 'world-of-trivia-save', schema: 1, id: 's-<base36 time>-<4 chars>', name: string,
+  kind: 'world-of-trivia-save', schema: 3, id: 's-<base36 time>-<4 chars>', name: string,
   created: ISO, updated: ISO, app: version, dataVersion: catalog version or '',
   status: 'active' | 'finished',
   config: Config,
   teams: [{ id: 't1', name, color, players: [{ id: 'p1', name }] }],     // 2..8 teams
-  boards: [{ cats: catId[], cells: qid[col][row], doubles: [[col,row]], fallback: [[col,row]] }],
+  boards: [{ cats: columnId[], cells: qid[col][row], doubles: [[col,row]], fallback: [[col,row]] }],
   finalQ: qid | null,
-  questions: { [qid]: { cat, tier, format, q, a, alt, hint, note, options?, asOf? } },   // snapshot of every question used
+  questions: { [qid]: { cat, tier, format, q, a, alt, hint, note, options?, asOf? } },   // snapshot of every question used; cat is the question's own topic, also under a pooled column
   events: Event[]
 }
 ```
 
-The snapshot means a saved game keeps working even after the bank changes.
+The snapshot means a saved game keeps working even after the bank changes. Format 2 added one steal per tile
+(`stealOnce`); format 3 added `config.columns`. `migrate.js` upgrades older saves, and a page that reads an older format
+refuses a newer save with a "newer version" message.
 
 ## Events
 
@@ -161,6 +173,11 @@ more characters appears inside another chosen question's text, hint or note. Cel
 filled first. A cell with no candidate borrows from the next tier (listed in `fallback`). Double tiles go in rows 2
 and below, at most one per column, placed with the same seed. The final question comes from `config.final.cat`, or
 with `auto` from the category with the most unseen tier 4-5 questions not already on a board.
+
+A pooled column draws from the union of its topics' questions, and at each tier it tries a topic not yet on that
+column first, so its tiles spread across its topics. Each question keeps its own topic in the snapshot, and a missing
+pack is reported per topic (`no-pack`). Sample cards fill a pooled column only from the reserve, never mixed with real
+questions.
 
 `pickSwap({ save, state, packs, history, today })` returns a replacement id for the current tile under the same rules,
 also excluding every question already shown in this game.

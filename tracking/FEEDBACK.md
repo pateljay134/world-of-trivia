@@ -142,3 +142,21 @@ Feedback on what has been built, numbered, with the date, the words, what change
 - Change: the banner is gone from the home page and the quick-start sheet; each topic card still shows its question
   count or "Coming soon".
 - Status: fixed
+
+## 15. The Gujarati Cinema icon is not recognizable
+- Given: 2026-12-06, on the home page topic list
+- Words: "what does gujarati icon/logo represents here? Because me being gujarati could not recognize it myself."
+- Change: the icon showed Rani ki Vav, the stepwell at Patan, in a film frame. It will be redrawn with a symbol Jay
+  picks as instantly Gujarati.
+- Status: open
+
+## 16. Home groups as cards that open into a tree of sections
+- Given: 2026-12-06, on the local preview of the folded home groups
+- Words: "Instead of row like thing for [the folded group list] can we have buttons like this <div class="cat-card">…</div>
+  flex as well so we can visualize that this is about films and has it's own icon and has it's own button and upon
+  clicking that button/unclicking, following sections expand like `Indian Cinema` and future other Cinemas and their
+  section which can look like tree of sections to easily visualize and move around between sections by clicking them"
+- Change: each primary group is a card with its own icon and counts, in the same grid as topic cards. Clicking a card
+  opens its tree right below its row: the group's sections, each with its topic cards, and each section folds on its
+  own; clicking the card again closes it.
+- Status: fixed

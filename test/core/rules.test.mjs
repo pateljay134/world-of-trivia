@@ -32,6 +32,7 @@ test('normalizeConfig fills every default', () => {
       doubleMode: 'x2',
       finalFloor: 'zero',
     },
+    columns: {},
   });
   assert.deepEqual(normalizeConfig({}).rules, DEFAULT_RULES);
   assert.deepEqual(normalizeConfig(undefined), normalizeConfig({}));

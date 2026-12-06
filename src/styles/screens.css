@@ -33,11 +33,6 @@
   margin-top: 10px;
 }
 
-.cat-group-title {
-  margin: 18px 0 10px;
-  font-size: 1.15rem;
-}
-
 .cat-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
@@ -352,4 +347,72 @@
   .ready-actions p {
     flex: 1;
   }
+}
+
+/* Home: primary groups as cards in a grid; an open group's tree spans the row below its card (grid-auto-flow: dense lets
+   the rest of that row fill in before it). Feedback #16. */
+.home-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  grid-auto-flow: row dense;
+  gap: 12px;
+}
+
+.group-card {
+  width: 100%;
+  font: inherit;
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+
+.group-card .cat-text b {
+  font-size: 1.1rem;
+}
+
+.group-card.open {
+  border-color: var(--accent);
+  background: var(--surface-hi);
+  box-shadow: inset 0 0 0 1.5px var(--accent);
+}
+
+.group-caret {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.home-tree {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 4px 0 8px 16px;
+  border-left: 3px solid var(--accent);
+}
+
+.home-section > summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  list-style: none;
+  cursor: pointer;
+}
+
+.home-section > summary::-webkit-details-marker {
+  display: none;
+}
+
+.home-section > summary::before {
+  content: '\25B8';
+  color: var(--muted);
+}
+
+.home-section[open] > summary::before {
+  content: '\25BE';
+}
+
+.home-section-name {
+  font: 800 1.05rem/1.2 var(--font-display);
 }

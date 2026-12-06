@@ -315,6 +315,91 @@
       return text.replace(/\s+/g, ' ').slice(0, 120);
     });
   };
+  // Sections (Jay's request #26): the home page folds its groups; a custom game with 3 or more sections makes one
+  // pooled column per section; picking only film topics makes one column per topic, 6 to a round.
+  function groupCard(name) {
+    return all('.group-card').filter(function (c) { return c.querySelector('.cat-text b').textContent === name; })[0];
+  }
+  scenarios['home-groups'] = async function () {
+    await step('the home page shows one closed card per group', async function () {
+      location.hash = '#/';
+      await wait('the group cards', function () { return all('.group-card').length >= 8; });
+      expect('every group starts closed', all('.group-card').every(function (c) { return c.getAttribute('aria-expanded') === 'false'; }) && !one('.home-tree'));
+      return all('.group-card').length + ' groups';
+    });
+    await step('a click opens the Films tree with its section and topics, and a second click closes it', async function () {
+      groupCard('Films').click();
+      await wait('the Films tree', function () { return one('.home-tree .home-section-name'); });
+      var title = one('.home-tree .home-section-name').textContent;
+      var cards = all('.home-tree .cat-card').length;
+      expect('the section is Indian Cinema', title === 'Indian Cinema', title);
+      expect('its 13 film topics show', cards === 13, String(cards));
+      expect('the card says it is open', groupCard('Films').getAttribute('aria-expanded') === 'true');
+      groupCard('Films').click();
+      await wait('the tree closed', function () { return !one('.home-tree'); });
+      return title + ', ' + cards + ' topics';
+    });
+    await step('opening another group closes the first', async function () {
+      groupCard('Films').click();
+      await wait('the Films tree', function () { return one('.home-tree'); });
+      groupCard('Sport').click();
+      await wait('the Sport tree', function () { return one('.home-tree .home-section-name') && one('.home-tree .home-section-name').textContent === 'Indian Sport'; });
+      expect('only one tree is open', all('.home-tree').length === 1);
+      return 'Indian Sport';
+    });
+  };
+  scenarios['pose-home-group'] = async function () {
+    location.hash = '#/';
+    await wait('the group cards', function () { return groupCard('Films'); });
+    groupCard('Films').click();
+    await wait('the Films tree', function () { return one('.home-tree'); });
+    // For the screenshot only: without the hero, the cards and the open tree fit in one screen.
+    one('.hero').style.display = 'none';
+  };
+  scenarios['custom-sections'] = async function () {
+    await step('the custom setup starts with 5 sections as 5 columns', async function () {
+      location.hash = '#/setup';
+      await wait('the setup', function () { return one('.setup-round .round-columns'); });
+      var chips = one('.setup-round .round-columns').querySelectorAll('.cat-chip').length;
+      expect('round 1 shows 5 columns', chips === 5, String(chips));
+      return chips + ' columns';
+    });
+    await step("the game's columns are the sections, and a tile names its own topic", async function () {
+      button('Start game').click();
+      await wait('the board', function () { return one('.game .board .tile'); }, 15000);
+      var heads = all('.game .col-head b').map(function (b) { return b.textContent; });
+      expect('the first column is Indian Cinema', heads[0] === 'Indian Cinema', heads.join(', '));
+      all('.game .board-col')[0].querySelectorAll('.tile')[1].click();
+      await wait('the question card', function () { return one('.clue-card'); });
+      var topic = one('.clue-card .clue-cat').textContent;
+      expect('the card names a film topic, not the section', topic && topic !== 'Indian Cinema', topic);
+      return heads.join(', ') + '; the tile is from ' + topic;
+    });
+  };
+  scenarios['custom-topics'] = async function () {
+    await step('7 film topics and nothing else make topic columns, 6 to a round, taking turns', async function () {
+      location.hash = '#/setup';
+      await wait('the setup', function () { return one('.setup-pick'); });
+      // Drop every picked section (a partly picked one is picked whole first, then dropped).
+      for (var guard = 0; guard < 40; guard++) {
+        var on = all('.setup-pick .section-toggle').filter(function (b) { return b.getAttribute('aria-pressed') !== 'false'; })[0];
+        if (!on) break;
+        on.click();
+      }
+      var cinema = function () {
+        return all('.setup-pick .section-pick').filter(function (p) { return p.querySelector('.section-toggle .cat-toggle-name').textContent === 'Indian Cinema'; })[0];
+      };
+      for (var i = 0; i < 7; i++) cinema().querySelectorAll('.cat-toggles .cat-toggle')[i].click();
+      var rounds = all('.setup-round .round-columns').map(function (r) { return r.querySelectorAll('.cat-chip').length; });
+      expect('each round shows 6 of the 7 columns', rounds.every(function (n) { return n === 6; }), rounds.join(', '));
+      expect('the setup says rounds take turns', /taking turns/.test(one('.setup-rounds').textContent));
+      button('Start game').click();
+      await wait('the board', function () { return one('.game .board .tile'); }, 15000);
+      var heads = all('.game .col-head b').map(function (b) { return b.textContent; });
+      expect('6 topic columns, none of them the section', heads.length === 6 && heads.indexOf('Indian Cinema') === -1, heads.join(', '));
+      return heads.join(', ');
+    });
+  };
   scenarios['pose-setup'] = async function () {
     location.hash = '#/setup';
     await wait('the setup', function () { return one('.setup-round'); });

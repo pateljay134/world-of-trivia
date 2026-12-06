@@ -2,6 +2,7 @@
 // shared by the engine, the board builder and the screens.
 
 import { hashSeed } from './rng.js';
+import { isColor } from './color.js';
 
 // Steals are off by default: on one shared screen the answer is already showing when a steal would start (Jay,
 // feedback #8). Saved games keep the rules they were made with.
@@ -94,6 +95,34 @@ function normalizeRound(round) {
   };
 }
 
+// A column pools several topics under one header: a section such as Indian Cinema, or the topics picked from one
+// (Jay's request #26). Only the shape is checked here; whether its topics exist, and that its id is not a topic's,
+// is checked where a config is made (custom setup, quick starts) and by tools/bank.mjs for the quick starts.
+const COLUMN_ID = /^[a-z0-9][a-z0-9-]{0,63}$/;
+
+function normalizeColumns(columns) {
+  const out = {};
+  if (!isObject(columns)) return out;
+  Object.keys(columns).forEach((id) => {
+    const c = columns[id];
+    if (!COLUMN_ID.test(id) || !isObject(c)) return;
+    const topics = [];
+    (Array.isArray(c.topics) ? c.topics : []).forEach((t) => {
+      if (typeof t === 'string' && t && topics.indexOf(t) === -1) topics.push(t);
+    });
+    if (!topics.length) return;
+    out[id] = {
+      name: typeof c.name === 'string' ? c.name.trim() : '',
+      art: typeof c.art === 'string' ? c.art : '',
+      color: isColor(c.color) ? c.color : '',
+      ink: isColor(c.ink) ? c.ink : '',
+      section: typeof c.section === 'string' ? c.section : '',
+      topics,
+    };
+  });
+  return out;
+}
+
 function normalizeSeed(seed) {
   if (isNumber(seed)) return Math.floor(seed) >>> 0;
   if (typeof seed === 'string' && seed) return hashSeed(seed);
@@ -115,7 +144,14 @@ export function normalizeConfig(partial) {
       cat: typeof final.cat === 'string' && final.cat ? final.cat : 'auto',
     },
     rules: normalizeRules(p.rules),
+    columns: normalizeColumns(p.columns),
   };
+}
+
+// The topics behind a round's column id: a pooled column's topics, or the id itself when it is a topic.
+export function topicsOf(config, id) {
+  const columns = isObject(config) && isObject(config.columns) ? config.columns : {};
+  return Object.prototype.hasOwnProperty.call(columns, id) ? columns[id].topics.slice() : [id];
 }
 
 // Row i of a round asks a question of tier round(lo + i * (hi - lo) / (rows - 1)).

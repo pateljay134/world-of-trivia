@@ -7,7 +7,8 @@
   gap: 14px;
 }
 
-.setup-round {
+.setup-round,
+.setup-pick {
   align-self: stretch;
   display: flex;
   flex-direction: column;
@@ -163,4 +164,30 @@
 
 .bad {
   color: var(--bad);
+}
+
+/* Custom setup: a section's switch sits above its topics (Jay's request #26). */
+.section-pick {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 4px 0 14px;
+}
+
+.section-toggle {
+  max-width: 360px;
+  border-width: 2px;
+}
+
+.section-toggle .cat-toggle-name {
+  font-weight: 800;
+}
+
+.section-toggle.some {
+  border-color: var(--accent);
+  border-style: dashed;
+}
+
+.round-columns {
+  margin: 4px 0 10px;
 }

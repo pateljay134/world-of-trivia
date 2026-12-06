@@ -10,11 +10,11 @@
   "presets": [
     {
       "id": "india-mix", "edition": "india", "name": "India Mix",
-      "blurb": "Films, cricket, food, festivals and general knowledge",
+      "blurb": "Cinema, sport, music, people, culture, food and general knowledge",
       "art": ["star", "cricket", "bowl"],
       "rounds": [
-        { "cats": ["bollywood-new", "cricket", "indian-food", "festivals-india", "india-gk"], "rows": 5, "range": [1, 5], "mult": 1, "doubles": 1 },
-        { "cats": ["bollywood-retro", "myths-epics", "film-lines", "emoji-movies", "film-titles-english"], "rows": 5, "range": [1, 5], "mult": 2, "doubles": 2 }
+        { "cats": ["indian-cinema", "indian-sport", "know-india", "indian-culture-food", "indian-tv-streaming"], "rows": 5, "range": [1, 5], "mult": 1, "doubles": 1 },
+        { "cats": ["indian-cinema", "indian-music", "people-of-india", "business-brands", "indian-culture-food"], "rows": 5, "range": [1, 5], "mult": 2, "doubles": 2 }
       ],
       "final": { "on": true, "cat": "auto" }, "teams": 3
     },

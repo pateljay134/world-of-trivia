@@ -329,3 +329,54 @@ test('dayNumber counts whole UTC days since 1970', () => {
   assert.equal(dayNumber(Date.UTC(2026, 0, 2)), 20455);
   assert.equal(dayNumber(T0), TODAY);
 });
+
+// Pooled columns (Jay's request #26): one board column whose questions come from several topics.
+const POOLED = {
+  seed: 7,
+  rounds: [{ cats: ['pool', 'delta', 'epsilon'], rows: 3, range: [1, 3], mult: 1, doubles: 0 }],
+  final: { on: true, cat: 'pool' },
+  columns: { pool: { name: 'Sample section', art: 'reel', color: '#7f1d1d', ink: '#ffffff', section: 'sample', topics: ['alpha', 'beta', 'gamma'] } },
+};
+const POOL_TOPICS = ['alpha', 'beta', 'gamma'];
+
+test('a pooled column draws from all of its topics, and each question keeps its own topic', () => {
+  const result = build(POOLED, fakePacks(['alpha', 'beta', 'gamma', 'delta', 'epsilon']));
+  assert.deepEqual(result.warnings, []);
+  assert.deepEqual(result.boards[0].cats, ['pool', 'delta', 'epsilon']);
+  const topics = result.boards[0].cells[0].map((id) => result.questions[id].cat);
+  assert.ok(topics.every((cat) => POOL_TOPICS.includes(cat)), topics.join(', '));
+  assert.equal(new Set(topics).size, 3, 'three tiles come from three different topics');
+  assert.ok(POOL_TOPICS.includes(result.questions[result.finalQ].cat), 'the final comes from the pooled column');
+});
+
+test('a pooled column reports a missing topic by name and fills from the others', () => {
+  const packs = fakePacks(['alpha', 'beta', 'delta', 'epsilon']);
+  const result = build(POOLED, packs);
+  assert.deepEqual(result.warnings.filter((w) => w.code === 'no-pack'), [{ code: 'no-pack', cat: 'gamma' }]);
+  assert.ok(result.boards[0].cells[0].every((id) => id && ['alpha', 'beta'].includes(result.questions[id].cat)));
+});
+
+test('a swap in a pooled column stays within its topics, a topic not yet on it first', () => {
+  const packs = fakePacks(['alpha', 'beta', 'gamma', 'delta', 'epsilon']);
+  const built = build(POOLED, packs);
+  const save = gameFrom(normalizeConfig(POOLED), built);
+  const current = { r: 0, c: 0, row: 1, qid: built.boards[0].cells[0][1] };
+  const id = pickSwap({ save, state: { current, shown: [current.qid] }, packs, history: {}, today: TODAY });
+  assert.ok(id && id !== current.qid);
+  const q = findQuestion(packs, id);
+  assert.ok(POOL_TOPICS.includes(q.id.split('-')[0]), q.id);
+});
+
+test('normalizeConfig keeps well-formed pooled columns and drops the rest', () => {
+  const cfg = normalizeConfig({
+    columns: {
+      ok: { name: ' Films ', art: 'reel', color: '#7f1d1d', ink: '#ffffff', section: 'films', topics: ['a', 'b', 'a', 7] },
+      empty: { name: 'None', topics: [] },
+      'Bad Id': { name: 'x', topics: ['a'] },
+      'bad-colour': { name: 'x', color: 'red;}', topics: ['a'] },
+    },
+  });
+  assert.deepEqual(Object.keys(cfg.columns), ['ok', 'bad-colour']);
+  assert.deepEqual(cfg.columns.ok, { name: 'Films', art: 'reel', color: '#7f1d1d', ink: '#ffffff', section: 'films', topics: ['a', 'b'] });
+  assert.equal(cfg.columns['bad-colour'].color, '', 'a colour that is not a colour is dropped');
+});

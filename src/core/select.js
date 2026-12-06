@@ -2,7 +2,7 @@
 // has not seen come first, no subject or answer repeats, and no answer turns up inside another chosen question.
 // Everything random comes from the config's seed, so the same seed and data give the same boards.
 
-import { normalizeConfig, rowTier } from './rules.js';
+import { normalizeConfig, rowTier, topicsOf } from './rules.js';
 import { mulberry32, hashSeed, shuffle, pick, weightedPick } from './rng.js';
 import { norm } from './text.js';
 
@@ -103,6 +103,23 @@ function poolOf(packs, history, today) {
   return pool;
 }
 
+// A pooled column (config.columns, Jay's request #26) as one more key of the pool: the union of its topics' questions.
+// The entries are the topics' own, so each keeps its topic (a question's snapshot names its real topic) and its
+// newest-batch weight.
+function withColumns(pool, cfg) {
+  const out = Object.assign({}, pool);
+  Object.keys(cfg.columns).forEach((id) => {
+    const tiers = { 1: [], 2: [], 3: [], 4: [], 5: [] };
+    cfg.columns[id].topics.forEach((topic) => {
+      if (has(pool, topic)) TIERS.forEach((t) => {
+        tiers[t] = tiers[t].concat(pool[topic][t]);
+      });
+    });
+    out[id] = tiers;
+  });
+  return out;
+}
+
 function candidates(pool, cat, tier) {
   return (has(pool, cat) && pool[cat][tier]) || [];
 }
@@ -165,11 +182,14 @@ function tierOrder(tier) {
 }
 
 // Every tier under the full rules first, then again with the rules relaxed one step at a time, so a tile is never
-// left empty while some question could still go in it. Returns { e, level } or null.
-function fill(pool, cat, tier, tr, rnd) {
+// left empty while some question could still go in it. In a pooled column, spread holds the topics already on it, and
+// at each tier a topic not yet on the column is tried first. Returns { e, level } or null.
+function fill(pool, cat, tier, tr, rnd, spread) {
   for (let level = STRICT; level >= LOOSEST; level--) {
     for (const t of tierOrder(tier)) {
-      const got = choose(candidates(pool, cat, t), tr, rnd, level);
+      const list = candidates(pool, cat, t);
+      const others = spread ? list.filter((e) => !spread.has(e.cat)) : [];
+      const got = (others.length && choose(others, tr, rnd, level)) || choose(list, tr, rnd, level);
       if (got) return { e: got, level };
     }
   }
@@ -308,8 +328,8 @@ export function availability({ catIds, packs, history, today } = {}) {
 export function buildBoards({ config, packs, reserve, history, today } = {}) {
   const cfg = normalizeConfig(config);
   const rnd = mulberry32(cfg.seed);
-  const pool = poolOf(packs, history, today);
-  const spare = poolOf(reserve, {}, today);
+  const pool = withColumns(poolOf(packs, history, today), cfg);
+  const spare = withColumns(poolOf(reserve, {}, today), cfg);
   const tr = tracker();
   const chosen = [];
   const warnings = [];
@@ -323,9 +343,15 @@ export function buildBoards({ config, packs, reserve, history, today } = {}) {
     doubles: [],
     fallback: [],
   }));
-  gameCats(cfg).forEach((cat) => {
-    if (!has(pool, cat)) warnings.push({ code: 'no-pack', cat });
-  });
+  const missing = new Set();
+  gameCats(cfg).forEach((cat) => topicsOf(cfg, cat).forEach((topic) => {
+    if (!has(pool, topic) && !missing.has(topic)) {
+      missing.add(topic);
+      warnings.push({ code: 'no-pack', cat: topic });
+    }
+  }));
+  // The topics already on each pooled column, so its tiles spread across its topics.
+  const onColumn = boards.map((board) => board.cats.map((cat) => (has(cfg.columns, cat) ? new Set() : null)));
 
   const cells = [];
   cfg.rounds.forEach((round, r) => {
@@ -340,10 +366,11 @@ export function buildBoards({ config, packs, reserve, history, today } = {}) {
 
   order.forEach(({ cell }) => {
     const where = { r: cell.r, c: cell.c, row: cell.row, cat: cell.cat, tier: cell.tier };
-    let found = fill(pool, cell.cat, cell.tier, tr, rnd);
+    const spread = onColumn[cell.r][cell.c];
+    let found = fill(pool, cell.cat, cell.tier, tr, rnd, spread);
     if (found && found.level < STRICT) warnings.push(Object.assign({ code: 'relaxed', level: found.level }, where));
     if (!found) {
-      found = fill(spare, cell.cat, cell.tier, tr, rnd);
+      found = fill(spare, cell.cat, cell.tier, tr, rnd, spread);
       if (found) warnings.push(Object.assign({ code: 'sample' }, where));
     }
     if (!found) {
@@ -353,6 +380,7 @@ export function buildBoards({ config, packs, reserve, history, today } = {}) {
     const got = found.e;
     take(tr, got);
     chosen.push(got);
+    if (spread) spread.add(got.cat);
     const board = boards[cell.r];
     board.cells[cell.c][cell.row] = got.id;
     if (got.tier !== cell.tier) {
@@ -408,7 +436,7 @@ export function pickSwap({ save, state, packs, history, today } = {}) {
   const round = cfg.rounds[cur.r];
   const board = Array.isArray(save.boards) ? save.boards[cur.r] : null;
   if (!round || !isObject(board) || !Array.isArray(board.cats)) return null;
-  const pool = poolOf(packs, history, today);
+  const pool = withColumns(poolOf(packs, history, today), cfg);
   const subjects = {};
   Object.keys(pool).forEach((cat) => {
     TIERS.forEach((t) => {
@@ -428,6 +456,15 @@ export function pickSwap({ save, state, packs, history, today } = {}) {
   const shown = Array.isArray(state.shown) ? state.shown : [];
   shown.forEach((id) => tr.ids.add(id));
   const rnd = mulberry32(hashSeed(`${cfg.seed}:swap:${cur.r}:${cur.c}:${cur.row}:${shown.length}`));
-  const got = fill(pool, board.cats[cur.c], rowTier(round, cur.row), tr, rnd);
+  // In a pooled column, a topic not yet on that column first, as on the board.
+  let spread = null;
+  if (has(cfg.columns, board.cats[cur.c])) {
+    spread = new Set();
+    const col = Array.isArray(board.cells) && Array.isArray(board.cells[cur.c]) ? board.cells[cur.c] : [];
+    col.forEach((id) => {
+      if (id && isObject(inGame[id]) && typeof inGame[id].cat === 'string') spread.add(inGame[id].cat);
+    });
+  }
+  const got = fill(pool, board.cats[cur.c], rowTier(round, cur.row), tr, rnd, spread);
   return got ? got.e.id : null;
 }

@@ -79,6 +79,7 @@ export async function loadBoot({ store, fetchImpl } = {}) {
   return {
     catalog: catalog.data,
     categories: categories.categories,
+    sections: Array.isArray(categories.sections) ? categories.sections : [],
     editions,
     icons: art.icons,
     offline: catalog.offline || files.some((file) => file.offline),

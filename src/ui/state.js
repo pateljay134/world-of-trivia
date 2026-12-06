@@ -51,6 +51,21 @@ export function category(id) {
   return state.data ? state.data.catById[id] : undefined;
 }
 
+// A section (a group of topics shown as one picker entry and one pooled column), or undefined.
+export function section(id) {
+  return state.data ? state.data.sectionById[id] : undefined;
+}
+
+// A round's column id as something to show: the topic, or the section whose topics it pools.
+export function topicOrSection(id) {
+  return category(id) || section(id);
+}
+
+// The section a topic belongs to, or undefined.
+export function sectionOf(topicId) {
+  return state.data ? state.data.sectionOfTopic[topicId] : undefined;
+}
+
 export function questionCount(catId) {
   const entry = state.data && state.data.catalog.cats && state.data.catalog.cats[catId];
   return entry ? entry.count : 0;
@@ -66,10 +81,20 @@ export function indexData(boot) {
   const presets = (boot.editions && boot.editions.presets) || [];
   const presetById = {};
   for (const p of presets) presetById[p.id] = p;
+  const sections = Array.isArray(boot.sections) ? boot.sections : [];
+  const sectionById = {};
+  const sectionOfTopic = {};
+  for (const s of sections) {
+    sectionById[s.id] = s;
+    for (const t of s.topics) sectionOfTopic[t] = s;
+  }
   return {
     catalog: boot.catalog,
     categories: boot.categories,
     catById,
+    sections,
+    sectionById,
+    sectionOfTopic,
     editions: (boot.editions && boot.editions.editions) || [],
     presets,
     presetById,

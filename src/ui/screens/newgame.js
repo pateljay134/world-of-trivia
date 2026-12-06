@@ -3,15 +3,16 @@
 import { h } from '../dom.js';
 import { href, go } from '../router.js';
 import { t, plural } from '../strings.js';
-import { state, category, theme, questionCount } from '../state.js';
+import { state, theme, topicOrSection } from '../state.js';
 import { page, notReady } from '../components/chrome.js';
-import { catChip, catBubble } from '../components/cats.js';
+import { catChip, catBubble, countOf } from '../components/cats.js';
 import { openModal, closeModal } from '../components/modal.js';
 import { teamEditor, defaultTeams } from '../components/teams.js';
 import { startGame, configFromPreset } from '../game/session.js';
 
 const MINUTES_PER_TILE = 1.5;
 
+// The topics and sections a quick start's columns use, each once, in round order.
 export function presetCats(p) {
   const seen = new Set();
   const out = [];
@@ -19,11 +20,16 @@ export function presetCats(p) {
     for (const id of r.cats) {
       if (seen.has(id)) continue;
       seen.add(id);
-      const cat = category(id);
+      const cat = topicOrSection(id);
       if (cat) out.push(cat);
     }
   }
   return out;
+}
+
+// How many topics a quick start draws from: a section column counts all of its topics.
+function topicCount(p) {
+  return new Set(presetCats(p).reduce((all, c) => all.concat(c.topics || [c.id]), [])).size;
 }
 
 function presetMeta(p) {
@@ -31,7 +37,7 @@ function presetMeta(p) {
   const minutes = Math.round((tiles * MINUTES_PER_TILE + (p.final && p.final.on ? 5 : 0)) / 5) * 5;
   return [
     plural('quick.round', p.rounds.length),
-    t('quick.topics', { n: presetCats(p).length }),
+    t('quick.topics', { n: topicCount(p) }),
     p.final && p.final.on ? t('quick.final') : null,
     t('quick.minutes', { n: minutes }),
   ]
@@ -112,7 +118,7 @@ function openReady(p) {
         status.textContent = String(err.message || err);
       });
   });
-  const samples = presetCats(p).some((cat) => questionCount(cat.id) === 0);
+  const samples = presetCats(p).some((cat) => countOf(cat) === 0);
   const content = h(
     'div',
     { class: 'ready' },
@@ -137,7 +143,7 @@ function openReady(p) {
             h('b', { text: t('ready.round', { n: i + 1 }) }),
             h('span', { class: 'muted', text: t('ready.roundSize', { cats: r.cats.length, rows: r.rows, low: 100 * r.mult, high: r.rows * 100 * r.mult }) })
           ),
-          h('div', { class: 'chips wrap' }, r.cats.map(category).filter(Boolean).map(catChip))
+          h('div', { class: 'chips wrap' }, r.cats.map(topicOrSection).filter(Boolean).map(catChip))
         )
       ),
       h('p', { class: 'muted', text: p.final && p.final.on ? t('ready.final') : t('ready.noFinal') })

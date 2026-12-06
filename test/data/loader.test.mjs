@@ -41,6 +41,7 @@ test('loadBoot asks for the catalog fresh and the other files by content hash', 
   assert.deepEqual(boot, {
     catalog: files['catalog.json'],
     categories: files['categories.json'].categories,
+    sections: [],
     editions: files['editions.json'],
     icons: files['art.json'].icons,
     offline: false,

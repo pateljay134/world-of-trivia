@@ -9,7 +9,7 @@ import { logoMark, loadingView } from '../components/chrome.js';
 import { icon } from '../art.js';
 import { game, openGame, dispatch, undo, swapQuestion, subscribe, startGame } from '../game/session.js';
 import { allowed, standings, currentQuestion } from '../../core/engine.js';
-import { rowPoints, finalFloor, maxWager, MIN_WAGER, stealValue } from '../../core/rules.js';
+import { rowPoints, finalFloor, maxWager, MIN_WAGER, stealValue, normalizeConfig } from '../../core/rules.js';
 import { isSample } from '../../core/samples.js';
 import { splitEmojiClue } from '../../core/text.js';
 import { createTimer } from '../components/timer.js';
@@ -293,7 +293,7 @@ function boardView(s) {
   const board = game.save.boards[r];
   const round = game.save.config.rounds[r];
   const art = theme().art;
-  const cats = board.cats.map(category);
+  const cats = board.cats.map(columnLook);
   return h(
     'div',
     { class: 'play' },
@@ -329,6 +329,18 @@ function boardView(s) {
   );
 }
 
+// How a board column looks: a pooled column's own name, icon and colours (a section), else its topic's. An id the data
+// no longer knows (a topic renamed after a game was saved) gets a neutral look instead of breaking the board.
+function columnLook(id) {
+  // Normalized, so a column's colours from an imported file pass the colour check before they reach a style.
+  const columns = game.save ? normalizeConfig(game.save.config).columns : {};
+  const col = Object.prototype.hasOwnProperty.call(columns, id) ? columns[id] : null;
+  if (col) return { name: col.name, art: col.art || 'fallback', color: col.color || '#3f3f46', ink: col.ink || '#ffffff', pooled: true };
+  const cat = category(id);
+  if (cat) return { name: cat.name, art: cat.art, color: cat.color, ink: cat.ink, pooled: false };
+  return { name: id, art: 'fallback', color: '#3f3f46', ink: '#ffffff', pooled: false };
+}
+
 function clueClass(text) {
   const len = (text || '').length;
   if (len > 220) return 'clue xlong';
@@ -352,7 +364,10 @@ function questionOverlay(s) {
   const cur = s.current;
   const q = currentQuestion(game.save, s);
   const board = game.save.boards[cur.r];
-  const cat = category(board.cats[cur.c]);
+  // Under a pooled column the card names the question's own topic (Telugu Cinema under Indian Cinema).
+  const col = columnLook(board.cats[cur.c]);
+  const own = col.pooled && q && q.cat ? category(q.cat) : null;
+  const cat = own || col;
   const rules = game.save.config.rules;
   const ok = allowed(game.save, s);
   const sample = isSample(cur.qid);

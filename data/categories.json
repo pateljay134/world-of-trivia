@@ -597,5 +597,45 @@
         "Name the region a craft comes from; never rank one above another."
       ]
     }
+  ],
+  "sections": [
+    {
+      "id": "indian-cinema", "group": "film", "name": "Indian Cinema", "art": "clapper", "color": "#7f1d1d", "ink": "#ffffff",
+      "topics": ["bollywood-retro", "bollywood-90s-00s", "bollywood-new", "film-lines", "emoji-movies", "film-titles-english",
+        "telugu-cinema", "tamil-cinema", "malayalam-cinema", "kannada-cinema", "bengali-cinema", "marathi-cinema", "gujarati-cinema"]
+    },
+    {
+      "id": "indian-tv-streaming", "group": "tv", "name": "Indian TV & Streaming", "art": "tv", "color": "#4c1d95", "ink": "#ffffff",
+      "topics": ["indian-web-series", "netflix-world", "indian-tv", "cartoons-comics"]
+    },
+    {
+      "id": "indian-music", "group": "music", "name": "Indian Music", "art": "note", "color": "#831843", "ink": "#ffffff",
+      "topics": ["filmi-music", "classical-arts", "indie-pop-folk"]
+    },
+    {
+      "id": "indian-sport", "group": "sport", "name": "Indian Sport", "art": "trophy", "color": "#064e3b", "ink": "#ffffff",
+      "topics": ["cricket", "sports-india", "tennis", "badminton", "chess", "table-tennis", "hockey", "football",
+        "kabaddi-kho-kho", "athletics", "traditional-games"]
+    },
+    {
+      "id": "people-of-india", "group": "people", "name": "People of India", "art": "bust", "color": "#6b3a1e", "ink": "#ffffff",
+      "topics": ["famous-indians", "indian-scientists"]
+    },
+    {
+      "id": "know-india", "group": "knowledge", "name": "Know India", "art": "compass", "color": "#1e3a5f", "ink": "#ffffff",
+      "topics": ["india-gk", "indian-history", "states-cities", "monuments-heritage", "nature-wildlife", "space-isro", "science-space"]
+    },
+    {
+      "id": "world", "group": "knowledge", "name": "World", "art": "globe", "color": "#134e7a", "ink": "#ffffff",
+      "topics": ["world-geography"]
+    },
+    {
+      "id": "indian-culture-food", "group": "culture", "name": "Indian Culture & Food", "art": "lantern", "color": "#7a2e5a", "ink": "#ffffff",
+      "topics": ["festivals-india", "myths-epics", "languages-words", "literature-books", "art-crafts", "indian-food"]
+    },
+    {
+      "id": "business-brands", "group": "business", "name": "Business & Brands", "art": "tag", "color": "#334155", "ink": "#ffffff",
+      "topics": ["indian-brands", "business-india", "ads-jingles"]
+    }
   ]
 }

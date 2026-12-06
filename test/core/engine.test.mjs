@@ -14,7 +14,7 @@ const LATER = T0 + 600000;
 test('a new game starts on the first board with the first team picking', () => {
   const save = makeGame();
   assert.equal(save.kind, 'world-of-trivia-save');
-  assert.equal(save.schema, 2);
+  assert.equal(save.schema, 3);
   assert.equal(save.status, 'active');
   assert.equal(save.created, new Date(T0).toISOString());
   assert.equal(save.updated, save.created);

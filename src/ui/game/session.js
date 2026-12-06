@@ -4,13 +4,14 @@
 
 import { newGame, apply, undo as undoLast, derive } from '../../core/engine.js';
 import { buildBoards, pickSwap, dayNumber } from '../../core/select.js';
-import { normalizeConfig } from '../../core/rules.js';
+import { normalizeConfig, topicsOf } from '../../core/rules.js';
+import { sectionColumn } from '../../core/columns.js';
 import { newSaveId } from '../../core/saves.js';
 import { mulberry32 } from '../../core/rng.js';
 import { samplePack, isSample } from '../../core/samples.js';
 import { loadPacks } from '../../data/loader.js';
 import { services } from '../services.js';
-import { state as app, theme, category, APP_VERSION, rerender } from '../state.js';
+import { state as app, theme, category, section, APP_VERSION, rerender } from '../state.js';
 
 export const game = { save: null, state: null, packs: null, loading: null };
 
@@ -31,43 +32,61 @@ function randomSeed() {
 
 const unique = (list) => Array.from(new Set(list));
 
-function gameCats(config) {
-  const cats = unique(config.rounds.reduce((all, r) => all.concat(r.cats), []));
-  if (config.final && config.final.on && config.final.cat !== 'auto' && cats.indexOf(config.final.cat) === -1) cats.push(config.final.cat);
-  return cats;
+// The topics a game draws from: every topic of every column (a pooled column brings all of its topics) and of a
+// chosen final topic.
+function gameTopics(config) {
+  const ids = unique(config.rounds.reduce((all, r) => all.concat(r.cats), []));
+  if (config.final && config.final.on && config.final.cat !== 'auto' && ids.indexOf(config.final.cat) === -1) ids.push(config.final.cat);
+  return unique(ids.reduce((all, id) => all.concat(topicsOf(config, id)), []));
+}
+
+function pooledTopics(config) {
+  const columns = config.columns || {};
+  return new Set(Object.keys(columns).reduce((all, id) => all.concat(columns[id].topics), []));
 }
 
 // Verified packs where they exist, fact-free sample cards for topics still waiting for questions. Every topic also
-// gets sample cards in reserve, used only for a tile its real questions cannot fill.
-async function packsFor(catIds) {
-  const loaded = await loadPacks(catIds, app.data.catalog, { store: services.store });
+// gets sample cards in reserve, used only for a tile its real questions cannot fill. In a pooled column sample cards
+// stay in the reserve, or they would compete with the real questions of its other topics in every game.
+async function packsFor(config) {
+  const topics = gameTopics(config);
+  const pooled = pooledTopics(config);
+  const loaded = await loadPacks(topics, app.data.catalog, { store: services.store });
   const packs = {};
   const reserve = {};
-  for (const id of catIds) {
+  for (const id of topics) {
     const verified = loaded.packs && loaded.packs[id];
-    reserve[id] = samplePack(category(id));
-    packs[id] = verified && verified.length ? verified : reserve[id];
+    const cat = category(id);
+    reserve[id] = cat ? samplePack(cat) : [];
+    packs[id] = verified && verified.length ? verified : pooled.has(id) ? [] : reserve[id];
   }
   return { packs, reserve };
 }
 
-// Turns a quick start into a game config.
+// Turns a quick start into a game config. A section id in a round becomes a column pooling all of its topics.
 export function configFromPreset(preset) {
   const rules = Object.assign({}, preset.rules || {});
   if (typeof rules.timer === 'number') rules.timer = { open: rules.timer };
+  const final = preset.final || { on: false, cat: 'auto' };
+  const columns = {};
+  preset.rounds.reduce((all, r) => all.concat(r.cats), []).concat([final.cat]).forEach((id) => {
+    const s = section(id);
+    if (s && !columns[id]) columns[id] = sectionColumn(s);
+  });
   return {
     theme: theme().id,
     screen: 'shared',
     rounds: preset.rounds.map((r, i) => Object.assign({ name: `Round ${i + 1}` }, r)),
-    final: preset.final || { on: false, cat: 'auto' },
+    final,
     rules,
+    columns,
   };
 }
 
 export async function startGame({ name, config, teamNames }) {
   const seed = randomSeed();
   const full = normalizeConfig(Object.assign({}, config, { seed }));
-  const { packs, reserve } = await packsFor(gameCats(full));
+  const { packs, reserve } = await packsFor(full);
   const built = buildBoards({ config: full, packs, reserve, history: services.history.all(), today: dayNumber(Date.now()) });
   const palette = theme().palette;
   const teams = teamNames.map((teamName, i) => ({
@@ -103,7 +122,7 @@ export async function openGame(id) {
   game.save = save;
   game.state = derive(save);
   game.packs = null;
-  packsFor(gameCats(save.config)).then(({ packs }) => {
+  packsFor(normalizeConfig(save.config)).then(({ packs }) => {
     if (game.save && game.save.id === id) game.packs = packs;
   });
   listeners.forEach((fn) => fn(null, game.state, { t: 'opened' }));
@@ -160,11 +179,11 @@ export function undo() {
   return true;
 }
 
+// A question from the loaded packs, with the topic it came from: in a pooled column the column id is not the topic.
 function packQuestion(id) {
-  const lists = game.packs ? Object.keys(game.packs).map((k) => game.packs[k]) : [];
-  for (const list of lists) {
-    const hit = list.find((q) => q.id === id);
-    if (hit) return hit;
+  for (const topic of game.packs ? Object.keys(game.packs) : []) {
+    const hit = game.packs[topic].find((q) => q.id === id);
+    if (hit) return Object.assign({ cat: topic }, hit);
   }
   return undefined;
 }
