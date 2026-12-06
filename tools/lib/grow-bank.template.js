@@ -21,8 +21,9 @@ const GUIDE = /*@GUIDE@*/ '';
 const RUN = args;
 const UA = RUN.ua;
 const POOL = Math.max(1, Math.min(5, RUN.concurrency || 3));
-// Items per fact checker. With snip.mjs a check reads a few passages, not whole pages, so six fit one agent well.
-const FACT_ITEMS = 6;
+// Items per fact checker. Starting an agent costs about 46,000 tokens before it does any work (measured over three
+// runs), so a batch of up to 12 (10 questions plus planted errors) goes to one checker where it used to go to two.
+const FACT_ITEMS = 12;
 
 // Our own limit on agents running at once, whatever pipeline() would otherwise allow (the Mac's process cap). Checks
 // go ahead of writers in the queue, so a finished batch is checked before another writer starts and accepted
