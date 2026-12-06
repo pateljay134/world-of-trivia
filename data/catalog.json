@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "preview": false,
-  "total": 512,
+  "total": 525,
   "cats": {
     "bollywood-retro": {
       "count": 10,
@@ -574,17 +574,19 @@
       "newest": "2026-12-06"
     },
     "gujarati-cinema": {
-      "count": 0,
+      "count": 13,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 5
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/gujarati-cinema.json"
+      ],
+      "hash": "6bc878ebf720",
+      "newest": "2026-12-06"
     },
     "indian-tv": {
       "count": 10,

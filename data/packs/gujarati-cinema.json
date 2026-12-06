@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "cat": "gujarati-cinema",
+  "count": 13,
+  "questions": [
+    {
+      "id": "guj-0001",
+      "tier": 2,
+      "format": "qa",
+      "q": "In Chaal Jeevi Laiye!, which actor plays Bipin, the father of the workaholic Aditya?",
+      "a": "Siddharth Randeria",
+      "alt": [
+        "Randeria"
+      ],
+      "hint": "He shares top billing with Yash Soni and Aarohi Patel.",
+      "note": "Vipul Mehta wrote and directed the film, which opened in India on 1 February 2019.",
+      "subjects": [
+        "wd:Q64413685"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Chaal_Jeevi_Laiye!"
+    },
+    {
+      "id": "guj-0002",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which actor plays Trisha's father in the Gujarati film Trisha on the Rocks?",
+      "a": "Hiten Kumar",
+      "alt": [
+        "Hiten"
+      ],
+      "hint": "He shares top billing with Janki Bodiwala and Ravi Gohil.",
+      "note": "The film was shot in Ahmedabad and distributed by Panorama Studios.",
+      "subjects": [
+        "wd:Q126405646"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Trisha_on_the_Rocks"
+    },
+    {
+      "id": "guj-0003",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which two singers recorded 'Ke Odhni Odhu Odhu' for the Gujarati film Meru Malan?",
+      "a": "Alka Yagnik and Praful Dave",
+      "alt": [
+        "Praful Dave and Alka Yagnik"
+      ],
+      "hint": "One of them shares a surname with the director of Chhello Divas.",
+      "note": "The song later inspired 'Odhani' in the Hindi film Made in China.",
+      "subjects": [
+        "wd:Q102036278",
+        "wd:Q21674485"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Meru_Malan"
+    },
+    {
+      "id": "guj-0004",
+      "tier": 5,
+      "format": "qa",
+      "q": "The Gujarati comedy Shu Thayu? is a remake of which Tamil film?",
+      "a": "Naduvula Konjam Pakkatha Kaanom",
+      "alt": [
+        "NKPK"
+      ],
+      "hint": "It shares the story of a groom-to-be who loses his memory just before his wedding.",
+      "note": "The Gujarati version stars Malhar Thakar and Yash Soni.",
+      "subjects": [
+        "wd:Q56277242"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Shu_Thayu%3F"
+    },
+    {
+      "id": "guj-0005",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which actress plays Deepali, the bride-to-be, in the Gujarati comedy Shu Thayu?",
+      "a": "Kinjal Rajpriya",
+      "alt": [
+        "Rajpriya"
+      ],
+      "hint": "She also starred alongside Malhar Thakar in Chhello Divas.",
+      "note": "Prashant Barot plays Deepali's father.",
+      "subjects": [
+        "wd:Q56277242",
+        "wd:Q21674485"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Shu_Thayu%3F"
+    },
+    {
+      "id": "guj-0006",
+      "tier": 1,
+      "format": "qa",
+      "q": "In the Gujarati horror comedy Jhamkudi, a witch's curse forbids one village from celebrating which dance?",
+      "a": "Garba",
+      "alt": [
+        "Garba dance"
+      ],
+      "hint": "The rest of Gujarat is celebrating Navratri at the time.",
+      "note": "The film was directed by Umang Vyas and written by Heath Bhatt.",
+      "subjects": [
+        "wd:Q125876208"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Jhamkudi"
+    },
+    {
+      "id": "guj-0007",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which famous actor makes a special appearance in the 2024 Gujarati comedy Fakt Purusho Maate?",
+      "a": "Amitabh Bachchan",
+      "alt": [
+        "Amitabh",
+        "Big B"
+      ],
+      "hint": "He also released the trailer of the Gujarati film 3 Ekka.",
+      "note": "Darshan Jariwala, Mitra Gadhavi and Esha Kansara also star in the film.",
+      "subjects": [
+        "wd:Q127691677",
+        "wd:Q120690369"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Fakt_Purusho_Maate"
+    },
+    {
+      "id": "guj-0008",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which actor plays the teacher Prakash Mistry in the Gujarati heist comedy Chaniya Toli?",
+      "a": "Yash Soni",
+      "alt": [],
+      "hint": "He also leads 3 Ekka alongside Malhar Thakar and Mitra Gadhavi.",
+      "note": "Chaniya Toli was produced by Anand Pandit and Vaishal Shah.",
+      "subjects": [
+        "wd:Q136344986",
+        "wd:Q120690369"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Chaniya_Toli"
+    },
+    {
+      "id": "guj-0009",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which actress plays both Kumud and the witch in the Gujarati horror comedy Jhamkudi?",
+      "a": "Manasi Parekh",
+      "alt": [
+        "Manasi Parekh Gohil",
+        "Manasi"
+      ],
+      "hint": "She also produced the film with Parthiv Gohil.",
+      "note": "The film's music was acquired by Tips Industries.",
+      "subjects": [
+        "wd:Q125876208"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Jhamkudi"
+    },
+    {
+      "id": "guj-0010",
+      "tier": 3,
+      "format": "plot",
+      "q": "Name the Gujarati comedy: during Shraadh, a grandfather's spirit comes down from the afterlife with magic powers to break up his grandson's marriage to his childhood love, pitting old principles against new ones.",
+      "a": "Fakt Purusho Maate",
+      "alt": [
+        "Fakt Purusho Mate"
+      ],
+      "hint": "Darshan Jariwala, Mitra Gadhavi and Esha Kansara are in the cast.",
+      "note": "Anand Pandit and Vaishal Shah produced the film.",
+      "subjects": [
+        "wd:Q127691677"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Fakt_Purusho_Maate"
+    },
+    {
+      "id": "guj-0011",
+      "tier": 5,
+      "format": "plot",
+      "q": "Name the Gujarati heist comedy: a man searching for his life's purpose finds a village in financial crisis, then plots to steal from those responsible, leading the villagers on an adventure to outsmart the system.",
+      "a": "Chaniya Toli",
+      "alt": [],
+      "hint": "Ragi Jani, Netri Trivedi and Heena Varde are in the cast.",
+      "note": "Its trailer was launched at the Swarnim Nagari Garba event in Ahmedabad.",
+      "subjects": [
+        "wd:Q136344986"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Chaniya_Toli"
+    },
+    {
+      "id": "guj-0012",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which composer duo created the music for the Gujarati film 3 Ekka?",
+      "a": "Kedar–Bhargav",
+      "alt": [
+        "Kedar and Bhargav",
+        "Kedar-Bhargav",
+        "Kedar Bhargav"
+      ],
+      "hint": "The pair also composed the music of Fakt Purusho Maate.",
+      "note": "Kinjal Rajpriya, Esha Kansara and Tarjanee Bhadla are also in the lead cast.",
+      "subjects": [
+        "wd:Q120690369",
+        "wd:Q127691677"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/3_Ekka"
+    },
+    {
+      "id": "guj-0013",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which actor plays Inspector Omkaar in the Gujarati horror comedy Jhamkudi?",
+      "a": "Chetan Daiya",
+      "alt": [],
+      "hint": "He co-wrote 3 Ekka with Parth Trivedi.",
+      "note": "He also appears in Chaniya Toli.",
+      "subjects": [
+        "wd:Q125876208",
+        "wd:Q120690369",
+        "wd:Q136344986"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Jhamkudi"
+    }
+  ]
+}

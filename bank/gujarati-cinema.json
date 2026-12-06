@@ -1,0 +1,1071 @@
+{
+  "category": "gujarati-cinema",
+  "next": 14,
+  "questions": [
+    {
+      "id": "guj-0001",
+      "cat": "gujarati-cinema",
+      "tier": 2,
+      "format": "qa",
+      "q": "In Chaal Jeevi Laiye!, which actor plays Bipin, the father of the workaholic Aditya?",
+      "a": "Siddharth Randeria",
+      "alt": [
+        "Randeria"
+      ],
+      "options": [],
+      "hint": "He shares top billing with Yash Soni and Aarohi Patel.",
+      "note": "Vipul Mehta wrote and directed the film, which opened in India on 1 February 2019.",
+      "subjects": [
+        "wd:Q64413685"
+      ],
+      "angle": "lead actor",
+      "industry": "gu",
+      "time": {
+        "kind": "stable",
+        "why": "Cast and release date of a released film do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Siddharth Randeria plays Bipin.",
+          "url": "https://en.wikipedia.org/wiki/Chaal_Jeevi_Laiye!",
+          "rev": 1389127250,
+          "quote": "Siddharth Randeria as Bipin Chandra Parikh"
+        },
+        {
+          "field": "a",
+          "claim": "Chaal Jeevi Laiye! on Wikidata: cast member: Siddharth Randeria",
+          "url": "https://www.wikidata.org/wiki/Q64413685",
+          "quote": "Q7508114"
+        },
+        {
+          "field": "q",
+          "claim": "Aditya is a workaholic and Bipin is his father.",
+          "url": "https://en.wikipedia.org/wiki/Chaal_Jeevi_Laiye!",
+          "rev": 1389127250,
+          "quote": "Workaholic Aditya ignores his father Bipin's advice regarding his health."
+        },
+        {
+          "field": "hint",
+          "claim": "Stars Randeria, Yash Soni and Aarohi Patel.",
+          "url": "https://en.wikipedia.org/wiki/Chaal_Jeevi_Laiye!",
+          "rev": 1389127250,
+          "quote": "The film stars Siddharth Randeria, Yash Soni, and Aarohi Patel."
+        },
+        {
+          "field": "note",
+          "claim": "Written and directed by Vipul Mehta.",
+          "url": "https://en.wikipedia.org/wiki/Chaal_Jeevi_Laiye!",
+          "rev": 1389127250,
+          "quote": "written and directed by Vipul Mehta"
+        },
+        {
+          "field": "note",
+          "claim": "Chaal Jeevi Laiye! on Wikidata: director: Vipul Mehta",
+          "url": "https://www.wikidata.org/wiki/Q64413685",
+          "quote": "Q126888569"
+        },
+        {
+          "field": "note",
+          "claim": "Released in India on 1 February 2019.",
+          "url": "https://en.wikipedia.org/wiki/Chaal_Jeevi_Laiye!",
+          "rev": 1389127250,
+          "quote": "The film was released in India on 1 February 2019."
+        },
+        {
+          "field": "note",
+          "claim": "Chaal Jeevi Laiye! on Wikidata: publication date: 1 February 2019",
+          "url": "https://www.wikidata.org/wiki/Q64413685",
+          "quote": "+2019-02-01T00:00:00Z"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk2",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "4faeb36ac40206b6"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk2"
+    },
+    {
+      "id": "guj-0002",
+      "cat": "gujarati-cinema",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which actor plays Trisha's father in the Gujarati film Trisha on the Rocks?",
+      "a": "Hiten Kumar",
+      "alt": [
+        "Hiten"
+      ],
+      "options": [],
+      "hint": "He shares top billing with Janki Bodiwala and Ravi Gohil.",
+      "note": "The film was shot in Ahmedabad and distributed by Panorama Studios.",
+      "subjects": [
+        "wd:Q126405646"
+      ],
+      "angle": "supporting actor",
+      "industry": "gu",
+      "time": {
+        "kind": "stable",
+        "why": "Cast of a released film does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Hiten Kumar plays Trisha's father.",
+          "url": "https://en.wikipedia.org/wiki/Trisha_on_the_Rocks",
+          "rev": 1362993090,
+          "quote": "Hiten Kumar as Trisha's father"
+        },
+        {
+          "field": "hint",
+          "claim": "Stars Janki Bodiwala, Ravi Gohil and Hiten Kumar.",
+          "url": "https://en.wikipedia.org/wiki/Trisha_on_the_Rocks",
+          "rev": 1362993090,
+          "quote": "It stars Janki Bodiwala, Ravi Gohil, and Hiten Kumar."
+        },
+        {
+          "field": "note",
+          "claim": "Shot in Ahmedabad.",
+          "url": "https://en.wikipedia.org/wiki/Trisha_on_the_Rocks",
+          "rev": 1362993090,
+          "quote": "The film was shot at various locations in Ahmedabad Gujarat."
+        },
+        {
+          "field": "note",
+          "claim": "Distributed by Panorama Studios.",
+          "url": "https://en.wikipedia.org/wiki/Trisha_on_the_Rocks",
+          "rev": 1362993090,
+          "quote": "it was distributed by Panorama Studios"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk2",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "82fed29421f6db6d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk2"
+    },
+    {
+      "id": "guj-0003",
+      "cat": "gujarati-cinema",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which two singers recorded 'Ke Odhni Odhu Odhu' for the Gujarati film Meru Malan?",
+      "a": "Alka Yagnik and Praful Dave",
+      "alt": [
+        "Praful Dave and Alka Yagnik"
+      ],
+      "options": [],
+      "hint": "One of them shares a surname with the director of Chhello Divas.",
+      "note": "The song later inspired 'Odhani' in the Hindi film Made in China.",
+      "subjects": [
+        "wd:Q102036278",
+        "wd:Q21674485"
+      ],
+      "angle": "playback singers",
+      "industry": "gu",
+      "time": {
+        "kind": "stable",
+        "why": "A song's original singers do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "The song was sung by Alka Yagnik and Praful Dave.",
+          "url": "https://en.wikipedia.org/wiki/Meru_Malan",
+          "rev": 1342745615,
+          "quote": "The song Ke Odhni Odhu Odhu, sung by Alka Yagnik and Praful Dave"
+        },
+        {
+          "field": "q",
+          "claim": "Meru Malan is a Gujarati film.",
+          "url": "https://en.wikipedia.org/wiki/Meru_Malan",
+          "rev": 1342745615,
+          "quote": "Meru Malan is a 1985 Gujarati romantic drama film"
+        },
+        {
+          "field": "hint",
+          "claim": "Chhello Divas was directed by Krishnadev Yagnik.",
+          "url": "https://en.wikipedia.org/wiki/Chhello_Divas",
+          "rev": 1389127255,
+          "quote": "written and directed by Krishnadev Yagnik"
+        },
+        {
+          "field": "hint",
+          "claim": "Chhello Divas on Wikidata: director: Krishnadev Yagnik",
+          "url": "https://www.wikidata.org/wiki/Q21674485",
+          "quote": "Q62007448"
+        },
+        {
+          "field": "note",
+          "claim": "It inspired the song Odhani in the Hindi film Made in China.",
+          "url": "https://en.wikipedia.org/wiki/Meru_Malan",
+          "rev": 1342745615,
+          "quote": "It inspired the 2019 Hindi films song Odhani from the movie Made in China."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk2",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "79840c990d807eec"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk2"
+    },
+    {
+      "id": "guj-0004",
+      "cat": "gujarati-cinema",
+      "tier": 5,
+      "format": "qa",
+      "q": "The Gujarati comedy Shu Thayu? is a remake of which Tamil film?",
+      "a": "Naduvula Konjam Pakkatha Kaanom",
+      "alt": [
+        "NKPK"
+      ],
+      "options": [],
+      "hint": "It shares the story of a groom-to-be who loses his memory just before his wedding.",
+      "note": "The Gujarati version stars Malhar Thakar and Yash Soni.",
+      "subjects": [
+        "wd:Q56277242"
+      ],
+      "angle": "source film",
+      "industry": "gu",
+      "time": {
+        "kind": "stable",
+        "why": "A remake's source does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Shu Thayu? remakes the Tamil film Naduvula Konjam Pakkatha Kaanom.",
+          "url": "https://en.wikipedia.org/wiki/Shu_Thayu%3F",
+          "rev": 1368716802,
+          "quote": "The film is a remake of the Tamil film Naduvula Konjam Pakkatha Kaanom"
+        },
+        {
+          "field": "q",
+          "claim": "Shu Thayu? is a Gujarati comedy.",
+          "url": "https://en.wikipedia.org/wiki/Shu_Thayu%3F",
+          "rev": 1368716802,
+          "quote": "Gujarati-language comedy film"
+        },
+        {
+          "field": "hint",
+          "claim": "The groom-to-be gets amnesia just before the wedding.",
+          "url": "https://en.wikipedia.org/wiki/Shu_Thayu%3F",
+          "rev": 1368716802,
+          "quote": "a mishap just before the momentous occasion left him with amnesia, causing him to forget every detail about the impending wedding"
+        },
+        {
+          "field": "note",
+          "claim": "Stars Malhar Thakar and Yash Soni.",
+          "url": "https://en.wikipedia.org/wiki/Shu_Thayu%3F",
+          "rev": 1368716802,
+          "quote": "It stars Malhar Thakar, Yash Soni"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk2",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "45e1293e7d1f6956"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk2"
+    },
+    {
+      "id": "guj-0005",
+      "cat": "gujarati-cinema",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which actress plays Deepali, the bride-to-be, in the Gujarati comedy Shu Thayu?",
+      "a": "Kinjal Rajpriya",
+      "alt": [
+        "Rajpriya"
+      ],
+      "options": [],
+      "hint": "She also starred alongside Malhar Thakar in Chhello Divas.",
+      "note": "Prashant Barot plays Deepali's father.",
+      "subjects": [
+        "wd:Q56277242",
+        "wd:Q21674485"
+      ],
+      "angle": "supporting actress",
+      "industry": "gu",
+      "time": {
+        "kind": "stable",
+        "why": "Cast of a released film does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Kinjal Rajpriya plays Deepali.",
+          "url": "https://en.wikipedia.org/wiki/Shu_Thayu%3F",
+          "rev": 1368716802,
+          "quote": "Kinjal Rajpriya as Deepali"
+        },
+        {
+          "field": "q",
+          "claim": "Manan was about to marry Dipali.",
+          "url": "https://en.wikipedia.org/wiki/Shu_Thayu%3F",
+          "rev": 1368716802,
+          "quote": "Manan was fully prepared to tie the knot with his beloved, Dipali."
+        },
+        {
+          "field": "hint",
+          "claim": "Kinjal Rajpriya and Malhar Thakar star in Chhello Divas.",
+          "url": "https://en.wikipedia.org/wiki/Chhello_Divas",
+          "rev": 1389127255,
+          "quote": "The film stars Malhar Thakar, Yash Soni, Mitra Gadhavi, Aarjav Trivedi, Rahul Raval, Janki Bodiwala, Kinjal Rajpriya, and Netri Trivedi."
+        },
+        {
+          "field": "hint",
+          "claim": "Chhello Divas on Wikidata: cast member: Kinjal Rajpriya",
+          "url": "https://www.wikidata.org/wiki/Q21674485",
+          "quote": "Q114798347"
+        },
+        {
+          "field": "note",
+          "claim": "Prashant Barot plays Deepali's father.",
+          "url": "https://en.wikipedia.org/wiki/Shu_Thayu%3F",
+          "rev": 1368716802,
+          "quote": "Prashant Barot as Deepali's Father"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk2",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "70b180e95792508f"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk2"
+    },
+    {
+      "id": "guj-0006",
+      "cat": "gujarati-cinema",
+      "tier": 1,
+      "format": "qa",
+      "q": "In the Gujarati horror comedy Jhamkudi, a witch's curse forbids one village from celebrating which dance?",
+      "a": "Garba",
+      "alt": [
+        "Garba dance"
+      ],
+      "options": [],
+      "hint": "The rest of Gujarat is celebrating Navratri at the time.",
+      "note": "The film was directed by Umang Vyas and written by Heath Bhatt.",
+      "subjects": [
+        "wd:Q125876208"
+      ],
+      "angle": "festival tradition in the plot",
+      "industry": "gu",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's plot cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Jhamkudi is a Gujarati horror comedy drama",
+          "url": "https://en.wikipedia.org/wiki/Jhamkudi",
+          "rev": 1362993068,
+          "quote": "Gujarati horror comedy drama, directed by Umang Vyas and written by Heath Bhatt"
+        },
+        {
+          "field": "q",
+          "claim": "Jhamkudi on Wikidata: original language: Gujarati",
+          "url": "https://www.wikidata.org/wiki/Q125876208",
+          "quote": "Q5137"
+        },
+        {
+          "field": "a",
+          "claim": "Celebrating garba is forbidden in the village because of a witch's curse",
+          "url": "https://en.wikipedia.org/wiki/Jhamkudi",
+          "rev": 1362993068,
+          "quote": "the village of Raniwada dwells in the darkness since ages as celebrating garba is forbidden due to the curse of an evil witch named Jhamkudi"
+        },
+        {
+          "field": "hint",
+          "claim": "The whole of Gujarat is celebrating Navratri",
+          "url": "https://en.wikipedia.org/wiki/Jhamkudi",
+          "rev": 1362993068,
+          "quote": "When the whole Gujarat is celebrating Navratri"
+        },
+        {
+          "field": "note",
+          "claim": "Directed by Umang Vyas, written by Heath Bhatt",
+          "url": "https://en.wikipedia.org/wiki/Jhamkudi",
+          "rev": 1362993068,
+          "quote": "Gujarati horror comedy drama, directed by Umang Vyas and written by Heath Bhatt"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk2",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "943df766cf374b9b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk2"
+    },
+    {
+      "id": "guj-0007",
+      "cat": "gujarati-cinema",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which famous actor makes a special appearance in the 2024 Gujarati comedy Fakt Purusho Maate?",
+      "a": "Amitabh Bachchan",
+      "alt": [
+        "Amitabh",
+        "Big B"
+      ],
+      "options": [],
+      "hint": "He also released the trailer of the Gujarati film 3 Ekka.",
+      "note": "Darshan Jariwala, Mitra Gadhavi and Esha Kansara also star in the film.",
+      "subjects": [
+        "wd:Q127691677",
+        "wd:Q120690369"
+      ],
+      "angle": "special-appearance star",
+      "industry": "gu",
+      "time": {
+        "kind": "stable",
+        "why": "The cast of a released film cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Fakt Purusho Maate is a 2024 Gujarati comedy drama film",
+          "url": "https://en.wikipedia.org/wiki/Fakt_Purusho_Maate",
+          "rev": 1365532201,
+          "quote": "a 2024 Gujarati comedy drama film"
+        },
+        {
+          "field": "q",
+          "claim": "Fakt Purusho Maate on Wikidata: publication date: 15 August 2024",
+          "url": "https://www.wikidata.org/wiki/Q127691677",
+          "quote": "+2024-08-15T00:00:00Z"
+        },
+        {
+          "field": "q",
+          "claim": "Fakt Purusho Maate on Wikidata: original language: Gujarati",
+          "url": "https://www.wikidata.org/wiki/Q127691677",
+          "quote": "Q5137"
+        },
+        {
+          "field": "a",
+          "claim": "Amitabh Bachchan appears in a special appearance",
+          "url": "https://en.wikipedia.org/wiki/Fakt_Purusho_Maate",
+          "rev": 1365532201,
+          "quote": "It stars Amitabh Bachchan (in a special appearance)"
+        },
+        {
+          "field": "a",
+          "claim": "Fakt Purusho Maate on Wikidata: cast member: Amitabh Bachchan",
+          "url": "https://www.wikidata.org/wiki/Q127691677",
+          "quote": "Q9570"
+        },
+        {
+          "field": "hint",
+          "claim": "Amitabh Bachchan released the 3 Ekka trailer",
+          "url": "https://en.wikipedia.org/wiki/3_Ekka",
+          "rev": 1382978592,
+          "quote": "The trailer of the film was released on 21 July by Amitabh Bachhan."
+        },
+        {
+          "field": "note",
+          "claim": "Darshan Jariwala, Mitra Gadhavi and Esha Kansara star",
+          "url": "https://en.wikipedia.org/wiki/Fakt_Purusho_Maate",
+          "rev": 1365532201,
+          "quote": "Darshan Jariwala, Mitra Gadhavi, Esha Kansara and others"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk2",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "3d4bad138deddbb7"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk2"
+    },
+    {
+      "id": "guj-0008",
+      "cat": "gujarati-cinema",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which actor plays the teacher Prakash Mistry in the Gujarati heist comedy Chaniya Toli?",
+      "a": "Yash Soni",
+      "alt": [],
+      "options": [],
+      "hint": "He also leads 3 Ekka alongside Malhar Thakar and Mitra Gadhavi.",
+      "note": "Chaniya Toli was produced by Anand Pandit and Vaishal Shah.",
+      "subjects": [
+        "wd:Q136344986",
+        "wd:Q120690369"
+      ],
+      "angle": "lead actor",
+      "industry": "gu",
+      "time": {
+        "kind": "stable",
+        "why": "The cast of a released film cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Chaniya Toli is a Gujarati heist comedy",
+          "url": "https://en.wikipedia.org/wiki/Chaniya_Toli",
+          "rev": 1378655548,
+          "quote": "Indian Gujarati comedy drama heist film directed by Jay Bodas and Parth Trivedi"
+        },
+        {
+          "field": "a",
+          "claim": "Yash Soni plays teacher Prakash Mistry",
+          "url": "https://en.wikipedia.org/wiki/Chaniya_Toli",
+          "rev": 1378655548,
+          "quote": "Yash Soni as Prakash Mistry, a teacher"
+        },
+        {
+          "field": "a",
+          "claim": "Chaniya Toli on Wikidata: cast member: Yash Soni",
+          "url": "https://www.wikidata.org/wiki/Q136344986",
+          "quote": "Q77026004"
+        },
+        {
+          "field": "hint",
+          "claim": "Yash Soni stars in 3 Ekka with Malhar Thakar and Mitra Gadhavi",
+          "url": "https://en.wikipedia.org/wiki/3_Ekka",
+          "rev": 1382978592,
+          "quote": "It stars Malhar Thakar, Yash Soni, Mitra Gadhavi"
+        },
+        {
+          "field": "note",
+          "claim": "Produced by Anand Pandit and Vaishal Shah",
+          "url": "https://en.wikipedia.org/wiki/Chaniya_Toli",
+          "rev": 1378655548,
+          "quote": "The film is produced by Anand Pandit from Anand Pandit Motion Pictures and Vaishal Shah from Jannock Films."
+        },
+        {
+          "field": "note",
+          "claim": "Chaniya Toli on Wikidata: producer: Anand Pandit",
+          "url": "https://www.wikidata.org/wiki/Q136344986",
+          "quote": "Q64009833"
+        },
+        {
+          "field": "note",
+          "claim": "Chaniya Toli on Wikidata: producer: Vaishal Shah",
+          "url": "https://www.wikidata.org/wiki/Q136344986",
+          "quote": "Q127699007"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk2",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "f5a5c3d06520b4d1"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk2"
+    },
+    {
+      "id": "guj-0009",
+      "cat": "gujarati-cinema",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which actress plays both Kumud and the witch in the Gujarati horror comedy Jhamkudi?",
+      "a": "Manasi Parekh",
+      "alt": [
+        "Manasi Parekh Gohil",
+        "Manasi"
+      ],
+      "options": [],
+      "hint": "She also produced the film with Parthiv Gohil.",
+      "note": "The film's music was acquired by Tips Industries.",
+      "subjects": [
+        "wd:Q125876208"
+      ],
+      "angle": "lead actress (double role)",
+      "industry": "gu",
+      "time": {
+        "kind": "stable",
+        "why": "The cast of a released film cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Jhamkudi is a Gujarati horror comedy",
+          "url": "https://en.wikipedia.org/wiki/Jhamkudi",
+          "rev": 1362993068,
+          "quote": "Gujarati horror comedy drama, directed by Umang Vyas and written by Heath Bhatt"
+        },
+        {
+          "field": "q",
+          "claim": "The witch is named Jhamkudi",
+          "url": "https://en.wikipedia.org/wiki/Jhamkudi",
+          "rev": 1362993068,
+          "quote": "the curse of an evil witch named Jhamkudi"
+        },
+        {
+          "field": "a",
+          "claim": "Manasi Parekh plays Kumud/Jhamkudi",
+          "url": "https://en.wikipedia.org/wiki/Jhamkudi",
+          "rev": 1362993068,
+          "quote": "Manasi Parekh as Kumud/Jhamkudi"
+        },
+        {
+          "field": "a",
+          "claim": "Jhamkudi on Wikidata: cast member: Manasi Parekh Gohil",
+          "url": "https://www.wikidata.org/wiki/Q125876208",
+          "quote": "Q6746995"
+        },
+        {
+          "field": "hint",
+          "claim": "Produced by Parthiv Gohil and Manasi Parekh",
+          "url": "https://en.wikipedia.org/wiki/Jhamkudi",
+          "rev": 1362993068,
+          "quote": "The film is produced by Parthiv Gohil, Manasi Parekh"
+        },
+        {
+          "field": "hint",
+          "claim": "Jhamkudi on Wikidata: producer: Manasi Parekh Gohil",
+          "url": "https://www.wikidata.org/wiki/Q125876208",
+          "quote": "Q6746995"
+        },
+        {
+          "field": "hint",
+          "claim": "Jhamkudi on Wikidata: producer: Parthiv Gohil",
+          "url": "https://www.wikidata.org/wiki/Q125876208",
+          "quote": "Q7140264"
+        },
+        {
+          "field": "note",
+          "claim": "Music acquired by Tips Industries",
+          "url": "https://en.wikipedia.org/wiki/Jhamkudi",
+          "rev": 1362993068,
+          "quote": "The music of the film has been acquired by Tips Industries."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk2",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "ce7b277acc266fe1"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk2"
+    },
+    {
+      "id": "guj-0010",
+      "cat": "gujarati-cinema",
+      "tier": 3,
+      "format": "plot",
+      "q": "Name the Gujarati comedy: during Shraadh, a grandfather's spirit comes down from the afterlife with magic powers to break up his grandson's marriage to his childhood love, pitting old principles against new ones.",
+      "a": "Fakt Purusho Maate",
+      "alt": [
+        "Fakt Purusho Mate"
+      ],
+      "options": [],
+      "hint": "Darshan Jariwala, Mitra Gadhavi and Esha Kansara are in the cast.",
+      "note": "Anand Pandit and Vaishal Shah produced the film.",
+      "subjects": [
+        "wd:Q127691677"
+      ],
+      "angle": "plot",
+      "industry": "gu",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's plot cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The story is set during Shraadh",
+          "url": "https://en.wikipedia.org/wiki/Fakt_Purusho_Maate",
+          "rev": 1365532201,
+          "quote": "The story is set during the sacred 16 days of Shraadh (Kaagvas)"
+        },
+        {
+          "field": "q",
+          "claim": "A spirit descends from the afterlife with magic powers to break his grandson's marriage to his childhood love",
+          "url": "https://en.wikipedia.org/wiki/Fakt_Purusho_Maate",
+          "rev": 1365532201,
+          "quote": "Purshottam descends to earth from the afterlife to break his grandson Brijesh's marriage with his childhood love with all sorts of magic powers up his sleeve"
+        },
+        {
+          "field": "q",
+          "claim": "Old principles versus the current",
+          "url": "https://en.wikipedia.org/wiki/Fakt_Purusho_Maate",
+          "rev": 1365532201,
+          "quote": "old, outdated principles vs. the current"
+        },
+        {
+          "field": "a",
+          "claim": "Fakt Purusho Maate is a Gujarati comedy drama film",
+          "url": "https://en.wikipedia.org/wiki/Fakt_Purusho_Maate",
+          "rev": 1365532201,
+          "quote": "Fakt Purusho Mate (lit. 'For Men Only') is a 2024 Gujarati comedy drama film"
+        },
+        {
+          "field": "hint",
+          "claim": "Cast includes Darshan Jariwala, Mitra Gadhavi, Esha Kansara",
+          "url": "https://en.wikipedia.org/wiki/Fakt_Purusho_Maate",
+          "rev": 1365532201,
+          "quote": "Darshan Jariwala, Mitra Gadhavi, Esha Kansara and others"
+        },
+        {
+          "field": "note",
+          "claim": "Produced by Anand Pandit and Vaishal Shah",
+          "url": "https://en.wikipedia.org/wiki/Fakt_Purusho_Maate",
+          "rev": 1365532201,
+          "quote": "The film is produced by Anand Pandit and Vaishal Shah."
+        },
+        {
+          "field": "note",
+          "claim": "Fakt Purusho Maate on Wikidata: producer: Anand Pandit",
+          "url": "https://www.wikidata.org/wiki/Q127691677",
+          "quote": "Q64009833"
+        },
+        {
+          "field": "note",
+          "claim": "Fakt Purusho Maate on Wikidata: producer: Vaishal Shah",
+          "url": "https://www.wikidata.org/wiki/Q127691677",
+          "quote": "Q127699007"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk2",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "319d19d445211d8f"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk2"
+    },
+    {
+      "id": "guj-0011",
+      "cat": "gujarati-cinema",
+      "tier": 5,
+      "format": "plot",
+      "q": "Name the Gujarati heist comedy: a man searching for his life's purpose finds a village in financial crisis, then plots to steal from those responsible, leading the villagers on an adventure to outsmart the system.",
+      "a": "Chaniya Toli",
+      "alt": [],
+      "options": [],
+      "hint": "Ragi Jani, Netri Trivedi and Heena Varde are in the cast.",
+      "note": "Its trailer was launched at the Swarnim Nagari Garba event in Ahmedabad.",
+      "subjects": [
+        "wd:Q136344986"
+      ],
+      "angle": "plot",
+      "industry": "gu",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's plot cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "A man seeking life's purpose discovers a village in financial crisis",
+          "url": "https://en.wikipedia.org/wiki/Chaniya_Toli",
+          "rev": 1378655548,
+          "quote": "A man seeking life's purpose discovers a village in financial crisis."
+        },
+        {
+          "field": "q",
+          "claim": "He plots to steal from those responsible and leads villagers to outsmart the system",
+          "url": "https://en.wikipedia.org/wiki/Chaniya_Toli",
+          "rev": 1378655548,
+          "quote": "He plots to steal from those responsible, leading villagers on an amusing adventure to outsmart the system."
+        },
+        {
+          "field": "a",
+          "claim": "Chaniya Toli is a Gujarati comedy drama heist film",
+          "url": "https://en.wikipedia.org/wiki/Chaniya_Toli",
+          "rev": 1378655548,
+          "quote": "Chaniya Toli is a 2025 Indian Gujarati comedy drama heist film"
+        },
+        {
+          "field": "hint",
+          "claim": "Cast includes Ragi Jani, Netri Trivedi, Heena Varde",
+          "url": "https://en.wikipedia.org/wiki/Chaniya_Toli",
+          "rev": 1378655548,
+          "quote": "Ragi Jani, Netri Trivedi, Heena Varde"
+        },
+        {
+          "field": "note",
+          "claim": "Trailer launched at Swarnim Nagari Garba event in Ahmedabad",
+          "url": "https://en.wikipedia.org/wiki/Chaniya_Toli",
+          "rev": 1378655548,
+          "quote": "The trailer was officially launched on 1 October 2025 at Swarnim Nagari Garba event in Ahmedabad."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk2",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e197f06ad17ccbd1"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk2"
+    },
+    {
+      "id": "guj-0012",
+      "cat": "gujarati-cinema",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which composer duo created the music for the Gujarati film 3 Ekka?",
+      "a": "Kedar–Bhargav",
+      "alt": [
+        "Kedar and Bhargav",
+        "Kedar-Bhargav",
+        "Kedar Bhargav"
+      ],
+      "options": [],
+      "hint": "The pair also composed the music of Fakt Purusho Maate.",
+      "note": "Kinjal Rajpriya, Esha Kansara and Tarjanee Bhadla are also in the lead cast.",
+      "subjects": [
+        "wd:Q120690369",
+        "wd:Q127691677"
+      ],
+      "angle": "music composer",
+      "industry": "gu",
+      "time": {
+        "kind": "stable",
+        "why": "Credits of a released film cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "3 Ekka is a Gujarati-language film",
+          "url": "https://en.wikipedia.org/wiki/3_Ekka",
+          "rev": 1382978592,
+          "quote": "is a 2023 Indian Gujarati-language drama film directed by Rajesh Sharma"
+        },
+        {
+          "field": "a",
+          "claim": "Music composed by Kedar and Bhargav",
+          "url": "https://en.wikipedia.org/wiki/3_Ekka",
+          "rev": 1382978592,
+          "quote": "The music of the film was composed by Kedar and Bhargav."
+        },
+        {
+          "field": "hint",
+          "claim": "Kedar and Bhargav did the music of Fakt Purusho Maate",
+          "url": "https://en.wikipedia.org/wiki/Fakt_Purusho_Maate",
+          "rev": 1365532201,
+          "quote": "The song of the film and music has been given by Kedar and Bhargav."
+        },
+        {
+          "field": "note",
+          "claim": "Kinjal Rajpriya, Esha Kansara and Tarjanee Bhadla in lead roles",
+          "url": "https://en.wikipedia.org/wiki/3_Ekka",
+          "rev": 1382978592,
+          "quote": "Kinjal Rajpriya, Esha Kansara, and Tarjanee Bhadla in the lead roles"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk2",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "984b8f6e9f7f0d3d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk2"
+    },
+    {
+      "id": "guj-0013",
+      "cat": "gujarati-cinema",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which actor plays Inspector Omkaar in the Gujarati horror comedy Jhamkudi?",
+      "a": "Chetan Daiya",
+      "alt": [],
+      "options": [],
+      "hint": "He co-wrote 3 Ekka with Parth Trivedi.",
+      "note": "He also appears in Chaniya Toli.",
+      "subjects": [
+        "wd:Q125876208",
+        "wd:Q120690369",
+        "wd:Q136344986"
+      ],
+      "angle": "supporting actor",
+      "industry": "gu",
+      "time": {
+        "kind": "stable",
+        "why": "The cast of a released film cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Jhamkudi is a Gujarati horror comedy",
+          "url": "https://en.wikipedia.org/wiki/Jhamkudi",
+          "rev": 1362993068,
+          "quote": "Gujarati horror comedy drama, directed by Umang Vyas and written by Heath Bhatt"
+        },
+        {
+          "field": "a",
+          "claim": "Chetan Daiya plays Inspector Omkaar",
+          "url": "https://en.wikipedia.org/wiki/Jhamkudi",
+          "rev": 1362993068,
+          "quote": "Chetan Daiya as Inspector Omkaar/Okiyo"
+        },
+        {
+          "field": "hint",
+          "claim": "3 Ekka was written by Chetan Daiya and Parth Trivedi",
+          "url": "https://en.wikipedia.org/wiki/3_Ekka",
+          "rev": 1382978592,
+          "quote": "written by Chetan Daiya and Parth Trivedi"
+        },
+        {
+          "field": "note",
+          "claim": "Chetan Daiya is in the Chaniya Toli cast",
+          "url": "https://en.wikipedia.org/wiki/Chaniya_Toli",
+          "rev": 1378655548,
+          "quote": "Heena Varde, Chetan Daiya, Maulik Nayak and others"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk2",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "90f17b86344dbdc8"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk2"
+    }
+  ]
+}

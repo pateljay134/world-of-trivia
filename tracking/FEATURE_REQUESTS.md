@@ -43,7 +43,7 @@ Personal details (local file paths) are removed from quotes.
 - Asked: 2026-12-05
 - Words: "add categories like bollywood (new/classic movies) + south Indian (*wood) + netflix + culture +festival +
   food + sports + science + .... or etc like things to start trivia with"
-- Status: built (49 topics in eight groups, waves 1 to 5; see #22)
+- Status: built (50 topics in eight groups, waves 1 to 5 and the first bulk run; see #22)
 
 ## 8. Choice of boards with art, easy for anyone
 - Asked: 2026-12-05
@@ -144,14 +144,14 @@ Personal details (local file paths) are removed from quotes.
 - Words: "make sure not just cricket but we find famous people, scientists, other sports player famous in badminton,
   tennis, chess, tabletennis and all other big/small sports India take parts in as well as regional sports, other
   fields and everything we can cover about the country."
-- Status: in progress (49 topics in `data/categories.json`, all 49 with verified questions on the live page since
+- Status: in progress (50 topics in `data/categories.json`, all 50 with verified questions on the live page since
   2026-12-06)
 
 ## 23. At least 150 questions per topic, 100 to 500 for the big ones
 - Asked: 2026-12-05, after the calibration run
 - Words: "Make sure we at least have 150+ questions per category like at least 100-500 questions for cricket, or
   tennis, bollywood, the more the merrier"
-- Status: in progress (512 verified questions live after 6 runs, 7 to 18 per topic; bulk runs for 50 to 400 per
+- Status: in progress (525 verified questions live after 7 runs, 7 to 18 per topic; bulk runs for 50 to 400 per
   topic are being built under #27; targets in `tracking/DECISIONS.md`)
 
 ## 24. Every question marked easy, medium or hard, so games can be easy, medium or hard
@@ -199,7 +199,11 @@ Personal details (local file paths) are removed from quotes.
   button which expands categories below and upon re-clicking the same Films button, it hides everything under it. So
   we can only see primary categories like Films, TV and streaming, Music etc and upon clicking those button, we can
   see sub categories within that."
-- Status: planned
+- Status: built (2026-12-06): nine sections such as Indian Cinema in `data/categories.json`. Custom setup picks whole
+  sections or single topics; with 3 or more sections picked, each is one column with questions from all of its picked
+  topics. The home page shows one card per group that opens a tree of its sections and topics (feedback #16). India
+  Mix plays 5 section columns a round. Group and section icons are placeholders until Jay picks a style (feedback
+  #15).
 
 ## 27. Far more questions per topic for far fewer tokens
 - Asked: 2026-12-06
@@ -213,14 +217,15 @@ Personal details (local file paths) are removed from quotes.
 - Also (2026-12-06, on models): "For this, we might not need Opus for this game research, I am not sure which model
   would be the best, but see if you can use some other model to perform better at this." Then: "If opus is best for
   such thing, sure we can keep opus". Kept on Opus 5.5, with less effort for the easier stages (see `DECISIONS.md`).
-- Status: in progress
+- Status: in progress: the bulk pipeline is built (`docs/pipeline.md`, "Bulk runs"). Its first probe gave 13 Gujarati
+  questions at about 25k tokens each, against 1.24M in wave 4; a 5-topic pilot is running.
 
 ## 28. Add Gujarati cinema
 - Asked: 2026-12-06
 - Words: "To note, it has Telugu cinema, tamil, kannada, then why it does not have Gujarati movies upscale which is big
   screen now and getting famous?"
-- Status: in progress (topic added 2026-12-06 with its own icon, Rani ki Vav in a film frame; it shows "Coming soon"
-  until the first bulk run fills it; it joins the Indian Cinema section in #26)
+- Status: in progress: the topic is live with its first 13 verified questions (2026-12-06), more are coming from the
+  bulk pilot, and its icon is being redrawn (feedback #15).
 
 ## 29. A fun, animated World of Trivia logo
 - Asked: 2026-12-06
