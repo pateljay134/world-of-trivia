@@ -145,9 +145,10 @@ export function dispatch(event) {
 }
 
 export function undo() {
-  if (!game.save || !game.save.events.length) return false;
+  if (!game.save) return false;
   const before = game.state;
   const result = undoLast(game.save);
+  if (result.error) return false;
   game.save = result.save;
   game.state = result.state;
   persistSoon();
@@ -156,10 +157,21 @@ export function undo() {
   return true;
 }
 
+function packQuestion(id) {
+  const lists = game.packs ? Object.keys(game.packs).map((k) => game.packs[k]) : [];
+  for (const list of lists) {
+    const hit = list.find((q) => q.id === id);
+    if (hit) return hit;
+  }
+  return undefined;
+}
+
+// The engine needs the replacement question itself, so the save keeps a snapshot of everything shown.
 export function swapQuestion() {
   if (!game.save || !game.packs) return false;
   const q = pickSwap({ save: game.save, state: game.state, packs: game.packs, history: services.history.all(), today: dayNumber(Date.now()) });
-  return q ? dispatch({ t: 'swap', q }) : false;
+  const question = q ? packQuestion(q) : undefined;
+  return question ? dispatch({ t: 'swap', q, question }) : false;
 }
 
 export function renameGame(name) {

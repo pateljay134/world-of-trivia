@@ -210,8 +210,9 @@ function serveFrame(url, res) {
   const w = Math.min(4000, Math.max(200, Number(url.searchParams.get('w')) || 390));
   const h = Math.min(4000, Math.max(200, Number(url.searchParams.get('h')) || 844));
   const route = (url.searchParams.get('route') || '').replace(/[^a-zA-Z0-9/_-]/g, '');
+  const pose = (url.searchParams.get('selftest') || '').replace(/[^a-z0-9-]/g, '');
   const html = `<!doctype html><meta charset="utf-8"><style>html,body{margin:0;background:#000}iframe{border:0;display:block;margin:0 auto}</style>` +
-    `<iframe width="${w}" height="${h}" src="/?shot#/${route}"></iframe>`;
+    `<iframe width="${w}" height="${h}" src="/?${pose ? 'selftest=' + pose : 'shot'}#/${route}"></iframe>`;
   send(res, 200, html, TYPES['.html']);
 }
 

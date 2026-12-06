@@ -2,7 +2,7 @@
 // celebrations react to each event through the session's listeners.
 
 import { h } from '../dom.js';
-import { href, go } from '../router.js';
+import { href, go, onRoute } from '../router.js';
 import { t } from '../strings.js';
 import { state as app, theme, category, rerender } from '../state.js';
 import { logoMark, loadingView } from '../components/chrome.js';
@@ -154,10 +154,18 @@ function wire() {
   if (wired) return;
   wired = true;
   sfx.setEnabled(prefs.sound !== false);
-  document.addEventListener('pointerdown', () => sfx.unlock(), { once: true });
-  document.addEventListener('keydown', () => sfx.unlock(), { once: true });
+  // Browsers only allow sound after a user gesture, and some suspend it again later, so every tap and key unlocks it.
+  document.addEventListener('pointerdown', () => sfx.unlock());
+  document.addEventListener('keydown', () => sfx.unlock());
   document.addEventListener('keydown', onKey);
   subscribe(onGameChange);
+  onRoute((route) => {
+    if (route.name !== 'play') {
+      stopTimer();
+      sfx.stopMusic();
+      releaseAwake();
+    }
+  });
 }
 
 function toggleSound() {
@@ -177,6 +185,12 @@ function canMark(s, teamId) {
 
 function teamById(id) {
   return game.save.teams.find((tm) => tm.id === id);
+}
+
+// Team names can change during a game (team.rename events), so the engine's state holds the current ones.
+function teamName(team) {
+  const names = game.state && game.state.names;
+  return (names && names[team.id]) || team.name;
 }
 
 function btn(label, onClick, opts = {}) {
@@ -230,7 +244,7 @@ function scorebar(s) {
         'div',
         { class: 'score' + (s.turn === team.id && s.phase === 'board' ? ' turn' : ''), style: { '--team': team.color || palette[i % palette.length] } },
         h('span', { class: 'score-key', text: String(i + 1), 'aria-hidden': 'true' }),
-        h('span', { class: 'score-name' }, team.name, s.turn === team.id && s.phase === 'board' ? h('small', { class: 'turn-note', text: t('play.picks') }) : null),
+        h('span', { class: 'score-name' }, teamName(team), s.turn === team.id && s.phase === 'board' ? h('small', { class: 'turn-note', text: t('play.picks') }) : null),
         h('span', { class: 'score-pts' + ((s.scores[team.id] || 0) < 0 ? ' neg' : ''), text: formatScore(s.scores[team.id] || 0) })
       )
     )
@@ -264,8 +278,8 @@ function boardView(s) {
             const points = rowPoints(round, row);
             if (tile.done) {
               const winner = tile.winner ? teamById(tile.winner) : null;
-              return h('div', { class: 'tile used', 'aria-label': `${cat.name}, ${points}: ${winner ? winner.name : t('play.nobody')}` },
-                winner ? h('span', { class: 'won-by', style: { '--team': winner.color }, text: winner.name }) : null);
+              return h('div', { class: 'tile used', 'aria-label': `${cat.name}, ${points}: ${winner ? teamName(winner) : t('play.nobody')}` },
+                winner ? h('span', { class: 'won-by', style: { '--team': winner.color }, text: teamName(winner) }) : null);
             }
             return h('button', {
               class: 'tile',
@@ -338,10 +352,10 @@ function questionOverlay(s) {
     );
     const rows = [];
     if (cur.marks[s.turn] === undefined) {
-      rows.push(markRow(picking, t('play.pickingAnswered', { name: picking.name }), true));
+      rows.push(markRow(picking, t('play.pickingAnswered', { name: teamName(picking) }), true));
     } else if (cur.marks[s.turn] === false && rules.steal > 0) {
       rows.push(h('p', { class: 'mark-help', text: t('play.stealHelp') }));
-      game.save.teams.filter((tm) => cur.marks[tm.id] === undefined).forEach((tm) => rows.push(markRow(tm, tm.name, false)));
+      game.save.teams.filter((tm) => cur.marks[tm.id] === undefined).forEach((tm) => rows.push(markRow(tm, teamName(tm), false)));
     }
     rows.push(h('div', { class: 'mark-row' }, btn(cur.marks[s.turn] === false && rules.steal === 0 ? t('play.next') : t('play.nobody'), () => dispatch({ t: 'nobody' }), { keys: '0', primary: cur.marks[s.turn] === false && rules.steal === 0 })));
     actions = h('div', { class: 'marks' }, rows);
@@ -411,9 +425,9 @@ function finalView(s) {
       h('p', { text: t('play.wagerHelp') }),
       h('div', { class: 'wagers' }, game.save.teams.map((team) => {
         const max = maxWager(s.scores[team.id] || 0, floor);
-        const input = h('input', { class: 'input', type: 'number', min: '0', max: String(max), step: '50', value: String(f.wagers[team.id] || 0), 'aria-label': t('play.wagerFor', { name: team.name }) });
+        const input = h('input', { class: 'input', type: 'number', min: '0', max: String(max), step: '50', value: String(f.wagers[team.id] || 0), 'aria-label': t('play.wagerFor', { name: teamName(team) }) });
         input.addEventListener('change', () => dispatch({ t: 'final.wager', team: team.id, amount: Math.max(0, Math.min(max, Math.round(Number(input.value) || 0))) }));
-        return h('label', { class: 'wager', style: { '--team': team.color } }, h('span', { class: 'wager-name', text: team.name }), input, h('small', { class: 'muted', text: t('play.wagerMax', { n: max }) }));
+        return h('label', { class: 'wager', style: { '--team': team.color } }, h('span', { class: 'wager-name', text: teamName(team) }), input, h('small', { class: 'muted', text: t('play.wagerMax', { n: max }) }));
       })),
       h('div', { class: 'row-actions' }, btn(t('play.showFinal'), () => dispatch({ t: 'final.ask' }), { primary: true, big: true }))
     );
@@ -422,7 +436,7 @@ function finalView(s) {
   const judging = f.stage === 'revealed'
     ? h('div', { class: 'marks' },
       game.save.teams.map((team) => h('div', { class: 'mark-row', style: { '--team': team.color } },
-        h('span', { class: 'mark-name', text: t('play.wagered', { name: team.name, n: f.wagers[team.id] || 0 }) }),
+        h('span', { class: 'mark-name', text: t('play.wagered', { name: teamName(team), n: f.wagers[team.id] || 0 }) }),
         btn(t('play.right'), () => dispatch({ t: 'final.mark', team: team.id, ok: true }), { cls: 'right' + (f.marks[team.id] === true ? ' on' : '') }),
         btn(t('play.wrong'), () => dispatch({ t: 'final.mark', team: team.id, ok: false }), { cls: 'wrong' + (f.marks[team.id] === false ? ' on' : '') }))),
       h('div', { class: 'row-actions' }, btn(t('play.finish'), () => dispatch({ t: 'final.apply' }), { primary: true, big: true })))
@@ -445,7 +459,7 @@ function resultsView(s) {
       btn(t('play.again'), () => {
         const cfg = Object.assign({}, game.save.config);
         delete cfg.seed;
-        startGame({ name: game.save.name, config: cfg, teamNames: game.save.teams.map((tm) => tm.name) }).then((id) => go(`play/${id}`));
+        startGame({ name: game.save.name, config: cfg, teamNames: game.save.teams.map((tm) => teamName(tm)) }).then((id) => go(`play/${id}`));
       }, { primary: true, big: true }),
       h('a', { class: 'btn big', href: href('') }, t('nav.home'))
     )

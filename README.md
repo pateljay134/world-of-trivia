@@ -5,8 +5,9 @@
 A free trivia party game for family and friends. Open the link on a TV, laptop or phone, pick a quick start or build
 your own game, name your teams, and play. Nothing to install, no sign-up.
 
-> Preview: the game is being built in the open. Boards, teams and themes work today, and verified questions are on
-> their way. Every request and piece of feedback is tracked in [`tracking/`](tracking/).
+> Preview: the game is being built in the open. The whole game works today (quick starts, custom games, teams,
+> scoring, hints, steals, undo, pause, saved games, the final with wagers), using sample cards until verified
+> questions land. Every request and piece of feedback is tracked in [`tracking/`](tracking/).
 
 ## How a game works
 

@@ -30,6 +30,28 @@ test('every interface text key used in src/ exists in strings.js', async () => {
   assert.deepEqual(missing, []);
 });
 
+test('no file in the repo still holds merge conflict markers', async () => {
+  const found = [];
+  for (const dir of ['src', 'tools', 'test', 'data', 'docs', 'tracking', 'pipeline']) {
+    const files = await allFiles(path.join(ROOT, dir));
+    for (const file of files) {
+      const text = await readFile(file, 'utf8');
+      if (/^(<{7}|>{7}) /m.test(text) || /^={7}$/m.test(text)) found.push(path.relative(ROOT, file));
+    }
+  }
+  assert.deepEqual(found, []);
+});
+
+async function allFiles(dir) {
+  const out = [];
+  for (const entry of await readdir(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) out.push(...(await allFiles(full)));
+    else if (/\.(js|mjs|css|json|md|html|svg|yml)$/.test(entry.name)) out.push(full);
+  }
+  return out;
+}
+
 test('sample cards are labelled, fact-free and have unique answers', () => {
   const pack = samplePack({ code: 'tst', name: 'Test Topic' }, 4);
   assert.equal(pack.length, 20);

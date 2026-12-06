@@ -116,6 +116,73 @@
     },
   };
 
+  // Poses play up to one screen and stop there, for screenshots (tools/shots.mjs --pose <name>).
+  async function startIndiaMix() {
+    location.hash = '#/new/india-mix';
+    await wait('the ready sheet', function () { return one('.ready'); });
+    button('Start game', '.ready').click();
+    await wait('the board', function () { return one('.game .board .tile'); }, 15000);
+  }
+  async function openTile(col, row) {
+    all('.game .board-col')[col].querySelectorAll('.tile')[row].click();
+    await wait('the question card', function () { return one('.clue-card'); });
+  }
+  scenarios['pose-board'] = async function () {
+    await startIndiaMix();
+    await openTile(0, 0);
+    button('Reveal answer').click();
+    await wait('the answer', function () { return one('.answer'); });
+    button('Right', '.mark-row').click();
+    await wait('the board', function () { return !one('.game-overlay'); });
+  };
+  scenarios['pose-question'] = async function () {
+    await startIndiaMix();
+    await openTile(2, 2);
+  };
+  scenarios['pose-answer'] = async function () {
+    await startIndiaMix();
+    await openTile(1, 3);
+    button('Hint').click();
+    await wait('the hint', function () { return one('.hint-box'); });
+    button('Reveal answer').click();
+    await wait('the answer', function () { return one('.answer'); });
+    button('Wrong', '.mark-row').click();
+    await wait('steal rows', function () { return one('.mark-help'); });
+  };
+  scenarios['pose-final'] = async function () {
+    window.confirm = function () { return true; };
+    await startIndiaMix();
+    await openTile(0, 0);
+    button('Reveal answer').click();
+    await wait('the answer', function () { return one('.answer'); });
+    button('Right', '.mark-row').click();
+    await wait('the board', function () { return !one('.game-overlay'); });
+    button('End round', '.game-bar').click();
+    await wait('round 2', function () { return one('.game .board') && one('.game-title').textContent.indexOf('2 of 2') !== -1; });
+    button('End round', '.game-bar').click();
+    await wait('the final', function () { return one('.final .wagers'); });
+  };
+  scenarios['pose-results'] = async function () {
+    await scenarios['pose-final']();
+    button('Show the question').click();
+    await wait('the final question', function () { return one('.final .clue'); });
+    button('Reveal answer').click();
+    await wait('the final answer', function () { return one('.final .answer'); });
+    all('.final .mark-row').forEach(function (row, i) { row.querySelector(i === 0 ? 'button.right' : 'button.wrong').click(); });
+    await sleep(100);
+    button('Finish the game').click();
+    await wait('the results', function () { return one('.results .podium'); });
+  };
+  scenarios['pose-setup'] = async function () {
+    location.hash = '#/setup';
+    await wait('the setup', function () { return one('.setup-round'); });
+  };
+  scenarios['pose-saves'] = async function () {
+    await startIndiaMix();
+    location.hash = '#/saves';
+    await wait('a saved game', function () { return one('.save-card'); });
+  };
+
   async function run() {
     var ok = true;
     try {

@@ -91,7 +91,22 @@ carry `at` (epoch ms), set by the caller.
 
 `engine.apply(save, event)` returns `{ save, state }` with a new save (events are never mutated in place) or
 `{ error }` when the event is not allowed. `engine.undo(save)` removes the last event that changed the game
-(not `pause`/`resume`) and returns `{ save, state }`.
+(not `pause`/`resume`) and returns `{ save, state }`, or `{ error }` when there is nothing to undo.
+
+Details settled while building the engine:
+
+- Every event needs a finite `at`.
+- A swap carries the replacement question: `{t:'swap', q, question}` (a pack question or snapshot). The engine adds
+  its snapshot to `save.questions` and keeps only `{t, q, at}` in the log. A swap clears a hint taken on the old
+  question.
+- The first mark on a tile must be the picking team; with `steal: 0` the tile ends when the picking team is wrong.
+- While paused only `resume` is allowed. Reveal happens once per tile; `hint` needs hint text.
+- `save.status` is `finished` whenever the derived phase is `results` (undoing out of results makes it `active`).
+- `State.names` holds team names after `team.rename` events; `standings` and `summarize` read it.
+- `buildBoards` warnings are codes for the interface to word: `no-pack`, `empty` (the tile starts done),
+  `borrowed` (another tier filled the cell), `no-final`.
+- Defaults: `timer.open` 30 seconds; doubles never sit in the top row; an `auto` final draws from the game's own
+  topics, preferring unseen tier 4-5 questions.
 
 ## State (derived)
 

@@ -25,6 +25,7 @@ export function topbar() {
     h(
       'nav',
       { class: 'topnav', 'aria-label': 'Main' },
+      h('a', { class: 'btn ghost', href: href('saves') }, t('home.saves')),
       h('a', { class: 'btn ghost', href: href('how') }, t('nav.how')),
       h('a', { class: 'btn ghost', href: href('settings') }, t('nav.settings'))
     )

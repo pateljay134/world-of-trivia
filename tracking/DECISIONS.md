@@ -26,3 +26,17 @@ Decisions about World of Trivia, with the date and the reason.
 | Content-Security-Policy with the script's hash, `connect-src 'self'` | The page can only run its own script and only talk to its own site. |
 | IndexedDB first, then localStorage, then memory | IndexedDB holds the most; the fallbacks keep the game playable in private windows. |
 | No exact box-office figures, no lyric lines, no fixed event dates | Those facts are disputed, copyrighted or go stale. |
+
+## Game rule defaults chosen while building, 2026-12-05 (open for Jay's review)
+
+These are defaults or engine rules picked during the build. Any of them can change on request.
+
+| Rule | Current choice |
+|---|---|
+| Question timer | 30 seconds for quick starts unless a quick start says otherwise; custom games offer off, 30, 45 or 60 seconds (45 preselected) |
+| Who answers first | The team whose turn it is must be marked first; only then can other teams steal |
+| Steals | Half the tile's value, after the hint penalty; a wrong steal costs nothing |
+| Double tiles | Hidden, never in the top row, at most one per column |
+| Final question topic | "Pick for me" draws from the game's own topics, preferring questions this device has not seen |
+| Final wagers | Up to the team's score, or up to the last round's top tile value when the score is 0 or below, so every team can play |
+| Newer questions | Within unseen questions, the newest batch is twice as likely to be picked |

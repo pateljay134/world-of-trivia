@@ -25,8 +25,10 @@ const DEFAULT_ROUTES = ['', 'new', 'new/india-mix', 'settings', 'how', 'saves', 
 const args = process.argv.slice(2);
 const themeArg = args.indexOf('--theme');
 const theme = themeArg > -1 ? args[themeArg + 1] : '';
-const routes = args.filter((a, i) => !a.startsWith('--') && (themeArg === -1 || i !== themeArg + 1));
-const list = routes.length ? routes : DEFAULT_ROUTES;
+// --pose <name> plays up to a game screen first (tools/selftest/driver.js), for example --pose pose-question.
+const poses = args.filter((a, i) => i > 0 && args[i - 1] === '--pose');
+const routes = args.filter((a, i) => !a.startsWith('--') && (themeArg === -1 || i !== themeArg + 1) && args[i - 1] !== '--pose');
+const list = poses.length ? poses.map((p) => ({ pose: p, route: '' })) : (routes.length ? routes : DEFAULT_ROUTES).map((r) => ({ pose: '', route: r }));
 const out = path.join(ROOT, '.build/shots');
 mkdirSync(out, { recursive: true });
 const profile = mkdtempSync(path.join(tmpdir(), 'wot-shots-'));
@@ -40,17 +42,18 @@ function shoot(file, size, url, windowSize) {
 }
 
 try {
-  for (const route of list) {
+  for (const { pose, route } of list) {
     for (const size of SIZES) {
-      const name = `${(route || 'home').replace(/[^a-z0-9]+/gi, '-')}-${size.name}${theme ? '-' + theme : ''}.png`;
+      const label = pose || (route || 'home').replace(/[^a-z0-9]+/gi, '-');
+      const name = `${label}-${size.name}${theme ? '-' + theme : ''}.png`;
       const file = path.join(out, name);
-      const query = `shot${theme ? '&theme=' + encodeURIComponent(theme) : ''}`;
+      const query = pose ? `selftest=${encodeURIComponent(pose)}` : `shot${theme ? '&theme=' + encodeURIComponent(theme) : ''}`;
       if (size.w < 600) {
-        shoot(file, size, `${BASE}/__frame?w=${size.w}&h=${size.h}&route=${encodeURIComponent(route)}`, `600,${size.h}`);
+        shoot(file, size, `${BASE}/__frame?w=${size.w}&h=${size.h}&route=${encodeURIComponent(route)}${pose ? '&selftest=' + encodeURIComponent(pose) : ''}`, `600,${size.h}`);
       } else {
         shoot(file, size, `${BASE}/?${query}#/${route}`, `${size.w},${size.h}`);
       }
-      shots.push({ name, route: route || 'home', size: size.name });
+      shots.push({ name, route: label, size: size.name });
       console.log(name);
     }
   }

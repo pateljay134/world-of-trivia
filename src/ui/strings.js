@@ -7,7 +7,6 @@ const EN = {
   'nav.home': 'Home',
   'nav.how': 'How to play',
   'nav.settings': 'Settings',
-  'nav.back': 'Back',
 
   'loading': 'Loading the game',
   'error.title': 'The game could not load',
@@ -21,11 +20,10 @@ const EN = {
   'timer.done': 'Time is up',
 
   'preview.label': 'Preview',
-  'preview.banner': 'World of Trivia is being built in the open. Boards, teams and themes work now, and verified questions are on their way.',
+  'preview.banner': 'World of Trivia is being built in the open. The whole game works now with sample cards, and verified questions are on their way.',
 
   'home.new': 'New game',
   'home.how': 'How to play',
-  'home.settings': 'Settings',
   'home.topics': 'Topics',
   'home.topicsHelp': 'India first, more countries later. Topics marked "coming soon" are waiting for verified questions.',
 
@@ -55,25 +53,13 @@ const EN = {
   'ready.addTeam': 'Add a team',
   'ready.removeTeam': 'Remove {name}',
   'ready.start': 'Start game',
-  'ready.seeBoard': 'See the board',
-  'ready.previewNote': 'Questions are still being verified, so the board opens with sample cards.',
   'ready.close': 'Close',
 
   'setup.title': 'Custom game',
-  'setup.soon': 'The full custom setup (rounds, board sizes, rules) is being built. For now, start from a quick start; you can rename teams there.',
-  'setup.topics': 'All topics',
 
   'board.round': 'Round {n} of {total}',
   'board.points': '{n} points',
   'board.sample': 'Sample card',
-  'board.sampleText': 'This is a sample card. Verified questions for {cat} are being checked and will appear here.',
-  'board.reveal': 'Reveal answer',
-  'board.sampleAnswer': 'Sample answer',
-  'board.back': 'Back to the board',
-  'board.next': 'Next round',
-  'board.prev': 'Previous round',
-  'board.note': 'Preview: every tile opens a sample card until verified questions arrive.',
-  'board.score': '{n}',
 
   'settings.title': 'Settings',
   'settings.theme': 'Theme',

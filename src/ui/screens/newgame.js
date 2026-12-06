@@ -1,16 +1,16 @@
 // New game: region chips, quick-start cards, and the Ready sheet where teams are named before the board opens.
 
-import { h, clear } from '../dom.js';
+import { h } from '../dom.js';
 import { href, go } from '../router.js';
-import { t, plural, TEAM_NAMES } from '../strings.js';
-import { state, category, theme, isPreview } from '../state.js';
+import { t, plural } from '../strings.js';
+import { state, category, theme, questionCount } from '../state.js';
 import { page, notReady, previewBanner } from '../components/chrome.js';
 import { catChip, catBubble } from '../components/cats.js';
 import { openModal, closeModal } from '../components/modal.js';
+import { teamEditor, defaultTeams } from '../components/teams.js';
+import { startGame, configFromPreset } from '../game/session.js';
 
 const MINUTES_PER_TILE = 1.5;
-const MIN_TEAMS = 2;
-const MAX_TEAMS = 8;
 
 export function presetCats(p) {
   const seen = new Set();
@@ -94,71 +94,26 @@ export function newgame(args) {
 }
 
 function ensureDraft(p) {
-  if (!state.draft || state.draft.presetId !== p.id) {
-    const n = Math.min(MAX_TEAMS, Math.max(MIN_TEAMS, p.teams || 3));
-    state.draft = { presetId: p.id, teams: TEAM_NAMES.slice(0, n) };
-  }
+  if (!state.draft || state.draft.presetId !== p.id) state.draft = { presetId: p.id, teams: defaultTeams(p.teams) };
   return state.draft;
-}
-
-function nextTeamName(taken) {
-  const free = TEAM_NAMES.find((n) => !taken.includes(n));
-  return free || `Team ${taken.length + 1}`;
-}
-
-function teamEditor(draft) {
-  const list = h('ol', { class: 'team-list' });
-  const addBtn = h('button', { class: 'btn small', type: 'button' }, t('ready.addTeam'));
-  const palette = theme().palette;
-
-  function row(i) {
-    const input = h('input', {
-      class: 'input',
-      type: 'text',
-      value: draft.teams[i],
-      maxlength: '24',
-      autocomplete: 'off',
-      'aria-label': t('ready.teamName', { n: i + 1 }),
-    });
-    input.addEventListener('input', () => {
-      draft.teams[i] = input.value;
-    });
-    const remove = h('button', {
-      class: 'btn icon-btn',
-      type: 'button',
-      'aria-label': t('ready.removeTeam', { name: draft.teams[i] || i + 1 }),
-      disabled: draft.teams.length <= MIN_TEAMS,
-    }, '×');
-    remove.addEventListener('click', () => {
-      if (draft.teams.length <= MIN_TEAMS) return;
-      draft.teams.splice(i, 1);
-      rebuild();
-    });
-    return h('li', { class: 'team-row' }, h('span', { class: 'team-dot', style: { '--team': palette[i % palette.length] }, 'aria-hidden': 'true' }), input, remove);
-  }
-
-  function rebuild(focusLast) {
-    clear(list);
-    draft.teams.forEach((_, i) => list.appendChild(row(i)));
-    addBtn.disabled = draft.teams.length >= MAX_TEAMS;
-    if (focusLast) {
-      const inputs = list.querySelectorAll('input');
-      if (inputs.length) inputs[inputs.length - 1].focus();
-    }
-  }
-
-  addBtn.addEventListener('click', () => {
-    if (draft.teams.length >= MAX_TEAMS) return;
-    draft.teams.push(nextTeamName(draft.teams));
-    rebuild(true);
-  });
-  rebuild(false);
-  return h('div', { class: 'team-editor' }, list, addBtn);
 }
 
 function openReady(p) {
   const draft = ensureDraft(p);
   const look = theme();
+  const status = h('p', { class: 'bad small', role: 'status' });
+  const start = h('button', { class: 'btn primary big', type: 'button', 'data-primary': '1' }, t('ready.start'));
+  start.addEventListener('click', () => {
+    start.disabled = true;
+    const name = `${p.name}, ${new Date().toLocaleDateString()}`;
+    startGame({ name, config: configFromPreset(p), teamNames: draft.teams.slice() })
+      .then((id) => go(`play/${id}`))
+      .catch((err) => {
+        start.disabled = false;
+        status.textContent = String(err.message || err);
+      });
+  });
+  const samples = presetCats(p).some((cat) => questionCount(cat.id) === 0);
   const content = h(
     'div',
     { class: 'ready' },
@@ -199,8 +154,9 @@ function openReady(p) {
     h(
       'div',
       { class: 'ready-actions' },
-      isPreview() ? h('p', { class: 'muted small', text: t('ready.previewNote') }) : null,
-      h('a', { class: 'btn primary big', href: href(`preview/${p.id}/1`) }, isPreview() ? t('ready.seeBoard') : t('ready.start'))
+      samples ? h('p', { class: 'muted small', text: t('ready.sampleNote') }) : null,
+      status,
+      start
     )
   );
   openModal(content, { label: p.name, onClose: () => go('new'), wide: true });

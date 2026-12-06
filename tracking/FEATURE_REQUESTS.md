@@ -26,7 +26,7 @@ Personal details (local file paths) are removed from quotes.
 ## 4. Name, edit and choose teams and players
 - Asked: 2026-12-05
 - Words: "ability to name/edit/select teams/players"
-- Status: in progress (team names on the quick-start sheet; players, colours and saved rosters next)
+- Status: built for teams (2 to 8 teams, named on the quick-start sheet and in custom setup, each with its own colour). Players inside teams and saved rosters are next.
 
 ## 5. Keep South Indian films out of Bollywood
 - Asked: 2026-12-05
@@ -74,13 +74,13 @@ Personal details (local file paths) are removed from quotes.
 - Asked: 2026-12-05
 - Words: "have local stored version wherever they are playing mobile/computer/browser whatever, but their
   questions, data/things comes right from github repo so no one needs to store anything"
-- Status: planned (device cache in IndexedDB; offline install later)
+- Status: built for data (the device keeps its last copy of every data file and pack and uses it when the network fails); installing to the home screen comes later
 
 ## 13. Choose rounds, categories per round and boards
 - Asked: 2026-12-05
 - Words: "While they can select number of rounds, categories in each round, boards etc they want to play with and
   then start the game."
-- Status: in progress (quick starts done; full custom setup next)
+- Status: built (custom setup: 1 to 4 rounds, 3 to 6 topics per round, 3 to 5 questions per topic, difficulty, points, double tiles, final, teams, rules and look)
 
 ## 14. Clean, clear, generic design
 - Asked: 2026-12-05
@@ -93,7 +93,7 @@ Personal details (local file paths) are removed from quotes.
 - Words: "save version/state of their ongoing games on their local machines and play/pause/resume from that so
   players can pause and resume and continue playing. Plan for this and auto start with the implementation for
   that"
-- Status: planned (event-log engine with autosave)
+- Status: built (every move is saved on the device as it happens; pause covers the screen and stops the timer; undo; Saved games lists, continues, renames, exports, imports and deletes games)
 
 ## 16. Live page to watch while it is built
 - Asked: 2026-12-05
