@@ -264,6 +264,25 @@ test('when the best topic for the final has nothing that fits, the next topic gi
   assert.ok(fixed.warnings.some((w) => w.code === 'final-moved' && w.from === 'delta'));
 });
 
+test('a tile is never left empty while a question could go in it: rules relax first, then sample cards fill in', () => {
+  // gamma has only 3 questions, all about one subject, for 5 rows in each of two rounds.
+  const packs = fakePacks(ALL);
+  packs.gamma = [1, 2, 3].map((n) => fakeQuestion('gamma', n, 1, { subjects: ['test:one-subject'] }));
+  const strict = build(TWO_ROUNDS, packs);
+  const gammaCells = (b) => [].concat(...b.boards.map((board) => board.cells[board.cats.indexOf('gamma')]));
+  assert.equal(gammaCells(strict).filter(Boolean).length, 3, 'all 3 used once the shared-subject rule relaxes');
+  assert.ok(strict.warnings.some((w) => w.code === 'relaxed'));
+  assert.ok(strict.warnings.some((w) => w.code === 'empty'), 'without a reserve the rest stay empty');
+  const reserve = { gamma: [].concat(...[1, 2, 3, 4, 5].map((t) => [8, 9].map((n) => fakeQuestion('gamma-sample', t, n)))).map((q) => Object.assign(q, { id: 'sample:' + q.id })) };
+  const filled = buildBoards({ config: TWO_ROUNDS, packs, reserve, history: {}, today: TODAY });
+  assert.equal(gammaCells(filled).filter(Boolean).length, 10, 'sample cards fill the tiles real questions cannot');
+  assert.ok(!filled.warnings.some((w) => w.code === 'empty'));
+  assert.ok(filled.warnings.some((w) => w.code === 'sample'));
+  // Never the same answer twice.
+  const answers = Object.values(filled.questions).map((q) => q.a);
+  assert.equal(new Set(answers).size, answers.length);
+});
+
 test('pickSwap never returns a question already shown or already in the game', () => {
   const packs = fakePacks(['alpha', 'beta', 'gamma'], 6);
   const config = Object.assign({}, ONE_ROUND, { rules: { swapsPerTile: 3 } });

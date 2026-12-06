@@ -112,10 +112,16 @@ function tracker() {
   return { ids: new Set(), subjects: new Set(), answers: new Set(), text: '', leaks: [] };
 }
 
-function fits(tr, e) {
+// How strict a fit is. STRICT keeps every rule; without it, a shared subject is allowed, then (LOOSEST) an answer
+// that appears in another tile's text. The same question or the same answer twice in a game is never allowed.
+const STRICT = 2;
+const LOOSEST = 0;
+
+function fits(tr, e, level = STRICT) {
   if (tr.ids.has(e.id)) return false;
-  if (e.subjects.some((s) => tr.subjects.has(s))) return false;
   if (e.answers.some((a) => tr.answers.has(a))) return false;
+  if (level >= STRICT && e.subjects.some((s) => tr.subjects.has(s))) return false;
+  if (level <= LOOSEST) return true;
   if (e.leaks.some((a) => tr.text.indexOf(' ' + a + ' ') !== -1)) return false;
   return !tr.leaks.some((a) => e.text.indexOf(' ' + a + ' ') !== -1);
 }
@@ -136,10 +142,10 @@ function oldestFirst(a, b) {
 
 // Takes from the best class that has a question fitting the game: classes 1 and 2 draw by weight, class 3 draws
 // evenly, class 4 takes the question shown longest ago.
-function choose(list, tr, rnd) {
+function choose(list, tr, rnd, level = STRICT) {
   const classes = [[], [], [], []];
   list.forEach((e) => {
-    if (fits(tr, e)) classes[e.cls - 1].push(e);
+    if (fits(tr, e, level)) classes[e.cls - 1].push(e);
   });
   if (classes[0].length) return weightedPick(classes[0], weightOf, rnd);
   if (classes[1].length) return weightedPick(classes[1], weightOf, rnd);
@@ -158,10 +164,14 @@ function tierOrder(tier) {
   return out;
 }
 
+// Every tier under the full rules first, then again with the rules relaxed one step at a time, so a tile is never
+// left empty while some question could still go in it. Returns { e, level } or null.
 function fill(pool, cat, tier, tr, rnd) {
-  for (const t of tierOrder(tier)) {
-    const got = choose(candidates(pool, cat, t), tr, rnd);
-    if (got) return got;
+  for (let level = STRICT; level >= LOOSEST; level--) {
+    for (const t of tierOrder(tier)) {
+      const got = choose(candidates(pool, cat, t), tr, rnd, level);
+      if (got) return { e: got, level };
+    }
   }
   return null;
 }
@@ -219,6 +229,38 @@ function chooseFinal(pool, cat, tr, rnd) {
   return null;
 }
 
+// When every question in the game's topics is already on a board (topics with fewer questions than tiles), the
+// final matters more than one tile: the hardest real question on the boards, preferring the chosen final topic,
+// becomes the final, and its tile gets a sample card from the reserve.
+function finalFromBoard(cfg, boards, spare, tr, rnd, chosen, warnings) {
+  const byId = new Map(chosen.map((e) => [e.id, e]));
+  const spareIds = new Set();
+  Object.keys(spare).forEach((cat) => TIERS.forEach((t) => spare[cat][t].forEach((e) => spareIds.add(e.id))));
+  let best = null;
+  boards.forEach((board, r) => board.cells.forEach((col, c) => col.forEach((id, row) => {
+    const e = id ? byId.get(id) : null;
+    if (!e || spareIds.has(id)) return;
+    const score = (cfg.final.cat !== 'auto' && board.cats[c] === cfg.final.cat ? 10 : 0) + e.tier;
+    if (!best || score > best.score) best = { e, r, c, row, score };
+  })));
+  if (!best) return null;
+  const board = boards[best.r];
+  const cat = board.cats[best.c];
+  const where = { r: best.r, c: best.c, row: best.row, cat };
+  const found = fill(spare, cat, rowTier(cfg.rounds[best.r], best.row), tr, rnd);
+  board.cells[best.c][best.row] = found ? found.e.id : null;
+  board.doubles = board.doubles.filter((d) => !(d[0] === best.c && d[1] === best.row) || found);
+  if (found) {
+    take(tr, found.e);
+    chosen.push(found.e);
+    warnings.push(Object.assign({ code: 'sample' }, where));
+  } else {
+    warnings.push(Object.assign({ code: 'empty' }, where));
+  }
+  warnings.push(Object.assign({ code: 'final-from-board' }, where));
+  return best.e.id;
+}
+
 // The fields of a question a save keeps, so a game still plays after the bank changes.
 function snapshot(q, cat) {
   const out = {
@@ -261,10 +303,13 @@ export function availability({ catIds, packs, history, today } = {}) {
 }
 
 // Warnings are data for the screens to word: { code: 'no-pack' | 'empty' | 'borrowed' | 'no-final', ... }.
-export function buildBoards({ config, packs, history, today } = {}) {
+// reserve: optional sample cards by topic, used only for a tile that no real question can fill (a topic with fewer
+// questions than tiles), so every tile can be played.
+export function buildBoards({ config, packs, reserve, history, today } = {}) {
   const cfg = normalizeConfig(config);
   const rnd = mulberry32(cfg.seed);
   const pool = poolOf(packs, history, today);
+  const spare = poolOf(reserve, {}, today);
   const tr = tracker();
   const chosen = [];
   const warnings = [];
@@ -294,12 +339,18 @@ export function buildBoards({ config, packs, history, today } = {}) {
   order.sort((a, b) => a.n - b.n || a.i - b.i);
 
   order.forEach(({ cell }) => {
-    const got = fill(pool, cell.cat, cell.tier, tr, rnd);
     const where = { r: cell.r, c: cell.c, row: cell.row, cat: cell.cat, tier: cell.tier };
-    if (!got) {
+    let found = fill(pool, cell.cat, cell.tier, tr, rnd);
+    if (found && found.level < STRICT) warnings.push(Object.assign({ code: 'relaxed', level: found.level }, where));
+    if (!found) {
+      found = fill(spare, cell.cat, cell.tier, tr, rnd);
+      if (found) warnings.push(Object.assign({ code: 'sample' }, where));
+    }
+    if (!found) {
       warnings.push(Object.assign({ code: 'empty' }, where));
       return;
     }
+    const got = found.e;
     take(tr, got);
     chosen.push(got);
     const board = boards[cell.r];
@@ -336,7 +387,8 @@ export function buildBoards({ config, packs, history, today } = {}) {
       chosen.push(got);
       finalQ = got.id;
     } else {
-      warnings.push({ code: 'no-final', cat: cat || null });
+      finalQ = finalFromBoard(cfg, boards, spare, tr, rnd, chosen, warnings);
+      if (!finalQ) warnings.push({ code: 'no-final', cat: cat || null });
     }
   }
 
@@ -377,5 +429,5 @@ export function pickSwap({ save, state, packs, history, today } = {}) {
   shown.forEach((id) => tr.ids.add(id));
   const rnd = mulberry32(hashSeed(`${cfg.seed}:swap:${cur.r}:${cur.c}:${cur.row}:${shown.length}`));
   const got = fill(pool, board.cats[cur.c], rowTier(round, cur.row), tr, rnd);
-  return got ? got.id : null;
+  return got ? got.e.id : null;
 }

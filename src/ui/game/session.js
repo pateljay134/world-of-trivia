@@ -37,15 +37,18 @@ function gameCats(config) {
   return cats;
 }
 
-// Verified packs where they exist, fact-free sample cards for topics still waiting for questions.
+// Verified packs where they exist, fact-free sample cards for topics still waiting for questions. Every topic also
+// gets sample cards in reserve, used only for a tile its real questions cannot fill.
 async function packsFor(catIds) {
   const loaded = await loadPacks(catIds, app.data.catalog, { store: services.store });
-  const out = {};
+  const packs = {};
+  const reserve = {};
   for (const id of catIds) {
     const verified = loaded.packs && loaded.packs[id];
-    out[id] = verified && verified.length ? verified : samplePack(category(id));
+    reserve[id] = samplePack(category(id));
+    packs[id] = verified && verified.length ? verified : reserve[id];
   }
-  return out;
+  return { packs, reserve };
 }
 
 // Turns a quick start into a game config.
@@ -64,8 +67,8 @@ export function configFromPreset(preset) {
 export async function startGame({ name, config, teamNames }) {
   const seed = randomSeed();
   const full = normalizeConfig(Object.assign({}, config, { seed }));
-  const packs = await packsFor(gameCats(full));
-  const built = buildBoards({ config: full, packs, history: services.history.all(), today: dayNumber(Date.now()) });
+  const { packs, reserve } = await packsFor(gameCats(full));
+  const built = buildBoards({ config: full, packs, reserve, history: services.history.all(), today: dayNumber(Date.now()) });
   const palette = theme().palette;
   const teams = teamNames.map((teamName, i) => ({
     id: `t${i + 1}`,
@@ -100,7 +103,7 @@ export async function openGame(id) {
   game.save = save;
   game.state = derive(save);
   game.packs = null;
-  packsFor(gameCats(save.config)).then((packs) => {
+  packsFor(gameCats(save.config)).then(({ packs }) => {
     if (game.save && game.save.id === id) game.packs = packs;
   });
   listeners.forEach((fn) => fn(null, game.state, { t: 'opened' }));
