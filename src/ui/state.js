@@ -28,11 +28,19 @@ export function themes() {
   return BUILTIN_THEMES;
 }
 
+let themeOverride = null;
+
+// A theme shown for this visit only (?theme=<id>), when it names a built-in theme.
+export function setThemeOverride(id) {
+  themeOverride = id && BUILTIN_THEMES.some((t) => t.id === id) ? id : null;
+}
+
 export function theme() {
-  return findTheme(prefs.theme);
+  return findTheme(themeOverride || prefs.theme);
 }
 
 export function setTheme(id) {
+  themeOverride = null;
   prefs.theme = findTheme(id).id;
   savePrefs();
   applyTheme(theme());

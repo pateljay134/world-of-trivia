@@ -1,0 +1,130 @@
+/* Custom game setup. */
+
+.setup-rounds {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.setup-round {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px 18px;
+}
+
+.setup-round-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.setup-round-head h3 {
+  margin-right: 4px;
+  font-size: 1.25rem;
+}
+
+.cat-toggles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 8px;
+}
+
+.cat-toggle {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto auto;
+  align-items: center;
+  column-gap: 10px;
+  padding: 6px 10px 6px 6px;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+
+.cat-toggle .bubble {
+  grid-row: 1 / 3;
+}
+
+.cat-toggle-name {
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.cat-toggle small {
+  font-size: 0.78rem;
+}
+
+.cat-toggle.on {
+  border-color: var(--accent);
+  background: var(--surface-hi);
+  box-shadow: inset 0 0 0 1.5px var(--accent);
+}
+
+.cat-toggle:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.seg-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+}
+
+.seg-label {
+  min-width: 170px;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.seg {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.seg-row .input {
+  width: auto;
+  min-width: 240px;
+}
+
+.setup-rules {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.start-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 8px -6px 0;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--modal);
+  box-shadow: 0 -10px 30px -18px var(--shadow);
+}
+
+.start-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.bad {
+  color: var(--bad);
+}

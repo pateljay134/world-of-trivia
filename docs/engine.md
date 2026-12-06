@@ -150,6 +150,19 @@ also excluding every question already shown in this game.
 ## Storage (`src/data/`)
 
 `openStore()` resolves to `{ kind: 'idb'|'ls'|'mem', get(store, key), set(store, key, value), del(store, key),
-keys(store), getAll(store) }` with stores `packs`, `saves`, `rosters`, `history`, `prefs`. IndexedDB first,
-localStorage next, memory last. All methods return promises and never throw on quota or privacy errors; they
-report `false` instead.
+keys(store), getAll(store) }` with stores `packs`, `saves`, `rosters`, `history`, `prefs`. It tries IndexedDB (database
+`world-of-trivia`; an open that hangs for 4 seconds, a Safari bug, is given up), then localStorage (keys
+`wot.<store>/<key>`), then memory, and skips a backend that cannot write. Methods return promises that never reject:
+a failed `set` or `del` resolves `false`, a failed `get` resolves `undefined`, and `keys`/`getAll` resolve `[]`. Values
+are stored as JSON in every backend, so reads always return copies.
+
+- `createHistory(store)`: `{ load(), all(), markShown(ids, day), resetAll(), resetCategory(code) }`, one record
+  `history/shown`.
+- `createSaveStore(store, mirror)`: `{ list(summarize), load(id), put(save), remove(id), loadActive() }`. `put` also
+  copies the latest active game to localStorage key `wot.active` (skipped over 100 KB), and reads take whichever copy
+  is newer, so a lost IndexedDB write is recovered.
+- `createRosters(store)`: `{ list(), save(roster), remove(id) }`, newest first.
+- `loadBoot({ store })` and `loadPacks(catIds, catalog, { store })` keep the last copy of each data file and pack in
+  the `packs` store (packs only in IndexedDB or memory, because localStorage's 5 MB is shared with saves). A file whose
+  hash has not changed is not downloaded again; when the network fails the stored copies stand in and the result says
+  `offline: true`.

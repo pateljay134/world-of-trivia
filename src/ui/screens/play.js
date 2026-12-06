@@ -1,0 +1,501 @@
+// The game screen: board, question, round end, final and results, all drawn from the engine state. Sound, the timer and
+// celebrations react to each event through the session's listeners.
+
+import { h } from '../dom.js';
+import { href, go } from '../router.js';
+import { t } from '../strings.js';
+import { state as app, theme, category, rerender } from '../state.js';
+import { logoMark, loadingView } from '../components/chrome.js';
+import { icon } from '../art.js';
+import { game, openGame, dispatch, undo, swapQuestion, subscribe, startGame } from '../game/session.js';
+import { allowed, standings, currentQuestion } from '../../core/engine.js';
+import { rowPoints, finalFloor, maxWager } from '../../core/rules.js';
+import { isSample } from '../../core/samples.js';
+import { createTimer } from '../components/timer.js';
+import { createSfx } from '../../sound/sfx.js';
+import { createCelebrate } from '../../fx/celebrate.js';
+import { keepAwake, releaseAwake } from '../wake.js';
+import { canFullscreen, toggleFullscreen } from '../fullscreen.js';
+import { newIssueURL } from '../links.js';
+import { prefs, savePrefs } from '../../data/prefs.js';
+
+const sfx = createSfx();
+const celebrate = createCelebrate();
+let timer = null;
+let lastTick = null;
+let openError = null;
+let wired = false;
+
+function ensureTimer() {
+  if (!timer) {
+    timer = createTimer({
+      label: t('play.timeLeft'),
+      onDone: () => sfx.play('wrong'),
+      onTick: (s) => {
+        const secs = typeof s === 'number' ? s : s && s.seconds;
+        if (typeof secs === 'number' && secs !== lastTick && secs > 0 && secs <= 5) sfx.play('tick');
+        lastTick = secs;
+      },
+    });
+  }
+  return timer;
+}
+
+function startTimer(seconds) {
+  if (!seconds) {
+    if (timer) timer.stop();
+    return;
+  }
+  lastTick = null;
+  ensureTimer().start(seconds);
+}
+
+function stopTimer() {
+  if (timer) timer.stop();
+}
+
+function onGameChange(before, after, event) {
+  if (!game.save || !after) return;
+  const rules = game.save.config.rules;
+  switch (event.t) {
+    case 'opened':
+      keepAwake();
+      if (after.phase === 'question' && after.current && !after.current.revealed && !after.paused) startTimer(rules.timer.open);
+      break;
+    case 'open':
+      sfx.play(after.current && after.current.double ? 'double' : 'open');
+      startTimer(rules.timer.open);
+      break;
+    case 'swap':
+      startTimer(rules.timer.swap);
+      break;
+    case 'hint':
+      startTimer(rules.timer.hint);
+      break;
+    case 'reveal':
+      sfx.play('reveal');
+      if (timer) timer.freeze();
+      break;
+    case 'mark':
+      if (event.ok) {
+        const stole = before && event.team !== before.turn;
+        sfx.play(stole ? 'steal' : 'right');
+        celebrate.burst(stole || (before && before.current && before.current.double) ? 'big' : 'small', theme().palette);
+      } else {
+        sfx.play('wrong');
+      }
+      break;
+    case 'nobody':
+      sfx.play('nobody');
+      break;
+    case 'pause':
+      if (timer) timer.pause();
+      sfx.stopMusic();
+      break;
+    case 'resume':
+      if (timer) timer.resume();
+      break;
+    case 'round.next':
+      sfx.play('round');
+      break;
+    case 'final.ask':
+      startTimer(30);
+      sfx.startMusic(30);
+      break;
+    case 'final.reveal':
+      if (timer) timer.freeze();
+      sfx.stopMusic();
+      sfx.play('reveal');
+      break;
+    default:
+      break;
+  }
+  const asking = after.phase === 'question' || (after.phase === 'final' && after.final && after.final.stage !== 'wagers');
+  if (!asking) stopTimer();
+  if (after.phase === 'results' && (!before || before.phase !== 'results')) {
+    sfx.stopMusic();
+    sfx.play('win');
+    celebrate.burst('win', theme().palette);
+    releaseAwake();
+  }
+}
+
+function typing(target) {
+  return target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.tagName === 'SELECT' || target.isContentEditable);
+}
+
+function onKey(e) {
+  if (!game.save || !game.state || window.location.hash.indexOf('#/play/') !== 0 || typing(e.target) || e.altKey) return;
+  const s = game.state;
+  const ok = allowed(game.save, s);
+  const key = e.key.toLowerCase();
+  const digit = /^Digit([0-9])$/.exec(e.code);
+  let handled = true;
+  if ((key === 'z' && (e.metaKey || e.ctrlKey)) || (key === 'u' && !e.metaKey && !e.ctrlKey)) undo();
+  else if (e.metaKey || e.ctrlKey) handled = false;
+  else if (key === 'p') dispatch({ t: s.paused ? 'resume' : 'pause' });
+  else if (key === 'f' && canFullscreen()) toggleFullscreen();
+  else if (key === 'm') toggleSound();
+  else if (s.paused || s.phase !== 'question') handled = false;
+  else if (key === 'h' && ok.has('hint')) dispatch({ t: 'hint' });
+  else if (key === 's' && ok.has('swap')) swapQuestion();
+  else if ((key === ' ' || key === 'r') && ok.has('reveal') && !s.current.revealed) dispatch({ t: 'reveal' });
+  else if (key === 'escape' && ok.has('close')) dispatch({ t: 'close' });
+  else if (digit && digit[1] === '0' && ok.has('nobody')) dispatch({ t: 'nobody' });
+  else if (digit && s.current.revealed && ok.has('mark')) {
+    const team = game.save.teams[Number(digit[1]) - 1];
+    if (team && canMark(s, team.id)) dispatch({ t: 'mark', team: team.id, ok: !e.shiftKey });
+    else handled = false;
+  } else handled = false;
+  if (handled) e.preventDefault();
+}
+
+function wire() {
+  if (wired) return;
+  wired = true;
+  sfx.setEnabled(prefs.sound !== false);
+  document.addEventListener('pointerdown', () => sfx.unlock(), { once: true });
+  document.addEventListener('keydown', () => sfx.unlock(), { once: true });
+  document.addEventListener('keydown', onKey);
+  subscribe(onGameChange);
+}
+
+function toggleSound() {
+  prefs.sound = !(prefs.sound !== false);
+  savePrefs();
+  sfx.setEnabled(prefs.sound);
+  rerender();
+}
+
+// The picking team is marked first; after that only teams not yet marked can steal, and only when steals are on.
+function canMark(s, teamId) {
+  const marks = s.current.marks;
+  if (marks[teamId] !== undefined) return false;
+  if (marks[s.turn] === undefined) return teamId === s.turn;
+  return marks[s.turn] === false && game.save.config.rules.steal > 0;
+}
+
+function teamById(id) {
+  return game.save.teams.find((tm) => tm.id === id);
+}
+
+function btn(label, onClick, opts = {}) {
+  return h('button', {
+    class: 'btn' + (opts.primary ? ' primary' : '') + (opts.big ? ' big' : '') + (opts.small ? ' small' : '') + (opts.cls ? ' ' + opts.cls : ''),
+    type: 'button',
+    disabled: opts.disabled,
+    title: opts.title,
+    'data-primary': opts.primary ? '1' : null,
+    'aria-keyshortcuts': opts.keys,
+    onClick,
+  }, label);
+}
+
+function roundText(s) {
+  const total = game.save.config.rounds.length;
+  if (s.phase === 'final') return t('play.final');
+  if (s.phase === 'results') return t('play.results');
+  return t('board.round', { n: s.round + 1, total });
+}
+
+function gameBar(s) {
+  const ok = allowed(game.save, s);
+  return h(
+    'header',
+    { class: 'game-bar' },
+    h('a', { class: 'logo small', href: href(''), 'aria-label': t('nav.home') }, logoMark()),
+    h('div', { class: 'game-title' }, h('b', { text: game.save.name }), h('span', { class: 'muted', text: roundText(s) + (s.phase === 'board' ? ' · ' + t('play.tilesLeft', { n: s.tilesLeft }) : '') })),
+    h(
+      'div',
+      { class: 'game-actions' },
+      s.phase !== 'results' ? btn(s.paused ? t('play.resume') : t('play.pause'), () => dispatch({ t: s.paused ? 'resume' : 'pause' }), { small: true, keys: 'P' }) : null,
+      btn(t('play.undo'), () => undo(), { small: true, keys: 'U', disabled: !game.save.events.length }),
+      btn(prefs.sound !== false ? t('play.soundOn') : t('play.soundOff'), toggleSound, { small: true, keys: 'M' }),
+      canFullscreen() ? btn(t('play.fullscreen'), () => toggleFullscreen(), { small: true, keys: 'F' }) : null,
+      s.phase === 'board' && ok.has('round.next') ? btn(t('play.endRound'), () => {
+        if (window.confirm(t('play.endRoundConfirm'))) dispatch({ t: 'round.next' });
+      }, { small: true }) : null,
+      h('a', { class: 'btn small', href: href('saves') }, t('play.savedGames'))
+    )
+  );
+}
+
+function scorebar(s) {
+  const palette = theme().palette;
+  return h(
+    'div',
+    { class: 'scorebar' },
+    game.save.teams.map((team, i) =>
+      h(
+        'div',
+        { class: 'score' + (s.turn === team.id && s.phase === 'board' ? ' turn' : ''), style: { '--team': team.color || palette[i % palette.length] } },
+        h('span', { class: 'score-key', text: String(i + 1), 'aria-hidden': 'true' }),
+        h('span', { class: 'score-name' }, team.name, s.turn === team.id && s.phase === 'board' ? h('small', { class: 'turn-note', text: t('play.picks') }) : null),
+        h('span', { class: 'score-pts' + ((s.scores[team.id] || 0) < 0 ? ' neg' : ''), text: formatScore(s.scores[team.id] || 0) })
+      )
+    )
+  );
+}
+
+function formatScore(n) {
+  return (n < 0 ? '−' : '') + Math.abs(n);
+}
+
+function boardView(s) {
+  const r = s.round;
+  const board = game.save.boards[r];
+  const round = game.save.config.rounds[r];
+  const art = theme().art;
+  const cats = board.cats.map(category);
+  return h(
+    'div',
+    { class: 'play' },
+    scorebar(s),
+    h(
+      'div',
+      { class: 'board', style: { '--cols': String(cats.length), '--rows': String(round.rows) } },
+      cats.map((cat, c) =>
+        h(
+          'div',
+          { class: 'board-col' },
+          h('div', { class: 'col-head', style: { '--c': cat.color, '--ink': cat.ink || '#ffffff' } }, icon(cat.art, art, { size: 56 }), h('b', { text: cat.name })),
+          Array.from({ length: round.rows }, (_, row) => {
+            const tile = s.tiles[`${r}:${c}:${row}`] || {};
+            const points = rowPoints(round, row);
+            if (tile.done) {
+              const winner = tile.winner ? teamById(tile.winner) : null;
+              return h('div', { class: 'tile used', 'aria-label': `${cat.name}, ${points}: ${winner ? winner.name : t('play.nobody')}` },
+                winner ? h('span', { class: 'won-by', style: { '--team': winner.color }, text: winner.name }) : null);
+            }
+            return h('button', {
+              class: 'tile',
+              type: 'button',
+              'aria-label': `${cat.name}, ${t('board.points', { n: points })}`,
+              disabled: s.paused,
+              onClick: () => dispatch({ t: 'open', r, c, row }),
+            }, String(points));
+          })
+        )
+      )
+    ),
+    h('p', { class: 'board-note muted', text: t('play.keysBoard') })
+  );
+}
+
+function clueClass(q) {
+  const len = (q.q || '').length;
+  if (q.format === 'emoji') return 'clue emoji';
+  if (len > 220) return 'clue xlong';
+  if (len > 120) return 'clue long';
+  return 'clue';
+}
+
+function questionOverlay(s) {
+  const cur = s.current;
+  const q = currentQuestion(game.save, s);
+  const board = game.save.boards[cur.r];
+  const cat = category(board.cats[cur.c]);
+  const rules = game.save.config.rules;
+  const ok = allowed(game.save, s);
+  const sample = isSample(cur.qid);
+  const picking = teamById(s.turn);
+  const showTimer = rules.timer.open > 0 && !cur.revealed;
+
+  const head = h(
+    'div',
+    { class: 'clue-head' },
+    h('span', { class: 'bubble', style: { '--c': cat.color } }, icon(cat.art, theme().art, { size: 40 })),
+    h('span', { class: 'clue-cat', text: cat.name }),
+    h('span', { class: 'tag accent', text: t('board.points', { n: cur.value }) }),
+    cur.double ? h('span', { class: 'tag double', text: t('play.double') }) : null,
+    cur.hinted ? h('span', { class: 'tag', text: t('play.hintUsed') }) : null,
+    sample ? h('span', { class: 'tag', text: t('board.sample') }) : null
+  );
+
+  const body = [h('p', { class: clueClass(q), text: q.q })];
+  if (cur.hinted && q.hint) body.push(h('p', { class: 'hint-box' }, h('b', { text: t('play.hint') + ': ' }), q.hint));
+
+  let actions;
+  if (!cur.revealed) {
+    actions = h(
+      'div',
+      { class: 'clue-actions' },
+      btn(t('play.reveal'), () => dispatch({ t: 'reveal' }), { primary: true, big: true, keys: 'Space' }),
+      btn(t('play.takeHint'), () => dispatch({ t: 'hint' }), { big: true, disabled: !ok.has('hint'), keys: 'H', title: t('play.hintCost') }),
+      btn(t('play.swap'), () => swapQuestion(), { big: true, disabled: !ok.has('swap') || !game.packs, keys: 'S', title: t('play.swapHelp') }),
+      btn(t('play.backToBoard'), () => dispatch({ t: 'close' }), { small: true, cls: 'ghost', disabled: !ok.has('close'), keys: 'Escape' })
+    );
+  } else {
+    body.push(
+      h(
+        'div',
+        { class: 'answer' },
+        h('span', { class: 'answer-text', text: q.a }),
+        q.alt && q.alt.length ? h('p', { class: 'muted small', text: t('play.alsoAccept', { list: q.alt.join(', ') }) }) : null,
+        q.note ? h('p', { class: 'answer-note', text: q.note }) : null,
+        q.asOf ? h('span', { class: 'tag', text: t('play.asOf', { when: q.asOf }) }) : null
+      )
+    );
+    const rows = [];
+    if (cur.marks[s.turn] === undefined) {
+      rows.push(markRow(picking, t('play.pickingAnswered', { name: picking.name }), true));
+    } else if (cur.marks[s.turn] === false && rules.steal > 0) {
+      rows.push(h('p', { class: 'mark-help', text: t('play.stealHelp') }));
+      game.save.teams.filter((tm) => cur.marks[tm.id] === undefined).forEach((tm) => rows.push(markRow(tm, tm.name, false)));
+    }
+    rows.push(h('div', { class: 'mark-row' }, btn(cur.marks[s.turn] === false && rules.steal === 0 ? t('play.next') : t('play.nobody'), () => dispatch({ t: 'nobody' }), { keys: '0', primary: cur.marks[s.turn] === false && rules.steal === 0 })));
+    actions = h('div', { class: 'marks' }, rows);
+  }
+
+  const report = sample ? null : h('a', {
+    class: 'report-link',
+    href: newIssueURL({ template: 'question-problem.yml', title: `Question problem: ${cur.qid}`, fields: { 'question-id': cur.qid, question: q.q } }),
+    target: '_blank',
+    rel: 'noopener',
+  }, t('play.report'));
+
+  return h(
+    'div',
+    { class: 'overlay game-overlay' },
+    h(
+      'div',
+      { class: 'modal wide clue-card', role: 'dialog', 'aria-modal': 'true', 'aria-label': `${cat.name}, ${t('board.points', { n: cur.value })}` },
+      h('div', { class: 'clue-top' }, head, showTimer && timer ? timer.el : null),
+      body,
+      actions,
+      report
+    )
+  );
+}
+
+function markRow(team, label, first) {
+  const index = game.save.teams.indexOf(team) + 1;
+  return h(
+    'div',
+    { class: 'mark-row', style: { '--team': team.color } },
+    h('span', { class: 'mark-name', text: label }),
+    btn(t('play.right'), () => dispatch({ t: 'mark', team: team.id, ok: true }), { primary: first, keys: String(index), cls: 'right' }),
+    btn(t('play.wrong'), () => dispatch({ t: 'mark', team: team.id, ok: false }), { keys: 'Shift+' + index, cls: 'wrong' })
+  );
+}
+
+function standingsList(s, { big } = {}) {
+  return h(
+    'ol',
+    { class: 'standings' + (big ? ' big' : '') },
+    standings(game.save, s).map((row) =>
+      h('li', { class: 'standing', style: { '--team': row.color } }, h('span', { class: 'rank', text: String(row.rank) }), h('span', { class: 'standing-name', text: row.name }), h('span', { class: 'standing-pts', text: formatScore(row.score) }))
+    )
+  );
+}
+
+function roundEndView(s) {
+  const total = game.save.config.rounds.length;
+  const last = s.round >= total - 1;
+  const finalOn = game.save.config.final && game.save.config.final.on && game.save.finalQ;
+  const label = !last ? t('play.startRound', { n: s.round + 2 }) : finalOn ? t('play.toFinal') : t('play.seeResults');
+  return h('section', { class: 'round-end' }, h('h1', { text: t('play.roundOver', { n: s.round + 1 }) }), standingsList(s, { big: true }), h('div', { class: 'row-actions center' }, btn(label, () => dispatch({ t: 'round.next' }), { primary: true, big: true })));
+}
+
+function finalView(s) {
+  const f = s.final;
+  const q = currentQuestion(game.save, s);
+  const cat = q ? category(q.cat) : null;
+  const floor = finalFloor(game.save.config);
+  const head = h('div', { class: 'final-head' }, cat ? h('span', { class: 'bubble', style: { '--c': cat.color } }, icon(cat.art, theme().art, { size: 48 })) : null, h('div', null, h('h1', { text: t('play.final') }), cat ? h('p', { class: 'muted', text: t('play.finalTopic', { cat: cat.name }) }) : null));
+  if (f.stage === 'wagers') {
+    return h(
+      'section',
+      { class: 'final' },
+      head,
+      h('p', { text: t('play.wagerHelp') }),
+      h('div', { class: 'wagers' }, game.save.teams.map((team) => {
+        const max = maxWager(s.scores[team.id] || 0, floor);
+        const input = h('input', { class: 'input', type: 'number', min: '0', max: String(max), step: '50', value: String(f.wagers[team.id] || 0), 'aria-label': t('play.wagerFor', { name: team.name }) });
+        input.addEventListener('change', () => dispatch({ t: 'final.wager', team: team.id, amount: Math.max(0, Math.min(max, Math.round(Number(input.value) || 0))) }));
+        return h('label', { class: 'wager', style: { '--team': team.color } }, h('span', { class: 'wager-name', text: team.name }), input, h('small', { class: 'muted', text: t('play.wagerMax', { n: max }) }));
+      })),
+      h('div', { class: 'row-actions' }, btn(t('play.showFinal'), () => dispatch({ t: 'final.ask' }), { primary: true, big: true }))
+    );
+  }
+  const answer = f.stage === 'revealed' ? h('div', { class: 'answer' }, h('span', { class: 'answer-text', text: q.a }), q.note ? h('p', { class: 'answer-note', text: q.note }) : null) : null;
+  const judging = f.stage === 'revealed'
+    ? h('div', { class: 'marks' },
+      game.save.teams.map((team) => h('div', { class: 'mark-row', style: { '--team': team.color } },
+        h('span', { class: 'mark-name', text: t('play.wagered', { name: team.name, n: f.wagers[team.id] || 0 }) }),
+        btn(t('play.right'), () => dispatch({ t: 'final.mark', team: team.id, ok: true }), { cls: 'right' + (f.marks[team.id] === true ? ' on' : '') }),
+        btn(t('play.wrong'), () => dispatch({ t: 'final.mark', team: team.id, ok: false }), { cls: 'wrong' + (f.marks[team.id] === false ? ' on' : '') }))),
+      h('div', { class: 'row-actions' }, btn(t('play.finish'), () => dispatch({ t: 'final.apply' }), { primary: true, big: true })))
+    : h('div', { class: 'row-actions' }, btn(t('play.reveal'), () => dispatch({ t: 'final.reveal' }), { primary: true, big: true }));
+  return h('section', { class: 'final' }, h('div', { class: 'clue-top' }, head, f.stage === 'question' && timer ? timer.el : null), h('p', { class: 'clue', text: q ? q.q : '' }), answer, judging);
+}
+
+function resultsView(s) {
+  const rows = standings(game.save, s);
+  const podium = rows.slice(0, 3);
+  return h(
+    'section',
+    { class: 'results' },
+    h('h1', { class: 'results-title', text: rows.length && rows[0].rank === 1 && (rows.length < 2 || rows[1].rank !== 1) ? t('play.winner', { name: rows[0].name }) : t('play.tie') }),
+    h('div', { class: 'podium' }, podium.map((row, i) => h('div', { class: 'step step-' + (i + 1), style: { '--team': row.color } }, h('span', { class: 'step-rank', text: String(row.rank) }), h('b', { text: row.name }), h('span', { class: 'step-pts', text: formatScore(row.score) })))),
+    standingsList(s),
+    h(
+      'div',
+      { class: 'row-actions center' },
+      btn(t('play.again'), () => {
+        const cfg = Object.assign({}, game.save.config);
+        delete cfg.seed;
+        startGame({ name: game.save.name, config: cfg, teamNames: game.save.teams.map((tm) => tm.name) }).then((id) => go(`play/${id}`));
+      }, { primary: true, big: true }),
+      h('a', { class: 'btn big', href: href('') }, t('nav.home'))
+    )
+  );
+}
+
+function pauseOverlay() {
+  return h(
+    'div',
+    { class: 'overlay pause-overlay' },
+    h('div', { class: 'modal pause-card', role: 'dialog', 'aria-modal': 'true', 'aria-label': t('play.paused') },
+      h('h1', { text: t('play.paused') }),
+      h('p', { class: 'muted', text: t('play.pausedHelp') }),
+      h('div', { class: 'row-actions center' },
+        btn(t('play.resume'), () => dispatch({ t: 'resume' }), { primary: true, big: true, keys: 'P' }),
+        h('a', { class: 'btn big', href: href('') }, t('play.saveExit'))))
+  );
+}
+
+function frame(s, body, overlay) {
+  return h('div', { class: 'game' }, gameBar(s), h('main', { id: 'main', class: 'game-main' }, body), overlay);
+}
+
+export function play(args) {
+  const id = args[0];
+  if (app.status === 'error') return h('div', { class: 'page' }, h('p', { text: String(app.error && app.error.message) }));
+  if (app.status !== 'ready' || !game.save || game.save.id !== id) {
+    if (openError) {
+      const err = openError;
+      openError = null;
+      return h('div', { class: 'page' }, h('div', { class: 'status-view' }, h('h1', { text: t('play.notFound') }), h('p', { class: 'muted', text: String(err.message || err) }), h('a', { class: 'btn primary', href: href('saves') }, t('play.savedGames'))));
+    }
+    const node = h('div', { class: 'page' }, loadingView());
+    if (app.status !== 'ready') return node;
+    return { node, afterMount: () => openGame(id).then(() => rerender(), (err) => { openError = err; rerender(); }) };
+  }
+  wire();
+  const s = game.state;
+  let body;
+  if (s.phase === 'roundEnd') body = roundEndView(s);
+  else if (s.phase === 'final') body = finalView(s);
+  else if (s.phase === 'results') body = resultsView(s);
+  else body = boardView(s);
+  const overlay = s.paused ? pauseOverlay() : s.phase === 'question' ? questionOverlay(s) : null;
+  const node = frame(s, body, overlay);
+  return {
+    node,
+    afterMount: () => {
+      const target = node.querySelector('.overlay [data-primary]') || (overlay ? null : node.querySelector('.tile:not([disabled])'));
+      if (target && typeof target.focus === 'function') target.focus({ preventScroll: true });
+    },
+  };
+}
