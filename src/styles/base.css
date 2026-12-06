@@ -149,6 +149,9 @@ textarea {
   gap: 6px;
 }
 
+/* The logo (src/ui/components/chrome.js). Meridians shrink and widen in turn like a spinning globe, the question mark
+   gives a little wobble every few seconds, its dot pulses and a spark circles the globe. Line widths stay in screen
+   pixels (non-scaling-stroke) so a meridian seen edge-on still shows as a line. */
 .logo-mark .disc {
   fill: var(--accent);
 }
@@ -156,8 +159,23 @@ textarea {
 .logo-mark .lines {
   fill: none;
   stroke: var(--accent-ink);
-  stroke-width: 2;
-  opacity: 0.28;
+  stroke-width: 1.4px;
+  vector-effect: non-scaling-stroke;
+  opacity: 0.3;
+}
+
+.logo-mark .meridian {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: wot-meridian 6s infinite;
+}
+
+.logo-mark .m2 {
+  animation-delay: -2s;
+}
+
+.logo-mark .m3 {
+  animation-delay: -4s;
 }
 
 .logo-mark .q {
@@ -168,8 +186,133 @@ textarea {
   stroke-linejoin: round;
 }
 
+.logo-mark .qm {
+  transform-box: fill-box;
+  transform-origin: 50% 90%;
+  animation: wot-think 6s ease-in-out infinite;
+}
+
 .logo-mark .dot {
   fill: var(--accent-ink);
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: wot-pulse 2.4s ease-in-out infinite;
+}
+
+.logo-mark .orbit {
+  transform-origin: 32px 32px;
+  animation: wot-orbit 8s linear infinite;
+}
+
+.logo-mark .spark {
+  fill: var(--accent-2);
+}
+
+.logo-mark .track,
+.logo-mark .twinkle {
+  display: none;
+}
+
+.hero-mark .logo-mark {
+  animation: wot-pop 0.7s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+}
+
+.hero-mark .logo-mark .lines {
+  stroke-width: 2.4px;
+}
+
+.hero-mark .logo-mark .track {
+  display: inline;
+  fill: none;
+  stroke: var(--accent-2);
+  stroke-width: 1.4px;
+  stroke-dasharray: 2 5;
+  vector-effect: non-scaling-stroke;
+  opacity: 0.5;
+}
+
+.hero-mark .logo-mark .twinkle {
+  display: inline;
+  fill: var(--accent-2);
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: wot-twinkle 3.2s ease-in-out infinite;
+}
+
+.hero-mark .logo-mark .t2 {
+  animation-delay: -1.6s;
+}
+
+/* Each half turn a meridian goes from edge-on (a line) to the rim and back; the sine-shaped easing makes it move
+   fastest near the middle, as a real meridian does. Three meridians a third of a cycle apart make the globe turn. */
+@keyframes wot-meridian {
+  0% {
+    transform: scaleX(0.02);
+    animation-timing-function: cubic-bezier(0.61, 1, 0.88, 1);
+  }
+  50% {
+    transform: scaleX(1);
+    animation-timing-function: cubic-bezier(0.12, 0, 0.39, 0);
+  }
+  100% {
+    transform: scaleX(0.02);
+  }
+}
+
+@keyframes wot-think {
+  0%,
+  72%,
+  100% {
+    transform: rotate(0deg) translateY(0);
+  }
+  78% {
+    transform: rotate(-10deg) translateY(-1.5px);
+  }
+  86% {
+    transform: rotate(7deg) translateY(0);
+  }
+  92% {
+    transform: rotate(-3deg) translateY(0);
+  }
+}
+
+@keyframes wot-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+}
+
+@keyframes wot-orbit {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes wot-twinkle {
+  0%,
+  100% {
+    transform: scale(0.4);
+    opacity: 0.2;
+  }
+  50% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes wot-pop {
+  from {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
 }
 
 .footer {
