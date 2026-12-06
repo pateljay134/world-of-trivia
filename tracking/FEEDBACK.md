@@ -25,3 +25,14 @@ Feedback on what has been built, numbered, with the date, the words, what change
 - Change: old `#/preview/...` links now open that quick start's setup sheet, and the game bar has a Rules button
   that lists how the current game scores.
 - Status: fixed
+
+## 4. The live page still said "Coming soon" for Cricket after the questions were committed
+- Given: 2026-12-05, on the live page
+- Words: "If you committed then why does the tile still shows coming soon? ... Everyone in the internet could be
+  using this site. So make sure we have right status reflected for everyone"
+- Cause: the deploy for commit 18b24c4 failed. The artifact upload finished, and the deploy step, in the same job,
+  asked GitHub for it 0.4 s later and found none. The live site kept the previous data. `tools/pages-check.mjs`
+  caught the mismatch after the run.
+- Change: upload and deploy are separate jobs in `.github/workflows/pages.yml`, as in GitHub's own Pages template.
+  Every push is followed by `tools/pages-check.mjs`, and a push is reported live only after that check passes.
+- Status: fixed

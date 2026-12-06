@@ -29,9 +29,21 @@ jobs:
       - run: node tools/bank.mjs pack --check
       - run: node tools/gen-workflows.mjs --check
 
-  deploy:
+  # Upload and deploy run as separate jobs, like GitHub's own Pages template: deploying in the same job as the upload
+  # raced GitHub's artifact listing (the upload finished, the deploy 0.4 s later found no artifact).
+  upload:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+
+  deploy:
+    needs: upload
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -41,10 +53,5 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/configure-pages@v6
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: .
       - id: deployment
         uses: actions/deploy-pages@v5
