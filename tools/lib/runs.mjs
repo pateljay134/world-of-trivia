@@ -55,7 +55,8 @@ export async function seedHistory(root) {
   const refused = new Map();
   let runs = [];
   try {
-    runs = await readdir(path.join(root, '.runs-raw'));
+    // Run folders only: .runs-raw also holds the run log and the seed pool.
+    runs = (await readdir(path.join(root, '.runs-raw'), { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name);
   } catch (err) {
     if (err.code !== 'ENOENT') throw err;
   }

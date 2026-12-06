@@ -178,6 +178,7 @@ test('snip outline lists section headings and the opening', () => {
 test('seeds: used ones and ones a topic turned down are not offered again, and no seed goes to two tasks', async () => {
   const root = await mkdtemp(path.join(tmpdir(), 'wot-seeds-'));
   await mkdir(path.join(root, '.runs-raw/r1'), { recursive: true });
+  await writeFile(path.join(root, '.runs-raw/QUESTION_RUNS.md'), '# Question runs\n');
   await writeFile(path.join(root, '.runs-raw/r1/seed-outcomes.json'), JSON.stringify({
     used: ['c'],
     skipped: [
