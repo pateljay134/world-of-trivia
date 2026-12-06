@@ -1,0 +1,1111 @@
+{
+  "category": "marathi-cinema",
+  "next": 11,
+  "questions": [
+    {
+      "id": "mar-0001",
+      "cat": "marathi-cinema",
+      "tier": 1,
+      "format": "qa",
+      "q": "The Marathi film Harishchandrachi Factory follows which pioneer as he struggles to make Raja Harishchandra?",
+      "a": "Dadasaheb Phalke",
+      "alt": [
+        "Phalke",
+        "Dhundiraj Govind Phalke",
+        "D. G. Phalke"
+      ],
+      "options": [],
+      "hint": "He is often called the father of Indian cinema.",
+      "note": "Nandu Madhav played Phalke, and the film was India's official entry for the Oscars.",
+      "subjects": [
+        "film:harishchandrachi-factory",
+        "person:dadasaheb-phalke"
+      ],
+      "angle": "biopic subject",
+      "industry": "mr",
+      "time": {
+        "kind": "stable",
+        "why": "The subject of a released biopic and a past Oscar submission cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Harishchandrachi Factory is a Marathi-language film",
+          "url": "https://en.wikipedia.org/wiki/Harishchandrachi_Factory",
+          "rev": 1380751247,
+          "quote": "is a 2009 Indian Marathi-language biographical film written and directed by Paresh Mokashi"
+        },
+        {
+          "field": "q",
+          "claim": "The film focuses on Phalke's struggle to make Raja Harishchandra",
+          "url": "https://en.wikipedia.org/wiki/Harishchandrachi_Factory",
+          "rev": 1380751247,
+          "quote": "Harishchandrachi Factory focuses on the struggle Phalke faced during its production."
+        },
+        {
+          "field": "a",
+          "claim": "The film is about Dadasaheb Phalke, who made Raja Harishchandra",
+          "url": "https://en.wikipedia.org/wiki/Harishchandrachi_Factory",
+          "rev": 1380751247,
+          "quote": "It is about Dadasaheb Phalke, who made the first Indian feature film Raja Harishchandra (1913)"
+        },
+        {
+          "field": "a",
+          "claim": "The film depicts Dadasaheb Phalke's struggle to make Raja Harishchandra (second source)",
+          "url": "https://timesofindia.indiatimes.com/india/Harishchandrachi-Factory-Indias-entry-for-Oscars/articleshow/5033889.cms",
+          "quote": "The two-hour-long film depicts the struggle of Dadasaheb Phalke, the father of Indian cinema, to make 'Raja Harishchandra' in 1913, India's first feature film."
+        },
+        {
+          "field": "hint",
+          "claim": "Phalke is often called the father of Indian cinema",
+          "url": "https://en.wikipedia.org/wiki/Dadasaheb_Phalke_Award",
+          "rev": 1387992200,
+          "quote": "who is popularly known as and often regarded as \"the father of Indian cinema\""
+        },
+        {
+          "field": "hint",
+          "claim": "Phalke is called the father of Indian cinema (second source)",
+          "url": "https://timesofindia.indiatimes.com/india/Harishchandrachi-Factory-Indias-entry-for-Oscars/articleshow/5033889.cms",
+          "quote": "Dadasaheb Phalke, the father of Indian cinema"
+        },
+        {
+          "field": "note",
+          "claim": "Nandu Madhav plays Phalke in the film",
+          "url": "https://en.wikipedia.org/wiki/Harishchandrachi_Factory",
+          "rev": 1380751247,
+          "quote": "starring Nandu Madhav as him and Vibhavari Deshpande as his wife Saraswati"
+        },
+        {
+          "field": "note",
+          "claim": "The film was India's official entry for the Academy Awards",
+          "url": "https://en.wikipedia.org/wiki/Harishchandrachi_Factory",
+          "rev": 1380751247,
+          "quote": "In September 2009, it was selected as India's official entry to Academy Award in the Best Foreign Language Film Category"
+        },
+        {
+          "field": "note",
+          "claim": "The film was India's official Oscar entry (second source)",
+          "url": "https://www.hindustantimes.com/mumbai/harishchandrachi-factory-to-be-india-s-oscar-entry/story-YpcAxibK2GTguk344NhziO.html",
+          "quote": "Marathi film Harishchandrachi Factory, Mumbai-based theatre actor-director Paresh Mokashi's debut movie, will be India's official entry for the Oscars."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e366e99b5e82a96a"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "mar-0002",
+      "cat": "marathi-cinema",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which 2016 Marathi film by Nagraj Manjule was remade in Hindi as Dhadak, starring Janhvi Kapoor and Ishaan Khatter?",
+      "a": "Sairat",
+      "alt": [],
+      "options": [],
+      "hint": "Its songs were composed by the duo Ajay–Atul.",
+      "note": "Rinku Rajguru and Akash Thosar starred in it, and it premiered at the Berlin International Film Festival.",
+      "subjects": [
+        "film:sairat-2016",
+        "film:dhadak-2018"
+      ],
+      "angle": "remake",
+      "industry": "mr",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's director, year and remake cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Sairat is a 2016 Marathi film directed by Nagraj Manjule",
+          "url": "https://en.wikipedia.org/wiki/Sairat",
+          "rev": 1389121460,
+          "quote": "Sairat (transl. Wild) is a 2016 Indian Marathi-language social romantic tragedy film directed and co-produced by Nagraj Manjule"
+        },
+        {
+          "field": "q",
+          "claim": "Sairat's theatrical release was in April 2016",
+          "url": "https://en.wikipedia.org/wiki/Sairat",
+          "rev": 1389121460,
+          "quote": "The film was released domestically on 29 April 2016 in about 200 screens."
+        },
+        {
+          "field": "q",
+          "claim": "Sairat was released in 2016 (second source)",
+          "url": "https://timesofindia.indiatimes.com/entertainment/marathi/movie-reviews/moview-review-of-Nagraj-Manjules-Sairat/movie-review/52043224.cms",
+          "quote": "Released: 29 Apr, 2016"
+        },
+        {
+          "field": "a",
+          "claim": "Dhadak, starring Ishaan Khatter and Janhvi Kapoor, is a remake of Sairat",
+          "url": "https://en.wikipedia.org/wiki/Dhadak",
+          "rev": 1384988218,
+          "quote": "A remake of the 2016 Marathi language film Sairat by Nagraj Manjule, also produced by Zee Studios, the film stars Ishaan Khatter and debutant Janhvi Kapoor"
+        },
+        {
+          "field": "a",
+          "claim": "Dhadak is Sairat's Hindi remake",
+          "url": "https://en.wikipedia.org/wiki/Sairat",
+          "rev": 1389121460,
+          "quote": "The Hindi remake, Dhadak (directed by Shashank Khaitan and produced by Karan Johar), was released on 20 July 2018."
+        },
+        {
+          "field": "hint",
+          "claim": "Ajay–Atul composed Sairat's songs",
+          "url": "https://en.wikipedia.org/wiki/Sairat",
+          "rev": 1389121460,
+          "quote": "Sairat's songs and background score were composed and written by the Ajay–Atul duo"
+        },
+        {
+          "field": "hint",
+          "claim": "Sairat's music is by Ajay-Atul (second source)",
+          "url": "https://timesofindia.indiatimes.com/entertainment/marathi/movie-reviews/moview-review-of-Nagraj-Manjules-Sairat/movie-review/52043224.cms",
+          "quote": "The brilliant music from Ajay-Atul, camera work, and a graph that encompasses happiness and sadness, only add to the quality."
+        },
+        {
+          "field": "note",
+          "claim": "Rinku Rajguru and Akash Thosar star in Sairat",
+          "url": "https://en.wikipedia.org/wiki/Sairat",
+          "rev": 1389121460,
+          "quote": "Starring Rinku Rajguru and Akash Thosar in their debuts"
+        },
+        {
+          "field": "note",
+          "claim": "Sairat premiered at the Berlin International Film Festival",
+          "url": "https://en.wikipedia.org/wiki/Sairat",
+          "rev": 1389121460,
+          "quote": "Sairat premiered at the 66th Berlin International Film Festival, where it received a standing ovation."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "f16c093268d1e602"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "mar-0003",
+      "cat": "marathi-cinema",
+      "tier": 2,
+      "format": "qa",
+      "q": "Who directed the 2026 historical film Raja Shivaji and also played its title role?",
+      "a": "Riteish Deshmukh",
+      "alt": [
+        "Riteish",
+        "Ritesh Deshmukh"
+      ],
+      "options": [],
+      "hint": "He starred in comedies such as Masti and Dhamaal.",
+      "note": "Shot in Marathi and Hindi at the same time, the film opened on Maharashtra Day, 1 May 2026.",
+      "subjects": [
+        "film:raja-shivaji-2026",
+        "person:riteish-deshmukh"
+      ],
+      "angle": "director and lead actor",
+      "industry": "mr",
+      "time": {
+        "kind": "stable",
+        "why": "The director, star and release date of a released film cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Raja Shivaji is a 2026 historical film directed by Riteish Deshmukh",
+          "url": "https://en.wikipedia.org/wiki/Raja_Shivaji_(film)",
+          "rev": 1389248719,
+          "quote": "Raja Shivaji (transl. King Shivaji) is a 2026 Indian historical action drama film co-written and directed by Riteish Deshmukh"
+        },
+        {
+          "field": "q",
+          "claim": "The film was reviewed on release in May 2026, helmed by and starring Riteish Deshmukh (second source for year)",
+          "url": "https://indianexpress.com/article/entertainment/movie-review/raja-shivaji-movie-review-riteish-deshmukhs-amar-chitra-katha-style-spectacle-nearly-stolen-by-salman-khan-10665875/",
+          "quote": "Updated: May 2, 2026 08:28 AM IST Raja Shivaji Movie Review: The film is helmed by and stars Riteish Deshmukh in the lead role."
+        },
+        {
+          "field": "a",
+          "claim": "Riteish Deshmukh plays the title role",
+          "url": "https://en.wikipedia.org/wiki/Raja_Shivaji_(film)",
+          "rev": 1389248719,
+          "quote": "The film features Riteish Deshmukh in the titular role"
+        },
+        {
+          "field": "a",
+          "claim": "Riteish Deshmukh directed the film and plays the title character (second source)",
+          "url": "https://indianexpress.com/article/entertainment/movie-review/raja-shivaji-movie-review-riteish-deshmukhs-amar-chitra-katha-style-spectacle-nearly-stolen-by-salman-khan-10665875/",
+          "quote": "Raja Shivaji, directed by Riteish Deshmukh who also plays the titular character, is neither a documentary nor a history lesson"
+        },
+        {
+          "field": "hint",
+          "claim": "Riteish Deshmukh starred in comedies including Masti and Dhamaal",
+          "url": "https://en.wikipedia.org/wiki/Riteish_Deshmukh",
+          "rev": 1388059020,
+          "quote": "He has since worked in several successful comedies such as Masti (2004), Kyaa Kool Hai Hum (2005), Bluffmaster! (2005), Malamaal Weekly (2006), Heyy Babyy (2007), Dhamaal (2007)"
+        },
+        {
+          "field": "note",
+          "claim": "The film was made simultaneously in Marathi and Hindi",
+          "url": "https://en.wikipedia.org/wiki/Raja_Shivaji_(film)",
+          "rev": 1389248719,
+          "quote": "Made simultaneously in Marathi and Hindi"
+        },
+        {
+          "field": "note",
+          "claim": "The film was released on 1 May 2026, Maharashtra Day",
+          "url": "https://en.wikipedia.org/wiki/Raja_Shivaji_(film)",
+          "rev": 1389248719,
+          "quote": "The film was theatrically released on 1 May 2026, coinciding with Maharashtra Day and International Labour Day."
+        },
+        {
+          "field": "note",
+          "claim": "The film hit theatres on May 1 (second source)",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/raja-shivaji-2026-movie-review-and-release-live-updates-riteish-deshmukh-abhishek-bachchan-sanjay-dutt-salman-khan-10664063/",
+          "quote": "Raja Shivaji, starring Riteish Deshmukh in the lead role, hit theatres today, May 1, and the excitement around its release is visible."
+        },
+        {
+          "field": "note",
+          "claim": "The release-day live blog is dated May 1, 2026",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/raja-shivaji-2026-movie-review-and-release-live-updates-riteish-deshmukh-abhishek-bachchan-sanjay-dutt-salman-khan-10664063/",
+          "quote": "Live Updates May 1, 2026 08:28 PM IST"
+        },
+        {
+          "field": "note",
+          "claim": "The film was shot simultaneously in Marathi and Hindi (second source)",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/raja-shivaji-2026-movie-review-and-release-live-updates-riteish-deshmukh-abhishek-bachchan-sanjay-dutt-salman-khan-10664063/",
+          "quote": "Shot simultaneously in Marathi and Hindi, the film has been mounted on a grand scale"
+        },
+        {
+          "field": "note",
+          "claim": "The opening day fell on the Maharashtra Day holiday (second source)",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/raja-shivaji-2026-movie-review-and-release-live-updates-riteish-deshmukh-abhishek-bachchan-sanjay-dutt-salman-khan-10664063/",
+          "quote": "aided by the Maharashtra Day holiday"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "191fdd3ec6550b9a"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "mar-0004",
+      "cat": "marathi-cinema",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Bollywood star made her Marathi film debut in Bucket List (2018)?",
+      "a": "Madhuri Dixit",
+      "alt": [
+        "Madhuri",
+        "Madhuri Dixit Nene"
+      ],
+      "options": [],
+      "hint": "She starred in Hum Aapke Hain Koun..! and Dil To Pagal Hai.",
+      "note": "She plays Madhura, a homemaker who sets out to complete a young woman's bucket list.",
+      "subjects": [
+        "film:bucket-list-2018",
+        "person:madhuri-dixit"
+      ],
+      "angle": "debut",
+      "industry": "mr",
+      "time": {
+        "kind": "stable",
+        "why": "A past debut and a released film's year cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Bucket List is a 2018 Marathi-language film",
+          "url": "https://en.wikipedia.org/wiki/Bucket_List_(2018_film)",
+          "rev": 1388119085,
+          "quote": "Bucket List is a 2018 Indian Marathi-language comedy drama film directed by Tejas Prabha Vijay Deoskar."
+        },
+        {
+          "field": "q",
+          "claim": "Bucket List was released in May 2018",
+          "url": "https://en.wikipedia.org/wiki/Bucket_List_(2018_film)",
+          "rev": 1388119085,
+          "quote": "It was released on 25 May 2018."
+        },
+        {
+          "field": "q",
+          "claim": "The Hindu reviewed Bucket List on 25 May 2018 (second source for year)",
+          "url": "https://www.thehindu.com/entertainment/movies/bucket-list-review-madhuris-happy-marathi-debut/article23993390.ece",
+          "quote": "Updated - May 25, 2018 09:54 pm IST"
+        },
+        {
+          "field": "q",
+          "claim": "Madhuri Dixit is a Hindi film star",
+          "url": "https://en.wikipedia.org/wiki/Madhuri_Dixit",
+          "rev": 1389596171,
+          "quote": "She has appeared in over 70 Hindi films"
+        },
+        {
+          "field": "a",
+          "claim": "Bucket List was Madhuri Dixit's Marathi debut",
+          "url": "https://en.wikipedia.org/wiki/Bucket_List_(2018_film)",
+          "rev": 1388119085,
+          "quote": "the film stars Madhuri Dixit in her Marathi debut, along with Renuka Shahane and Sumeet Raghavan"
+        },
+        {
+          "field": "a",
+          "claim": "Bucket List was Madhuri Dixit's Marathi debut (second source)",
+          "url": "https://www.thehindu.com/entertainment/movies/bucket-list-review-madhuris-happy-marathi-debut/article23993390.ece",
+          "quote": "It’s inevitable that Madhuri Dixit is the centre of attention in her long-overdue Marathi debut"
+        },
+        {
+          "field": "hint",
+          "claim": "Madhuri Dixit starred in Hum Aapke Hain Koun..! and Dil To Pagal Hai",
+          "url": "https://en.wikipedia.org/wiki/Madhuri_Dixit",
+          "rev": 1389596171,
+          "quote": "established herself with starring roles in the top-grossing romantic dramas Dil (1990), Beta (1992), Hum Aapke Hain Koun..! (1994), and Dil To Pagal Hai (1997)"
+        },
+        {
+          "field": "note",
+          "claim": "She plays Madhura, a homemaker",
+          "url": "https://en.wikipedia.org/wiki/Bucket_List_(2018_film)",
+          "rev": 1388119085,
+          "quote": "The film begins with dedicated housewife Madhura (Madhuri Dixit) cooking a custom-made meal for each of her family members"
+        },
+        {
+          "field": "note",
+          "claim": "Sai, a young woman, had a bucket list",
+          "url": "https://en.wikipedia.org/wiki/Bucket_List_(2018_film)",
+          "rev": 1388119085,
+          "quote": "She discovers that Sai had a 'bucket list' - a list of things she intended to complete before her 21st birthday"
+        },
+        {
+          "field": "note",
+          "claim": "Madhura sets out to complete the list",
+          "url": "https://en.wikipedia.org/wiki/Bucket_List_(2018_film)",
+          "rev": 1388119085,
+          "quote": "Madhura immediately decides to fulfill Sai's wishes by completing the list itself."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a5d2d737cc333e18"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "mar-0005",
+      "cat": "marathi-cinema",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which 2016 Marathi film, adapted from Kusumagraj's play, stars Nana Patekar as a retired stage actor?",
+      "a": "Natsamrat",
+      "alt": [
+        "Natasamrat"
+      ],
+      "options": [],
+      "hint": "It was later remade in Telugu as Rangamarthanda.",
+      "note": "Mahesh Manjrekar directed it, and it opened in cinemas on 1 January 2016.",
+      "subjects": [
+        "film:natsamrat-2016",
+        "person:nana-patekar"
+      ],
+      "angle": "film from star and source play",
+      "industry": "mr",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's star, source and release date cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The film is based on Kusumagraj's play and is about a retired stage actor",
+          "url": "https://en.wikipedia.org/wiki/Natsamrat",
+          "rev": 1389121423,
+          "quote": "Based on a play of the same name written by playwright Kusumagraj, the film depicts the tragic family life of a stage actor who has retired from acting"
+        },
+        {
+          "field": "q",
+          "claim": "Natsamrat's release was in January 2016",
+          "url": "https://en.wikipedia.org/wiki/Natsamrat",
+          "rev": 1389121423,
+          "quote": "The film was officially released in India on 1 January 2016"
+        },
+        {
+          "field": "q",
+          "claim": "Natsamrat was released on 1 January 2016 (second source)",
+          "url": "https://timesofindia.indiatimes.com/entertainment/marathi/movie-reviews/Natsamrat-marathi-movie-review/movie-review/50407305.cms",
+          "quote": "Released: 1 Jan, 2016"
+        },
+        {
+          "field": "q",
+          "claim": "The story follows a theatre stalwart after retiring from acting (second source)",
+          "url": "https://timesofindia.indiatimes.com/entertainment/marathi/movie-reviews/Natsamrat-marathi-movie-review/movie-review/50407305.cms",
+          "quote": "A theatre stalwart entangled in the shackles of his characters battles personal problems after retiring from acting."
+        },
+        {
+          "field": "a",
+          "claim": "Natsamrat is a 2016 Marathi film starring Nana Patekar",
+          "url": "https://en.wikipedia.org/wiki/Natsamrat",
+          "rev": 1389121423,
+          "quote": "Natasamrat (transl. The King of Theater or The Emperor of Actors) is a 2016 Indian Marathi-language drama film starring Nana Patekar in the leading role."
+        },
+        {
+          "field": "a",
+          "claim": "The Times of India reviewed Natsamrat",
+          "url": "https://timesofindia.indiatimes.com/entertainment/marathi/movie-reviews/Natsamrat-marathi-movie-review/movie-review/50407305.cms",
+          "quote": "Critic Review of Natsamrat by Times of India"
+        },
+        {
+          "field": "a",
+          "claim": "Nana Patekar leads the screen version (second source)",
+          "url": "https://timesofindia.indiatimes.com/entertainment/marathi/movie-reviews/Natsamrat-marathi-movie-review/movie-review/50407305.cms",
+          "quote": "With the screen version, Nana Patekar has set a new benchmark for himself as well as others in terms of acting."
+        },
+        {
+          "field": "hint",
+          "claim": "The film was remade in Telugu as Rangamarthanda",
+          "url": "https://en.wikipedia.org/wiki/Natsamrat",
+          "rev": 1389121423,
+          "quote": "The film was remade in Gujarati in 2018 as Natsamrat, and in Telugu in 2023 as Rangamarthanda."
+        },
+        {
+          "field": "note",
+          "claim": "Mahesh Manjrekar directed Natsamrat",
+          "url": "https://en.wikipedia.org/wiki/Natsamrat",
+          "rev": 1389121423,
+          "quote": "It is directed by Mahesh Manjrekar"
+        },
+        {
+          "field": "note",
+          "claim": "Mahesh Manjrekar directed Natsamrat (second source)",
+          "url": "https://timesofindia.indiatimes.com/entertainment/marathi/movie-reviews/Natsamrat-marathi-movie-review/movie-review/50407305.cms",
+          "quote": "Mahesh Manjrekar Director"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "f39f031d6515feb1"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "mar-0006",
+      "cat": "marathi-cinema",
+      "tier": 4,
+      "format": "qa",
+      "q": "At India's first National Film Awards, the President's Gold Medal for best feature film went to which Marathi film by P. K. Atre?",
+      "a": "Shyamchi Aai",
+      "alt": [
+        "Shyamchi Ai",
+        "Shyam's Mother"
+      ],
+      "options": [],
+      "hint": "It was adapted from an autobiographical book by Sane Guruji.",
+      "note": "The award was presented in 1954, and Vanamala played Shyam's mother.",
+      "subjects": [
+        "film:shyamchi-aai-1953",
+        "award:national-film-award-best-feature-film"
+      ],
+      "angle": "award (first National Film Award winner)",
+      "industry": "mr",
+      "time": {
+        "kind": "stable",
+        "why": "The first winner of a past award edition cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The inaugural award was the President's Gold Medal for the All India Best Feature Film",
+          "url": "https://en.wikipedia.org/wiki/National_Film_Award_for_Best_Feature_Film",
+          "rev": 1388039237,
+          "quote": "The inaugural award was named as \"President's Gold Medal for the All India Best Feature Film\""
+        },
+        {
+          "field": "a",
+          "claim": "The inaugural award went to Shyamchi Aai, produced and directed by Pralhad Keshav Atre",
+          "url": "https://en.wikipedia.org/wiki/National_Film_Award_for_Best_Feature_Film",
+          "rev": 1388039237,
+          "quote": "was awarded to Marathi film, Shyamchi Aai (Shyam's Mother), produced and directed by Pralhad Keshav Atre"
+        },
+        {
+          "field": "a",
+          "claim": "Shyamchi Aai won the President's Gold Medal at the first National Film Awards (second source)",
+          "url": "https://timesofindia.indiatimes.com/entertainment/marathi/movies/did-you-know/Shyamchi-Aai-won-the-Presidents-Gold-Medal/articleshow/14057822.cms",
+          "quote": "In 1954, at the first edition of the National Film Awards, Shyamchi Aai, won the President's Gold Medal for Cinema."
+        },
+        {
+          "field": "q",
+          "claim": "The film won the President's gold medal at the 1st National Film Awards",
+          "url": "https://en.wikipedia.org/wiki/Shyamchi_Aai_(1953_film)",
+          "rev": 1288590755,
+          "quote": "1st National Film Awards (India) 1953 - President's gold medal for the All India Best Feature Film"
+        },
+        {
+          "field": "q",
+          "claim": "The film was directed by P. K. Atre",
+          "url": "https://en.wikipedia.org/wiki/Shyamchi_Aai_(1953_film)",
+          "rev": 1288590755,
+          "quote": "is a 1953 Marathi film, directed by P.K.Atre"
+        },
+        {
+          "field": "hint",
+          "claim": "The film is based on Sane Guruji's book",
+          "url": "https://en.wikipedia.org/wiki/Shyamchi_Aai_(1953_film)",
+          "rev": 1288590755,
+          "quote": "It is based on the book Shyamchi Aai written by Sane Guruji in Marathi."
+        },
+        {
+          "field": "hint",
+          "claim": "The book is Sane Guruji's autobiography",
+          "url": "https://en.wikipedia.org/wiki/Shyamchi_Aai",
+          "rev": 1382344996,
+          "quote": "is an autobiography of social activist Sane Guruji"
+        },
+        {
+          "field": "note",
+          "claim": "The award was won at the National Film Awards in 1954",
+          "url": "https://en.wikipedia.org/wiki/Shyamchi_Aai_(1953_film)",
+          "rev": 1288590755,
+          "quote": "Shyamchi Aai won the Golden Lotus Award for Best Film at the National Film Awards in 1954."
+        },
+        {
+          "field": "note",
+          "claim": "Vanamala played Shyam's mother",
+          "url": "https://en.wikipedia.org/wiki/Shyamchi_Aai_(1953_film)",
+          "rev": 1288590755,
+          "quote": "Vanamala as Shyam's Mother"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "5563786a0e07e6d7"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "mar-0007",
+      "cat": "marathi-cinema",
+      "tier": 4,
+      "format": "plot",
+      "q": "In Maharashtra's Konkan region, an ageing performer of a traditional theatre form keeps going on stage despite failing eyesight, while villagers call him half mad. His final play turns into a spiritual and cultural battle to protect heritage and nature. Name this 2025 Marathi film.",
+      "a": "Dashavatar",
+      "alt": [
+        "Dashavtar",
+        "Dashavatara"
+      ],
+      "options": [],
+      "hint": "Dilip Prabhavalkar plays the lead role.",
+      "note": "Subodh Khanolkar directed the thriller, which opened in cinemas on 12 September 2025.",
+      "subjects": [
+        "film:dashavatar-2025"
+      ],
+      "angle": "plot",
+      "industry": "mr",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's plot, cast and release date cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Set in the Konkan, the hero is a veteran performer of a traditional theatre form",
+          "url": "https://en.wikipedia.org/wiki/Dashavatar_(2025_film)",
+          "rev": 1388121816,
+          "quote": "In the Konkan region of Maharashtra, veteran Dashavtari performer Babuli Mestri (Dilip Prabhavalkar) has dedicated his entire life to preserving the traditional theatre form of Dashavatār."
+        },
+        {
+          "field": "q",
+          "claim": "Despite age and failing eyesight he keeps performing; villagers call him half mad",
+          "url": "https://en.wikipedia.org/wiki/Dashavatar_(2025_film)",
+          "rev": 1388121816,
+          "quote": "Despite advancing age and failing eyesight, he stubbornly continues to perform, earning both ridicule and affection from the villagers, who call him \"half mad\"."
+        },
+        {
+          "field": "q",
+          "claim": "Age is catching up with him but he refuses to stop (second source)",
+          "url": "https://timesofindia.indiatimes.com/entertainment/marathi/movie-reviews/dashavatar/movie-review/123850452.cms",
+          "quote": "Age is fast catching up with Babuli, but he refuses to hang his boots despite repeated pleas from his doctor and even his son Madhav"
+        },
+        {
+          "field": "q",
+          "claim": "His final play turns into a spiritual and cultural battle",
+          "url": "https://en.wikipedia.org/wiki/Dashavatar_(2025_film)",
+          "rev": 1388121816,
+          "quote": "The film follows an ageing Dashavatāra performer whose final play turns into a spiritual and cultural battle"
+        },
+        {
+          "field": "q",
+          "claim": "The struggle is to protect heritage and nature",
+          "url": "https://en.wikipedia.org/wiki/Dashavatar_(2025_film)",
+          "rev": 1388121816,
+          "quote": "explore sacrifice, faith, and the struggle to protect heritage and nature"
+        },
+        {
+          "field": "a",
+          "claim": "Dashavatar is a 2025 Marathi film directed by Subodh Khanolkar",
+          "url": "https://en.wikipedia.org/wiki/Dashavatar_(2025_film)",
+          "rev": 1388121816,
+          "quote": "Dashavatar is a 2025 Indian Marathi-language suspense thriller film directed by Subodh Khanolkar"
+        },
+        {
+          "field": "a",
+          "claim": "The Times of India review of Dashavatar names its lead",
+          "url": "https://timesofindia.indiatimes.com/entertainment/marathi/movie-reviews/dashavatar/movie-review/123850452.cms",
+          "quote": "Dashavatar Movie Review: Dilip Prabhavalkar is the rakhandar of this visual spectacle"
+        },
+        {
+          "field": "hint",
+          "claim": "Dilip Prabhavalkar plays the lead, Babuli Mestri",
+          "url": "https://en.wikipedia.org/wiki/Dashavatar_(2025_film)",
+          "rev": 1388121816,
+          "quote": "Dilip Prabhavalkar as Babuli Mestri"
+        },
+        {
+          "field": "note",
+          "claim": "The film was released on 12 September 2025",
+          "url": "https://en.wikipedia.org/wiki/Dashavatar_(2025_film)",
+          "rev": 1388121816,
+          "quote": "The film was theatrically released on 12 September 2025."
+        },
+        {
+          "field": "note",
+          "claim": "The film was released on 12 September 2025 (second source)",
+          "url": "https://timesofindia.indiatimes.com/entertainment/marathi/movie-reviews/dashavatar/movie-review/123850452.cms",
+          "quote": "Released: 12 Sep, 2025"
+        },
+        {
+          "field": "note",
+          "claim": "Subodh Khanolkar directed the film (second source)",
+          "url": "https://timesofindia.indiatimes.com/entertainment/marathi/movie-reviews/dashavatar/movie-review/123850452.cms",
+          "quote": "Subodh Khanolkar Director"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "7e52c56bc9ee06b9"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "mar-0008",
+      "cat": "marathi-cinema",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Marathi film by Rohan Parashuram Kanawade won the World Cinema Grand Jury Prize for drama at the 2025 Sundance Film Festival?",
+      "a": "Sabar Bonda",
+      "alt": [
+        "Cactus Pears"
+      ],
+      "options": [],
+      "hint": "It follows a city man who returns to his hometown after a death in the family.",
+      "note": "It was the first Marathi-language film to premiere at Sundance.",
+      "subjects": [
+        "film:sabar-bonda",
+        "event:sundance-film-festival-2025"
+      ],
+      "angle": "festival award",
+      "industry": "mr",
+      "time": {
+        "kind": "stable",
+        "why": "A prize won at the 2025 festival and a past first cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The film was written and directed by Rohan Parashuram Kanawade",
+          "url": "https://en.wikipedia.org/wiki/Sabar_Bonda",
+          "rev": 1382818854,
+          "quote": "is a 2025 romantic drama film written and directed by Rohan Parashuram Kanawade, in his feature directorial debut"
+        },
+        {
+          "field": "q",
+          "claim": "It won the World Cinema Dramatic Grand Jury Prize at the 2025 Sundance Film Festival",
+          "url": "https://en.wikipedia.org/wiki/Sabar_Bonda",
+          "rev": 1382818854,
+          "quote": "Cactus Pears had its world premiere at the 2025 Sundance Film Festival on 26 January 2025 in the World Cinema Dramatic Competition section, in which it won the Grand Jury Prize Dramatic."
+        },
+        {
+          "field": "q",
+          "claim": "It won the World Cinema Grand Jury Prize: Dramatic (second source)",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/sundance-film-festival-2025-indias-sabar-bonda-wins-grand-jury-prize-101738345215318.html",
+          "quote": "has now won the top prize- the World Cinema Grand Jury Prize: Dramatic."
+        },
+        {
+          "field": "q",
+          "claim": "Kanawade's film was at the 2025 Sundance Film Festival (second source)",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/sundance-film-festival-2025-indias-sabar-bonda-wins-grand-jury-prize-101738345215318.html",
+          "quote": "Marathi filmmaker Rohan Parashuram Kanawade's Sabar Bonda has made India proud at the 2025 edition of the Sundance Film Festival"
+        },
+        {
+          "field": "a",
+          "claim": "Sabar Bonda won the Grand Jury Prize at Sundance 2025",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/sundance-film-festival-2025-indias-sabar-bonda-wins-grand-jury-prize-101738345215318.html",
+          "quote": "Sundance Film Festival 2025: India's Sabar Bonda wins Grand Jury Prize"
+        },
+        {
+          "field": "a",
+          "claim": "Sabar Bonda's English title is Cactus Pears",
+          "url": "https://en.wikipedia.org/wiki/Sabar_Bonda",
+          "rev": 1382818854,
+          "quote": "Sabar Bonda (Marathi for 'Cactus Pears')"
+        },
+        {
+          "field": "hint",
+          "claim": "The film follows a city man who returns home after a death in the family",
+          "url": "https://en.wikipedia.org/wiki/Sabar_Bonda",
+          "rev": 1382818854,
+          "quote": "It follows Anand (Bhushaan Manoj), a man from the city who returns to his hometown following a death in the family"
+        },
+        {
+          "field": "note",
+          "claim": "It was the first Marathi-language film to premiere at Sundance",
+          "url": "https://en.wikipedia.org/wiki/Sabar_Bonda",
+          "rev": 1382818854,
+          "quote": "It was the first Marathi-language film to premiere at the festival."
+        },
+        {
+          "field": "note",
+          "claim": "It was the first Marathi feature film to premiere at Sundance (second source)",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/sundance-film-festival-2025-indias-sabar-bonda-wins-grand-jury-prize-101738345215318.html",
+          "quote": "Sabar Bonda was the first ever Marathi feature film to premiere at the Sundance Film Festival."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "faf76bfac0bb0c7a"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "mar-0009",
+      "cat": "marathi-cinema",
+      "tier": 5,
+      "format": "qa",
+      "q": "Released in 1932, which V. Shantaram film is known as the first Marathi talkie?",
+      "a": "Ayodhyecha Raja",
+      "alt": [
+        "Ayodhecha Raja",
+        "The King of Ayodhya"
+      ],
+      "options": [],
+      "hint": "Durga Khote played Taramati in it.",
+      "note": "Prabhat Film Company also made it in Hindi as Ayodhya Ka Raja.",
+      "subjects": [
+        "film:ayodhyecha-raja-1932",
+        "person:v-shantaram"
+      ],
+      "angle": "first Marathi talkie",
+      "industry": "mr",
+      "time": {
+        "kind": "stable",
+        "why": "A first from 1932 cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Ayodhyecha Raja was the first Marathi talkie, released in 1932",
+          "url": "https://en.wikipedia.org/wiki/Ayodhyecha_Raja",
+          "rev": 1383203561,
+          "quote": "Ayodhyecha Raja, literally \"The King of Ayodhya\", was the first Marathi talkie, released in 1932."
+        },
+        {
+          "field": "a",
+          "claim": "Ayodhyecha Raja was released in 1932 as the first Marathi talkie (second source)",
+          "url": "https://indianexpress.com/article/cities/pune/we-were-lucky-that-we-could-save-ayodhyecha-raja-anil-damle/",
+          "quote": "Back in 1932 when Ayodhyecha Raja was released as the first Marathi talkie film,it was a trendsetter in its own right."
+        },
+        {
+          "field": "q",
+          "claim": "It was directed by Shantaram Rajaram Vankudre",
+          "url": "https://en.wikipedia.org/wiki/Ayodhyecha_Raja",
+          "rev": 1383203561,
+          "quote": "it was directed by Shantaram Rajaram Vankudre"
+        },
+        {
+          "field": "q",
+          "claim": "Its director was V. Shantaram, and it was Prabhat Film Company's first talkie",
+          "url": "https://en.wikipedia.org/wiki/Ayodhyecha_Raja",
+          "rev": 1383203561,
+          "quote": "The film was not just Prabhat Film Company's first talkie film, but also for its director, V. Shantaram."
+        },
+        {
+          "field": "hint",
+          "claim": "Durga Khote played Taramati",
+          "url": "https://en.wikipedia.org/wiki/Ayodhyecha_Raja",
+          "rev": 1383203561,
+          "quote": "Mrs Durga Khote as Taramati"
+        },
+        {
+          "field": "note",
+          "claim": "A Hindi version, Ayodhya Ka Raja, was also made",
+          "url": "https://en.wikipedia.org/wiki/Ayodhyecha_Raja",
+          "rev": 1383203561,
+          "quote": "The film was also made as a double-version, Ayodhya Ka Raja (1932) in Hindi"
+        },
+        {
+          "field": "note",
+          "claim": "The film was made by Prabhat Film Company (second source)",
+          "url": "https://indianexpress.com/article/cities/pune/we-were-lucky-that-we-could-save-ayodhyecha-raja-anil-damle/",
+          "quote": "the film made by Prabhat Film Company"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e537069360873b71"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "mar-0010",
+      "cat": "marathi-cinema",
+      "tier": 3,
+      "format": "plot",
+      "q": "Four friends in Pune, desperate for a place to live, find a kind old widow who rents rooms in her bungalow only to married couples. So two of them dress as women and pose as wives, and a comedy of errors begins. Name this Marathi film.",
+      "a": "Ashi Hi Banwa Banwi",
+      "alt": [
+        "Ashi Hi Banva Banvi"
+      ],
+      "options": [],
+      "hint": "Ashok Saraf and Laxmikant Berde are among its stars.",
+      "note": "Sachin directed the 1988 cult comedy, which Kiran Shantaram produced.",
+      "subjects": [
+        "film:ashi-hi-banwa-banwi-1988"
+      ],
+      "angle": "plot",
+      "industry": "mr",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's plot, cast and year cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The story is about four friends looking for a place to live",
+          "url": "https://ianslive.in/sachin-pilgaonkar-celebrates-38-years-of-ashi-hi-banwa-banwi-starring-ashok-saraf-laxmikant-berde-siddharth-ray--20260924124519",
+          "quote": "The story revolves around four friends who are desperately looking for a place to live."
+        },
+        {
+          "field": "q",
+          "claim": "The friends are in Pune",
+          "url": "https://en.wikipedia.org/wiki/Ashi_Hi_Banwa_Banwi",
+          "rev": 1389121261,
+          "quote": "since they have come to Pune from Kolhapur in search of jobs"
+        },
+        {
+          "field": "q",
+          "claim": "After failing to find rooms they reach a kind old widow's bungalow",
+          "url": "https://en.wikipedia.org/wiki/Ashi_Hi_Banwa_Banwi",
+          "rev": 1389121261,
+          "quote": "finally reach the bungalow of a rich, old, kind and cataractic widow, Leelabai Kalbhor"
+        },
+        {
+          "field": "q",
+          "claim": "They had failed to find other rented rooms",
+          "url": "https://en.wikipedia.org/wiki/Ashi_Hi_Banwa_Banwi",
+          "rev": 1389121261,
+          "quote": "After several unsuccessful attempts in finding rented accommodation"
+        },
+        {
+          "field": "q",
+          "claim": "She rents only to married couples",
+          "url": "https://en.wikipedia.org/wiki/Ashi_Hi_Banwa_Banwi",
+          "rev": 1389121261,
+          "quote": "She is willing to rent some rooms in her bungalow provided that her tenants are married couples."
+        },
+        {
+          "field": "q",
+          "claim": "Two friends dress as women, starting a comedy of errors",
+          "url": "https://en.wikipedia.org/wiki/Ashi_Hi_Banwa_Banwi",
+          "rev": 1389121261,
+          "quote": "force Sudhir and Parshya to dress as women and thus begins the comedy of errors"
+        },
+        {
+          "field": "q",
+          "claim": "The two pose as wives",
+          "url": "https://en.wikipedia.org/wiki/Ashi_Hi_Banwa_Banwi",
+          "rev": 1389121261,
+          "quote": "Parshya shaves off his moustache and transforms himself into \"Parvati\", Dhananjay's wife, while Sudhir transforms himself into \"Sudha\", Shantanu's wife."
+        },
+        {
+          "field": "a",
+          "claim": "Ashi Hi Banwa Banwi is the Marathi comedy",
+          "url": "https://ianslive.in/sachin-pilgaonkar-celebrates-38-years-of-ashi-hi-banwa-banwi-starring-ashok-saraf-laxmikant-berde-siddharth-ray--20260924124519",
+          "quote": "Marathi superstar Sachin Pilgaonkar's much-loved Marathi comedy ‘Ashi Hi Banwa Banwi’ completed 38 years on September 23."
+        },
+        {
+          "field": "hint",
+          "claim": "Ashok Saraf and Laxmikant Berde star in the film",
+          "url": "https://en.wikipedia.org/wiki/Ashi_Hi_Banwa_Banwi",
+          "rev": 1389121261,
+          "quote": "The film stars an ensemble cast of Ashok Saraf, Sachin, Laxmikant Berde, Siddharth Ray"
+        },
+        {
+          "field": "hint",
+          "claim": "Ashok Saraf and Laxmikant Berde star in the film (second source)",
+          "url": "https://ianslive.in/sachin-pilgaonkar-celebrates-38-years-of-ashi-hi-banwa-banwi-starring-ashok-saraf-laxmikant-berde-siddharth-ray--20260924124519",
+          "quote": "The 1988 cult comedy, which brought together Ashok Saraf, Sachin Pilgaonkar, Laxmikant Berde and an ensemble cast"
+        },
+        {
+          "field": "note",
+          "claim": "It is a 1988 Marathi comedy directed by Sachin and produced by Kiran Shantaram",
+          "url": "https://en.wikipedia.org/wiki/Ashi_Hi_Banwa_Banwi",
+          "rev": 1389121261,
+          "quote": "is a 1988 Indian Marathi-language slapstick comedy buddy film directed by Sachin and produced by Kiran Shantaram"
+        },
+        {
+          "field": "note",
+          "claim": "Released in 1988 and directed by Sachin Pilgaonkar (second source)",
+          "url": "https://ianslive.in/sachin-pilgaonkar-celebrates-38-years-of-ashi-hi-banwa-banwi-starring-ashok-saraf-laxmikant-berde-siddharth-ray--20260924124519",
+          "quote": "The film was released in Maharashtra on September 23, 1988, and was directed by Sachin Pilgaonkar."
+        },
+        {
+          "field": "note",
+          "claim": "Wikipedia gives the first release date as 23 September 1988, so its 1988 year matches the theatrical release",
+          "url": "https://en.wikipedia.org/wiki/Ashi_Hi_Banwa_Banwi",
+          "rev": 1389121261,
+          "quote": "Release date 23 September 1988"
+        },
+        {
+          "field": "note",
+          "claim": "Kiran Shantaram produced the film (second source)",
+          "url": "https://ianslive.in/sachin-pilgaonkar-celebrates-38-years-of-ashi-hi-banwa-banwi-starring-ashok-saraf-laxmikant-berde-siddharth-ray--20260924124519",
+          "quote": "It was produced by Kiran Shantaram under the banner of V. Shantaram Productions."
+        },
+        {
+          "field": "note",
+          "claim": "The film is regarded as a cult film in Marathi cinema",
+          "url": "https://en.wikipedia.org/wiki/Ashi_Hi_Banwa_Banwi",
+          "rev": 1389121261,
+          "quote": "The film is regarded as a cult film in Marathi cinema due to its overwhelming reception."
+        },
+        {
+          "field": "note",
+          "claim": "It is called a 1988 cult comedy (second source)",
+          "url": "https://ianslive.in/sachin-pilgaonkar-celebrates-38-years-of-ashi-hi-banwa-banwi-starring-ashok-saraf-laxmikant-berde-siddharth-ray--20260924124519",
+          "quote": "The 1988 cult comedy, which brought together Ashok Saraf, Sachin Pilgaonkar, Laxmikant Berde and an ensemble cast"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "88474eea47d80ecd"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    }
+  ]
+}

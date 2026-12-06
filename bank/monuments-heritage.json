@@ -1,0 +1,881 @@
+{
+  "category": "monuments-heritage",
+  "next": 10,
+  "questions": [
+    {
+      "id": "mon-0001",
+      "cat": "monuments-heritage",
+      "tier": 1,
+      "format": "qa",
+      "q": "The Himalayan temples of Kedarnath and Badrinath are in which Indian state?",
+      "a": "Uttarakhand",
+      "alt": [
+        "Uttaranchal"
+      ],
+      "options": [],
+      "hint": "Gangotri and Yamunotri, stops on the same pilgrimage circuit, are in this state too.",
+      "note": "Kedarnath is dedicated to Shiva and Badrinath to Vishnu.",
+      "subjects": [
+        "wd:Q866014",
+        "wd:Q799695",
+        "wd:Q1499"
+      ],
+      "angle": "location (state)",
+      "time": {
+        "kind": "stable",
+        "why": "The locations of centuries-old Himalayan temples do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Kedarnath Temple stands in the Garhwal Himalayas.",
+          "url": "https://en.wikipedia.org/wiki/Kedarnath_Temple",
+          "rev": 1389059423,
+          "quote": "Kedarnath is situated in the Garhwal Himalayas in the Indian state of Uttarakhand"
+        },
+        {
+          "field": "q",
+          "claim": "Badrinath Temple stands in the Garhwal Himalayas.",
+          "url": "https://en.wikipedia.org/wiki/Badrinath_Temple",
+          "rev": 1388984517,
+          "quote": "The temple is situated in the Garhwal Himalayas, along the banks of the Alaknanda River in Chamoli district in Uttarakhand."
+        },
+        {
+          "field": "a",
+          "claim": "Kedarnath is in the state of Uttarakhand.",
+          "url": "https://en.wikipedia.org/wiki/Kedarnath_Temple",
+          "rev": 1389059423,
+          "quote": "Kedarnath is situated in the Garhwal Himalayas in the Indian state of Uttarakhand"
+        },
+        {
+          "field": "a",
+          "claim": "Badrinath Temple is in Chamoli district, Uttarakhand.",
+          "url": "https://en.wikipedia.org/wiki/Badrinath_Temple",
+          "rev": 1388984517,
+          "quote": "The temple is situated in the Garhwal Himalayas, along the banks of the Alaknanda River in Chamoli district in Uttarakhand."
+        },
+        {
+          "field": "hint",
+          "claim": "Gangotri and Yamunotri are on the same Uttarakhand pilgrimage circuit as Kedarnath and Badrinath.",
+          "url": "https://en.wikipedia.org/wiki/Chota_Char_Dham",
+          "rev": 1388286065,
+          "quote": "pilgrimage circuit in the state of Uttarakhand, in the Indian Himalayas. Located in the Garhwal region, the circuit consists of four sites—Gangotri, Yamunotri, Kedarnath, and Badrinath."
+        },
+        {
+          "field": "note",
+          "claim": "Kedarnath Temple is dedicated to Shiva.",
+          "url": "https://en.wikipedia.org/wiki/Kedarnath_Temple",
+          "rev": 1389059423,
+          "quote": "The Kedarnath Temple is dedicated to the Hindu deity Shiva"
+        },
+        {
+          "field": "note",
+          "claim": "Badrinath Temple is dedicated to Vishnu.",
+          "url": "https://en.wikipedia.org/wiki/Badrinath_Temple",
+          "rev": 1388984517,
+          "quote": "Badarinath Temple, also known as Badarinarayana Temple, is a Hindu temple dedicated to Vishnu."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "73b6d98af634a48c"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "mon-0002",
+      "cat": "monuments-heritage",
+      "tier": 2,
+      "format": "qa",
+      "q": "The Vivekananda Rock Memorial stands in the sea just off which Tamil Nadu town?",
+      "a": "Kanyakumari",
+      "alt": [
+        "Kanniyakumari",
+        "Cape Comorin",
+        "Vavathurai"
+      ],
+      "options": [],
+      "hint": "The Bay of Bengal, the Arabian Sea and the Indian Ocean meet here.",
+      "note": "It honours Swami Vivekananda, who is said to have swum out to the rock and meditated there for three days and nights.",
+      "subjects": [
+        "wd:Q3344887",
+        "wd:Q222267"
+      ],
+      "angle": "location (town)",
+      "time": {
+        "kind": "stable",
+        "why": "A monument's location and the story behind it do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The memorial stands on a rock in the sea about 500 m off the Tamil Nadu mainland.",
+          "url": "https://en.wikipedia.org/wiki/Vivekananda_Rock_Memorial",
+          "rev": 1380688242,
+          "quote": "The memorial stands on one of the two rocks located about 500 meters off mainland of Vavathurai, Tamil Nadu."
+        },
+        {
+          "field": "a",
+          "claim": "The Vivekananda Rock Memorial is at Kanyakumari.",
+          "url": "https://en.wikipedia.org/wiki/Vivekananda_Rock_Memorial",
+          "rev": 1380688242,
+          "quote": "Vivekananda Rock Memorial is a monument and popular tourist attraction in Kanyakumari, India's southernmost tip."
+        },
+        {
+          "field": "hint",
+          "claim": "The Bay of Bengal, the Indian Ocean and the Arabian Sea meet around the rocks off Kanyakumari.",
+          "url": "https://en.wikipedia.org/wiki/Vivekananda_Rock_Memorial",
+          "rev": 1380688242,
+          "quote": "The rocks are surrounded by the Laccadive Sea where the three oceans Bay of Bengal, the Indian Ocean and the Arabian Sea meet."
+        },
+        {
+          "field": "note",
+          "claim": "The memorial was built in honour of Swami Vivekananda.",
+          "url": "https://en.wikipedia.org/wiki/Vivekananda_Rock_Memorial",
+          "rev": 1380688242,
+          "quote": "It was built in 1970 in honour of Swami Vivekananda, who is said to have attained enlightenment on the rock."
+        },
+        {
+          "field": "note",
+          "claim": "Vivekananda is said to have swum to the rock and meditated there for three days and nights.",
+          "url": "https://en.wikipedia.org/wiki/Vivekananda_Rock_Memorial",
+          "rev": 1380688242,
+          "quote": "swam across the seashore in Kanyakumari, Tamil Nadu to reach the rock mid-sea and he meditated for three days and nights on the rock"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: Vivekananda swam to the rock and meditated on it for three days and nights.",
+          "url": "https://timesofindia.indiatimes.com/travel/destinations/swami-vivekananda-jayanti-take-pride-in-these-memorials-built-in-his-honour/as62475226.cms",
+          "quote": "swim across the sea shore in Kanyakumari, Tamil Nadu, braving the sharks, to reach a rock perched mid-sea. He meditated for three days and nights on the sacred rock"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "d4a224cdfe7371f7"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "mon-0003",
+      "cat": "monuments-heritage",
+      "tier": 2,
+      "format": "qa",
+      "q": "Akbar's towering Buland Darwaza is the main gateway to the Jama Masjid of which former Mughal capital?",
+      "a": "Fatehpur Sikri",
+      "alt": [
+        "Fatehpur-Sikri"
+      ],
+      "options": [],
+      "hint": "The white marble tomb of the Sufi saint Salim Chishti stands in the mosque's courtyard.",
+      "note": "Akbar built the gate to mark his victory in Gujarat, and the city came to be called 'The City of Victory'.",
+      "subjects": [
+        "wd:Q3535264",
+        "wd:Q179046"
+      ],
+      "angle": "location (city)",
+      "time": {
+        "kind": "stable",
+        "why": "A 16th-century gateway's city and story do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Mughal emperor Akbar built the Buland Darwaza.",
+          "url": "https://en.wikipedia.org/wiki/Buland_Darwaza",
+          "rev": 1376012967,
+          "quote": "a gateway whose construction was started in 1573 by Mughal emperor Akbar to commemorate his victory over Gujarat."
+        },
+        {
+          "field": "q",
+          "claim": "Fatehpur Sikri was a capital of the Mughal Empire.",
+          "url": "https://en.wikipedia.org/wiki/Fatehpur_Sikri",
+          "rev": 1388801278,
+          "quote": "Fatehpur Sikri itself was founded as the capital of the Mughal Empire in 1571 by Emperor Akbar"
+        },
+        {
+          "field": "a",
+          "claim": "Buland Darwaza is the main entrance to the Jama Masjid at Fatehpur Sikri.",
+          "url": "https://en.wikipedia.org/wiki/Buland_Darwaza",
+          "rev": 1376012967,
+          "quote": "It is the main entrance to the Jama Masjid at Fatehpur Sikri, which is 43 km from Agra, India."
+        },
+        {
+          "field": "hint",
+          "claim": "Salim Chishti's white marble tomb is in the Jama Masjid's courtyard.",
+          "url": "https://en.wikipedia.org/wiki/Fatehpur_Sikri",
+          "rev": 1388801278,
+          "quote": "A white marble encased tomb of the Sufi saint Salim Chishti (1478–1572), within the Jama Masjid's sahn (courtyard)."
+        },
+        {
+          "field": "note",
+          "claim": "Akbar built the gate to commemorate his victory over Gujarat.",
+          "url": "https://en.wikipedia.org/wiki/Buland_Darwaza",
+          "rev": 1376012967,
+          "quote": "a gateway whose construction was started in 1573 by Mughal emperor Akbar to commemorate his victory over Gujarat."
+        },
+        {
+          "field": "note",
+          "claim": "The city came to be known as 'The City of Victory'.",
+          "url": "https://en.wikipedia.org/wiki/Fatehpur_Sikri",
+          "rev": 1388801278,
+          "quote": "The Buland Darwaza was built in honour of his successful campaign in Gujarat, when the city came to be known as Fatehpur Sikri - \"The City of Victory\"."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "cf33b257584d9a34"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "mon-0004",
+      "cat": "monuments-heritage",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Eastern Ganga king is credited with building the Konark Sun Temple in Odisha?",
+      "a": "Narasingha Deva I",
+      "alt": [
+        "Narasimhadeva I",
+        "Narasimha Deva I",
+        "Narasimha I",
+        "Langula Narasimha Deva",
+        "Narasingha Deva",
+        "Narasimhadeva"
+      ],
+      "options": [],
+      "hint": "He reigned from 1238 to 1264.",
+      "note": "The temple is carved as the Sun god's chariot on 24 stone wheels. In 2018 the RBI announced a new ₹10 note showing it on the back.",
+      "subjects": [
+        "wd:Q6965420",
+        "wd:Q752091"
+      ],
+      "angle": "builder",
+      "time": {
+        "kind": "stable",
+        "why": "A 13th-century attribution and a 2018 banknote announcement are fixed past facts."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Konark Sun Temple is in Odisha.",
+          "url": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+          "rev": 1388019371,
+          "quote": "Konark Sun Temple is a 13th-century CE Hindu Sun temple at Konark about 35 kilometres (22 mi) northeast from Puri city on the coastline in Puri district, Odisha, India."
+        },
+        {
+          "field": "a",
+          "claim": "The temple is attributed to Narasingha Deva I of the Eastern Ganga dynasty.",
+          "url": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+          "rev": 1388019371,
+          "quote": "The temple is attributed to king Narasingha Deva I of the Eastern Ganga dynasty about 1250 CE."
+        },
+        {
+          "field": "a",
+          "claim": "UNESCO ties the Sun Temple to the reign of Narasimha Deva I.",
+          "url": "https://whc.unesco.org/en/list/246",
+          "quote": "to the 13th-century Hindu Kingdom of Orissa, under the reign of Narasimha Deva I (AD 1238-1264)."
+        },
+        {
+          "field": "hint",
+          "claim": "Narasingha Deva I reigned from 1238 to 1264.",
+          "url": "https://en.wikipedia.org/wiki/Narasingha_Deva_I",
+          "rev": 1376023213,
+          "quote": "was an Eastern Ganga monarch and a warrior of the Kalinga region who reigned from 1238 to 1264."
+        },
+        {
+          "field": "hint",
+          "claim": "UNESCO gives his reign as AD 1238-1264.",
+          "url": "https://whc.unesco.org/en/list/246",
+          "quote": "to the 13th-century Hindu Kingdom of Orissa, under the reign of Narasimha Deva I (AD 1238-1264)."
+        },
+        {
+          "field": "note",
+          "claim": "The temple is built in the form of a giant chariot of the Sun god Surya.",
+          "url": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+          "rev": 1388019371,
+          "quote": "from stone in the form of a giant ornamented chariot dedicated to the Sun god, Surya."
+        },
+        {
+          "field": "note",
+          "claim": "UNESCO: the temple represents the Sun God's chariot.",
+          "url": "https://whc.unesco.org/en/list/246",
+          "quote": "the temple represents a chariot of the Sun God, with twelve pairs of wheels drawn by seven horses"
+        },
+        {
+          "field": "note",
+          "claim": "The temple has 24 carved stone wheels.",
+          "url": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+          "rev": 1388019371,
+          "quote": "It has 24 elaborately carved stone wheels which are nearly 3.7 metres (12 ft) in diameter and are pulled by a set of seven horses."
+        },
+        {
+          "field": "note",
+          "claim": "UNESCO: the temple has 24 carved wheels.",
+          "url": "https://whc.unesco.org/en/list/246",
+          "quote": "On the north and south sides are 24 carved wheels, each about 3 m in diameter"
+        },
+        {
+          "field": "note",
+          "claim": "The RBI announced a new ₹10 note on 5 January 2018.",
+          "url": "https://en.wikipedia.org/wiki/Indian_10-rupee_note",
+          "rev": 1362401559,
+          "quote": "On 5 January 2018, the Reserve Bank of India announced, a new redesigned ₹10 banknote."
+        },
+        {
+          "field": "note",
+          "claim": "The new ₹10 note shows the Konark Sun Temple on the reverse.",
+          "url": "https://en.wikipedia.org/wiki/Indian_10-rupee_note",
+          "rev": 1362401559,
+          "quote": "issued ₹10 denomination banknotes in the Mahatma Gandhi (New) Series with motif of Sun Temple, Konark on the reverse"
+        },
+        {
+          "field": "note",
+          "claim": "The Tribune reported on 5 January 2018 that the RBI would issue new ₹10 notes with the Konark Sun Temple motif.",
+          "url": "https://www.tribuneindia.com/news/archive/nation/rbi-to-issue-new-rs-10-notes-with-konark-sun-temple-motif-523962",
+          "quote": "RBI to issue new Rs 10 notes with Konark Sun Temple motif Updated At : 11:18 PM Jan 05, 2018 IST"
+        },
+        {
+          "field": "note",
+          "claim": "The Tribune: the new note carries the Konark Sun Temple motif on the reverse.",
+          "url": "https://www.tribuneindia.com/news/archive/nation/rbi-to-issue-new-rs-10-notes-with-konark-sun-temple-motif-523962",
+          "quote": "has the motif of the Konark Sun Temple in Odisha on the reverse, according to a release from RBI."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "46c0582713257114"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "mon-0005",
+      "cat": "monuments-heritage",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which state is home to Khajuraho's Hindu and Jain temples, built by the Chandela dynasty?",
+      "a": "Madhya Pradesh",
+      "alt": [
+        "MP"
+      ],
+      "options": [],
+      "hint": "The temples lie in the Bundelkhand region, which this state shares with Uttar Pradesh.",
+      "note": "The Khajuraho temples were inscribed on UNESCO's World Heritage List in 1986.",
+      "subjects": [
+        "wd:Q167298",
+        "wd:Q1188"
+      ],
+      "angle": "location (state)",
+      "time": {
+        "kind": "stable",
+        "why": "The temples' location and their 1986 UNESCO inscription are settled past facts."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Khajuraho temples are Hindu and Jain.",
+          "url": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments",
+          "rev": 1389178953,
+          "quote": "The Khajuraho Group of Monuments are a group of Hindu and Digambara Jain temples in Chhatarpur district, Madhya Pradesh, India."
+        },
+        {
+          "field": "q",
+          "claim": "Most Khajuraho temples were built by the Chandela dynasty.",
+          "url": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments",
+          "rev": 1389178953,
+          "quote": "Most Khajuraho temples were built between 885 CE and 1000 CE by the Chandela dynasty."
+        },
+        {
+          "field": "q",
+          "claim": "UNESCO: the Khajuraho temples were built during the Chandella dynasty.",
+          "url": "https://whc.unesco.org/en/list/240",
+          "quote": "The temples at Khajuraho were built during the Chandella dynasty, which reached its apogee between 950 and 1050."
+        },
+        {
+          "field": "a",
+          "claim": "The Khajuraho Group of Monuments is in Madhya Pradesh.",
+          "url": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments",
+          "rev": 1389178953,
+          "quote": "The Khajuraho Group of Monuments are a group of Hindu and Digambara Jain temples in Chhatarpur district, Madhya Pradesh, India."
+        },
+        {
+          "field": "hint",
+          "claim": "The Chandelas built the Khajuraho temples across their kingdom, which later became known as Bundelkhand.",
+          "url": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments",
+          "rev": 1389178953,
+          "quote": "The building activity started almost immediately after the rise of their power, throughout their kingdom to be later known as Bundelkhand."
+        },
+        {
+          "field": "hint",
+          "claim": "Khajuraho is listed among the historical places of the Bundelkhand region.",
+          "url": "https://en.wikipedia.org/wiki/Bundelkhand",
+          "rev": 1387672019,
+          "quote": "Historical Places - Orchha, Khajuraho, Jhansi, Datia, Chanderi, Panna, Dhubela, Kalinjar, Kalpi, Charkhari."
+        },
+        {
+          "field": "hint",
+          "claim": "The Bundelkhand region is divided between Uttar Pradesh and Madhya Pradesh.",
+          "url": "https://en.wikipedia.org/wiki/Bundelkhand",
+          "rev": 1387672019,
+          "quote": "The hilly region is now divided between the states of Uttar Pradesh and Madhya Pradesh, with the larger portion lying in the latter state."
+        },
+        {
+          "field": "note",
+          "claim": "The monuments were inscribed on the UNESCO World Heritage List in 1986.",
+          "url": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments",
+          "rev": 1389178953,
+          "quote": "the monuments at Khajuraho were inscribed on the UNESCO World Heritage List in 1986."
+        },
+        {
+          "field": "note",
+          "claim": "UNESCO's list for India gives Khajuraho's inscription year as 1986.",
+          "url": "https://whc.unesco.org/en/statesparties/in",
+          "quote": "Khajuraho Group of Monuments (1986)"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "06f8e7268f86454c"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "mon-0006",
+      "cat": "monuments-heritage",
+      "tier": 3,
+      "format": "qa",
+      "q": "The Golden Temple's main shrine stands in the middle of which holy pool?",
+      "a": "Amrit Sarovar",
+      "alt": [
+        "Amritsar",
+        "Amritsarovar",
+        "Amrita Sarovar",
+        "Amrita Sarovara",
+        "Amritsar Sarovar"
+      ],
+      "options": [],
+      "hint": "Guru Ram Das completed it.",
+      "note": "Its name means 'pool of nectar', and the city of Amritsar takes its name from it.",
+      "subjects": [
+        "wd:Q180422",
+        "place:amrit-sarovar"
+      ],
+      "angle": "name of a feature",
+      "time": {
+        "kind": "stable",
+        "why": "The name and history of the temple's pool do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The principal shrine stands in the middle of the main temple tank.",
+          "url": "https://en.wikipedia.org/wiki/Golden_Temple",
+          "rev": 1388519985,
+          "quote": "It is a large, rectangular water-tank that measures approximately 150 meters by 150 meters with the principal shrine edifice in the middle of it"
+        },
+        {
+          "field": "a",
+          "claim": "The holy pool of the Golden Temple is the Amrit Sarovar.",
+          "url": "https://en.wikipedia.org/wiki/Golden_Temple",
+          "rev": 1388519985,
+          "quote": "The gurdwara complex is a collection of buildings around the sanctum sanctorum and the sarovar (holy pool), known as the Amrit Sarovar."
+        },
+        {
+          "field": "a",
+          "claim": "The pool is also called Amritsar or Amritsarovar.",
+          "url": "https://en.wikipedia.org/wiki/Golden_Temple",
+          "rev": 1388519985,
+          "quote": "pool called amritsar or amritsarovar (amrit means nectar, sar is short form of sarovar and means pool)"
+        },
+        {
+          "field": "a",
+          "claim": "The SGPC calls the holy tank Amritsar or Amrit Sarovar.",
+          "url": "https://sgpc.net/sri-harmandir-sahib/",
+          "quote": "Earlier the planning to excavate the holy tank (Amritsar or Amrit Sarovar ) was chalked out by Guru Amardas Sahib, the Third Nanak, but it was executed by Guru Ramdas Sahib"
+        },
+        {
+          "field": "hint",
+          "claim": "Guru Ram Das completed the pool.",
+          "url": "https://en.wikipedia.org/wiki/Golden_Temple",
+          "rev": 1388519985,
+          "quote": "The pool on the site of the gurdwara was completed by the fourth Sikh Guru, Guru Ram Das, in 1577."
+        },
+        {
+          "field": "hint",
+          "claim": "The SGPC says the excavation of the holy tank was carried out by Guru Ram Das.",
+          "url": "https://sgpc.net/sri-harmandir-sahib/",
+          "quote": "Earlier the planning to excavate the holy tank (Amritsar or Amrit Sarovar ) was chalked out by Guru Amardas Sahib, the Third Nanak, but it was executed by Guru Ramdas Sahib"
+        },
+        {
+          "field": "note",
+          "claim": "Amrit Sarovar means pool of nectar.",
+          "url": "https://en.wikipedia.org/wiki/Golden_Temple",
+          "rev": 1388519985,
+          "quote": "The Amrit Sarovar (meaning \"pool of nectar\") is the name of the main temple-tank (sarovar) of the complex."
+        },
+        {
+          "field": "note",
+          "claim": "The city of Amritsar takes its name from the pool that surrounds the Golden Temple.",
+          "url": "https://en.wikipedia.org/wiki/Amritsar",
+          "rev": 1389901527,
+          "quote": "The city takes its name from Amṛta Sarovara (Sanskrit for Pool of Nectar) which is the pool that surrounds Golden Temple"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "fdd39660ee3b3352"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "mon-0007",
+      "cat": "monuments-heritage",
+      "tier": 3,
+      "format": "qa",
+      "q": "At Ellora, carvers began at the top of the rock and dug downward to create which temple?",
+      "a": "Kailasa Temple",
+      "alt": [
+        "Kailasa Temple, Ellora",
+        "Kailash Temple",
+        "Kailasanatha Temple",
+        "Kailashnath Temple",
+        "Cave 16"
+      ],
+      "options": [],
+      "hint": "It is dedicated to Shiva and is generally credited to the Rashtrakuta king Krishna I.",
+      "note": "It is Cave 16 at Ellora and was inspired by Mount Kailash, which Hindu literature calls Shiva's abode.",
+      "subjects": [
+        "wd:Q1268562",
+        "wd:Q189616"
+      ],
+      "angle": "name (construction method)",
+      "time": {
+        "kind": "stable",
+        "why": "How an 8th-century rock-cut temple was carved does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Kailasa temple is one of the Ellora Caves.",
+          "url": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora",
+          "rev": 1384088384,
+          "quote": "The Kailasa temple (Cave 16) is the largest of the 34 Hindu, Buddhist, and Jain cave temples and monasteries known collectively as the Ellora Caves"
+        },
+        {
+          "field": "a",
+          "claim": "The Kailasa Temple was carved from the top of the rock downward.",
+          "url": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora",
+          "rev": 1384088384,
+          "quote": "The Kailasa Temple is notable for its vertical excavation—carvers started at the top of the original rock and excavated downward."
+        },
+        {
+          "field": "hint",
+          "claim": "The Kailasa temple is dedicated to Shiva.",
+          "url": "https://en.wikipedia.org/wiki/Ellora_Caves",
+          "rev": 1389926822,
+          "quote": "The Kailasha temple, inspired by Mount Kailasha, is dedicated to Shiva."
+        },
+        {
+          "field": "hint",
+          "claim": "Its construction is generally attributed to the Rashtrakuta king Krishna I.",
+          "url": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora",
+          "rev": 1384088384,
+          "quote": "Its construction is generally attributed to the Rashtrakuta king Krishna I (r. 756–773 CE)"
+        },
+        {
+          "field": "note",
+          "claim": "The Kailasa temple is Cave 16 at Ellora.",
+          "url": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora",
+          "rev": 1384088384,
+          "quote": "The Kailasa temple (Cave 16) is the largest of the 34 Hindu, Buddhist, and Jain cave temples and monasteries known collectively as the Ellora Caves"
+        },
+        {
+          "field": "note",
+          "claim": "UNESCO also numbers the Kailasa temple as cave 16.",
+          "url": "https://whc.unesco.org/en/list/243",
+          "quote": "including the renowned Kailasa temple (cave 16)"
+        },
+        {
+          "field": "note",
+          "claim": "The Kailasa temple was inspired by Mount Kailash.",
+          "url": "https://en.wikipedia.org/wiki/Ellora_Caves",
+          "rev": 1389926822,
+          "quote": "The Kailasha temple, inspired by Mount Kailasha, is dedicated to Shiva."
+        },
+        {
+          "field": "note",
+          "claim": "Hindu literature describes Mount Kailash as the abode of Shiva.",
+          "url": "https://en.wikipedia.org/wiki/Mount_Kailash",
+          "rev": 1388144043,
+          "quote": "In Hindu art and literature, the mountain is described as the abode of Shiva"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "5fee6a358f3f42a0"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "mon-0008",
+      "cat": "monuments-heritage",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which group of white-marble Jain temples in Rajasthan includes the Vimal Vasahi and the Luna Vasahi?",
+      "a": "Dilwara Temples",
+      "alt": [
+        "Dilwara",
+        "Delwara Temples",
+        "Delwada Temples",
+        "Delvada Temples",
+        "Dilwara Jain Temples"
+      ],
+      "options": [],
+      "hint": "They stand a short way from the hill station of Mount Abu.",
+      "note": "Vimal Shah, a Jain minister of the Solanki king Bhima I, built most of the Vimal Vasahi; the minister Vastupala later added to the temples.",
+      "subjects": [
+        "wd:Q2712405"
+      ],
+      "angle": "name of a temple group",
+      "time": {
+        "kind": "stable",
+        "why": "Medieval temples' names, builders and location do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Dilwara temples are all in white marble.",
+          "url": "https://en.wikipedia.org/wiki/Dilwara_Temples",
+          "rev": 1379856654,
+          "quote": "All are in white marble which adds greatly to their effect"
+        },
+        {
+          "field": "q",
+          "claim": "The temples are near Mount Abu, Rajasthan.",
+          "url": "https://en.wikipedia.org/wiki/Dilwara_Temples",
+          "rev": 1379856654,
+          "quote": "located about 2+1⁄2 kilometres from the Mount Abu settlement in Sirohi District, Rajasthan's only hill station."
+        },
+        {
+          "field": "a",
+          "claim": "The Dilwara temples include the Vimal Vasahi and the Luna Vasahi.",
+          "url": "https://en.wikipedia.org/wiki/Dilwara_Temples",
+          "rev": 1379856654,
+          "quote": "The five Dilwara temples are among the most famous Jain temples. The Vimal Vasahi is much the earliest, constructed by 1031, with the Luna Vasahi by 1230"
+        },
+        {
+          "field": "hint",
+          "claim": "The temples are a short distance from the hill station of Mount Abu.",
+          "url": "https://en.wikipedia.org/wiki/Dilwara_Temples",
+          "rev": 1379856654,
+          "quote": "located about 2+1⁄2 kilometres from the Mount Abu settlement in Sirohi District, Rajasthan's only hill station."
+        },
+        {
+          "field": "note",
+          "claim": "The Vimal Vasahi was mostly built by Vimal Shah, a minister of Bhima I.",
+          "url": "https://en.wikipedia.org/wiki/Dilwara_Temples",
+          "rev": 1379856654,
+          "quote": "The Adinatha or Vimala Vasahi Temple is carved entirely out of white marble and was mostly built in 1026 by Vimal Shah, a minister of Bhima I, the Chaulukya king of Gujarat."
+        },
+        {
+          "field": "note",
+          "claim": "Vimal Shah was a Jain minister of the Solanki king Bhima I, and the minister Vastupala made additions to the temples.",
+          "url": "https://en.wikipedia.org/wiki/Dilwara_Temples",
+          "rev": 1379856654,
+          "quote": "Vimal Shah, a Jain minister of Solanki king of Gurjaratra, Bhima I and additions to the temples were made by Vastupala, Jain minister of Vaghelas of Gurjaratra."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "e7a1bf6d385c7ac3"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "mon-0009",
+      "cat": "monuments-heritage",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which sultan of Golconda built Hyderabad's Charminar?",
+      "a": "Muhammad Quli Qutb Shah",
+      "alt": [
+        "Mohammed Quli Qutb Shah",
+        "Mohammad Quli Qutb Shah",
+        "Muhammad Quli Qutub Shah"
+      ],
+      "options": [],
+      "hint": "He also founded the city of Hyderabad.",
+      "note": "He built it in 1591 after moving his capital from Golconda to the new city. He was also a poet who wrote in Persian, Telugu and Urdu.",
+      "subjects": [
+        "wd:Q2467539",
+        "wd:Q1771696"
+      ],
+      "angle": "builder",
+      "time": {
+        "kind": "stable",
+        "why": "Who built a 1591 monument does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Muhammad Quli Qutb Shah was a sultan of Golconda and built the Charminar.",
+          "url": "https://en.wikipedia.org/wiki/Muhammad_Quli_Qutb_Shah",
+          "rev": 1388500433,
+          "quote": "was the fifth sultan of the Sultanate of Golconda and founder of the city of Hyderabad. He built its architectural centrepiece, the Charminar."
+        },
+        {
+          "field": "a",
+          "claim": "Muhammad Quli Qutb Shah built the Charminar.",
+          "url": "https://en.wikipedia.org/wiki/Charminar",
+          "rev": 1387673809,
+          "quote": "The fifth ruler of the Qutb Shahi dynasty, Muhammad Quli Qutb Shah, built the Charminar in 1591 after shifting his capital from Golconda to the newly formed city of Hyderabad."
+        },
+        {
+          "field": "hint",
+          "claim": "Muhammad Quli Qutb Shah founded the city of Hyderabad.",
+          "url": "https://en.wikipedia.org/wiki/Muhammad_Quli_Qutb_Shah",
+          "rev": 1388500433,
+          "quote": "was the fifth sultan of the Sultanate of Golconda and founder of the city of Hyderabad. He built its architectural centrepiece, the Charminar."
+        },
+        {
+          "field": "hint",
+          "claim": "The Times of India calls him the founder of Hyderabad.",
+          "url": "https://timesofindia.indiatimes.com/city/hyderabad/Is-it-Charminars-425th-birthday-today/articleshow/54752076.cms",
+          "quote": "Muhammaad Quli Qutb Shah, the founder of Hyderabad."
+        },
+        {
+          "field": "note",
+          "claim": "He built the Charminar in 1591 after moving his capital from Golconda to Hyderabad.",
+          "url": "https://en.wikipedia.org/wiki/Charminar",
+          "rev": 1387673809,
+          "quote": "The fifth ruler of the Qutb Shahi dynasty, Muhammad Quli Qutb Shah, built the Charminar in 1591 after shifting his capital from Golconda to the newly formed city of Hyderabad."
+        },
+        {
+          "field": "note",
+          "claim": "Second source for the year: the Charminar was built from 1589 to 1591.",
+          "url": "https://timesofindia.indiatimes.com/city/hyderabad/Is-it-Charminars-425th-birthday-today/articleshow/54752076.cms",
+          "quote": "it took two years to build Charminar, from 1589 to 1591."
+        },
+        {
+          "field": "note",
+          "claim": "He was a poet who wrote in Persian, Telugu and Urdu.",
+          "url": "https://en.wikipedia.org/wiki/Muhammad_Quli_Qutb_Shah",
+          "rev": 1388500433,
+          "quote": "Muhammad Quli was an accomplished poet and wrote his poetry in Persian, Telugu and Urdu."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "ef3445e75fd2aefc"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    }
+  ]
+}

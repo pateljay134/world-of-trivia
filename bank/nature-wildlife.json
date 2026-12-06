@@ -1,0 +1,736 @@
+{
+  "category": "nature-wildlife",
+  "next": 9,
+  "questions": [
+    {
+      "id": "nat-0001",
+      "cat": "nature-wildlife",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which national park in Assam is home to the world's largest population of one-horned rhinos?",
+      "a": "Kaziranga National Park",
+      "alt": [
+        "Kaziranga",
+        "Kaziranga Tiger Reserve",
+        "Kaziranga National Park and Tiger Reserve"
+      ],
+      "options": [],
+      "hint": "It lies along the Brahmaputra, and Mary Curzon pushed for its protection after failing to spot a rhino there.",
+      "note": "Its 'Big Five' are the rhino, tiger, Asian elephant, wild water buffalo and swamp deer.",
+      "subjects": [
+        "wd:Q192764"
+      ],
+      "angle": "national park known for one-horned rhinos",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "'World's largest population' is a superlative that depends on current counts."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Assam park holds the world's largest population of one-horned rhinoceroses.",
+          "url": "https://whc.unesco.org/en/list/337",
+          "quote": "In the heart of Assam, this park is one of the last areas in eastern India undisturbed by a human presence. It is inhabited by the world's largest population of one-horned rhinoceroses"
+        },
+        {
+          "field": "q",
+          "claim": "Kaziranga National Park is in the state of Assam.",
+          "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+          "rev": 1388017595,
+          "quote": "Kaziranga National Park is a national park and World Heritage Site in the Golaghat, Sonitpur, Biswanath and Nagaon districts of the Indian state of Assam."
+        },
+        {
+          "field": "a",
+          "claim": "Kaziranga is home to the world's largest population of the Indian rhinoceros.",
+          "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+          "rev": 1388017595,
+          "quote": "Kaziranga contains significant breeding populations of 35 mammalian species, The park has the distinction of being home to the world's largest population of the Indian rhinoceros (2,401)"
+        },
+        {
+          "field": "a",
+          "claim": "UNESCO says Kaziranga has the single largest population of the Indian one-horned rhino.",
+          "url": "https://whc.unesco.org/en/list/337",
+          "quote": "Kaziranga was inscribed for being the world’s major stronghold of the Indian one-horned rhino, having the single largest population of this species"
+        },
+        {
+          "field": "hint",
+          "claim": "The park lies on the edge of the Brahmaputra.",
+          "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+          "rev": 1388017595,
+          "quote": "Located on the edge of the Brahmaputra River"
+        },
+        {
+          "field": "hint",
+          "claim": "Kaziranga's history as a protected area traces back to a visit by Mary Curzon.",
+          "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+          "rev": 1388017595,
+          "quote": "The history of Kaziranga as a protected area can be traced back to 1904, when Mary Curzon, Baroness Curzon of Kedleston visited the area."
+        },
+        {
+          "field": "hint",
+          "claim": "After failing to see a rhino, she persuaded her husband to protect the species.",
+          "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+          "rev": 1388017595,
+          "quote": "After failing to see an Indian rhinoceros, for which the area was renowned, she persuaded her husband to take urgent measures to protect the dwindling species"
+        },
+        {
+          "field": "note",
+          "claim": "Kaziranga's Big Five are the rhino, tiger, Asian elephant, wild water buffalo and swamp deer.",
+          "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+          "rev": 1388017595,
+          "quote": "The Indian rhinoceros, royal Bengal tiger, Asian elephant, wild water buffalo and swamp deer are collectively known as 'Big Five' of Kaziranga."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "756c506c0d1ebb23"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "nat-0002",
+      "cat": "nature-wildlife",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which river has its source at Trimbakeshwar in Maharashtra's Nashik district and flows east to the Bay of Bengal?",
+      "a": "Godavari River",
+      "alt": [
+        "Godavari"
+      ],
+      "options": [],
+      "hint": "It is India's second-longest river, after the Ganga.",
+      "note": "It is often called the Dakshina Ganga, or Southern Ganges.",
+      "subjects": [
+        "wd:Q191314"
+      ],
+      "angle": "river's source",
+      "time": {
+        "kind": "stable",
+        "why": "A river's source, course and rank by length are fixed geography."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Godavari's source is at Trimbakeshwar, Nashik, Maharashtra, and it flows east.",
+          "url": "https://en.wikipedia.org/wiki/Godavari_River",
+          "rev": 1388126364,
+          "quote": "Its source is in Trimbakeshwar, Nashik, Maharashtra. It flows east for 1,465 kilometres (910 mi)"
+        },
+        {
+          "field": "q",
+          "claim": "The river empties into the Bay of Bengal.",
+          "url": "https://en.wikipedia.org/wiki/Godavari_River",
+          "rev": 1388126364,
+          "quote": "The river ultimately empties into the Bay of Bengal through an extensive network of distributaries."
+        },
+        {
+          "field": "a",
+          "claim": "The sacred pond at the Trimbakeshwar temple is the source of the Godavari.",
+          "url": "https://en.wikipedia.org/wiki/Trimbakeshwar_Temple",
+          "rev": 1388082539,
+          "quote": "The Kusavarta kunda (sacred pond) in the temple premises, built by Shrimant Sardar Raosaheb Parnerkar, who was the Fadnavis of Indore State, is the source of the Godavari River"
+        },
+        {
+          "field": "hint",
+          "claim": "The Godavari is India's second-longest river after the Ganga.",
+          "url": "https://www.thehindu.com/news/cities/Vijayawada/bearing-the-brunt-of-the-godavaris-fury/article28977314.ece",
+          "quote": "The Godavari is India’s second longest river after the Ganga."
+        },
+        {
+          "field": "hint",
+          "claim": "Wikipedia also ranks it second-longest after the Ganges.",
+          "url": "https://en.wikipedia.org/wiki/Godavari_River",
+          "rev": 1388126364,
+          "quote": "is India's second longest river after the Ganges River"
+        },
+        {
+          "field": "note",
+          "claim": "The Godavari has been dubbed the Dakshina Ganga, the Southern Ganges.",
+          "url": "https://en.wikipedia.org/wiki/Godavari_River",
+          "rev": 1388126364,
+          "quote": "the Godavari is the largest in peninsular India, and had been dubbed as the Dakshina Ganga (Southern Ganges)"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "9f2d448d16c39752"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "nat-0003",
+      "cat": "nature-wildlife",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which lagoon in Odisha is home to Irrawaddy dolphins and hosts huge flocks of migratory birds every winter?",
+      "a": "Chilika Lake",
+      "alt": [
+        "Chilika",
+        "Chilka Lake",
+        "Chilka",
+        "Chilika Lagoon"
+      ],
+      "options": [],
+      "hint": "It is Asia's largest brackish-water lagoon.",
+      "note": "Its fisheries support about 200,000 fisherfolk, and Nalabana Island inside it is a bird sanctuary.",
+      "subjects": [
+        "wd:Q2047322"
+      ],
+      "angle": "lagoon known for dolphins and migratory birds",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "The size ranking and the fisherfolk count can change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Chilika lies in Odisha's Puri, Khordha and Ganjam districts.",
+          "url": "https://en.wikipedia.org/wiki/Chilika_Lake",
+          "rev": 1378032739,
+          "quote": "It is spread over the Puri, Khordha and Ganjam districts of Odisha state on the east coast of India"
+        },
+        {
+          "field": "q",
+          "claim": "The lagoon is home to the endangered Irrawaddy dolphin.",
+          "url": "https://en.wikipedia.org/wiki/Chilika_Lake",
+          "rev": 1378032739,
+          "quote": "The lagoon supports extraordinary biodiversity including over 225 bird species, the endangered Irrawaddy dolphin"
+        },
+        {
+          "field": "q",
+          "claim": "The Chilika Development Authority describes the lagoon as an Irrawaddy dolphin habitat.",
+          "url": "https://www.chilika.com/",
+          "quote": "largest group of endangered Irrawaddy dolphin habitat"
+        },
+        {
+          "field": "a",
+          "claim": "Chilika Lake is a major wintering ground for migratory waterbirds.",
+          "url": "https://en.wikipedia.org/wiki/Chilika_Lake",
+          "rev": 1378032739,
+          "quote": "Chilika Lake is also a globally significant wintering ground for migratory waterbirds."
+        },
+        {
+          "field": "a",
+          "claim": "Nearly a million migratory birds arrive at Chilika every winter.",
+          "url": "https://odishatourism.gov.in/en/national-chilika-bird-festival",
+          "quote": "Every year during winter, nearly one million migratory birds representing over 200 species arrive at Chilika along the Central Asian Flyway."
+        },
+        {
+          "field": "hint",
+          "claim": "Chilika is Asia's largest brackish-water lagoon.",
+          "url": "https://www.newindianexpress.com/states/odisha/2025/Oct/04/odisha-govt-to-bring-new-fisheries-policy-for-chilika-soon",
+          "quote": "Chilika Lake, Asia’s largest brackish water lagoon, to safeguard its fragile eco-system."
+        },
+        {
+          "field": "hint",
+          "claim": "Odisha Tourism also calls Chilika Asia's largest brackish-water lagoon.",
+          "url": "https://odishatourism.gov.in/en/national-chilika-bird-festival",
+          "quote": "Chilika Lake — Asia’s largest brackish water lagoon and a Ramsar Wetland of International Importance."
+        },
+        {
+          "field": "note",
+          "claim": "About 200,000 fisherfolk depend on the lagoon.",
+          "url": "https://en.wikipedia.org/wiki/Chilika_Lake",
+          "rev": 1378032739,
+          "quote": "It provides livelihoods to approximately 200,000 fisherfolk from over 130 villages around its shores."
+        },
+        {
+          "field": "note",
+          "claim": "The Chilika Development Authority puts the fisherfolk it supports at 0.2 million.",
+          "url": "https://www.chilika.com/",
+          "quote": "Support livelihood for 0.2 million Fisher-folk"
+        },
+        {
+          "field": "note",
+          "claim": "Nalabana Island within the lagoon is a notified bird sanctuary.",
+          "url": "https://www.chilika.com/",
+          "quote": "The Nalabana Island (15.57 sq.km) within the lagoon is notified as a Bird Sanctuary under Wildlife (Protection) Act"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "50c1528600adeb93"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "nat-0004",
+      "cat": "nature-wildlife",
+      "tier": 3,
+      "format": "qa",
+      "q": "Machali, the tigress nicknamed 'Lady of the Lakes', lived in which Rajasthan national park?",
+      "a": "Ranthambore National Park",
+      "alt": [
+        "Ranthambore",
+        "Ranthambhore",
+        "Ranthambhore National Park",
+        "Ranthambore Tiger Reserve"
+      ],
+      "options": [],
+      "hint": "The park is named after the historic fort that stands inside it, in Sawai Madhopur district.",
+      "note": "Her role in conservation and as a tourist draw earned her a lifetime achievement award.",
+      "subjects": [
+        "wd:Q16314550",
+        "wd:Q1466242"
+      ],
+      "angle": "home park of a famous tigress",
+      "time": {
+        "kind": "stable",
+        "why": "Where Machali lived and the award she won are settled history."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Machali was celebrated with the title Lady of the Lakes.",
+          "url": "https://en.wikipedia.org/wiki/Machali_(tigress)",
+          "rev": 1388026334,
+          "quote": "celebrated with titles such as Queen Mother of Tigers, Tigress Queen of Ranthambore, Lady of the Lakes, and Crocodile Killer."
+        },
+        {
+          "field": "a",
+          "claim": "Machali lived in Ranthambore National Park.",
+          "url": "https://en.wikipedia.org/wiki/Machali_(tigress)",
+          "rev": 1388026334,
+          "quote": "was a Bengal tigress who lived in Ranthambore National Park in India"
+        },
+        {
+          "field": "a",
+          "claim": "Hindustan Times places Machhli's birth in Ranthambore national park.",
+          "url": "https://www.hindustantimes.com/jaipur/lifetime-achievement-award-for-ranthambore-tigress/story-SETwbaVbWkLt70hBox1gDN.html",
+          "quote": "Machhli the tigress was born in 1997 at the Ranthambore national park."
+        },
+        {
+          "field": "q",
+          "claim": "Ranthambore National Park is in Rajasthan.",
+          "url": "https://en.wikipedia.org/wiki/Ranthambore_National_Park",
+          "rev": 1384037262,
+          "quote": "Ranthambore National Park is a national park in the Indian state of Rajasthan"
+        },
+        {
+          "field": "hint",
+          "claim": "The park is named after the historic fort inside it, in Sawai Madhopur district.",
+          "url": "https://en.wikipedia.org/wiki/Ranthambore_National_Park",
+          "rev": 1384037262,
+          "quote": "It is named after the historic Ranthambore Fort, which lies within its boundaries in Sawai Madhopur district."
+        },
+        {
+          "field": "note",
+          "claim": "She won a Lifetime Achievement Award for her contribution to conservation and as a tourist attraction.",
+          "url": "https://en.wikipedia.org/wiki/Machali_(tigress)",
+          "rev": 1388026334,
+          "quote": "She won the \"Lifetime Achievement Award\" of Travel Operators For Tigers due to her contribution to conservation and as a tourist attraction"
+        },
+        {
+          "field": "note",
+          "claim": "Hindustan Times reported her lifetime achievement award for her contribution to conservation.",
+          "url": "https://www.hindustantimes.com/jaipur/lifetime-achievement-award-for-ranthambore-tigress/story-SETwbaVbWkLt70hBox1gDN.html",
+          "quote": "(read: contribution to the conservation of wildlife in India), she has become the first tigress to win a lifetime achievement award."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "15b42a8f640fd216"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "nat-0005",
+      "cat": "nature-wildlife",
+      "tier": 4,
+      "format": "qa",
+      "q": "Sriharikota island, home of ISRO's Satish Dhawan Space Centre, separates which lagoon from the Bay of Bengal?",
+      "a": "Pulicat Lake",
+      "alt": [
+        "Pulicat",
+        "Pulicat Lagoon"
+      ],
+      "options": [],
+      "hint": "Most of it lies in Andhra Pradesh, and the rest in Tamil Nadu's Thiruvallur district.",
+      "note": "It is India's second-largest lagoon, and flamingos flock to its marshes.",
+      "subjects": [
+        "wd:Q708366"
+      ],
+      "angle": "lagoon behind the Sriharikota launch site",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "The note's size ranking is a superlative that could be revised."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Sriharikota separates the lagoon from the Bay of Bengal and hosts ISRO's Satish Dhawan Space Centre.",
+          "url": "https://en.wikipedia.org/wiki/Pulicat_Lake",
+          "rev": 1386949031,
+          "quote": "The barrier island of Sriharikota separates the lagoon from the Bay of Bengal and is home to the Indian Space Research Organisation's Satish Dhawan Space Centre."
+        },
+        {
+          "field": "a",
+          "claim": "Sriharikota divides Pulicat Lake from the Bay of Bengal.",
+          "url": "https://en.wikipedia.org/wiki/Sriharikota",
+          "rev": 1376911377,
+          "quote": "The island divides Pulicat Lake from the Bay of Bengal"
+        },
+        {
+          "field": "hint",
+          "claim": "Most of the lagoon is in Andhra Pradesh, the rest in Tamil Nadu's Thiruvallur district.",
+          "url": "https://en.wikipedia.org/wiki/Pulicat_Lake",
+          "rev": 1386949031,
+          "quote": "A major part of the lagoon lies in the Tirupati district of Andhra Pradesh and rest with Thiruvallur district of Tamil Nadu."
+        },
+        {
+          "field": "note",
+          "claim": "Pulicat is India's second-largest brackish-water lagoon.",
+          "url": "https://en.wikipedia.org/wiki/Pulicat_Lake",
+          "rev": 1386949031,
+          "quote": "Pulicat Lake is the second-largest brackish-water lagoon in India"
+        },
+        {
+          "field": "note",
+          "claim": "The Hindu calls Pulicat India's second-largest lagoon.",
+          "url": "https://www.thehindu.com/news/cities/chennai/indias-second-largest-lagoon-a-bit-of-history-and-a-whole-lot-of-birds/article69171935.ece",
+          "quote": "the Pulicat Lake, India’s second largest lagoon, is in the heart of the town."
+        },
+        {
+          "field": "note",
+          "claim": "Flamingos flock to the lake's marshland.",
+          "url": "https://www.thehindu.com/news/cities/chennai/indias-second-largest-lagoon-a-bit-of-history-and-a-whole-lot-of-birds/article69171935.ece",
+          "quote": "Flamingos are the most iconic residents of the lake, as they flock to the marshland in large numbers."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e4e742518459978a"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "nat-0006",
+      "cat": "nature-wildlife",
+      "tier": 4,
+      "format": "qa",
+      "q": "Mhadei Wildlife Sanctuary, in the Western Ghats, lies in which Indian state?",
+      "a": "Goa",
+      "alt": [],
+      "options": [],
+      "hint": "The river that flows through it is called the Mandovi further downstream.",
+      "note": "Southern birdwing butterflies and Malabar gliding frogs live in its forests.",
+      "subjects": [
+        "wd:Q6826847",
+        "wd:Q1171"
+      ],
+      "angle": "state of a Western Ghats sanctuary",
+      "time": {
+        "kind": "stable",
+        "why": "A sanctuary's location and the river through it do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Mhadei Wildlife Sanctuary is in Goa.",
+          "url": "https://en.wikipedia.org/wiki/Mhadei_Wildlife_Sanctuary",
+          "rev": 1389895201,
+          "quote": "Mhadei Wildlife Sanctuary is a 208.5 km2 (80.5 sq mi) protected area in the Indian state of Goa in the North Goa District, Sattari taluka"
+        },
+        {
+          "field": "q",
+          "claim": "The sanctuary's region is part of the Western Ghats.",
+          "url": "https://en.wikipedia.org/wiki/Mhadei_Wildlife_Sanctuary",
+          "rev": 1389895201,
+          "quote": "This region is part of the Western Ghats landscape, and is regarded as a Global Biodiversity Hotspot."
+        },
+        {
+          "field": "hint",
+          "claim": "The Mhadei River, called the Mandovi downstream, flows through the sanctuary.",
+          "url": "https://en.wikipedia.org/wiki/Mhadei_Wildlife_Sanctuary",
+          "rev": 1389895201,
+          "quote": "The Mhadei River, known downstream as the Mandovi River, the lifeline of the state of Goa, originates in Karnataka, passes 9.4 km (5.8 mi) through the Mahdei Wildlife Sanctuary"
+        },
+        {
+          "field": "note",
+          "claim": "The southern birdwing butterfly occurs in the sanctuary.",
+          "url": "https://en.wikipedia.org/wiki/Mhadei_Wildlife_Sanctuary",
+          "rev": 1389895201,
+          "quote": "The largest butterfly in South India, the southern birdwing, and the striped tiger, common jezebel, common Indian crow, blue Mormon and other species of butterflies also occur."
+        },
+        {
+          "field": "note",
+          "claim": "The Malabar gliding frog is among the sanctuary's endemic amphibians.",
+          "url": "https://en.wikipedia.org/wiki/Mhadei_Wildlife_Sanctuary",
+          "rev": 1389895201,
+          "quote": "Endemic species of amphibians in the sanctuary include the marbled ramanella, Maharashtra bush frog, Beddome's leaping frog and Malabar gliding frog."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "626d95112653c581"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "nat-0007",
+      "cat": "nature-wildlife",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which high-altitude lake in Ladakh has the village of Korzok on its shore?",
+      "a": "Tso Moriri",
+      "alt": [
+        "Lake Moriri",
+        "Tsomoriri",
+        "Tso Morari",
+        "Moriri"
+      ],
+      "options": [],
+      "hint": "It lies in the remote Rupshu Valley, south-east of Leh.",
+      "note": "It is a Ramsar wetland, and marmots, migratory birds and the odd Tibetan wolf live around it.",
+      "subjects": [
+        "wd:Q2087758"
+      ],
+      "angle": "lake identified by its shoreline village",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "The lake's geography is fixed, but the note's Ramsar listing is a status that could change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Tso Moriri is a high-altitude lake in Ladakh.",
+          "url": "https://en.wikipedia.org/wiki/Tso_Moriri",
+          "rev": 1371378493,
+          "quote": "is a high-altitude lake and a Ramsar wetland site in the remote Changthang Plateau (literally: northern plains) in the Changthang district of the union territory of Ladakh in India."
+        },
+        {
+          "field": "q",
+          "claim": "Karzok (Korzok) village is on the lake's north-west shore.",
+          "url": "https://en.wikipedia.org/wiki/Tso_Moriri",
+          "rev": 1371378493,
+          "quote": "Year-round settlements exist only at Karzok village (northwest shore)"
+        },
+        {
+          "field": "a",
+          "claim": "Korzok village sits on the banks of Tso Moriri.",
+          "url": "https://www.incredibleindia.gov.in/en/ladakh/leh/tso-moriri",
+          "quote": "the picturesque village of Korzok offers you a glimpse into traditional Ladakhi life. Nestled on the banks of Tso Moriri"
+        },
+        {
+          "field": "hint",
+          "claim": "Tso Moriri lies in the Rupshu Valley, south-east of Leh.",
+          "url": "https://www.incredibleindia.gov.in/en/ladakh/leh/tso-moriri",
+          "quote": "Less than 250 kms southeast of Leh, the high-altitude Tso Moriri is picturesquely situated in the remote, breathtakingly gorgeous Rupshu Valley."
+        },
+        {
+          "field": "note",
+          "claim": "The lake is protected as a Ramsar wetland reserve.",
+          "url": "https://www.incredibleindia.gov.in/en/ladakh/leh/tso-moriri",
+          "quote": "It is officially known as Tso Moriri Wetland Conservation Reserve and is a wetland reserve under the Ramsar site."
+        },
+        {
+          "field": "note",
+          "claim": "Wikipedia also lists the reserve as a Ramsar site.",
+          "url": "https://en.wikipedia.org/wiki/Tso_Moriri",
+          "rev": 1371378493,
+          "quote": "Tso Moriri Wetland Conservation Reserve, a Ramsar site, is legally protected with hunting prohibitions enforced by a wildlife checkpoint at Mahe Bridge."
+        },
+        {
+          "field": "note",
+          "claim": "Marmots, migratory birds and occasionally Tibetan wolves are seen there.",
+          "url": "https://www.incredibleindia.gov.in/en/ladakh/leh/tso-moriri",
+          "quote": "A variety of animals can be seen at Tso Moriri, such as marmots, migratory birds, and infrequently, Tibetan wolves."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "95261a96a27d6a75"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "nat-0008",
+      "cat": "nature-wildlife",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Nilgiris plateau, south of the Moyar River, is a key corridor for elephants moving between the Western and Eastern Ghats?",
+      "a": "Sigur Plateau",
+      "alt": [
+        "Segur Plateau",
+        "Sigur",
+        "Segur"
+      ],
+      "options": [],
+      "hint": "Mudumalai National Park and the village of Masinagudi lie on it.",
+      "note": "Its corridors let Nilgiri elephants mix with herds in the Sathyamangalam forests of the Eastern Ghats.",
+      "subjects": [
+        "wd:Q7513215"
+      ],
+      "angle": "elephant corridor between the Ghats",
+      "time": {
+        "kind": "stable",
+        "why": "The plateau's location and its corridor role between the Ghats are fixed geography."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Sigur Plateau is in the Nilgiri District of Tamil Nadu.",
+          "url": "https://en.wikipedia.org/wiki/Sigur_Plateau",
+          "rev": 1381136477,
+          "quote": "Sigur Plateau (Segur Plateau) is a plateau in the north and east of Nilgiri District in the Nilgiri Hills of Tamil Nadu"
+        },
+        {
+          "field": "q",
+          "claim": "It lies on the Nilgiris' northern slopes, south of the Moyar River.",
+          "url": "https://en.wikipedia.org/wiki/Sigur_Plateau",
+          "rev": 1381136477,
+          "quote": "on the northern slopes of the Nilgiri Hills, south of the Moyar River"
+        },
+        {
+          "field": "q",
+          "claim": "Down To Earth places the Moyar valley on the plateau's north-eastern side.",
+          "url": "https://www.downtoearth.org.in/wildlife-biodiversity/a-historic-judgement-by-the-supreme-court-on-elephant-corridors-61585",
+          "quote": "The Plateau has the Nilgiri Hills on its south-western side and the Moyar River Valley on its north-eastern side."
+        },
+        {
+          "field": "a",
+          "claim": "The Sigur Plateau mixes elephant populations of the Western and Eastern Ghats.",
+          "url": "https://en.wikipedia.org/wiki/Sigur_Plateau",
+          "rev": 1381136477,
+          "quote": "The Sigur Plateau has played a significant role in the mixing of elephant populations in the Western and Eastern Ghats."
+        },
+        {
+          "field": "a",
+          "claim": "The Sigur Plateau corridor connects the Western and Eastern Ghats.",
+          "url": "https://www.downtoearth.org.in/wildlife-biodiversity/a-historic-judgement-by-the-supreme-court-on-elephant-corridors-61585",
+          "quote": "That corridor is the Sigur Plateau, with a width of 1.5 kilometres and length of 22 kilometres. It connects the Western and the Eastern Ghats"
+        },
+        {
+          "field": "hint",
+          "claim": "Mudumalai National Park is part of the plateau.",
+          "url": "https://en.wikipedia.org/wiki/Sigur_Plateau",
+          "rev": 1381136477,
+          "quote": "Sigur Plateau comprises about 448.3 km2 (173.1 sq mi) reserve forests of the Nilgiris North Forest Division, the 321 km2 (123.9 sq mi) Mudumalai National Park"
+        },
+        {
+          "field": "hint",
+          "claim": "Masinagudi is one of the villages on the plateau.",
+          "url": "https://en.wikipedia.org/wiki/Sigur_Plateau",
+          "rev": 1381136477,
+          "quote": "There are several tribal villages in the Sigur plateau. They include, from east to west: Sigur, Anaikatti, Chokkanalli, Vazhaithottam, Sholur, Masinagudi"
+        },
+        {
+          "field": "note",
+          "claim": "Nilgiri elephants exchange genes with Eastern Ghats herds, especially in Sathyamangalam.",
+          "url": "https://en.wikipedia.org/wiki/Sigur_Plateau",
+          "rev": 1381136477,
+          "quote": "There is a considerable gene flow between the nearly 2,000 elephants in the Nilgiri Biosphere Reserve and the 1,800 in the Eastern Ghats, especially Sathyamangalam."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "ba023a026c4af697"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    }
+  ]
+}

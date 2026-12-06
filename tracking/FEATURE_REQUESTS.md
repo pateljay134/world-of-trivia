@@ -144,13 +144,15 @@ Personal details (local file paths) are removed from quotes.
 - Words: "make sure not just cricket but we find famous people, scientists, other sports player famous in badminton,
   tennis, chess, tabletennis and all other big/small sports India take parts in as well as regional sports, other
   fields and everything we can cover about the country."
-- Status: in progress (new topics added to `data/categories.json` as wave 4 and wave 5)
+- Status: in progress (49 topics in `data/categories.json`; 47 have verified questions on the live page; Business &
+  Startups and Ads, Jingles & Mascots are next)
 
 ## 23. At least 150 questions per topic, 100 to 500 for the big ones
 - Asked: 2026-12-05, after the calibration run
 - Words: "Make sure we at least have 150+ questions per category like at least 100-500 questions for cricket, or
   tennis, bollywood, the more the merrier"
-- Status: planned (targets in `tracking/DECISIONS.md`; question runs work towards them in the background)
+- Status: in progress (437 verified questions live after 5 runs, 3 to 18 per topic; each run adds about 100;
+  targets in `tracking/DECISIONS.md`)
 
 ## 24. Every question marked easy, medium or hard, so games can be easy, medium or hard
 - Asked: 2026-12-05, after the calibration run
@@ -158,8 +160,8 @@ Personal details (local file paths) are removed from quotes.
   know/recognize the answer for it so we can divide game in easy/medium/hard categories. Or do you have this,
   `Teams take turns choosing a tile. Bigger numbers mean harder questions.` for harder questions then we are good
   to keep it this way as long as we know which question is hard and medium vs easy to make sure game is fair"
-- Status: in progress (every question already has a level from 1 to 5 by how many people in a family room would
-  know it, and tile rows follow the levels; setup gets a Medium choice next to Easy and Hard)
+- Status: built (every question has a level from 1 to 5 by how many people in a family room would know it, and tile
+  rows follow the levels; Custom setup offers Easy (levels 1 to 3), Medium (2 to 4), Hard (3 to 5) and Full (1 to 5))
 
 ## 25. Gather question ideas from existing quiz material (KBC, college and TV quizzes, quiz sites)
 - Asked: 2026-12-05, after the calibration run
@@ -172,10 +174,10 @@ Personal details (local file paths) are removed from quotes.
 - Status: in progress. Ideas are used the way the friend's questions were: facts only, rewritten, re-sourced and
   verified, never copied, kept out of the public repo. Done so far: 1,691 ideas from India's Wikipedia "Did you know"
   facts (`tools/harvest.mjs dyk`). A workflow then checked 28 quiz sites' robots.txt and terms and scanned a few
-  pages from each one that allows use: 372 ideas so far from Wikipedia's WikiProject India quiz archive, Wikiquote's
-  Indian film pages and Open Trivia DB (all CC BY-SA), and QB Reader and OpenTriviaQA (ideas only); three Indian
-  quiz blogs that allow reading are being scanned next (The Cricket Quiz, Jaldi Quizzing, Shovon Chakraborty's
-  quizzes). Ruled out by their own terms or robots.txt: FunTrivia (no bots, no copying), J! Archive (no scraping),
+  pages from each one that allows use: 492 ideas from Wikipedia's WikiProject India quiz archive, Wikiquote's
+  Indian film pages and Open Trivia DB (all CC BY-SA), QB Reader and OpenTriviaQA (ideas only), and three Indian
+  quiz blogs that allow reading (The Cricket Quiz, Jaldi Quizzing and Shovon Chakraborty's quizzes, 40 ideas
+  each). Ruled out by their own terms or robots.txt: FunTrivia (no bots, no copying), J! Archive (no scraping),
   Free Pub Quiz (live events only, no republishing), QuizBreaker, KwizzBit, Jagran Josh, IndiaBIX, Sporcle,
   Sportstar and The Hindu, GKToday's question pages, The Trivia API, Fandom wikis. Most quiz-club blogs hold only
   event notices, or questions inside slide decks and images. KBC's questions are not published anywhere readable.

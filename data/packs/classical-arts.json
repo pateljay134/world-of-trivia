@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "cat": "classical-arts",
+  "count": 7,
+  "questions": [
+    {
+      "id": "cls-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "At India's independence in 1947, Hindustani maestro Bismillah Khan played which instrument at Delhi's Red Fort?",
+      "a": "Shehnai",
+      "alt": [
+        "Shenai",
+        "Shehnaai",
+        "Sahnai"
+      ],
+      "hint": "A reed woodwind, it was mostly a folk and ceremonial instrument until he brought it to the concert stage.",
+      "note": "His 1937 performance at the All India Music Conference in Calcutta brought the shehnai to centre stage.",
+      "subjects": [
+        "wd:Q379707",
+        "wd:Q847911"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Bismillah_Khan"
+    },
+    {
+      "id": "cls-0002",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Indian classical dance is known for tribhanga, an S-shaped pose with the torso bent one way and the head and hips the other?",
+      "a": "Odissi",
+      "alt": [
+        "Orissi"
+      ],
+      "hint": "Guru Kelucharan Mohapatra was one of the gurus who revived it.",
+      "note": "Jayadeva's Gitagovinda shaped the focus and growth of modern Odissi.",
+      "subjects": [
+        "wd:Q2014687",
+        "wd:Q1088342"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Odissi"
+    },
+    {
+      "id": "cls-0003",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which classical dancer founded the Darpana Academy of Performing Arts in Ahmedabad?",
+      "a": "Mrinalini Sarabhai",
+      "alt": [
+        "Mrinalini Vikram Sarabhai"
+      ],
+      "hint": "She studied at Shantiniketan and was an expert in Bharatanatyam and Kathakali.",
+      "note": "She received the Padma Shri in 1965 and the Padma Bhushan in 1992.",
+      "subjects": [
+        "wd:Q3595821",
+        "wd:Q5224205"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Mrinalini_Sarabhai"
+    },
+    {
+      "id": "cls-0004",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Hindustani sitar maestro received the Bharat Ratna, India's highest civilian honour, in 1999?",
+      "a": "Ravi Shankar",
+      "alt": [
+        "Pandit Ravi Shankar",
+        "Pt. Ravi Shankar"
+      ],
+      "hint": "He played at the Woodstock festival.",
+      "note": "He collaborated with violinist Yehudi Menuhin on West Meets East, and jazz saxophonist John Coltrane named his son Ravi after him.",
+      "subjects": [
+        "wd:Q103774",
+        "wd:Q322132"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Ravi_Shankar"
+    },
+    {
+      "id": "cls-0005",
+      "tier": 2,
+      "format": "qa",
+      "q": "Gaddam Padmaja Reddy won the Sangeet Natak Akademi Award for which classical dance from Andhra Pradesh?",
+      "a": "Kuchipudi",
+      "alt": [
+        "Kuchipudi dance"
+      ],
+      "hint": "The dance takes its name from a village in Krishna district.",
+      "note": "Her ballets take on contemporary social issues as well as mythological themes.",
+      "subjects": [
+        "wd:Q31496209",
+        "wd:Q1145471"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Gaddam_Padmaja_Reddy"
+    },
+    {
+      "id": "cls-0006",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Carnatic drum's name is traced to the Sanskrit words for 'clay' and 'limb'?",
+      "a": "Mridangam",
+      "alt": [
+        "Mridanga",
+        "Mrudangam",
+        "Mirudangam"
+      ],
+      "hint": "Its body is usually made from a hollowed piece of jackfruit wood.",
+      "note": "It is the main rhythmic accompaniment in a Carnatic music ensemble; in percussion ensembles it is often joined by the ghatam, kanjira and morsing.",
+      "subjects": [
+        "wd:Q744831"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Mridangam"
+    },
+    {
+      "id": "cls-0007",
+      "tier": 5,
+      "format": "qa",
+      "q": "Saying the selectors were not competent to judge his music, which Hindustani sitar maestro refused the Padma Shri and Padma Bhushan?",
+      "a": "Vilayat Khan",
+      "alt": [
+        "Ustad Vilayat Khan"
+      ],
+      "hint": "He scored Satyajit Ray's 1958 film Jalsaghar.",
+      "note": "He also turned down the Padma Vibhushan in 2000.",
+      "subjects": [
+        "wd:Q1395417",
+        "wd:Q949193"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Vilayat_Khan"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "cat": "indian-tv",
+  "count": 10,
+  "questions": [
+    {
+      "id": "itv-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Mukesh Khanna played which Doordarshan superhero, whose alter ego was the photographer Gangadhar?",
+      "a": "Shaktimaan",
+      "alt": [
+        "Shaktiman"
+      ],
+      "hint": "His main villain was Tamraj Kilvish.",
+      "note": "The series began on DD National in 1997, and Khanna also created and produced it.",
+      "subjects": [
+        "wd:Q3345441",
+        "wd:Q3522314"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.hindustantimes.com/htcity/cinema/shaktimaan-returns-but-who-rocked-the-red-and-gold-suit-first-iron-man-shazam-or-mukesh-khanna-101731414197566.html"
+    },
+    {
+      "id": "itv-0002",
+      "tier": 2,
+      "format": "qa",
+      "q": "Shah Rukh Khan's television debut came in which DD National series following army commando trainees?",
+      "a": "Fauji",
+      "alt": [
+        "Fauji (TV series)"
+      ],
+      "hint": "Khan played Lieutenant Abhimanyu Rai.",
+      "note": "It aired on DD National in 1989 and was directed by army officer Lt. Col. Raj Kumar Kapoor.",
+      "subjects": [
+        "wd:Q1568161",
+        "wd:Q9535"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan"
+    },
+    {
+      "id": "itv-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "In Taarak Mehta Ka Ooltah Chashmah, what is the name of the housing society where Jethalal and his neighbours live?",
+      "a": "Gokuldham Society",
+      "alt": [
+        "Gokuldham",
+        "Gokuldham Co-operative Housing Society"
+      ],
+      "hint": "Its name begins with the name of a town in the Mathura district.",
+      "note": "The Sony SAB sitcom premiered in 2008 and is based on Tarak Mehta's weekly column in the magazine Chitralekha.",
+      "subjects": [
+        "wd:Q2719817"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Taarak_Mehta_Ka_Ooltah_Chashmah"
+    },
+    {
+      "id": "itv-0004",
+      "tier": 3,
+      "format": "qa",
+      "q": "In Ekta Kapoor's serial Kyunki Saas Bhi Kabhi Bahu Thi, what is the name of Tulsi's husband?",
+      "a": "Mihir Virani",
+      "alt": [
+        "Mihir"
+      ],
+      "hint": "Amar Upadhyay played him first, and Ronit Roy took over later.",
+      "note": "Amar Upadhyay returned as Mihir in the sequel Kyunki Saas Bhi Kabhi Bahu Thi 2, which premiered on StarPlus in July 2025.",
+      "subjects": [
+        "wd:Q6452765"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kyunki_Saas_Bhi_Kabhi_Bahu_Thi"
+    },
+    {
+      "id": "itv-0005",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Sarabhai vs Sarabhai character is an aspiring poet whose verses make everyone cringe?",
+      "a": "Rosesh Sarabhai",
+      "alt": [
+        "Rosesh"
+      ],
+      "hint": "Rajesh Kumar played him with a childlike accent.",
+      "note": "Rosesh is Maya's favourite child; the sitcom ran on Star One from 2004 to 2006 and later returned as a Hotstar web series.",
+      "subjects": [
+        "wd:Q7421927"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Sarabhai_vs_Sarabhai"
+    },
+    {
+      "id": "itv-0006",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which Kolkata Police constable from Darjeeling won the third season of Indian Idol?",
+      "a": "Prashant Tamang",
+      "alt": [
+        "Prashant"
+      ],
+      "hint": "He beat Amit Paul from Shillong in the final.",
+      "note": "He had sung in the Kolkata Police orchestra; after winning he released the album Dhanyavad and went on to act in Nepali films.",
+      "subjects": [
+        "wd:Q4115199",
+        "wd:Q3631825"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.thehindu.com/todays-paper/tp-features/tp-metroplus/idols-and-the-sms/article2253756.ece"
+    },
+    {
+      "id": "itv-0007",
+      "tier": 5,
+      "format": "qa",
+      "q": "Who wrote Hum Log, the middle-class family drama that began on Doordarshan in 1984?",
+      "a": "Manohar Shyam Joshi",
+      "alt": [],
+      "hint": "He also wrote Buniyaad, directed by Ramesh Sippy.",
+      "note": "Hum Log is called Indian television's first soap opera, and actor Ashok Kumar closed each episode by talking to viewers.",
+      "subjects": [
+        "wd:Q5936556",
+        "wd:Q6751136"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Hum_Log_(TV_series)"
+    },
+    {
+      "id": "itv-0008",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which actor hosts Kaun Banega Crorepati, the Hindi version of Who Wants to Be a Millionaire?",
+      "a": "Amitabh Bachchan",
+      "alt": [
+        "Amitabh",
+        "Big B"
+      ],
+      "hint": "He is nicknamed the Angry Young Man and Shahenshah.",
+      "note": "He has hosted every season except the third, and returned for season 18 on Sony in August 2026.",
+      "subjects": [
+        "wd:Q2122128",
+        "wd:Q9570"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kaun_Banega_Crorepati"
+    },
+    {
+      "id": "itv-0009",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which athlete, a discus gold medallist at the 1966 and 1970 Asian Games, played Bhima in Doordarshan's 1988 Mahabharat?",
+      "a": "Praveen Kumar Sobti",
+      "alt": [
+        "Praveen Kumar"
+      ],
+      "hint": "He also played Sabu in the TV serial Chacha Chaudhary.",
+      "note": "The serial was B. R. Chopra's; Kumar also represented India at the Olympics in the hammer and discus.",
+      "subjects": [
+        "wd:Q3312543",
+        "wd:Q7238853"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.thehindu.com/todays-paper/tp-national/tp-newdelhi/lsquoBheemrsquo-waiting-for-a-special-role/article16350038.ece"
+    },
+    {
+      "id": "itv-0010",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which film director created Everest, the 2014 Star Plus drama about a young woman's bid to climb the mountain?",
+      "a": "Ashutosh Gowariker",
+      "alt": [
+        "Ashutosh Gowarikar"
+      ],
+      "hint": "He directed Lagaan and Jodhaa Akbar.",
+      "note": "It was his TV debut as a producer; A. R. Rahman composed the music, and scenes were shot at Everest Base Camp.",
+      "subjects": [
+        "wd:Q17509774",
+        "wd:Q281249"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Everest_(Indian_TV_series)"
+    }
+  ]
+}

@@ -1,0 +1,1174 @@
+{
+  "category": "indian-tv",
+  "next": 11,
+  "questions": [
+    {
+      "id": "itv-0001",
+      "cat": "indian-tv",
+      "tier": 1,
+      "format": "qa",
+      "q": "Mukesh Khanna played which Doordarshan superhero, whose alter ego was the photographer Gangadhar?",
+      "a": "Shaktimaan",
+      "alt": [
+        "Shaktiman"
+      ],
+      "options": [],
+      "hint": "His main villain was Tamraj Kilvish.",
+      "note": "The series began on DD National in 1997, and Khanna also created and produced it.",
+      "subjects": [
+        "wd:Q3345441",
+        "wd:Q3522314"
+      ],
+      "angle": "title character",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The cast and characters of a finished 1997-2005 series do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Khanna played the superhero and his alter ego",
+          "url": "https://en.wikipedia.org/wiki/Shaktimaan",
+          "rev": 1384211101,
+          "quote": "Khanna starred as the titular superhero, who gains superhuman abilities through meditation and the five elements of nature, and his alter ego"
+        },
+        {
+          "field": "q",
+          "claim": "The alter ego Gangadhar is a photographer",
+          "url": "https://en.wikipedia.org/wiki/Shaktimaan",
+          "rev": 1384211101,
+          "quote": "Pandit Gangadhar Vidhyadhar Mayadhar Omkarnath Shastri, a photographer for Aaj Ki Aawaz"
+        },
+        {
+          "field": "q",
+          "claim": "The show aired on Doordarshan",
+          "url": "https://www.hindustantimes.com/htcity/cinema/shaktimaan-returns-but-who-rocked-the-red-and-gold-suit-first-iron-man-shazam-or-mukesh-khanna-101731414197566.html",
+          "quote": "Now fast forward to Shaktimaan , which first aired in 1997 on Doordarshan"
+        },
+        {
+          "field": "a",
+          "claim": "Mukesh Khanna's superhero is Shaktimaan",
+          "url": "https://www.hindustantimes.com/htcity/cinema/shaktimaan-returns-but-who-rocked-the-red-and-gold-suit-first-iron-man-shazam-or-mukesh-khanna-101731414197566.html",
+          "quote": "Mukesh Khanna's Shaktimaan returns!"
+        },
+        {
+          "field": "a",
+          "claim": "Khanna played the red-suited hero",
+          "url": "https://www.hindustantimes.com/htcity/cinema/shaktimaan-returns-but-who-rocked-the-red-and-gold-suit-first-iron-man-shazam-or-mukesh-khanna-101731414197566.html",
+          "quote": "Mukesh Khanna, who played the iconic red-suited hero, is returning to the role at 66."
+        },
+        {
+          "field": "hint",
+          "claim": "Tamraj Kilvish is the primary antagonist",
+          "url": "https://en.wikipedia.org/wiki/Shaktimaan",
+          "rev": 1384211101,
+          "quote": "Surendra Pal as the primary antagonist, Tamraj Kilvish"
+        },
+        {
+          "field": "hint",
+          "claim": "Tamraj Kilvish is the main villain",
+          "url": "https://www.hindustantimes.com/htcity/cinema/shaktimaan-returns-but-who-rocked-the-red-and-gold-suit-first-iron-man-shazam-or-mukesh-khanna-101731414197566.html",
+          "quote": "Surendra Pal who played the main villain Tamraj Kilvish"
+        },
+        {
+          "field": "note",
+          "claim": "It aired on DD National from 1997",
+          "url": "https://en.wikipedia.org/wiki/Shaktimaan",
+          "rev": 1384211101,
+          "quote": "the series aired on DD National from 13 September 1997 to 27 March 2005"
+        },
+        {
+          "field": "note",
+          "claim": "It first aired in 1997 on Doordarshan",
+          "url": "https://www.hindustantimes.com/htcity/cinema/shaktimaan-returns-but-who-rocked-the-red-and-gold-suit-first-iron-man-shazam-or-mukesh-khanna-101731414197566.html",
+          "quote": "which first aired in 1997 on Doordarshan, and quickly became one of India’s most beloved superhero shows"
+        },
+        {
+          "field": "note",
+          "claim": "Khanna created and produced the series",
+          "url": "https://en.wikipedia.org/wiki/Shaktimaan",
+          "rev": 1384211101,
+          "quote": "superhero television series created and produced by Mukesh Khanna"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "fe1b8697c472ef1b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "itv-0002",
+      "cat": "indian-tv",
+      "tier": 2,
+      "format": "qa",
+      "q": "Shah Rukh Khan's television debut came in which DD National series following army commando trainees?",
+      "a": "Fauji",
+      "alt": [
+        "Fauji (TV series)"
+      ],
+      "options": [],
+      "hint": "Khan played Lieutenant Abhimanyu Rai.",
+      "note": "It aired on DD National in 1989 and was directed by army officer Lt. Col. Raj Kumar Kapoor.",
+      "subjects": [
+        "wd:Q1568161",
+        "wd:Q9535"
+      ],
+      "angle": "debut",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A 1989 debut cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Fauji (1989) became Shah Rukh Khan's television debut",
+          "url": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+          "rev": 1389733464,
+          "quote": "production delays led to the Raj Kumar Kapoor directed 1989 series Fauji becoming his television debut instead"
+        },
+        {
+          "field": "a",
+          "claim": "His acting debut was the TV series Fauji",
+          "url": "https://www.hindustantimes.com/entertainment/tv/shah-rukh-khans-mini-series-fauji-gets-a-doordarshan-rerun-all-about-the-iconic-military-drama-101729757111297.html",
+          "quote": "Shah Rukh Khan shot to fame with his acting debut in the Hindi television series Fauji"
+        },
+        {
+          "field": "q",
+          "claim": "The show is about the training of an army commando regiment",
+          "url": "https://www.hindustantimes.com/entertainment/tv/shah-rukh-khans-mini-series-fauji-gets-a-doordarshan-rerun-all-about-the-iconic-military-drama-101729757111297.html",
+          "quote": "The actor gained recognition with the show, based on the training of an Indian Army commando regiment."
+        },
+        {
+          "field": "q",
+          "claim": "It aired on DD National in 1989 and was directed by Raj Kumar Kapoor",
+          "url": "https://en.wikipedia.org/wiki/Fauji_(TV_series)",
+          "rev": 1299525097,
+          "quote": "It aired on DD National in 1989, produced by New Film Addicts. It was directed by Raj Kumar Kapoor"
+        },
+        {
+          "field": "hint",
+          "claim": "Khan played Lieutenant Abhimanyu Rai",
+          "url": "https://www.hindustantimes.com/entertainment/tv/shah-rukh-khans-mini-series-fauji-gets-a-doordarshan-rerun-all-about-the-iconic-military-drama-101729757111297.html",
+          "quote": "Shah Rukh played the character of Lieutenant Abhimanyu Rai"
+        },
+        {
+          "field": "hint",
+          "claim": "He played the lead, Abhimanyu Rai",
+          "url": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+          "rev": 1389733464,
+          "quote": "he played the leading role of Abhimanyu Rai"
+        },
+        {
+          "field": "note",
+          "claim": "Fauji first aired in 1989",
+          "url": "https://www.hindustantimes.com/entertainment/tv/fauji-2-shah-rukh-khans-iconic-1989-series-to-be-rebooted-with-vikas-jain-gauahar-khan-check-details-here-101728983385212.html",
+          "quote": "the beloved serial Fauji, which first brought Shah Rukh Khan to the forefront in 1989, is being reimagined as Fauji 2"
+        },
+        {
+          "field": "note",
+          "claim": "The director was army officer Lt. Col. Raj Kumar Kapoor",
+          "url": "https://www.hindustantimes.com/entertainment/tv/shah-rukh-khans-mini-series-fauji-gets-a-doordarshan-rerun-all-about-the-iconic-military-drama-101729757111297.html",
+          "quote": "in the series directed by Indian Army Lt. Col. Raj Kumar Kapoor"
+        },
+        {
+          "field": "note",
+          "claim": "It aired on DD National in 1989",
+          "url": "https://en.wikipedia.org/wiki/Fauji_(TV_series)",
+          "rev": 1299525097,
+          "quote": "Network DD National Release 18 January 1989"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e1cd16e217b5d1b0"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "itv-0003",
+      "cat": "indian-tv",
+      "tier": 2,
+      "format": "qa",
+      "q": "In Taarak Mehta Ka Ooltah Chashmah, what is the name of the housing society where Jethalal and his neighbours live?",
+      "a": "Gokuldham Society",
+      "alt": [
+        "Gokuldham",
+        "Gokuldham Co-operative Housing Society"
+      ],
+      "options": [],
+      "hint": "Its name begins with the name of a town in the Mathura district.",
+      "note": "The Sony SAB sitcom premiered in 2008 and is based on Tarak Mehta's weekly column in the magazine Chitralekha.",
+      "subjects": [
+        "wd:Q2719817"
+      ],
+      "angle": "setting",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The show has been set in the same society since its 2008 premiere."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "The series follows the residents of Gokuldham Co-operative Housing Society",
+          "url": "https://en.wikipedia.org/wiki/Taarak_Mehta_Ka_Ooltah_Chashmah",
+          "rev": 1389717837,
+          "quote": "The series is set in Mumbai and follows the lives of the residents of Gokuldham Co-operative Housing Society"
+        },
+        {
+          "field": "a",
+          "claim": "Jethalal lives in Gokuldham Society",
+          "url": "https://www.hindustantimes.com/tv/confirmed-nirmal-soni-is-new-dr-haathi-in-taarak-mehta-ka-ooltah-chashmah/story-od9KO2DbiU4ezRH0TY8CDK.html",
+          "quote": "Gokuldham Society is very active in the mornings. Jethalal is performing his morning rituals"
+        },
+        {
+          "field": "q",
+          "claim": "Jethalal is the show's central character",
+          "url": "https://en.wikipedia.org/wiki/Taarak_Mehta_Ka_Ooltah_Chashmah",
+          "rev": 1389717837,
+          "quote": "A recurring theme centers on Jethalal Champaklal Gada"
+        },
+        {
+          "field": "hint",
+          "claim": "Gokul is a town in the Mathura district",
+          "url": "https://en.wikipedia.org/wiki/Gokul",
+          "rev": 1387571176,
+          "quote": "Gokul is a town in the Mathura district"
+        },
+        {
+          "field": "note",
+          "claim": "It premiered on Sony SAB on 28 July 2008",
+          "url": "https://en.wikipedia.org/wiki/Taarak_Mehta_Ka_Ooltah_Chashmah",
+          "rev": 1389717837,
+          "quote": "The series premiered on 28 July 2008 on Sony SAB"
+        },
+        {
+          "field": "note",
+          "claim": "The show came on air in 2008",
+          "url": "https://timesofindia.indiatimes.com/tv/news/hindi/it-took-me-eight-years-to-get-taarak-mehta-on-air-asit-kumarr-modi/articleshow/17706292.cms",
+          "quote": "Finally in 2008, Taarak Mehta... came on air."
+        },
+        {
+          "field": "note",
+          "claim": "It is based on Tarak Mehta's weekly column for Chitralekha",
+          "url": "https://en.wikipedia.org/wiki/Taarak_Mehta_Ka_Ooltah_Chashmah",
+          "rev": 1389717837,
+          "quote": "based on the weekly column Duniya Ne Undha Chasma by Tarak Mehta for the magazine Chitralekha"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "3c103a3c2a08b55f"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "itv-0004",
+      "cat": "indian-tv",
+      "tier": 3,
+      "format": "qa",
+      "q": "In Ekta Kapoor's serial Kyunki Saas Bhi Kabhi Bahu Thi, what is the name of Tulsi's husband?",
+      "a": "Mihir Virani",
+      "alt": [
+        "Mihir"
+      ],
+      "options": [],
+      "hint": "Amar Upadhyay played him first, and Ronit Roy took over later.",
+      "note": "Amar Upadhyay returned as Mihir in the sequel Kyunki Saas Bhi Kabhi Bahu Thi 2, which premiered on StarPlus in July 2025.",
+      "subjects": [
+        "wd:Q6452765"
+      ],
+      "angle": "character",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The characters of the 2000-2008 serial do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Ekta Kapoor (with Shobha Kapoor) produced the show",
+          "url": "https://en.wikipedia.org/wiki/Kyunki_Saas_Bhi_Kabhi_Bahu_Thi",
+          "rev": 1389786413,
+          "quote": "the show is produced by Shobha Kapoor and Ekta Kapoor under their banner Balaji Telefilms"
+        },
+        {
+          "field": "q",
+          "claim": "It is known as an Ekta Kapoor show",
+          "url": "https://timesofindia.indiatimes.com/tv/news/hindi/did-you-know-inder-kumar-played-mihir-virani-oposite-smriti-irani-on-kyunki-saas-bhi-kabhi-bahu-thi/articleshow/59805565.cms",
+          "quote": "He was a part of the Ekta Kapoor show in 2002."
+        },
+        {
+          "field": "a",
+          "claim": "Mihir Virani is Tulsi's husband",
+          "url": "https://en.wikipedia.org/wiki/Kyunki_Saas_Bhi_Kabhi_Bahu_Thi",
+          "rev": 1389786413,
+          "quote": "Amar Upadhyay / Inder Kumar / Ronit Roy as Mihir Virani: Savita and Mansukh's son; Tulsi's husband"
+        },
+        {
+          "field": "a",
+          "claim": "Mihir Virani is the husband opposite Tulsi Virani",
+          "url": "https://timesofindia.indiatimes.com/tv/news/hindi/did-you-know-inder-kumar-played-mihir-virani-oposite-smriti-irani-on-kyunki-saas-bhi-kabhi-bahu-thi/articleshow/59805565.cms",
+          "quote": "He played the role of Mihir Virani opposite Smriti Irani aka Tulsi Virani for a brief period and was later replaced."
+        },
+        {
+          "field": "hint",
+          "claim": "Amar Upadhyay played Mihir first (2000-2002) and Ronit Roy later (2002-2008)",
+          "url": "https://en.wikipedia.org/wiki/Kyunki_Saas_Bhi_Kabhi_Bahu_Thi",
+          "rev": 1389786413,
+          "quote": "Amar Upadhyay / Inder Kumar / Ronit Roy as Mihir Virani: Savita and Mansukh's son; Tulsi's husband (2000-2002) / (2002) / (2002-2008)"
+        },
+        {
+          "field": "note",
+          "claim": "The sequel premiered on StarPlus on 29 July 2025",
+          "url": "https://en.wikipedia.org/wiki/Kyunki_Saas_Bhi_Kabhi_Bahu_Thi_2",
+          "rev": 1389786530,
+          "quote": "is an Indian Hindi-language television series premiered on 29 July 2025 on StarPlus"
+        },
+        {
+          "field": "note",
+          "claim": "Amar Upadhyay returned as Mihir in the sequel",
+          "url": "https://en.wikipedia.org/wiki/Kyunki_Saas_Bhi_Kabhi_Bahu_Thi_2",
+          "rev": 1389786530,
+          "quote": "Smriti Irani and Amar Upadhyay returned to portray the leads, Tulsi and Mihir Virani."
+        },
+        {
+          "field": "note",
+          "claim": "The sequel was announced in July 2025",
+          "url": "https://indianexpress.com/article/entertainment/television/kyunki-saas-bhi-kabhi-bahu-thi-2-first-promo-smriti-irani-and-amar-upadhyay-10111390/",
+          "quote": "This is an archive article published on July 7, 2025"
+        },
+        {
+          "field": "note",
+          "claim": "The sequel aired on Star Plus from July 29",
+          "url": "https://indianexpress.com/article/entertainment/television/kyunki-saas-bhi-kabhi-bahu-thi-2-first-promo-smriti-irani-and-amar-upadhyay-10111390/",
+          "quote": "Kyunki Saas Bhi Kabhi Bahu Thi 2 will air on Star Plus from July 29 at 10:30 pm."
+        },
+        {
+          "field": "note",
+          "claim": "Amar Upadhyay reprised Mihir",
+          "url": "https://indianexpress.com/article/entertainment/television/kyunki-saas-bhi-kabhi-bahu-thi-2-first-promo-smriti-irani-and-amar-upadhyay-10111390/",
+          "quote": "featuring Smriti Irani and Amar Upadhyay reprising their iconic roles as Tulsi and Mihir Virani"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "82779408e0afc492"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "itv-0005",
+      "cat": "indian-tv",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Sarabhai vs Sarabhai character is an aspiring poet whose verses make everyone cringe?",
+      "a": "Rosesh Sarabhai",
+      "alt": [
+        "Rosesh"
+      ],
+      "options": [],
+      "hint": "Rajesh Kumar played him with a childlike accent.",
+      "note": "Rosesh is Maya's favourite child; the sitcom ran on Star One from 2004 to 2006 and later returned as a Hotstar web series.",
+      "subjects": [
+        "wd:Q7421927"
+      ],
+      "angle": "character",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A sitcom character's traits do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Rosesh is an aspiring poet whose poetry makes everyone cringe",
+          "url": "https://en.wikipedia.org/wiki/Sarabhai_vs_Sarabhai",
+          "rev": 1387708736,
+          "quote": "Rosesh is an aspiring poet and actor who often makes everyone cringe with his eccentric poetry"
+        },
+        {
+          "field": "a",
+          "claim": "His father constantly mocks Rosesh's poems",
+          "url": "https://indianexpress.com/article/entertainment/television/sarabhai-vs-sarabhai-to-return-in-may-here-its-cast-then-and-now-4569962/",
+          "quote": "Indu Sarabhai who was always busy making fun of his son Rosesh’s poems"
+        },
+        {
+          "field": "hint",
+          "claim": "Rajesh Kumar played Rosesh with a childlike accent",
+          "url": "https://www.hindustantimes.com/tv/sarabhai-vs-sarabhai-how-the-popular-tv-sitcom-influenced-comedy-shows/story-bdA9AUlVeJ9kMozefHRkWP.html",
+          "quote": "the childlike accent of Rosesh Sarabhai (played by Rajesh Kumar)"
+        },
+        {
+          "field": "hint",
+          "claim": "Rajesh Kumar played Rosesh",
+          "url": "https://indianexpress.com/article/entertainment/television/sarabhai-vs-sarabhai-to-return-in-may-here-its-cast-then-and-now-4569962/",
+          "quote": "Rajesh Kumar as Rosesh Sarabhai"
+        },
+        {
+          "field": "note",
+          "claim": "Rosesh is Maya's favourite child",
+          "url": "https://en.wikipedia.org/wiki/Sarabhai_vs_Sarabhai",
+          "rev": 1387708736,
+          "quote": "Rosesh is a momma's boy and Maya's favorite child."
+        },
+        {
+          "field": "note",
+          "claim": "It aired on Star One from 2004 to 2006 and later on Hotstar",
+          "url": "https://en.wikipedia.org/wiki/Sarabhai_vs_Sarabhai",
+          "rev": 1387708736,
+          "quote": "aired on STAR One from 1 November 2004 to 16 April 2006 and on Disney+ Hotstar from 15 May to 17 July 2017"
+        },
+        {
+          "field": "note",
+          "claim": "The show was on air from 2004 to 2006",
+          "url": "https://indianexpress.com/article/entertainment/television/sarabhai-vs-sarabhai-to-return-in-may-here-its-cast-then-and-now-4569962/",
+          "quote": "The show, which was on air from 2004-2006, will be back with the same cast but after having taken a leap of seven years."
+        },
+        {
+          "field": "note",
+          "claim": "It returned as a Hotstar web series",
+          "url": "https://indianexpress.com/article/entertainment/television/sarabhai-vs-sarabhai-to-return-in-may-here-its-cast-then-and-now-4569962/",
+          "quote": "instead of TV, you will be able to watch them on Hotstar as a web series"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "0d5c786ce782b8cb"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "itv-0006",
+      "cat": "indian-tv",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which Kolkata Police constable from Darjeeling won the third season of Indian Idol?",
+      "a": "Prashant Tamang",
+      "alt": [
+        "Prashant"
+      ],
+      "options": [],
+      "hint": "He beat Amit Paul from Shillong in the final.",
+      "note": "He had sung in the Kolkata Police orchestra; after winning he released the album Dhanyavad and went on to act in Nepali films.",
+      "subjects": [
+        "wd:Q4115199",
+        "wd:Q3631825"
+      ],
+      "angle": "winner",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The winner of a finished season cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "He was a constable in the Kolkata Police",
+          "url": "https://en.wikipedia.org/wiki/Prashant_Tamang",
+          "rev": 1385175894,
+          "quote": "joined the Kolkata Police as a constable in his father's place"
+        },
+        {
+          "field": "q",
+          "claim": "He was born in Darjeeling",
+          "url": "https://en.wikipedia.org/wiki/Prashant_Tamang",
+          "rev": 1385175894,
+          "quote": "Prashant Tamang was born in Darjeeling, West Bengal"
+        },
+        {
+          "field": "q",
+          "claim": "Indian Idol 3 was a Sony show",
+          "url": "https://www.thehindu.com/todays-paper/tp-features/tp-metroplus/idols-and-the-sms/article2253756.ece",
+          "quote": "The Indian Idol-3, the show hosted by Sony Television"
+        },
+        {
+          "field": "a",
+          "claim": "Indian Idol 3 ended with the public voting for Prashant Tamang from Darjeeling",
+          "url": "https://www.thehindu.com/todays-paper/tp-features/tp-metroplus/idols-and-the-sms/article2253756.ece",
+          "quote": "drew to a close on September 23 with the people voting for Prashant Tamang, the lad from Darjeeling"
+        },
+        {
+          "field": "a",
+          "claim": "He won Indian Idol season 3",
+          "url": "https://en.wikipedia.org/wiki/Prashant_Tamang",
+          "rev": 1385175894,
+          "quote": "He was the winner of Indian Idol Season 3 in 2007."
+        },
+        {
+          "field": "hint",
+          "claim": "The final two were Tamang and Amit Paul",
+          "url": "https://en.wikipedia.org/wiki/Prashant_Tamang",
+          "rev": 1385175894,
+          "quote": "Tamang made it to the top two of Indian Idol 3 along with Amit Paul"
+        },
+        {
+          "field": "hint",
+          "claim": "Amit Paul, the other finalist, was from Shillong",
+          "url": "https://www.thehindu.com/todays-paper/tp-features/tp-metroplus/idols-and-the-sms/article2253756.ece",
+          "quote": "the stage was set for a showdown between Prashant who works for the Kolkata Police and 24-year-old Amit Paul from Shillong"
+        },
+        {
+          "field": "note",
+          "claim": "He sang in the police orchestra",
+          "url": "https://en.wikipedia.org/wiki/Prashant_Tamang",
+          "rev": 1385175894,
+          "quote": "In the Kolkata Police, he sang for the police orchestra."
+        },
+        {
+          "field": "note",
+          "claim": "His first album was Dhanyavad",
+          "url": "https://en.wikipedia.org/wiki/Prashant_Tamang",
+          "rev": 1385175894,
+          "quote": "Tamang launched his maiden album Dhanyavad"
+        },
+        {
+          "field": "note",
+          "claim": "He acted in Nepali films",
+          "url": "https://en.wikipedia.org/wiki/Prashant_Tamang",
+          "rev": 1385175894,
+          "quote": "In 2009, Tamang started his acting career in Nepali films"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "73261f1144f07687"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "itv-0007",
+      "cat": "indian-tv",
+      "tier": 5,
+      "format": "qa",
+      "q": "Who wrote Hum Log, the middle-class family drama that began on Doordarshan in 1984?",
+      "a": "Manohar Shyam Joshi",
+      "alt": [],
+      "options": [],
+      "hint": "He also wrote Buniyaad, directed by Ramesh Sippy.",
+      "note": "Hum Log is called Indian television's first soap opera, and actor Ashok Kumar closed each episode by talking to viewers.",
+      "subjects": [
+        "wd:Q5936556",
+        "wd:Q6751136"
+      ],
+      "angle": "writer",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The writer of a 1984 serial cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Hum Log began on Doordarshan on 7 July 1984",
+          "url": "https://en.wikipedia.org/wiki/Hum_Log_(TV_series)",
+          "rev": 1367751791,
+          "quote": "It began telecast on 7 July 1984 on Doordarshan"
+        },
+        {
+          "field": "q",
+          "claim": "Hum Log began on July 7, 1984",
+          "url": "https://www.hindustantimes.com/tv/hum-log-revisiting-that-80-s-show/story-u4gx5IBZV3kuez0bI3q07K.html",
+          "quote": "Hum Log, which began on July 7, 1984 and ended after 156 episodes on December 17, 1985, was the pioneering ancestor of today's soaps."
+        },
+        {
+          "field": "q",
+          "claim": "Hum Log started on July 7, 1984",
+          "url": "https://www.indianexpress.com/news/an-episode-in-history/485943/",
+          "quote": "Hum Log,the serial that revolutionised Indian television started on July 7,1984."
+        },
+        {
+          "field": "q",
+          "claim": "It is the story of a middle-class family",
+          "url": "https://en.wikipedia.org/wiki/Hum_Log_(TV_series)",
+          "rev": 1367751791,
+          "quote": "It is the story of an Indian middle-class family of the 1980s and their daily struggles and aspirations."
+        },
+        {
+          "field": "a",
+          "claim": "Manohar Shyam Joshi wrote (scripted) Hum Log",
+          "url": "https://en.wikipedia.org/wiki/Hum_Log_(TV_series)",
+          "rev": 1367751791,
+          "quote": "the idea for Hum Log was developed in collaboration with writer Manohar Shyam Joshi"
+        },
+        {
+          "field": "a",
+          "claim": "Joshi created the show's family portrait",
+          "url": "https://www.hindustantimes.com/tv/hum-log-revisiting-that-80-s-show/story-u4gx5IBZV3kuez0bI3q07K.html",
+          "quote": "Accomplished journalist and author Manohar Shyam Joshi created a compelling portrait of a lower middle-class joint family."
+        },
+        {
+          "field": "hint",
+          "claim": "He also created Buniyaad, directed by Ramesh Sippy",
+          "url": "https://en.wikipedia.org/wiki/Manohar_Shyam_Joshi",
+          "rev": 1379380269,
+          "quote": "Another popular creation was Buniyaad (1987–1988), directed by Ramesh Sippy"
+        },
+        {
+          "field": "hint",
+          "claim": "He wrote Buniyad",
+          "url": "https://news.bbc.co.uk/2/hi/south_asia/4859796.stm",
+          "quote": "He wrote some of India's most popular Hindi television dramas like Buniyad (Foundation)"
+        },
+        {
+          "field": "note",
+          "claim": "Hum Log was Indian television's first soap opera",
+          "url": "https://news.bbc.co.uk/2/hi/south_asia/4859796.stm",
+          "quote": "also wrote Indian television's first soap opera Hum Log (We The People)"
+        },
+        {
+          "field": "note",
+          "claim": "Hum Log was Indian television's first soap opera",
+          "url": "https://en.wikipedia.org/wiki/Manohar_Shyam_Joshi",
+          "rev": 1379380269,
+          "quote": "most well known as the writer of Indian television's first soap opera, Hum Log (1984)"
+        },
+        {
+          "field": "note",
+          "claim": "Ashok Kumar spoke to the audience at the end of every episode",
+          "url": "https://en.wikipedia.org/wiki/Hum_Log_(TV_series)",
+          "rev": 1367751791,
+          "quote": "At the end of every episode, Ashok Kumar discussed the ongoing story and situations with the audience"
+        },
+        {
+          "field": "note",
+          "claim": "Ashok Kumar gave advice at the end of every episode",
+          "url": "https://www.hindustantimes.com/tv/hum-log-revisiting-that-80-s-show/story-u4gx5IBZV3kuez0bI3q07K.html",
+          "quote": "Film actor Ashok Kumar's sage, homespun advice at the end of every episode put everything in perspective for viewers."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "792aa47b5777ddaf"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "itv-0008",
+      "cat": "indian-tv",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which actor hosts Kaun Banega Crorepati, the Hindi version of Who Wants to Be a Millionaire?",
+      "a": "Amitabh Bachchan",
+      "alt": [
+        "Amitabh",
+        "Big B"
+      ],
+      "options": [],
+      "hint": "He is nicknamed the Angry Young Man and Shahenshah.",
+      "note": "He has hosted every season except the third, and returned for season 18 on Sony in August 2026.",
+      "subjects": [
+        "wd:Q2122128",
+        "wd:Q9570"
+      ],
+      "angle": "host",
+      "industry": "hi",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "A future season of the show could have a different host."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Kaun Banega Crorepati is the official Hindi version of Who Wants to Be a Millionaire?",
+          "url": "https://en.wikipedia.org/wiki/Kaun_Banega_Crorepati",
+          "rev": 1389894203,
+          "quote": "It is the official Hindi version of the British game show Who Wants to Be a Millionaire?"
+        },
+        {
+          "field": "q",
+          "claim": "KBC is modelled on Who Wants To Be A Millionaire",
+          "url": "https://news.bbc.co.uk/2/hi/south_asia/4648470.stm",
+          "quote": "Kaun Banega Crorepati, modelled on the game show Who Wants To Be A Millionaire"
+        },
+        {
+          "field": "a",
+          "claim": "Amitabh Bachchan presents KBC",
+          "url": "https://en.wikipedia.org/wiki/Kaun_Banega_Crorepati",
+          "rev": 1389894203,
+          "quote": "It is presented by actor Amitabh Bachchan"
+        },
+        {
+          "field": "a",
+          "claim": "Amitabh Bachchan leads season 18 on Sony",
+          "url": "https://www.hindustantimes.com/entertainment/tv/amitabh-bachchan-announces-kaun-banega-crorepati-18-brings-new-twist-to-the-quiz-show-with-sochna-padega-theme-101784302000486.html",
+          "quote": "Led by Amitabh Bachchan once again, Season 18 will premiere on August 10 at 9 pm and air every Monday to Friday on Sony Entertainment Television and Sony LIV."
+        },
+        {
+          "field": "hint",
+          "claim": "His other names are Angry Young Man, Shahenshah and Big B",
+          "url": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
+          "rev": 1389343580,
+          "quote": "Other names Angry Young Man Shahenshah Big B"
+        },
+        {
+          "field": "note",
+          "claim": "He has hosted every season except the third",
+          "url": "https://en.wikipedia.org/wiki/Kaun_Banega_Crorepati",
+          "rev": 1389894203,
+          "quote": "who has hosted the show for its entire run except for its third season"
+        },
+        {
+          "field": "note",
+          "claim": "Outside source (HT, July 2023): he has hosted KBC since its first season, except season 3, which Shah Rukh Khan hosted",
+          "url": "https://www.hindustantimes.com/entertainment/tv/amitabh-bachchan-returns-with-kaun-banega-crorepati-15-101690806386382.html",
+          "quote": "Amitabh Bachchan has been hosting KBC since its first season. However, Season 3 was hosted by Shah Rukh Khan"
+        },
+        {
+          "field": "note",
+          "claim": "He came back after season 3 and fronted every season after it (as of 2023)",
+          "url": "https://www.hindustantimes.com/entertainment/tv/amitabh-bachchan-returns-with-kaun-banega-crorepati-15-101690806386382.html",
+          "quote": "Later, Amitabh returned to the show and ever since then has become the face of the KBC."
+        },
+        {
+          "field": "note",
+          "claim": "He returned as host for season 15",
+          "url": "https://www.hindustantimes.com/entertainment/tv/amitabh-bachchan-returns-with-kaun-banega-crorepati-15-101690806386382.html",
+          "quote": "Kaun Banega Crorepati 15: Amitabh Bachchan is all set to return as the show host."
+        },
+        {
+          "field": "note",
+          "claim": "That HT report covering seasons 1 to 15 is dated July 2023",
+          "url": "https://www.hindustantimes.com/entertainment/tv/amitabh-bachchan-returns-with-kaun-banega-crorepati-15-101690806386382.html",
+          "quote": "Published on: Jul 31, 2023"
+        },
+        {
+          "field": "note",
+          "claim": "He hosted season 16",
+          "url": "https://timesofindia.indiatimes.com/tv/news/hindi/kaun-banega-crorepati-16-the-amitabh-bachchan-hosted-show-introduces-the-new-indias-challenger-week-segment/articleshow/112763809.cms",
+          "quote": "Kaun Banega Crorepati 16: The Amitabh Bachchan hosted show introduces the new ‘India’s Challenger Week’ segment"
+        },
+        {
+          "field": "note",
+          "claim": "He presented season 17",
+          "url": "https://www.ottplay.com/news/kaun-banega-crorepati-17-amitabh-bachchan-accepts-farhan-akhtar-heartfelt-request-to-narrate-war-film-120-bahadur/069eed27e7220",
+          "quote": "Kaun Banega Crorepati 17: Amitabh Bachchan accepts Farhan Akhtar's heartfelt request to narrate his war film 120 Bahadur"
+        },
+        {
+          "field": "note",
+          "claim": "He was the host in that season-17 episode",
+          "url": "https://www.ottplay.com/news/kaun-banega-crorepati-17-amitabh-bachchan-accepts-farhan-akhtar-heartfelt-request-to-narrate-war-film-120-bahadur/069eed27e7220",
+          "quote": "featuring Javed Akhtar and Farhan Akhtar as special guests on an episode celebrating host Amitabh Bachchan's birthday"
+        },
+        {
+          "field": "note",
+          "claim": "He hosts season 18 once again",
+          "url": "https://www.hindustantimes.com/entertainment/tv/amitabh-bachchan-announces-kaun-banega-crorepati-18-brings-new-twist-to-the-quiz-show-with-sochna-padega-theme-101784302000486.html",
+          "quote": "Hosted once again by Amitabh Bachchan"
+        },
+        {
+          "field": "note",
+          "claim": "Another host was recruited for the third season when Bachchan declined",
+          "url": "https://en.wikipedia.org/wiki/Kaun_Banega_Crorepati",
+          "rev": 1389894203,
+          "quote": "Star Television recruited Shah Rukh Khan to host the third season of the show when Bachchan declined."
+        },
+        {
+          "field": "note",
+          "claim": "A new quizmaster took over after Bachchan's second season (2007 report)",
+          "url": "https://www.hindustantimes.com/india/last-with-big-b-first-with-shah-rukh/story-0lR7zklDf068eJ6ahjnZcO.html",
+          "quote": "The contestant from Kolkata is the first to face new quizmaster Shah Rukh Khan (SRK), when Kaun Banega Crorepati (KBC) makes a comeback on January 22."
+        },
+        {
+          "field": "note",
+          "claim": "Season 2 (Dwitiya) was hosted by Bachchan",
+          "url": "https://www.hindustantimes.com/india/last-with-big-b-first-with-shah-rukh/story-0lR7zklDf068eJ6ahjnZcO.html",
+          "quote": "He was also the last contestant Amitabh Bachchan hosted on Kaun Banega Crorepati Dwitiya"
+        },
+        {
+          "field": "note",
+          "claim": "Season 18 premiered on Sony on 10 August 2026 with Bachchan",
+          "url": "https://en.wikipedia.org/wiki/Kaun_Banega_Crorepati",
+          "rev": 1389894203,
+          "quote": "Sony Entertainment Television announced the 18th season of KBC on 4 March 2026. It premiered on 10 August 2026. Amitabh Bachchan is returning for season 18."
+        },
+        {
+          "field": "note",
+          "claim": "The HT report on the August premiere of season 18 is dated July 2026",
+          "url": "https://www.hindustantimes.com/entertainment/tv/amitabh-bachchan-announces-kaun-banega-crorepati-18-brings-new-twist-to-the-quiz-show-with-sochna-padega-theme-101784302000486.html",
+          "quote": "Published on: Jul 17, 2026"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "ade928726612610c"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "itv-0009",
+      "cat": "indian-tv",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which athlete, a discus gold medallist at the 1966 and 1970 Asian Games, played Bhima in Doordarshan's 1988 Mahabharat?",
+      "a": "Praveen Kumar Sobti",
+      "alt": [
+        "Praveen Kumar"
+      ],
+      "options": [],
+      "hint": "He also played Sabu in the TV serial Chacha Chaudhary.",
+      "note": "The serial was B. R. Chopra's; Kumar also represented India at the Olympics in the hammer and discus.",
+      "subjects": [
+        "wd:Q3312543",
+        "wd:Q7238853"
+      ],
+      "angle": "cast",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Past medals and a 1988 role do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "He won discus gold at the 1966 and 1970 Asian Games",
+          "url": "https://en.wikipedia.org/wiki/Praveen_Kumar_Sobti",
+          "rev": 1387740506,
+          "quote": "He won gold medals in the discus throw at the 1966 and 1970 Asian Games"
+        },
+        {
+          "field": "q",
+          "claim": "He won discus gold at the 1966 and 1970 Asian Games (his own account)",
+          "url": "https://www.thehindu.com/todays-paper/tp-national/tp-newdelhi/lsquoBheemrsquo-waiting-for-a-special-role/article16350038.ece",
+          "quote": "I won the discus throw gold medal in the 1966 and 1970 Asian Games."
+        },
+        {
+          "field": "q",
+          "claim": "Mahabharat first went on air on Doordarshan in 1988",
+          "url": "https://www.hindustantimes.com/tv/actors-talk-about-what-went-into-making-mahabharat-in-1988/story-W5i1GX9wqpY25Pijoa1NaI.html",
+          "quote": "When Mahabharat first went on air in 1988, on Doordarshan, not many people expected it to become this successful."
+        },
+        {
+          "field": "q",
+          "claim": "He played Bhima in B. R. Chopra's Mahabharat, which started in 1988",
+          "url": "https://en.wikipedia.org/wiki/Praveen_Kumar_Sobti",
+          "rev": 1387740506,
+          "quote": "played the famous character of Bhima in B.R. Chopra's television series Mahabharat that started in 1988"
+        },
+        {
+          "field": "a",
+          "claim": "Praveen Kumar is famous as Bheem from Mahabharat",
+          "url": "https://www.thehindu.com/todays-paper/tp-national/tp-newdelhi/lsquoBheemrsquo-waiting-for-a-special-role/article16350038.ece",
+          "quote": "Years after B.R. Chopra’s ‘Mahabharat’, actor Praveen Kumar is still famous as ‘Bheem’."
+        },
+        {
+          "field": "a",
+          "claim": "Asian Games gold medallist Praveen Kumar was cast as Bhima",
+          "url": "https://en.wikipedia.org/wiki/Mahabharat_(1988_TV_series)",
+          "rev": 1387718273,
+          "quote": "Asian games gold medalist Praveen Kumar was selected to portray Bhima"
+        },
+        {
+          "field": "a",
+          "claim": "Cast list names Praveen Kumar as Bhim",
+          "url": "https://www.hindustantimes.com/tv/actors-talk-about-what-went-into-making-mahabharat-in-1988/story-W5i1GX9wqpY25Pijoa1NaI.html",
+          "quote": "Praveen Kumar as Bhim"
+        },
+        {
+          "field": "hint",
+          "claim": "He played Sabu (spelled Saaboo here) in the Chacha Chaudhary TV series",
+          "url": "https://en.wikipedia.org/wiki/Praveen_Kumar_Sobti",
+          "rev": 1387740506,
+          "quote": "He played the role of \"Saaboo\" in Chacha Chaudhary (the TV series) for a large number of episodes."
+        },
+        {
+          "field": "hint",
+          "claim": "He said he acted in the TV serial Chacha Chaudhary",
+          "url": "https://www.thehindu.com/todays-paper/tp-national/tp-newdelhi/lsquoBheemrsquo-waiting-for-a-special-role/article16350038.ece",
+          "quote": "I acted in Ketan Mehta’s serial ‘Chacha Chowdhary’."
+        },
+        {
+          "field": "hint",
+          "claim": "Sabu is a character in Chacha Chaudhary",
+          "url": "https://en.wikipedia.org/wiki/Chacha_Chaudhary",
+          "rev": 1369049382,
+          "quote": "a giant alien from Jupiter named Sabu"
+        },
+        {
+          "field": "note",
+          "claim": "The Mahabharat serial was B. R. Chopra's",
+          "url": "https://en.wikipedia.org/wiki/Praveen_Kumar_Sobti",
+          "rev": 1387740506,
+          "quote": "played the famous character of Bhima in B.R. Chopra's television series Mahabharat that started in 1988"
+        },
+        {
+          "field": "note",
+          "claim": "He competed at the Olympics",
+          "url": "https://en.wikipedia.org/wiki/Praveen_Kumar_Sobti",
+          "rev": 1387740506,
+          "quote": "competed in two Olympics"
+        },
+        {
+          "field": "note",
+          "claim": "He represented India in hammer and discus at the Olympics",
+          "url": "https://www.thehindu.com/todays-paper/tp-national/tp-newdelhi/lsquoBheemrsquo-waiting-for-a-special-role/article16350038.ece",
+          "quote": "represented the country in hammer and discus throws in Asian Games and Olympics"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "b5fe77d635903498"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "itv-0010",
+      "cat": "indian-tv",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which film director created Everest, the 2014 Star Plus drama about a young woman's bid to climb the mountain?",
+      "a": "Ashutosh Gowariker",
+      "alt": [
+        "Ashutosh Gowarikar"
+      ],
+      "options": [],
+      "hint": "He directed Lagaan and Jodhaa Akbar.",
+      "note": "It was his TV debut as a producer; A. R. Rahman composed the music, and scenes were shot at Everest Base Camp.",
+      "subjects": [
+        "wd:Q17509774",
+        "wd:Q281249"
+      ],
+      "angle": "creator",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The creator of a finished 2014 series cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Everest premiered on Star Plus on 3 November 2014",
+          "url": "https://en.wikipedia.org/wiki/Everest_(Indian_TV_series)",
+          "rev": 1382064975,
+          "quote": "Everest premiered on STAR Plus on 3 November 2014"
+        },
+        {
+          "field": "q",
+          "claim": "TOI report from October 2014 on Gowariker's Everest",
+          "url": "https://timesofindia.indiatimes.com/tv/news/hindi/Meet-the-cast-of-Ashutosh-Gowarikers-Everest/articleshow/44939437.cms",
+          "quote": "This story is from October 27, 2014 Meet the cast of Ashutosh Gowariker's Everest"
+        },
+        {
+          "field": "q",
+          "claim": "It started on November 3 on Star Plus",
+          "url": "https://timesofindia.indiatimes.com/tv/news/hindi/Meet-the-cast-of-Ashutosh-Gowarikers-Everest/articleshow/44939437.cms",
+          "quote": "starts November 3 and will air every Monday to Saturday at 10 pm on Star Plus"
+        },
+        {
+          "field": "q",
+          "claim": "The lead is a young woman out to climb Mount Everest",
+          "url": "https://timesofindia.indiatimes.com/tv/news/hindi/Meet-the-cast-of-Ashutosh-Gowarikers-Everest/articleshow/44939437.cms",
+          "quote": "a small town girl who discovers herself on the journey to scale Mount Everest"
+        },
+        {
+          "field": "q",
+          "claim": "The plot follows an expedition to climb Mount Everest",
+          "url": "https://en.wikipedia.org/wiki/Everest_(Indian_TV_series)",
+          "rev": 1382064975,
+          "quote": "expedition to climb Mount Everest with Aakash Joshi"
+        },
+        {
+          "field": "a",
+          "claim": "Everest was created by Ashutosh Gowariker",
+          "url": "https://en.wikipedia.org/wiki/Everest_(Indian_TV_series)",
+          "rev": 1382064975,
+          "quote": "Everest is created by Ashutosh Gowariker"
+        },
+        {
+          "field": "a",
+          "claim": "Everest was the first TV show that film director Gowariker made",
+          "url": "https://indianexpress.com/article/entertainment/television/a-r-rahman-scores-music-for-ashutosh-gowarikers-debut-tv-show/",
+          "quote": "A R Rahman has teamed up with Ashutosh Gowariker for the director's debut television show titled 'Everest'."
+        },
+        {
+          "field": "hint",
+          "claim": "He directed Lagaan and Jodhaa Akbar",
+          "url": "https://en.wikipedia.org/wiki/Ashutosh_Gowariker",
+          "rev": 1379655246,
+          "quote": "He is best known for directing period sports drama Lagaan (2001), the social drama Swades (2004) and historical romantic drama Jodhaa Akbar (2008)"
+        },
+        {
+          "field": "hint",
+          "claim": "Gowariker and Rahman had worked together on Lagaan and Jodha Akbar",
+          "url": "https://indianexpress.com/article/entertainment/television/a-r-rahman-scores-music-for-ashutosh-gowarikers-debut-tv-show/",
+          "quote": "After the success of ‘Lagaan’ and ‘Jodha Akbar’, A R Rahman has teamed up with Ashutosh Gowariker"
+        },
+        {
+          "field": "note",
+          "claim": "It was the TV debut of Gowariker as producer and Rahman as music composer",
+          "url": "https://en.wikipedia.org/wiki/Everest_(Indian_TV_series)",
+          "rev": 1382064975,
+          "quote": "which is the television debut of both Gowariker and Rahman, as producer and music composer respectively"
+        },
+        {
+          "field": "note",
+          "claim": "Everest was Gowariker's television debut as a producer",
+          "url": "https://en.wikipedia.org/wiki/Everest_(Indian_TV_series)",
+          "rev": 1382064975,
+          "quote": "Produced by Ashutosh Gowariker Productions Private Limited, Everest is Gowariker's television debut as a producer."
+        },
+        {
+          "field": "note",
+          "claim": "With Everest the Lagaan filmmaker was moving into television",
+          "url": "https://indianexpress.com/article/entertainment/television/everest-is-about-a-girls-ambition-ashutosh-gowariker/",
+          "quote": "‘Lagaan’ filmmaker Ashutosh Gowariker is venturing into television with upcoming show ‘Everest’"
+        },
+        {
+          "field": "note",
+          "claim": "He took the producer's chair for the show",
+          "url": "https://indianexpress.com/article/entertainment/television/everest-is-about-a-girls-ambition-ashutosh-gowariker/",
+          "quote": "The director said his love for the medium lured him to sit on the producer’s chair and write the show."
+        },
+        {
+          "field": "note",
+          "claim": "A. R. Rahman composed the music for Everest",
+          "url": "https://indianexpress.com/article/entertainment/television/a-r-rahman-scores-music-for-ashutosh-gowarikers-debut-tv-show/",
+          "quote": "A R Rahman has teamed up with Ashutosh Gowariker for the director's debut television show titled 'Everest'."
+        },
+        {
+          "field": "note",
+          "claim": "It was shot at Everest Base Camp",
+          "url": "https://en.wikipedia.org/wiki/Everest_(Indian_TV_series)",
+          "rev": 1382064975,
+          "quote": "shooting locations including the Everest Base Camp (in Nepal)"
+        },
+        {
+          "field": "note",
+          "claim": "It was shot at the Mount Everest base camp",
+          "url": "https://timesofindia.indiatimes.com/tv/news/hindi/Meet-the-cast-of-Ashutosh-Gowarikers-Everest/articleshow/44939437.cms",
+          "quote": "Shot at various locations including the Mount Everest base camp and Dokriani glacier"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "c713d3052cdf60b9"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "cat": "literature-books",
+  "count": 9,
+  "questions": [
+    {
+      "id": "lit-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which author created Malgudi, the fictional South Indian town where many of his stories are set?",
+      "a": "R. K. Narayan",
+      "alt": [
+        "RK Narayan",
+        "R.K. Narayan",
+        "Narayan",
+        "Rasipuram Krishnaswami Narayanaswami"
+      ],
+      "hint": "His youngest brother became a famous cartoonist.",
+      "note": "He created Malgudi in his novel Swami and Friends; Shankar Nag later directed the TV series Malgudi Days.",
+      "subjects": [
+        "wd:Q334252",
+        "wd:Q6743219"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/R._K._Narayan"
+    },
+    {
+      "id": "lit-0002",
+      "tier": 2,
+      "format": "qa",
+      "q": "Who wrote The Blue Umbrella, in which Binya, a girl from Garhwal, trades her leopard-claw pendant for an umbrella?",
+      "a": "Ruskin Bond",
+      "alt": [
+        "Bond"
+      ],
+      "hint": "His Rusty stories became the Doordarshan series Ek Tha Rusty.",
+      "note": "Vishal Bhardwaj turned it into a film starring Pankaj Kapur.",
+      "subjects": [
+        "wd:Q1380092",
+        "wd:Q7718854"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/The_Blue_Umbrella"
+    },
+    {
+      "id": "lit-0003",
+      "tier": 3,
+      "format": "qa",
+      "q": "In Premchand's story Idgah, what does young Hamid buy at the Eid fair for his grandmother?",
+      "a": "A pair of tongs",
+      "alt": [
+        "Tongs",
+        "Chimta",
+        "Iron tongs",
+        "Chimta (tongs)"
+      ],
+      "hint": "She kept burning her fingers while cooking rotis.",
+      "note": "His friends spend their money on rides, sweets and clay toys, but soon envy his practical gift.",
+      "subjects": [
+        "wd:Q5988555",
+        "wd:Q174152"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Idgah_(short_story)"
+    },
+    {
+      "id": "lit-0004",
+      "tier": 2,
+      "format": "qa",
+      "q": "The Arabic animal-fable book Kalila wa Dimna grew out of which ancient Sanskrit collection of stories?",
+      "a": "Panchatantra",
+      "alt": [
+        "Panchtantra",
+        "Pancatantra",
+        "Panchatantra tales"
+      ],
+      "hint": "Some versions credit it to Vishnu Sharma.",
+      "note": "Its title means 'Five Treatises', and a Syriac version was called Kalilag and Damnag.",
+      "subjects": [
+        "wd:Q233780",
+        "wd:Q12064127"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kal%C4%ABla_wa-Dimna"
+    },
+    {
+      "id": "lit-0005",
+      "tier": 3,
+      "format": "qa",
+      "q": "Shardha Ram Phillauri, author of the early Hindi novel Bhagyawati, wrote which famous aarti?",
+      "a": "Om Jai Jagdish Hare",
+      "alt": [
+        "Om Jai Jagadish Hare",
+        "Jai Jagdish Hare",
+        "Om Jai Jagdish"
+      ],
+      "hint": "It is dedicated to the deity Vishnu.",
+      "note": "Its use in the film Purab Aur Paschim made it hugely popular, and it entered temple pujas.",
+      "subjects": [
+        "wd:Q1188999",
+        "wd:Q1190887"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Shardha_Ram_Phillauri"
+    },
+    {
+      "id": "lit-0006",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Marathi author wrote Kosala, the 1963 novel about college student Pandurang Sangvikar?",
+      "a": "Bhalchandra Nemade",
+      "alt": [
+        "Nemade",
+        "Bhalchandra Vanaji Nemade"
+      ],
+      "hint": "He won the Jnanpith Award for 2014.",
+      "note": "Kosala, meaning 'cocoon', was his debut novel; its style has been compared to The Catcher in the Rye.",
+      "subjects": [
+        "wd:Q3630368",
+        "wd:Q6432970"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.thehindu.com/books/books-authors/marathi-novelist-bhalchandra-nemade-chosen-for-jnanpith-award/article6865738.ece"
+    },
+    {
+      "id": "lit-0007",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Kannada writer won the 2025 International Booker Prize for Heart Lamp, a collection of her short stories?",
+      "a": "Banu Mushtaq",
+      "alt": [
+        "Mushtaq"
+      ],
+      "hint": "She has worked as a journalist and a lawyer.",
+      "note": "Deepa Bhasthi translated its 12 stories, originally written in Kannada between 1990 and 2023.",
+      "subjects": [
+        "wd:Q15719655",
+        "wd:Q134547019"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Heart_Lamp:_Selected_Stories"
+    },
+    {
+      "id": "lit-0008",
+      "tier": 2,
+      "format": "qa",
+      "q": "Mirza Ghalib is celebrated for which form of Urdu poetry, built from rhyming couplets that share a refrain?",
+      "a": "Ghazal",
+      "alt": [
+        "Ghazals",
+        "Gazal"
+      ],
+      "hint": "Each of its couplets is called a sher.",
+      "note": "The pen name Ghalib means 'all conquering'. A ghazal's last couplet, the maqta, often carries the poet's pen name.",
+      "subjects": [
+        "wd:Q281111",
+        "wd:Q107000"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Mirza_Ghalib"
+    },
+    {
+      "id": "lit-0009",
+      "tier": 4,
+      "format": "qa",
+      "q": "Prathapa Mudaliar Charithram, published in 1879, is regarded as the first novel in which Indian language?",
+      "a": "Tamil",
+      "alt": [],
+      "hint": "Its author was a munsif in Mayuram, today's Mayiladuthurai.",
+      "note": "Its author, Samuel Vedanayagam Pillai, was also an advocate of women's education.",
+      "subjects": [
+        "wd:Q7238649",
+        "wd:Q5885"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Prathapa_Mudaliar_Charithram"
+    }
+  ]
+}

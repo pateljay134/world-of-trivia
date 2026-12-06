@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "cat": "nature-wildlife",
+  "count": 8,
+  "questions": [
+    {
+      "id": "nat-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which national park in Assam is home to the world's largest population of one-horned rhinos?",
+      "a": "Kaziranga National Park",
+      "alt": [
+        "Kaziranga",
+        "Kaziranga Tiger Reserve",
+        "Kaziranga National Park and Tiger Reserve"
+      ],
+      "hint": "It lies along the Brahmaputra, and Mary Curzon pushed for its protection after failing to spot a rhino there.",
+      "note": "Its 'Big Five' are the rhino, tiger, Asian elephant, wild water buffalo and swamp deer.",
+      "subjects": [
+        "wd:Q192764"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kaziranga_National_Park"
+    },
+    {
+      "id": "nat-0002",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which river has its source at Trimbakeshwar in Maharashtra's Nashik district and flows east to the Bay of Bengal?",
+      "a": "Godavari River",
+      "alt": [
+        "Godavari"
+      ],
+      "hint": "It is India's second-longest river, after the Ganga.",
+      "note": "It is often called the Dakshina Ganga, or Southern Ganges.",
+      "subjects": [
+        "wd:Q191314"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Trimbakeshwar_Temple"
+    },
+    {
+      "id": "nat-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which lagoon in Odisha is home to Irrawaddy dolphins and hosts huge flocks of migratory birds every winter?",
+      "a": "Chilika Lake",
+      "alt": [
+        "Chilika",
+        "Chilka Lake",
+        "Chilka",
+        "Chilika Lagoon"
+      ],
+      "hint": "It is Asia's largest brackish-water lagoon.",
+      "note": "Its fisheries support about 200,000 fisherfolk, and Nalabana Island inside it is a bird sanctuary.",
+      "subjects": [
+        "wd:Q2047322"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Chilika_Lake"
+    },
+    {
+      "id": "nat-0004",
+      "tier": 3,
+      "format": "qa",
+      "q": "Machali, the tigress nicknamed 'Lady of the Lakes', lived in which Rajasthan national park?",
+      "a": "Ranthambore National Park",
+      "alt": [
+        "Ranthambore",
+        "Ranthambhore",
+        "Ranthambhore National Park",
+        "Ranthambore Tiger Reserve"
+      ],
+      "hint": "The park is named after the historic fort that stands inside it, in Sawai Madhopur district.",
+      "note": "Her role in conservation and as a tourist draw earned her a lifetime achievement award.",
+      "subjects": [
+        "wd:Q16314550",
+        "wd:Q1466242"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Machali_(tigress)"
+    },
+    {
+      "id": "nat-0005",
+      "tier": 4,
+      "format": "qa",
+      "q": "Sriharikota island, home of ISRO's Satish Dhawan Space Centre, separates which lagoon from the Bay of Bengal?",
+      "a": "Pulicat Lake",
+      "alt": [
+        "Pulicat",
+        "Pulicat Lagoon"
+      ],
+      "hint": "Most of it lies in Andhra Pradesh, and the rest in Tamil Nadu's Thiruvallur district.",
+      "note": "It is India's second-largest lagoon, and flamingos flock to its marshes.",
+      "subjects": [
+        "wd:Q708366"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Sriharikota"
+    },
+    {
+      "id": "nat-0006",
+      "tier": 4,
+      "format": "qa",
+      "q": "Mhadei Wildlife Sanctuary, in the Western Ghats, lies in which Indian state?",
+      "a": "Goa",
+      "alt": [],
+      "hint": "The river that flows through it is called the Mandovi further downstream.",
+      "note": "Southern birdwing butterflies and Malabar gliding frogs live in its forests.",
+      "subjects": [
+        "wd:Q6826847",
+        "wd:Q1171"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Mhadei_Wildlife_Sanctuary"
+    },
+    {
+      "id": "nat-0007",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which high-altitude lake in Ladakh has the village of Korzok on its shore?",
+      "a": "Tso Moriri",
+      "alt": [
+        "Lake Moriri",
+        "Tsomoriri",
+        "Tso Morari",
+        "Moriri"
+      ],
+      "hint": "It lies in the remote Rupshu Valley, south-east of Leh.",
+      "note": "It is a Ramsar wetland, and marmots, migratory birds and the odd Tibetan wolf live around it.",
+      "subjects": [
+        "wd:Q2087758"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://www.incredibleindia.gov.in/en/ladakh/leh/tso-moriri"
+    },
+    {
+      "id": "nat-0008",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Nilgiris plateau, south of the Moyar River, is a key corridor for elephants moving between the Western and Eastern Ghats?",
+      "a": "Sigur Plateau",
+      "alt": [
+        "Segur Plateau",
+        "Sigur",
+        "Segur"
+      ],
+      "hint": "Mudumalai National Park and the village of Masinagudi lie on it.",
+      "note": "Its corridors let Nilgiri elephants mix with herds in the Sathyamangalam forests of the Eastern Ghats.",
+      "subjects": [
+        "wd:Q7513215"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Sigur_Plateau"
+    }
+  ]
+}

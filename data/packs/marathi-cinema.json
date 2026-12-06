@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "cat": "marathi-cinema",
+  "count": 10,
+  "questions": [
+    {
+      "id": "mar-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "The Marathi film Harishchandrachi Factory follows which pioneer as he struggles to make Raja Harishchandra?",
+      "a": "Dadasaheb Phalke",
+      "alt": [
+        "Phalke",
+        "Dhundiraj Govind Phalke",
+        "D. G. Phalke"
+      ],
+      "hint": "He is often called the father of Indian cinema.",
+      "note": "Nandu Madhav played Phalke, and the film was India's official entry for the Oscars.",
+      "subjects": [
+        "film:harishchandrachi-factory",
+        "person:dadasaheb-phalke"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Harishchandrachi_Factory"
+    },
+    {
+      "id": "mar-0002",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which 2016 Marathi film by Nagraj Manjule was remade in Hindi as Dhadak, starring Janhvi Kapoor and Ishaan Khatter?",
+      "a": "Sairat",
+      "alt": [],
+      "hint": "Its songs were composed by the duo Ajay–Atul.",
+      "note": "Rinku Rajguru and Akash Thosar starred in it, and it premiered at the Berlin International Film Festival.",
+      "subjects": [
+        "film:sairat-2016",
+        "film:dhadak-2018"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Dhadak"
+    },
+    {
+      "id": "mar-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "Who directed the 2026 historical film Raja Shivaji and also played its title role?",
+      "a": "Riteish Deshmukh",
+      "alt": [
+        "Riteish",
+        "Ritesh Deshmukh"
+      ],
+      "hint": "He starred in comedies such as Masti and Dhamaal.",
+      "note": "Shot in Marathi and Hindi at the same time, the film opened on Maharashtra Day, 1 May 2026.",
+      "subjects": [
+        "film:raja-shivaji-2026",
+        "person:riteish-deshmukh"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Raja_Shivaji_(film)"
+    },
+    {
+      "id": "mar-0004",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Bollywood star made her Marathi film debut in Bucket List (2018)?",
+      "a": "Madhuri Dixit",
+      "alt": [
+        "Madhuri",
+        "Madhuri Dixit Nene"
+      ],
+      "hint": "She starred in Hum Aapke Hain Koun..! and Dil To Pagal Hai.",
+      "note": "She plays Madhura, a homemaker who sets out to complete a young woman's bucket list.",
+      "subjects": [
+        "film:bucket-list-2018",
+        "person:madhuri-dixit"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Bucket_List_(2018_film)"
+    },
+    {
+      "id": "mar-0005",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which 2016 Marathi film, adapted from Kusumagraj's play, stars Nana Patekar as a retired stage actor?",
+      "a": "Natsamrat",
+      "alt": [
+        "Natasamrat"
+      ],
+      "hint": "It was later remade in Telugu as Rangamarthanda.",
+      "note": "Mahesh Manjrekar directed it, and it opened in cinemas on 1 January 2016.",
+      "subjects": [
+        "film:natsamrat-2016",
+        "person:nana-patekar"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Natsamrat"
+    },
+    {
+      "id": "mar-0006",
+      "tier": 4,
+      "format": "qa",
+      "q": "At India's first National Film Awards, the President's Gold Medal for best feature film went to which Marathi film by P. K. Atre?",
+      "a": "Shyamchi Aai",
+      "alt": [
+        "Shyamchi Ai",
+        "Shyam's Mother"
+      ],
+      "hint": "It was adapted from an autobiographical book by Sane Guruji.",
+      "note": "The award was presented in 1954, and Vanamala played Shyam's mother.",
+      "subjects": [
+        "film:shyamchi-aai-1953",
+        "award:national-film-award-best-feature-film"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/National_Film_Award_for_Best_Feature_Film"
+    },
+    {
+      "id": "mar-0007",
+      "tier": 4,
+      "format": "plot",
+      "q": "In Maharashtra's Konkan region, an ageing performer of a traditional theatre form keeps going on stage despite failing eyesight, while villagers call him half mad. His final play turns into a spiritual and cultural battle to protect heritage and nature. Name this 2025 Marathi film.",
+      "a": "Dashavatar",
+      "alt": [
+        "Dashavtar",
+        "Dashavatara"
+      ],
+      "hint": "Dilip Prabhavalkar plays the lead role.",
+      "note": "Subodh Khanolkar directed the thriller, which opened in cinemas on 12 September 2025.",
+      "subjects": [
+        "film:dashavatar-2025"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Dashavatar_(2025_film)"
+    },
+    {
+      "id": "mar-0008",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Marathi film by Rohan Parashuram Kanawade won the World Cinema Grand Jury Prize for drama at the 2025 Sundance Film Festival?",
+      "a": "Sabar Bonda",
+      "alt": [
+        "Cactus Pears"
+      ],
+      "hint": "It follows a city man who returns to his hometown after a death in the family.",
+      "note": "It was the first Marathi-language film to premiere at Sundance.",
+      "subjects": [
+        "film:sabar-bonda",
+        "event:sundance-film-festival-2025"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.hindustantimes.com/entertainment/bollywood/sundance-film-festival-2025-indias-sabar-bonda-wins-grand-jury-prize-101738345215318.html"
+    },
+    {
+      "id": "mar-0009",
+      "tier": 5,
+      "format": "qa",
+      "q": "Released in 1932, which V. Shantaram film is known as the first Marathi talkie?",
+      "a": "Ayodhyecha Raja",
+      "alt": [
+        "Ayodhecha Raja",
+        "The King of Ayodhya"
+      ],
+      "hint": "Durga Khote played Taramati in it.",
+      "note": "Prabhat Film Company also made it in Hindi as Ayodhya Ka Raja.",
+      "subjects": [
+        "film:ayodhyecha-raja-1932",
+        "person:v-shantaram"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Ayodhyecha_Raja"
+    },
+    {
+      "id": "mar-0010",
+      "tier": 3,
+      "format": "plot",
+      "q": "Four friends in Pune, desperate for a place to live, find a kind old widow who rents rooms in her bungalow only to married couples. So two of them dress as women and pose as wives, and a comedy of errors begins. Name this Marathi film.",
+      "a": "Ashi Hi Banwa Banwi",
+      "alt": [
+        "Ashi Hi Banva Banvi"
+      ],
+      "hint": "Ashok Saraf and Laxmikant Berde are among its stars.",
+      "note": "Sachin directed the 1988 cult comedy, which Kiran Shantaram produced.",
+      "subjects": [
+        "film:ashi-hi-banwa-banwi-1988"
+      ],
+      "added": "2026-12-06",
+      "src": "https://ianslive.in/sachin-pilgaonkar-celebrates-38-years-of-ashi-hi-banwa-banwi-starring-ashok-saraf-laxmikant-berde-siddharth-ray--20260924124519"
+    }
+  ]
+}

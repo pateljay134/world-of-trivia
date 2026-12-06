@@ -1,0 +1,975 @@
+{
+  "category": "cartoons-comics",
+  "next": 11,
+  "questions": [
+    {
+      "id": "cmc-0001",
+      "cat": "cartoons-comics",
+      "tier": 1,
+      "format": "qa",
+      "q": "In the cartoon Chhota Bheem, which sweet is Bheem's favourite food and powers up his strength?",
+      "a": "Laddu",
+      "alt": [
+        "Laddoo",
+        "Ladoo",
+        "Laddoos",
+        "Ladoos",
+        "Laddus",
+        "Ladu"
+      ],
+      "options": [],
+      "hint": "Chutki's mother, Tuntun Mausi, sells them in her sweet shop.",
+      "note": "Hyderabad's Green Gold Animation created the show, which first aired on Pogo in 2008.",
+      "subjects": [
+        "wd:Q3530198",
+        "wd:Q1759289"
+      ],
+      "angle": "character's source of strength",
+      "time": {
+        "kind": "stable",
+        "why": "A fixed trait of the character and a past premiere date."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Chhota Bheem is an Indian animated TV series (a cartoon)",
+          "url": "https://en.wikipedia.org/wiki/Chhota_Bheem",
+          "rev": 1380917590,
+          "quote": "Chhota Bheem (transl. Little Bheem) is an Indian animated comedy adventure television series, created by Green Gold Animations based in Hyderabad."
+        },
+        {
+          "field": "a",
+          "claim": "Ladoos are Bheem's favourite food and power up his strength",
+          "url": "https://en.wikipedia.org/wiki/Chhota_Bheem",
+          "rev": 1380917590,
+          "quote": "This strength can be powered up by consuming ladoos, his favourite food."
+        },
+        {
+          "field": "a",
+          "claim": "A laddu (laddoo) is a sweet",
+          "url": "https://en.wikipedia.org/wiki/Laddu",
+          "rev": 1388021104,
+          "quote": "Laddu, or laddoo, is a spherical sweet from the Indian subcontinent made of various ingredients and sugar syrup or jaggery."
+        },
+        {
+          "field": "hint",
+          "claim": "Tuntun Mausi, Chutki's mother, sells ladoos in her sweet shop",
+          "url": "https://en.wikipedia.org/wiki/Chhota_Bheem",
+          "rev": 1380917590,
+          "quote": "Tuntun, or Tuntun aunt, she is Chutki's mother. She owns a sweet shop where she sells her famous homemade ladoos."
+        },
+        {
+          "field": "note",
+          "claim": "Hyderabad-based Green Gold Animation created the show",
+          "url": "https://en.wikipedia.org/wiki/Chhota_Bheem",
+          "rev": 1380917590,
+          "quote": "Chhota Bheem (transl. Little Bheem) is an Indian animated comedy adventure television series, created by Green Gold Animations based in Hyderabad."
+        },
+        {
+          "field": "note",
+          "claim": "The producers' name is Green Gold Animation",
+          "url": "https://www.livemint.com/news/india/pogo-collaborates-with-dd-to-simulcast-kids-show-chhota-bheem-11587105683732.html",
+          "quote": "its spin-off Mighty Little Bheem, created by the same producers, Green Gold Animation"
+        },
+        {
+          "field": "note",
+          "claim": "Chhota Bheem first aired on Pogo in 2008",
+          "url": "https://en.wikipedia.org/wiki/Chhota_Bheem",
+          "rev": 1380917590,
+          "quote": "After five years of conception, Chhota Bheem made its first appearance in 2008 on Pogo TV."
+        },
+        {
+          "field": "note",
+          "claim": "The show first premiered in 2008 (second source)",
+          "url": "https://www.livemint.com/news/india/pogo-collaborates-with-dd-to-simulcast-kids-show-chhota-bheem-11587105683732.html",
+          "quote": "First premiered in 2008, the show that revolves around a young boy called Bheem in a small town in India"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "b68e9a1524777657"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "cmc-0002",
+      "cat": "cartoons-comics",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which comic-book hero created by cartoonist Pran is famous for the saying that his brain works faster than a computer?",
+      "a": "Chacha Chaudhary",
+      "alt": [
+        "Chacha Choudhary",
+        "Chacha Chowdhary",
+        "Chacha Chaudhry"
+      ],
+      "options": [],
+      "hint": "A giant alien from Jupiter named Sabu lives with him.",
+      "note": "He wears a red turban and carries a wooden stick, and his faithful street dog is called Rocket.",
+      "subjects": [
+        "wd:Q3635511",
+        "wd:Q7238289"
+      ],
+      "angle": "character from catchphrase",
+      "time": {
+        "kind": "stable",
+        "why": "Fixed traits of a long-running comic character."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Chacha Chaudhary is a comic series created by cartoonist Pran Kumar Sharma",
+          "url": "https://en.wikipedia.org/wiki/Chacha_Chaudhary",
+          "rev": 1369049382,
+          "quote": "Chacha Chaudhary is an Indian comic book series, created by cartoonist Pran Kumar Sharma."
+        },
+        {
+          "field": "a",
+          "claim": "The saying goes that Chacha Chaudhary's brain works faster than a computer",
+          "url": "https://en.wikipedia.org/wiki/Chacha_Chaudhary",
+          "rev": 1369049382,
+          "quote": "A common saying about him is that \"Chacha Chaudhary ka dimagh computer se bhi tez chalta hai\" (Chacha Chaudhary's brain works faster than a computer)"
+        },
+        {
+          "field": "hint",
+          "claim": "Sabu, a giant alien from Jupiter, lives in his household",
+          "url": "https://en.wikipedia.org/wiki/Chacha_Chaudhary",
+          "rev": 1369049382,
+          "quote": "His household consists of his wife Bini Chachi, a faithful street dog called Rocket and a giant alien from Jupiter named Sabu."
+        },
+        {
+          "field": "note",
+          "claim": "He wears a red turban and carries a wooden stick",
+          "url": "https://en.wikipedia.org/wiki/Chacha_Chaudhary",
+          "rev": 1369049382,
+          "quote": "Chacha Chaudhary's attire includes his red turban, a wooden stick, a waistcoat with a double inside pocket, and a pocket watch."
+        },
+        {
+          "field": "note",
+          "claim": "His faithful street dog is called Rocket",
+          "url": "https://en.wikipedia.org/wiki/Chacha_Chaudhary",
+          "rev": 1369049382,
+          "quote": "His household consists of his wife Bini Chachi, a faithful street dog called Rocket and a giant alien from Jupiter named Sabu."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "361aed1a54e52bf0"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "cmc-0003",
+      "cat": "cartoons-comics",
+      "tier": 2,
+      "format": "qa",
+      "q": "Anant Pai started which comic series in 1967 so that Indian children would learn about their own epics and heritage?",
+      "a": "Amar Chitra Katha",
+      "alt": [
+        "ACK",
+        "ACK Comics",
+        "Amar Chitra Katha comics"
+      ],
+      "options": [],
+      "hint": "Pai himself wrote its comic telling the story of Krishna.",
+      "note": "By the popular story, Pai was spurred by a Doordarshan quiz whose contestants knew Greek myths but could not say who Rama's mother was in the Ramayana.",
+      "subjects": [
+        "wd:Q3595277",
+        "wd:Q3518958"
+      ],
+      "angle": "series from its founder",
+      "time": {
+        "kind": "stable",
+        "why": "A founding date and founder do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Anant Pai founded it in 1967",
+          "url": "https://en.wikipedia.org/wiki/Amar_Chitra_Katha",
+          "rev": 1387974069,
+          "quote": "The company was founded in 1967 by Anant Pai."
+        },
+        {
+          "field": "q",
+          "claim": "Pai started it to teach Indian children about their cultural heritage",
+          "url": "https://en.wikipedia.org/wiki/Amar_Chitra_Katha",
+          "rev": 1387974069,
+          "quote": "The comic series was started by Anant Pai in an attempt to teach Indian children about their cultural heritage."
+        },
+        {
+          "field": "q",
+          "claim": "Its comics retell epics, legends and history",
+          "url": "https://en.wikipedia.org/wiki/Amar_Chitra_Katha",
+          "rev": 1387974069,
+          "quote": "Most of its comics are based on religious legends and epics, historical figures and biographies, folktales and cultural stories."
+        },
+        {
+          "field": "a",
+          "claim": "Pai launched the Amar Chitra Katha series in 1967 (second source for the year)",
+          "url": "https://www.thehindu.com/books/Amar-Chitra-Katha-creator-Anant-Pai-passes-away/article15458443.ece",
+          "quote": "Pai launched the Amar Chitra Katha series of Indian comics in 1967 which was an instant hit."
+        },
+        {
+          "field": "hint",
+          "claim": "Pai himself wrote its Krishna comic",
+          "url": "https://www.thehindu.com/entertainment/art/anant-pai-and-the-comic-book/article21697047.ece",
+          "quote": "He wrote the first Amar Chitra Katha himself, the story of Krishna."
+        },
+        {
+          "field": "hint",
+          "claim": "ACK released a Krishna comic",
+          "url": "https://en.wikipedia.org/wiki/Amar_Chitra_Katha",
+          "rev": 1387974069,
+          "quote": "The first Indian comic done and released in ACK was Krishna (serial number #11)."
+        },
+        {
+          "field": "note",
+          "claim": "A Doordarshan quiz's participants could answer on Greek mythology",
+          "url": "https://en.wikipedia.org/wiki/Amar_Chitra_Katha",
+          "rev": 1387974069,
+          "quote": "a quiz contest aired on Doordarshan in February 1967, in which participants could easily answer questions pertaining to Greek mythology"
+        },
+        {
+          "field": "note",
+          "claim": "The participants could not say who Rama's mother was in the Ramayana",
+          "url": "https://en.wikipedia.org/wiki/Amar_Chitra_Katha",
+          "rev": 1387974069,
+          "quote": "but were unable to reply to the question \"In the Ramayana, who was Rama's mother?\""
+        },
+        {
+          "field": "note",
+          "claim": "This is the popular story of how the series began",
+          "url": "https://www.thehindu.com/entertainment/art/anant-pai-and-the-comic-book/article21697047.ece",
+          "quote": "The popular story is that he once heard a quiz contest where children could answer questions on Greek mythology but did not know the name of Rama’s mother."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "df9f0f5238b81517"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "cmc-0004",
+      "cat": "cartoons-comics",
+      "tier": 2,
+      "format": "qa",
+      "q": "Suppandi and Shikari Shambu are favourite characters of which Indian children's comic magazine?",
+      "a": "Tinkle",
+      "alt": [
+        "Tinkle magazine",
+        "Tinkle Comics"
+      ],
+      "options": [],
+      "hint": "Kalia the Crow and Tantri the Mantri also appear in it.",
+      "note": "Suppandi, the lovable simpleton, was created by a reader and arrived at Tinkle through a write-in contest.",
+      "subjects": [
+        "wd:Q4357845",
+        "wd:Q7644416",
+        "wd:Q7496547"
+      ],
+      "angle": "magazine from its characters",
+      "time": {
+        "kind": "stable",
+        "why": "Long-established characters of the magazine and the story of their creation."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Tinkle is an Indian magazine for children",
+          "url": "https://en.wikipedia.org/wiki/Tinkle",
+          "rev": 1387795746,
+          "quote": "Tinkle is an Indian weekly magazine for children in English, published from Mumbai."
+        },
+        {
+          "field": "q",
+          "claim": "Suppandi and Shikari Shambu are the magazine's widely recognised characters",
+          "url": "https://en.wikipedia.org/wiki/Tinkle",
+          "rev": 1387795746,
+          "quote": "characters like Suppandi and Shikari Shambu that were created in the early years of the magazine have nationwide recognition among all age groups"
+        },
+        {
+          "field": "a",
+          "claim": "Shikari Shambu belongs to Tinkle",
+          "url": "https://www.thehindu.com/books/childrens-magazine-tinkle-turns-40/article33084075.ece",
+          "quote": "Growing old with Shikari Shambu: 40 years of ‘Tinkle’"
+        },
+        {
+          "field": "a",
+          "claim": "Suppandi is a Tinkle character",
+          "url": "https://en.wikipedia.org/wiki/Tinkle",
+          "rev": 1387795746,
+          "quote": "Suppandi, Suppandi!: a cartoon series featuring the popular Tinkle toon, Suppandi, features his acts of folly."
+        },
+        {
+          "field": "hint",
+          "claim": "Kalia the Crow and Tantri the Mantri are Tinkle characters",
+          "url": "https://www.thehindu.com/books/childrens-magazine-tinkle-turns-40/article33084075.ece",
+          "quote": "Kalia the crow, Suppandi and Tantri the Mantri celebrate a milestone as ‘Tinkle’ turns 40 years old."
+        },
+        {
+          "field": "hint",
+          "claim": "Kalia the Crow is a recurring Tinkle feature",
+          "url": "https://en.wikipedia.org/wiki/Tinkle",
+          "rev": 1387795746,
+          "quote": "Kalia the Crow: A crow defends his friends from predators and occasional outside threats."
+        },
+        {
+          "field": "hint",
+          "claim": "Tantri the Mantri is a recurring Tinkle feature",
+          "url": "https://en.wikipedia.org/wiki/Tinkle",
+          "rev": 1387795746,
+          "quote": "Tantri the Mantri: A jealous minister, Tantri, tries to dethrone a king, Hooja, with various clever plans."
+        },
+        {
+          "field": "note",
+          "claim": "Suppandi was created by a reader",
+          "url": "https://www.thehindu.com/books/childrens-magazine-tinkle-turns-40/article33084075.ece",
+          "quote": "Interestingly, Suppandi, on the other hand, was created by a reader, whom Rao managed to coincidentally meet years later."
+        },
+        {
+          "field": "note",
+          "claim": "Suppandi, the lovable simpleton, arrived at Tinkle through a write-in contest",
+          "url": "https://www.thehindu.com/books/childrens-magazine-tinkle-turns-40/article33084075.ece",
+          "quote": "Through a ‘write-in’ contest, Suppandi, the lovable simpleton visualised by Ram Waeerkar, arrived at Tinkle and refused to leave"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "382f758b0fc688fc"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "cmc-0005",
+      "cat": "cartoons-comics",
+      "tier": 3,
+      "format": "qa",
+      "q": "Who wrote the lyrics of 'Jungle Jungle Baat Chali Hai', the Hindi title song of the Jungle Book cartoon shown on Doordarshan?",
+      "a": "Gulzar",
+      "alt": [
+        "Sampooran Singh Kalra"
+      ],
+      "options": [],
+      "hint": "He won an Oscar for the lyrics of 'Jai Ho' from Slumdog Millionaire.",
+      "note": "Vishal Bhardwaj composed the tune, and the pair re-recorded it for the Indian release of Disney's The Jungle Book (2016).",
+      "subjects": [
+        "wd:Q2296189",
+        "wd:Q468339"
+      ],
+      "angle": "lyricist of a cartoon title song",
+      "time": {
+        "kind": "stable",
+        "why": "Authorship of a past song and a past award."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Jungle Book series is an animated (anime) adaptation",
+          "url": "https://en.wikipedia.org/wiki/The_Jungle_Book_(1989_TV_series)",
+          "rev": 1380224449,
+          "quote": "is an anime adaptation of Rudyard Kipling's original collection of stories, The Jungle Book co-produced by Japanese studio Nippon Animation and Italian studio Mondo TV."
+        },
+        {
+          "field": "q",
+          "claim": "The Jungle Book cartoon aired on Doordarshan",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/doordarshan-asked-gulzar-to-replace-chaddi-jungle-book-song-filthy-mind-9017512/",
+          "quote": "The Jungle Book aired on Doordarshan in 1993."
+        },
+        {
+          "field": "q",
+          "claim": "The animated Jungle Book series aired on Doordarshan",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/jungle-jungle-baat-chali-hai-reworked-version-gulzar-for-the-jungle-book/",
+          "quote": "This will take back viewers to the animated series, “Jungle Book: The Adventures of Mowgli” that aired on Doordarshan in the ’90s."
+        },
+        {
+          "field": "a",
+          "claim": "Gulzar wrote the lyrics of the Hindi opening song 'Jungle Jungle Baat Chali Hai'",
+          "url": "https://en.wikipedia.org/wiki/The_Jungle_Book_(1989_TV_series)",
+          "rev": 1380224449,
+          "quote": "The Indian version featured an original Hindi opening song, \"Jungle Jungle Baat Chali Hai\", with lyrics by Gulzar"
+        },
+        {
+          "field": "a",
+          "claim": "Gulzar wrote the song's lyrics (second source)",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/doordarshan-asked-gulzar-to-replace-chaddi-jungle-book-song-filthy-mind-9017512/",
+          "quote": "Vishal Bhardwaj recalled how Doordarshan first rejected the now-famous song \"Jungle Jungle Baat Chali Hai\" and asked Gulzar to change the lyrics."
+        },
+        {
+          "field": "hint",
+          "claim": "Gulzar won the Oscar for Best Original Song for 'Jai Ho'",
+          "url": "https://en.wikipedia.org/wiki/Gulzar",
+          "rev": 1387689236,
+          "quote": "Rahman and Gulzar won the Academy Award for Best Original Song for \"Jai Ho\" at the 81st Academy Awards."
+        },
+        {
+          "field": "hint",
+          "claim": "Gulzar wrote the lyric of the Oscar-winning 'Jai Ho' from Slumdog Millionaire",
+          "url": "https://www.oscars.org/oscars/ceremonies/2009",
+          "quote": "Jai Ho in \"Slumdog Millionaire\" Music by A.R. Rahman; Lyric by Gulzar"
+        },
+        {
+          "field": "note",
+          "claim": "Vishal Bhardwaj composed the music",
+          "url": "https://en.wikipedia.org/wiki/The_Jungle_Book_(1989_TV_series)",
+          "rev": 1380224449,
+          "quote": "was created for Hindi dubbed version with original music by Vishal Bhardwaj, lyrics by Gulzar and sung by Amol Sahdev."
+        },
+        {
+          "field": "note",
+          "claim": "The song was re-recorded for the Indian release of Disney's The Jungle Book (2016)",
+          "url": "https://en.wikipedia.org/wiki/The_Jungle_Book_(1989_TV_series)",
+          "rev": 1380224449,
+          "quote": "which was later re-recorded for the Indian release of Disney's The Jungle Book (2016)."
+        },
+        {
+          "field": "note",
+          "claim": "Gulzar and Vishal Bhardwaj re-recorded the song they first made for the animated series",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/jungle-jungle-baat-chali-hai-reworked-version-gulzar-for-the-jungle-book/",
+          "quote": "re-recorded by Gulzar and director Vishal Bhardwaj, who had initially composed it for the animated version of Jungle Book aired on TV 23 years ago"
+        },
+        {
+          "field": "note",
+          "claim": "Disney's The Jungle Book was due for release in April 2016 (second source for the year)",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/jungle-jungle-baat-chali-hai-reworked-version-gulzar-for-the-jungle-book/",
+          "quote": "Jon Favreau’s American live-action epic adaptation of Rudyard Kipling’s The Jungle Book is going to release in April"
+        },
+        {
+          "field": "note",
+          "claim": "The report is dated March 2016",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/jungle-jungle-baat-chali-hai-reworked-version-gulzar-for-the-jungle-book/",
+          "quote": "This is an archive article published on March 22, 2016"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "463bedaaf6260d76"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "cmc-0006",
+      "cat": "cartoons-comics",
+      "tier": 3,
+      "format": "qa",
+      "q": "In the cartoon Motu Patlu, which main villain keeps trying to become a big gangster but always fails?",
+      "a": "John the Don",
+      "alt": [
+        "John",
+        "John Don"
+      ],
+      "options": [],
+      "hint": "His two henchmen are called Number 1 and Number 2.",
+      "note": "The Nickelodeon show is adapted from a classic comic strip in Lotpot, where artist Kripa Shankar Bhardwaj created Motu and Patlu.",
+      "subjects": [
+        "wd:Q6918728"
+      ],
+      "angle": "villain",
+      "time": {
+        "kind": "stable",
+        "why": "A fixed character of the series and its comic origin."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Motu Patlu is an animated series on Nickelodeon",
+          "url": "https://en.wikipedia.org/wiki/Motu_Patlu",
+          "rev": 1386511795,
+          "quote": "Motu Patlu is an Indian animated sitcom that premiered on Nickelodeon on 16 October 2012."
+        },
+        {
+          "field": "q",
+          "claim": "John wants to become a don (gangster) but his plans always fail",
+          "url": "https://en.wikipedia.org/wiki/Motu_Patlu",
+          "rev": 1386511795,
+          "quote": "John intends to become a don (gangster), but his plans always fail due to the heroic actions of Motu and Patlu"
+        },
+        {
+          "field": "a",
+          "claim": "The main antagonist is John the Don",
+          "url": "https://en.wikipedia.org/wiki/Motu_Patlu",
+          "rev": 1386511795,
+          "quote": "The main antagonist of the series is a criminal named John the Don (briefly and very famously known as \"John\") who is accompanied by his two big but weak and dumb henchmen, Number 1 and Number 2"
+        },
+        {
+          "field": "hint",
+          "claim": "John's two henchmen are Number 1 and Number 2",
+          "url": "https://en.wikipedia.org/wiki/Motu_Patlu",
+          "rev": 1386511795,
+          "quote": "The main antagonist of the series is a criminal named John the Don (briefly and very famously known as \"John\") who is accompanied by his two big but weak and dumb henchmen, Number 1 and Number 2"
+        },
+        {
+          "field": "note",
+          "claim": "The series is adapted from the classic comic strip in Lotpot",
+          "url": "https://en.wikipedia.org/wiki/Motu_Patlu",
+          "rev": 1386511795,
+          "quote": "Adapted from the classic comic strip Lotpot, the series focuses on the misadventures of two friends, Motu and Patlu"
+        },
+        {
+          "field": "note",
+          "claim": "Artist Kripa Shankar Bhardwaj created the Motu Patlu characters for Lotpot",
+          "url": "https://en.wikipedia.org/wiki/Lotpot",
+          "rev": 1387761541,
+          "quote": "The characters of Motu Patlu, based on Handa Bhonda, were created by artist Kripa Shankar Bhardwaj."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "7025ef3b594c8d73"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "cmc-0007",
+      "cat": "cartoons-comics",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which low-cost airline had R. K. Laxman's Common Man, the silent witness of his cartoons, as its mascot?",
+      "a": "Air Deccan",
+      "alt": [
+        "Simplifly Deccan"
+      ],
+      "options": [],
+      "hint": "Captain G. R. Gopinath founded it.",
+      "note": "The Common Man appeared in Laxman's daily strip You Said It in The Times of India.",
+      "subjects": [
+        "wd:Q7727013",
+        "wd:Q48723676",
+        "wd:Q3519488"
+      ],
+      "angle": "brand mascot",
+      "time": {
+        "kind": "stable",
+        "why": "A past branding choice of an airline launched in 2003."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Common Man is a cartoon character created by R. K. Laxman",
+          "url": "https://en.wikipedia.org/wiki/The_Common_Man",
+          "rev": 1381835292,
+          "quote": "The Common Man is a cartoon character created by Indian author and cartoonist R. K. Laxman."
+        },
+        {
+          "field": "q",
+          "claim": "The Common Man is a silent witness in the comic",
+          "url": "https://en.wikipedia.org/wiki/The_Common_Man",
+          "rev": 1381835292,
+          "quote": "The Common Man generally acts as a silent witness to all the action in the comic."
+        },
+        {
+          "field": "a",
+          "claim": "The Common Man was the mascot of the low-budget airline Air Deccan",
+          "url": "https://en.wikipedia.org/wiki/The_Common_Man",
+          "rev": 1381835292,
+          "quote": "The Common Man was the mascot for the low budget airline Air Deccan."
+        },
+        {
+          "field": "a",
+          "claim": "Air Deccan used a common-man logo designed by R. K. Laxman (second source)",
+          "url": "https://www.hindustantimes.com/business-news/air-deccan-to-debut-again-with-tickets-priced-at-rs-1-tickets/story-fYv0uYOjhQGtjKGNgqRDQJ.html",
+          "quote": "Air Deccan, which has the tagline “Simplifly”, will brand its entry with a “the common man takes to the skies” logo designed by cartoonist the late R.K. Laxman."
+        },
+        {
+          "field": "hint",
+          "claim": "Capt. G. R. Gopinath launched Air Deccan, a low-cost airline",
+          "url": "https://en.wikipedia.org/wiki/Air_Deccan",
+          "rev": 1370216245,
+          "quote": "Air Deccan was launched by Capt. G.R. Gopinath, the pioneer of low-cost aviation in India, in 2003."
+        },
+        {
+          "field": "note",
+          "claim": "The Common Man appeared in the daily strip You Said It in The Times of India",
+          "url": "https://en.wikipedia.org/wiki/The_Common_Man",
+          "rev": 1381835292,
+          "quote": "through a daily comic strip, You Said It in The Times of India"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "9d48a12b2ac8c75b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "cmc-0008",
+      "cat": "cartoons-comics",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which 2014 Punjabi animated film tells the story of the four sons of Guru Gobind Singh, the tenth Sikh Guru?",
+      "a": "Chaar Sahibzaade",
+      "alt": [
+        "Char Sahibzaade",
+        "Chaar Sahibzade",
+        "Char Sahibzade"
+      ],
+      "options": [],
+      "hint": "Om Puri narrated it.",
+      "note": "Harry Baweja wrote and directed it, and because of its religious subject the other voice artists stayed anonymous.",
+      "subjects": [
+        "wd:Q18534280"
+      ],
+      "angle": "film from its story",
+      "industry": "pa",
+      "time": {
+        "kind": "stable",
+        "why": "A past film release and its credits."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "It is a 2014 Punjabi animated film written and directed by Harry Baweja",
+          "url": "https://en.wikipedia.org/wiki/Chaar_Sahibzaade",
+          "rev": 1383611504,
+          "quote": "is a 2014 Indian Punjabi animated historical drama film written and directed by Harry Baweja and produced by Pammi Baweja, under Baweja Movies."
+        },
+        {
+          "field": "q",
+          "claim": "It is based on the four sons of the 10th Sikh guru, Guru Gobind Singh",
+          "url": "https://en.wikipedia.org/wiki/Chaar_Sahibzaade",
+          "rev": 1383611504,
+          "quote": "It is based on the sacrifices of the sons of the 10th Sikh guru Guru Gobind Singh Ji—Sahibzada Ajit Singh, Jujhar Singh, Zorawar Singh, and Fateh Singh."
+        },
+        {
+          "field": "q",
+          "claim": "The film was released on 6 November 2014 in Punjabi (second source for the year)",
+          "url": "https://www.hindustantimes.com/chandigarh/chaar-sahibzaade-sequel-in-the-making-will-take-two-years/story-4XzVS2rJE5EJQnT61xA2OP.html",
+          "quote": "Produced by Pammi Baweja, the first part was released on November 6, 2014, in Punjabi, Hindi and English (in the UK) to an overwhelming response."
+        },
+        {
+          "field": "a",
+          "claim": "Chaar Sahibzaade is the animated film about the four sons of Guru Gobind Singh",
+          "url": "https://www.hindustantimes.com/chandigarh/chaar-sahibzaade-sequel-in-the-making-will-take-two-years/story-4XzVS2rJE5EJQnT61xA2OP.html",
+          "quote": "A sequel of Chaar Sahibzaade, the first photo-realistic 3D animated film based on the real story of sacrifices of the four sons of the 10th Sikh master Guru Gobind Singh, is being worked upon."
+        },
+        {
+          "field": "hint",
+          "claim": "Om Puri narrated the film",
+          "url": "https://en.wikipedia.org/wiki/Chaar_Sahibzaade",
+          "rev": 1383611504,
+          "quote": "Om Puri provided the film's narration, and the voice artists for various characters were kept anonymous."
+        },
+        {
+          "field": "hint",
+          "claim": "Om Puri lent his voice to the film (second source)",
+          "url": "https://www.hindustantimes.com/chandigarh/chaar-sahibzaade-sequel-in-the-making-will-take-two-years/story-4XzVS2rJE5EJQnT61xA2OP.html",
+          "quote": "actor Om Puri gave his voice for the dialogues"
+        },
+        {
+          "field": "note",
+          "claim": "Harry Baweja wrote and directed it",
+          "url": "https://en.wikipedia.org/wiki/Chaar_Sahibzaade",
+          "rev": 1383611504,
+          "quote": "is a 2014 Indian Punjabi animated historical drama film written and directed by Harry Baweja and produced by Pammi Baweja, under Baweja Movies."
+        },
+        {
+          "field": "note",
+          "claim": "The other voice artists were kept anonymous",
+          "url": "https://en.wikipedia.org/wiki/Chaar_Sahibzaade",
+          "rev": 1383611504,
+          "quote": "Om Puri provided the film's narration, and the voice artists for various characters were kept anonymous."
+        },
+        {
+          "field": "note",
+          "claim": "The dubbing artists stayed anonymous because of the religious background",
+          "url": "https://www.hindustantimes.com/chandigarh/chaar-sahibzaade-sequel-in-the-making-will-take-two-years/story-4XzVS2rJE5EJQnT61xA2OP.html",
+          "quote": "In view of the religious background, every dubbing artist in the movie was anonymous and no voicing credit was given."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "89bb543dfda7f45b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "cmc-0009",
+      "cat": "cartoons-comics",
+      "tier": 5,
+      "format": "qa",
+      "q": "Who produced and directed the Indo-Japanese anime film Ramayana: The Legend of Prince Rama?",
+      "a": "Yugo Sako",
+      "alt": [
+        "Sako",
+        "Yūgo Sakō",
+        "Yugo Sakō"
+      ],
+      "options": [],
+      "hint": "He came upon the epic while making a documentary on archaeological digs in Uttar Pradesh.",
+      "note": "Indian animator Ram Mohan co-directed it, and a 4K version reached Indian cinemas on 24 January 2025.",
+      "subjects": [
+        "wd:Q3418385",
+        "wd:Q16019545"
+      ],
+      "angle": "director",
+      "industry": "en",
+      "time": {
+        "kind": "stable",
+        "why": "Credits of a past film and a past release date."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Yugo Sako directed and produced this Indo-Japanese anime film",
+          "url": "https://en.wikipedia.org/wiki/Ramayana:_The_Legend_of_Prince_Rama",
+          "rev": 1384495878,
+          "quote": "Ramayana: The Legend of Prince Rama is a 1993 Indo-Japanese anime film directed and produced by Yugo Sako, who co-directed the film with Koichi Sasaki and Ram Mohan."
+        },
+        {
+          "field": "a",
+          "claim": "Yugo Sako directed the film (second source)",
+          "url": "https://www.thehindu.com/entertainment/movies/ramayana-the-legend-of-prince-rama-to-finally-re-release-on-january-24/article69075423.ece",
+          "quote": "Directed by Yugo Sako, Ram Mohan, and Koichi Sasaki, the animated retelling of the epic Ramayana first gained popularity with Indian audiences through TV reruns in the early 2000s"
+        },
+        {
+          "field": "hint",
+          "claim": "Sako learned of the Ramayana while making a documentary on excavations in Uttar Pradesh",
+          "url": "https://en.wikipedia.org/wiki/Ramayana:_The_Legend_of_Prince_Rama",
+          "rev": 1384495878,
+          "quote": "In 1983, while working on \"The Ramayana Relics\" a documentary film about excavations by Dr. B. B. Lal near Allahabad in Uttar Pradesh, India, Yugo Sako came to know about the story of Ramayana."
+        },
+        {
+          "field": "hint",
+          "claim": "Sako came upon the Ramayana while making a documentary on archaeological excavations in Uttar Pradesh (second source)",
+          "url": "https://www.thehindu.com/entertainment/movies/ramayana-the-legend-of-prince-rama-re-release-history-ayodhya-controversy/article69139326.ece",
+          "quote": "In the early 1980s, Japanese filmmaker Yugo Sako stumbled upon the Ramayana while working on a documentary about archaeological excavations in Uttar Pradesh"
+        },
+        {
+          "field": "note",
+          "claim": "Ram Mohan co-directed the film",
+          "url": "https://en.wikipedia.org/wiki/Ramayana:_The_Legend_of_Prince_Rama",
+          "rev": 1384495878,
+          "quote": "Ramayana: The Legend of Prince Rama is a 1993 Indo-Japanese anime film directed and produced by Yugo Sako, who co-directed the film with Koichi Sasaki and Ram Mohan."
+        },
+        {
+          "field": "note",
+          "claim": "Ram Mohan is an Indian animator",
+          "url": "https://www.thehindu.com/entertainment/movies/ramayana-the-legend-of-prince-rama-re-release-history-ayodhya-controversy/article69139326.ece",
+          "quote": "Indian animators like Ram Mohan worked alongside Japanese studios"
+        },
+        {
+          "field": "note",
+          "claim": "A 4K version was released in theatres on 24 January 2025",
+          "url": "https://en.wikipedia.org/wiki/Ramayana:_The_Legend_of_Prince_Rama",
+          "rev": 1384495878,
+          "quote": "On Jan 24, 2025, it was re-released in theatres in 4K with old English dub and new dubs in Hindi, Tamil and Telugu."
+        },
+        {
+          "field": "note",
+          "claim": "It was set for Indian cinemas on January 24 (second source)",
+          "url": "https://www.thehindu.com/entertainment/movies/ramayana-the-legend-of-prince-rama-to-finally-re-release-on-january-24/article69075423.ece",
+          "quote": "is set to release in Indian cinemas on January 24"
+        },
+        {
+          "field": "note",
+          "claim": "The report is dated January 2025, fixing the year",
+          "url": "https://www.thehindu.com/entertainment/movies/ramayana-the-legend-of-prince-rama-to-finally-re-release-on-january-24/article69075423.ece",
+          "quote": "Updated - January 08, 2025 12:52 pm IST"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "49078819529c905f"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "cmc-0010",
+      "cat": "cartoons-comics",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Indrajal Comics hero, created by Aabid Surti, set up a citizens' force to help police fight dacoits?",
+      "a": "Bahadur",
+      "alt": [
+        "Bahadur (comics)"
+      ],
+      "options": [],
+      "hint": "He wore a saffron kurta with jeans.",
+      "note": "Bahadur first appeared in 1976; Surti says his publisher wanted an Indian hero to take on foreign comics such as The Phantom and Mandrake.",
+      "subjects": [
+        "wd:Q4842241",
+        "wd:Q9457"
+      ],
+      "angle": "comic hero from creator and mission",
+      "time": {
+        "kind": "stable",
+        "why": "A past comic character's creator, debut year and story."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Bahadur is an Indrajal Comics superhero created by Aabid Surti",
+          "url": "https://en.wikipedia.org/wiki/Bahadur_(comics)",
+          "rev": 1387992723,
+          "quote": "Bahadur (meaning The Brave Man) is a comic book superhero published by Indrajal Comics and created by Aabid Surti in 1976."
+        },
+        {
+          "field": "a",
+          "claim": "Aabid Surti created Bahadur (second source)",
+          "url": "https://www.hindustantimes.com/books/30-years-later-bahadur-returns/story-sVTpUsqVj7IyczIWAQ8tcO.html",
+          "quote": "The lead character, Bahadur , was created by Aabid Surti and illustrated by the late Govind Brahmania, way back in the 1970s"
+        },
+        {
+          "field": "q",
+          "claim": "Bahadur set up a citizens' force that helps the police fight dacoits",
+          "url": "https://en.wikipedia.org/wiki/Bahadur_(comics)",
+          "rev": 1387992723,
+          "quote": "Upon growing up, Bahadur set up the Citizen's Security Force or the Hindi translation Naagrik Suraksha Dal (NASUD) that aids the police in combating dacoits."
+        },
+        {
+          "field": "hint",
+          "claim": "Bahadur wore a saffron kurta and jeans",
+          "url": "https://en.wikipedia.org/wiki/Bahadur_(comics)",
+          "rev": 1387992723,
+          "quote": "About Bahadur's saffron kurta and jeans, the author Aabid Surti says"
+        },
+        {
+          "field": "note",
+          "claim": "Bahadur dates from 1976",
+          "url": "https://en.wikipedia.org/wiki/Bahadur_(comics)",
+          "rev": 1387992723,
+          "quote": "Bahadur (meaning The Brave Man) is a comic book superhero published by Indrajal Comics and created by Aabid Surti in 1976."
+        },
+        {
+          "field": "note",
+          "claim": "Bahadur was first launched in 1976 (second source)",
+          "url": "https://www.hindustantimes.com/books/30-years-later-bahadur-returns/story-sVTpUsqVj7IyczIWAQ8tcO.html",
+          "quote": "Indrajal comics’ product Bahadur , that was first launched in 1976"
+        },
+        {
+          "field": "note",
+          "claim": "Surti says the publisher wanted an Indian character to take on foreign comics such as The Phantom and Mandrake",
+          "url": "https://en.wikipedia.org/wiki/Bahadur_(comics)",
+          "rev": 1387992723,
+          "quote": "create an Indian character that could take on the popularity of the four foreign comics that ruled the market in India then—The Phantom, Mandrake, Flash Gordon and Tarzan"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "5c74d134c5bf005f"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    }
+  ]
+}

@@ -1,0 +1,760 @@
+{
+  "category": "art-crafts",
+  "next": 9,
+  "questions": [
+    {
+      "id": "art-0001",
+      "cat": "art-crafts",
+      "tier": 1,
+      "format": "qa",
+      "q": "Madhubani painting, made with natural dyes and sometimes with fingers or twigs, comes from which Indian state?",
+      "a": "Bihar",
+      "alt": [],
+      "options": [],
+      "hint": "It is also called Mithila art, after a region that stretches into Nepal.",
+      "note": "The skill was traditionally passed down in families, mainly by women. Bihar's Madhubani artists have even painted deities on trees to save them from being cut down.",
+      "subjects": [
+        "wd:Q2547125"
+      ],
+      "angle": "state of origin",
+      "time": {
+        "kind": "stable",
+        "why": "The art's home region is settled history."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Madhubani paintings can be made with fingers or twigs",
+          "url": "https://en.wikipedia.org/wiki/Madhubani_art",
+          "rev": 1389662265,
+          "quote": "Artists create these paintings using a variety of mediums, including their own fingers, or twigs, brushes, nib-pens, and matchsticks."
+        },
+        {
+          "field": "q",
+          "claim": "Madhubani paint is made from natural dyes",
+          "url": "https://en.wikipedia.org/wiki/Madhubani_art",
+          "rev": 1389662265,
+          "quote": "The paint is created using natural dyes and pigments"
+        },
+        {
+          "field": "a",
+          "claim": "Madhubani art is practised in the Mithila region of Nepal and Bihar, so its Indian home state is Bihar",
+          "url": "https://en.wikipedia.org/wiki/Madhubani_art",
+          "rev": 1389662265,
+          "quote": "Madhubani art (also known as Mithila art) is a style of painting practiced in the Mithila region of Nepal and Bihar."
+        },
+        {
+          "field": "hint",
+          "claim": "Madhubani art is also called Mithila art, after the Mithila region that spans Nepal and Bihar",
+          "url": "https://en.wikipedia.org/wiki/Madhubani_art",
+          "rev": 1389662265,
+          "quote": "Madhubani art (also known as Mithila art) is a style of painting practiced in the Mithila region of Nepal and Bihar."
+        },
+        {
+          "field": "note",
+          "claim": "The skill was traditionally passed down in families, mainly by women",
+          "url": "https://en.wikipedia.org/wiki/Madhubani_art",
+          "rev": 1389662265,
+          "quote": "Traditionally, painting was one of the skills that was passed down from generation to generation in the families of the Mithila region, mainly by women."
+        },
+        {
+          "field": "note",
+          "claim": "Artists in Bihar have painted deities on trees to save them from being cut down",
+          "url": "https://www.bbc.com/news/world-asia-india-20422540",
+          "quote": "Artists in India's Bihar state are painting images of Hindu deities on trees to save them from being cut down and to protect the environment."
+        },
+        {
+          "field": "note",
+          "claim": "The tree paintings use the Madhubani art form",
+          "url": "https://www.bbc.com/news/world-asia-india-20422540",
+          "quote": "Using a tribal art form called Madhubani"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "64eef289667f0124"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "art-0002",
+      "cat": "art-crafts",
+      "tier": 1,
+      "format": "qa",
+      "q": "Chikankari, an embroidery style that began as white thread on white cloth, comes from which Indian city?",
+      "a": "Lucknow",
+      "alt": [],
+      "options": [],
+      "hint": "The Gomti river winds through this city.",
+      "note": "A popular origin story credits Mughal empress Noor Jahan with bringing chikankari to India. Lucknow received a GI tag for it in December 2008.",
+      "subjects": [
+        "wd:Q10950828"
+      ],
+      "angle": "city of origin",
+      "time": {
+        "kind": "stable",
+        "why": "The craft's origin and its 2008 GI grant are past facts."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Chikankari began as white-on-white embroidery",
+          "url": "https://en.wikipedia.org/wiki/Chikankari",
+          "rev": 1320285558,
+          "quote": "Chikan began as a type of white-on-white (or whitework) embroidery."
+        },
+        {
+          "field": "a",
+          "claim": "Chikankari is a traditional embroidery style from Lucknow",
+          "url": "https://en.wikipedia.org/wiki/Chikankari",
+          "rev": 1320285558,
+          "quote": "is a traditional embroidery style from Lucknow, India."
+        },
+        {
+          "field": "a",
+          "claim": "Chikankari is Lucknow's craft, for which the city obtained a GI",
+          "url": "https://timesofindia.indiatimes.com/city/lucknow/Chikankari-GI-a-step-towards-international-branding/articleshow/3986050.cms",
+          "quote": "Bagging a Geographical Indication (GI) for chikankari is the first step that Lucknow has taken towards the promotion of the 400-year old art."
+        },
+        {
+          "field": "hint",
+          "claim": "The Gomti river winds through Lucknow",
+          "url": "https://en.wikipedia.org/wiki/Lucknow",
+          "rev": 1387717044,
+          "quote": "The Gomti River, Lucknow's chief geographical feature, meanders through the city"
+        },
+        {
+          "field": "note",
+          "claim": "A popular origin story credits Mughal empress Noor Jahan with introducing chikankari to India",
+          "url": "https://en.wikipedia.org/wiki/Chikankari",
+          "rev": 1320285558,
+          "quote": "The most popular origin story credits Noor Jahan, Mughal empress and wife of Jahangir, for introducing chikankari to India."
+        },
+        {
+          "field": "note",
+          "claim": "Chikankari received GI status in December 2008, recognising Lucknow",
+          "url": "https://en.wikipedia.org/wiki/Chikankari",
+          "rev": 1320285558,
+          "quote": "Geographical Indication Registry (GIR) accorded Geographical Indication (GI) status for chikankari in December 2008, which recognized Lucknow as an exclusive hub of chikankari."
+        },
+        {
+          "field": "note",
+          "claim": "Lucknow got the GI for chikankari in December 2008",
+          "url": "https://timesofindia.indiatimes.com/city/lucknow/Chikankari-GI-a-step-towards-international-branding/articleshow/3986050.cms",
+          "quote": "Lucknow got the GI for chikankari in December, 2008."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "dc5a6f7d18930cbf"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "art-0003",
+      "cat": "art-crafts",
+      "tier": 2,
+      "format": "qa",
+      "q": "Bandha, the ikat of Sambalpuri sarees, has its threads dyed in patterns before they reach the loom. Which state is it from?",
+      "a": "Odisha",
+      "alt": [
+        "Orissa"
+      ],
+      "options": [],
+      "hint": "India's national anthem mentions this region as Utkala.",
+      "note": "Its design process has been called 'poetry on the loom'. Khandua, Pasapali and Kataki sarees are bandha weaves too.",
+      "subjects": [
+        "wd:Q22339240"
+      ],
+      "angle": "state of origin",
+      "time": {
+        "kind": "stable",
+        "why": "The weave's home state does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Sambalpuri sarees are a kind of bandha sari",
+          "url": "https://en.wikipedia.org/wiki/Odisha_Ikat",
+          "rev": 1382772360,
+          "quote": "There are different kinds of bandha saris made in Odisha, notably Khandua, Sambalpuri, Pasapali, Kataki and Manibandhi."
+        },
+        {
+          "field": "q",
+          "claim": "In bandha the threads are tie-dyed to create the design before weaving",
+          "url": "https://en.wikipedia.org/wiki/Odisha_Ikat",
+          "rev": 1382772360,
+          "quote": "It is made through a process of tie-dyeing the warp and weft threads to create the design on the loom prior to weaving."
+        },
+        {
+          "field": "a",
+          "claim": "Bandha is the ikat of Odisha",
+          "url": "https://en.wikipedia.org/wiki/Odisha_Ikat",
+          "rev": 1382772360,
+          "quote": "Odisha Ikat, is a kind of ikat known as Bandhakala and Bandha, a resist dyeing technique, originating from Indian state of Odisha."
+        },
+        {
+          "field": "hint",
+          "claim": "Odisha is mentioned as Utkala in India's national anthem",
+          "url": "https://en.wikipedia.org/wiki/Odisha",
+          "rev": 1388043402,
+          "quote": "The region is also known as Utkaḷa and is mentioned by this name in India's national anthem, Jana Gana Mana."
+        },
+        {
+          "field": "note",
+          "claim": "Its design process has been called poetry on the loom",
+          "url": "https://en.wikipedia.org/wiki/Odisha_Ikat",
+          "rev": 1382772360,
+          "quote": "its design process, which has been called \"poetry on the loom\""
+        },
+        {
+          "field": "note",
+          "claim": "Khandua, Pasapali and Kataki sarees are bandha saris too",
+          "url": "https://en.wikipedia.org/wiki/Odisha_Ikat",
+          "rev": 1382772360,
+          "quote": "There are different kinds of bandha saris made in Odisha, notably Khandua, Sambalpuri, Pasapali, Kataki and Manibandhi."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "5003ce6a1c299190"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "art-0004",
+      "cat": "art-crafts",
+      "tier": 3,
+      "format": "qa",
+      "q": "Mahabalipuram's monolithic rathas and the giant 'Descent of the Ganges' rock relief were carved under which dynasty?",
+      "a": "Pallava dynasty",
+      "alt": [
+        "Pallavas",
+        "Pallava",
+        "Pallava kings"
+      ],
+      "options": [],
+      "hint": "The town's other name, Mamallapuram, comes from Mamalla, another name of King Narasimhavarman I.",
+      "note": "The monuments are a UNESCO World Heritage Site, and the relief is also called Arjuna's Penance.",
+      "subjects": [
+        "wd:Q3522747",
+        "wd:Q466803"
+      ],
+      "angle": "dynasty that built it",
+      "time": {
+        "kind": "stable",
+        "why": "Who built the monuments is settled history."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Mahabalipuram has monolithic ratha temples",
+          "url": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram",
+          "rev": 1388854642,
+          "quote": "ratha temples with monolithic processional chariots"
+        },
+        {
+          "field": "q",
+          "claim": "The Descent of the Ganges is a giant open-air relief at Mahabalipuram",
+          "url": "https://whc.unesco.org/en/list/249",
+          "quote": "giant open-air reliefs such as the famous 'Descent of the Ganges'"
+        },
+        {
+          "field": "a",
+          "claim": "The monuments were built under the Pallava dynasty",
+          "url": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram",
+          "rev": 1388854642,
+          "quote": "The monuments were built during the rule of the Pallava dynasty."
+        },
+        {
+          "field": "a",
+          "claim": "UNESCO says the Pallava kings founded these rock-cut sanctuaries",
+          "url": "https://whc.unesco.org/en/list/249",
+          "quote": "This group of sanctuaries, founded by the Pallava kings, was carved out of rock along the Coromandel coast in the 7th and 8th centuries."
+        },
+        {
+          "field": "hint",
+          "claim": "Mahabalipuram is also called Mamallapuram",
+          "url": "https://en.wikipedia.org/wiki/Mamallapuram",
+          "rev": 1378774037,
+          "quote": "Mamallapuram (also known as Mahabalipuram) is a town"
+        },
+        {
+          "field": "hint",
+          "claim": "The town is named after King Narasimhavarman I, also known as Mamalla",
+          "url": "https://en.wikipedia.org/wiki/Mamallapuram",
+          "rev": 1378774037,
+          "quote": "The town was named after Pallava king Narasimhavarman I, who was also known as Mamalla."
+        },
+        {
+          "field": "note",
+          "claim": "The group of monuments is a UNESCO World Heritage Site",
+          "url": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram",
+          "rev": 1388854642,
+          "quote": "is a UNESCO World Heritage Site"
+        },
+        {
+          "field": "note",
+          "claim": "UNESCO's World Heritage list includes the group",
+          "url": "https://whc.unesco.org/en/list/249",
+          "quote": "Date of Inscription: 1984"
+        },
+        {
+          "field": "note",
+          "claim": "The relief is also called Arjuna's Penance",
+          "url": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram",
+          "rev": 1388854642,
+          "quote": "including one of the largest open-air rock reliefs in the world: the Descent of the Ganges or Arjuna's Penance"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "801d625310a04936"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "art-0005",
+      "cat": "art-crafts",
+      "tier": 5,
+      "format": "qa",
+      "q": "The Ramayana and Mahabharata call silk by a Sanskrit word formed from 'kosh', a silkworm's cocoon. What is the word?",
+      "a": "Kausheya",
+      "alt": [
+        "Kauseya",
+        "Kaushika",
+        "Kausheyam",
+        "Kaushey"
+      ],
+      "options": [],
+      "hint": "The goddess Sita is called by an epithet built on this word, meaning 'one who wears silk garments'.",
+      "note": "Kausheya was a wild variety of ancient Indian silk, and the grammarian Panini explained how the word is formed.",
+      "subjects": [
+        "wd:Q110818514"
+      ],
+      "angle": "Sanskrit word",
+      "time": {
+        "kind": "stable",
+        "why": "The meaning and origin of an ancient word do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Kausheya appears in the Ramayana and the Mahabharata",
+          "url": "https://en.wikipedia.org/wiki/Kausheya",
+          "rev": 1344498701,
+          "quote": "Kausheya is described in a number of literary works, including the Indian Sanskrit epics Ramayana, Mahabharata, and Manusmriti."
+        },
+        {
+          "field": "q",
+          "claim": "The word comes from kosh, the cocoon of a silkworm",
+          "url": "https://en.wikipedia.org/wiki/Kausheya",
+          "rev": 1344498701,
+          "quote": "It is derived from \"kosh\", which means \"cocoon of a silkworm\"."
+        },
+        {
+          "field": "a",
+          "claim": "Kausheya is the Sanskrit word for silk",
+          "url": "https://en.wikipedia.org/wiki/Kausheya",
+          "rev": 1344498701,
+          "quote": "Kaushika or kausheya is a Sanskrit word that literally translates as silk."
+        },
+        {
+          "field": "hint",
+          "claim": "Sita is called Kausheya vasini, one who wears silk garments",
+          "url": "https://en.wikipedia.org/wiki/Kausheya",
+          "rev": 1344498701,
+          "quote": "The Hindu goddess Sita is referred to as \"Kausheya vasini,\" which translates as \"one who wears silk garments\"."
+        },
+        {
+          "field": "note",
+          "claim": "Kausheya was a wild variety of ancient Indian silk",
+          "url": "https://en.wikipedia.org/wiki/Kausheya",
+          "rev": 1344498701,
+          "quote": "Kausheya (kauseya, Kiau-she-ye, Kaushika) was a wild variety of ancient silk from India."
+        },
+        {
+          "field": "note",
+          "claim": "The grammarian Panini gave the word's derivation",
+          "url": "https://en.wikipedia.org/wiki/Kausheya",
+          "rev": 1344498701,
+          "quote": "The derivation of the word is given by the ancient Sanskrit grammarian Pāṇini."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "c5b5dc7c678238c1"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "art-0006",
+      "cat": "art-crafts",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which painter and his students created the artwork for the original handcrafted Constitution of India?",
+      "a": "Nandalal Bose",
+      "alt": [
+        "Nandalal Basu",
+        "Nanda Lal Bose",
+        "Nandlal Bose"
+      ],
+      "options": [],
+      "hint": "He was a pupil of Abanindranath Tagore and became principal of Kala Bhavan at Santiniketan.",
+      "note": "Prem Behari Narain Raizada wrote its calligraphy, and Bose's disciple Beohar Rammanohar Sinha decorated the Preamble page.",
+      "subjects": [
+        "wd:Q3348980"
+      ],
+      "angle": "artist",
+      "time": {
+        "kind": "stable",
+        "why": "Who decorated the original manuscript is settled history."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Bose and his students designed the artwork of the original handcrafted Constitution",
+          "url": "https://web.archive.org/web/20171201041754/http://epaperbeta.timesofindia.com/Article.aspx?eid=31812&articlexml=Nandalal-designed-original-statute-26012017012052",
+          "quote": "the contribution of Nandalal Bose and his students in designing the original handcrafted Constitution of India"
+        },
+        {
+          "field": "a",
+          "claim": "Nandalal Bose decorated the original manuscript of the Constitution of India with his disciple",
+          "url": "https://en.wikipedia.org/wiki/Nandalal_Bose",
+          "rev": 1388526875,
+          "quote": "Along with his disciple Rammanohar, Nandalal Bose took up the task of beautifying/decorating the original manuscript of the Constitution of India."
+        },
+        {
+          "field": "a",
+          "claim": "Bose completed the artwork with his students",
+          "url": "https://web.archive.org/web/20171201041754/http://epaperbeta.timesofindia.com/Article.aspx?eid=31812&articlexml=Nandalal-designed-original-statute-26012017012052",
+          "quote": "Along with his students, Bose had completed the art work. The Preamble page was done by Beohar Rammanohar Sinha."
+        },
+        {
+          "field": "hint",
+          "claim": "Bose was a pupil of Abanindranath Tagore and became principal of Kala Bhavan, Santiniketan",
+          "url": "https://en.wikipedia.org/wiki/Nandalal_Bose",
+          "rev": 1388526875,
+          "quote": "A pupil of Abanindranath Tagore, Bose was known for his \"Indian style\" of painting. He became the principal of Kala Bhavan, Santiniketan in 1921."
+        },
+        {
+          "field": "note",
+          "claim": "Prem Behari Narain Raizada did the calligraphy",
+          "url": "https://web.archive.org/web/20171201041754/http://epaperbeta.timesofindia.com/Article.aspx?eid=31812&articlexml=Nandalal-designed-original-statute-26012017012052",
+          "quote": "with calligraphy by Prem Behari Narain Raizada using a holder and nib"
+        },
+        {
+          "field": "note",
+          "claim": "Beohar Rammanohar Sinha, Bose's disciple, did the Preamble page",
+          "url": "https://web.archive.org/web/20171201041754/http://epaperbeta.timesofindia.com/Article.aspx?eid=31812&articlexml=Nandalal-designed-original-statute-26012017012052",
+          "quote": "Along with his students, Bose had completed the art work. The Preamble page was done by Beohar Rammanohar Sinha."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "ce703f735c0733e1"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "art-0007",
+      "cat": "art-crafts",
+      "tier": 4,
+      "format": "qa",
+      "q": "Woven in many parts of India, what is the coarse cotton tape that forms the bed of a charpai called?",
+      "a": "Niwar",
+      "alt": [
+        "Newar",
+        "Nivar",
+        "Navar",
+        "Nuwar",
+        "Nawar"
+      ],
+      "options": [],
+      "hint": "The same tape is also used on folding beds and in school belts.",
+      "note": "In the Guru Granth Sahib, Kabir lists a niwar bed among luxuries. A weaver of niwar is called a niwar-baf.",
+      "subjects": [
+        "wd:Q105556011"
+      ],
+      "angle": "name of the material",
+      "time": {
+        "kind": "stable",
+        "why": "What the word names does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Niwar is woven in many parts of India",
+          "url": "https://en.wikipedia.org/wiki/Niwar_(cotton_tape)",
+          "rev": 1375780493,
+          "quote": "Gazetters from various states indicate the prevalence of niwar weaving in different parts of India."
+        },
+        {
+          "field": "a",
+          "claim": "Niwar is the coarse cotton tape that forms the web of a charpai",
+          "url": "https://en.wikipedia.org/wiki/Niwar_(cotton_tape)",
+          "rev": 1375780493,
+          "quote": "Niwar is a bed base material for bed frame webbing. It is a kind of coarse cotton tape used to form the web of a charpai (a kind of rope bed)"
+        },
+        {
+          "field": "a",
+          "claim": "Niwar is also spelled newar, nivar, navar or nuwar",
+          "url": "https://en.wikipedia.org/wiki/Niwar_(cotton_tape)",
+          "rev": 1375780493,
+          "quote": "Niwar (also known as newar, niwar, nivar, navār, or nuwār) is a coarse, narrow, thick tape"
+        },
+        {
+          "field": "a",
+          "claim": "Platts' dictionary of Urdu and Hindi gives the word as niwar or nawar, a coarse, broad tape used to lace beds",
+          "url": "https://dsal.uchicago.edu/cgi-bin/app/platts_query.py?qs=niwar&matchtype=default",
+          "quote": "niwār, or नवार nawār (fr. niwārnā, q.v.; — P. also nawār), s.f. Coarse, broad tape (used to lace beds, and to border tents, &c, with)"
+        },
+        {
+          "field": "hint",
+          "claim": "Niwar is used in school belts",
+          "url": "https://en.wikipedia.org/wiki/Niwar_(cotton_tape)",
+          "rev": 1375780493,
+          "quote": "Niwar is also used in school belts"
+        },
+        {
+          "field": "hint",
+          "claim": "Niwar is used in making folding beds",
+          "url": "https://en.wikipedia.org/wiki/Niwar_(cotton_tape)",
+          "rev": 1375780493,
+          "quote": "this material finds extensive application in the manufacturing of furniture such as beds with frames made of either wood or metal, as well as folding beds"
+        },
+        {
+          "field": "note",
+          "claim": "In the Guru Granth Sahib, Kabir lists a niwar bed among luxuries",
+          "url": "https://en.wikipedia.org/wiki/Niwar_(cotton_tape)",
+          "rev": 1375780493,
+          "quote": "In Guru Granth Sahib, the central holy text of Sikhism, the 15th-century saint Kabir lists \"silks and satins and a niwar bed\" as examples of luxury items."
+        },
+        {
+          "field": "note",
+          "claim": "A niwar weaver is called a niwar-baf",
+          "url": "https://en.wikipedia.org/wiki/Niwar_(cotton_tape)",
+          "rev": 1375780493,
+          "quote": "A weaver of this tape is called a niwar-baf"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "2e4cae3025ee7ae0"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "art-0008",
+      "cat": "art-crafts",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Hindu god appears in several overlapping forms in the Parel Relief, a stone carving found during roadworks in Mumbai?",
+      "a": "Shiva",
+      "alt": [
+        "Siva",
+        "Shiv",
+        "Lord Shiva",
+        "Mahadeva",
+        "Mahadev",
+        "Mahesha",
+        "Mahesh",
+        "Maheshvara",
+        "Maheshwar",
+        "Shankara",
+        "Shankar",
+        "Shambhu",
+        "Rudra",
+        "Hara",
+        "Neelakanta",
+        "Neelkanth",
+        "Bholenath"
+      ],
+      "options": [],
+      "hint": "The same god is the focus of the cave temples on Elephanta Island in Mumbai Harbour.",
+      "note": "It is thought to have fallen from a boat into what was then shallow water. Apparently at the insistence of an excited crowd, it was moved to the nearby Baradevi Temple.",
+      "subjects": [
+        "wd:Q84135942",
+        "wd:Q11378"
+      ],
+      "angle": "deity depicted",
+      "time": {
+        "kind": "stable",
+        "why": "The subject of an old carving does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Parel Relief was found in Parel, a neighbourhood of Mumbai, while a road was being built",
+          "url": "https://en.wikipedia.org/wiki/Parel_Relief",
+          "rev": 1354084081,
+          "quote": "It was found in Parel, once one of the Seven Islands of Bombay, and now a neighbourhood of Mumbai, when a road was being constructed in 1931."
+        },
+        {
+          "field": "q",
+          "claim": "The relief shows the god several times, as a central image surrounded by other images of him that overlap",
+          "url": "https://en.wikipedia.org/wiki/Parel_Relief",
+          "rev": 1354084081,
+          "quote": "shows Shiva seven times, with a central image surrounded by six other Shiva images which overlap with each other"
+        },
+        {
+          "field": "a",
+          "claim": "The Parel Relief depicts the Hindu god Shiva",
+          "url": "https://en.wikipedia.org/wiki/Parel_Relief",
+          "rev": 1354084081,
+          "quote": "The Parel Relief or Parel Shiva is an important monolithic relief of the Hindu god Shiva"
+        },
+        {
+          "field": "a",
+          "claim": "Shiva's other names include Mahadeva, Mahesha, Maheshvara, Shankara, Shambhu, Rudra and Hara",
+          "url": "https://en.wikipedia.org/wiki/Shiva",
+          "rev": 1388895197,
+          "quote": "Shiva is known by many names such as Viswanatha (lord of the universe), Mahadeva, Mahandeo, Mahasu, Mahesha, Maheshvara, Shankara, Shambhu, Rudra, Hara, Trilochana"
+        },
+        {
+          "field": "a",
+          "claim": "Shiva is also called Neelakanta",
+          "url": "https://en.wikipedia.org/wiki/Shiva",
+          "rev": 1388895197,
+          "quote": "Hara, Trilochana, Devendra (chief of the gods), Neelakanta, Subhankara"
+        },
+        {
+          "field": "a",
+          "claim": "Bholenath is a popular Hindi form of an epithet of Shiva",
+          "url": "https://en.wikipedia.org/wiki/Bholenath",
+          "rev": 1301749677,
+          "quote": "also popularly rendered Bholenath due to Hindi influence, is an epithet of the Hindu god Shiva"
+        },
+        {
+          "field": "hint",
+          "claim": "The Elephanta cave temples are mainly dedicated to the same god",
+          "url": "https://en.wikipedia.org/wiki/Elephanta_Caves",
+          "rev": 1388217302,
+          "quote": "The Elephanta Caves form a collection of cave temples predominantly dedicated to the Hindu god Shiva"
+        },
+        {
+          "field": "hint",
+          "claim": "The Elephanta Caves are on Elephanta Island in Mumbai Harbour",
+          "url": "https://en.wikipedia.org/wiki/Elephanta_Caves",
+          "rev": 1388217302,
+          "quote": "They are located on Elephanta Island, or Gharapuri (literally meaning \"the city of the caves\"), in Mumbai Harbour"
+        },
+        {
+          "field": "note",
+          "claim": "It is thought to have fallen from a boat into what was then shallow water",
+          "url": "https://en.wikipedia.org/wiki/Parel_Relief",
+          "rev": 1354084081,
+          "quote": "It is thought that it fell from a boat into what would then have been shallow water"
+        },
+        {
+          "field": "note",
+          "claim": "Apparently at the insistence of an excited crowd, it was moved to the nearby Baradevi Temple",
+          "url": "https://en.wikipedia.org/wiki/Parel_Relief",
+          "rev": 1354084081,
+          "quote": "Apparently at the insistence of an excited crowd that gathered, it was moved to the nearby Baradevi Temple"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "807bb19b6f89af8d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    }
+  ]
+}

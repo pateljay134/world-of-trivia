@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "cat": "languages-words",
+  "count": 9,
+  "questions": [
+    {
+      "id": "lng-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which country's languages gave English 'shampoo', 'bungalow' and 'jungle'?",
+      "a": "India",
+      "alt": [
+        "Bharat",
+        "Hindustan",
+        "British India"
+      ],
+      "hint": "'Shampoo' first meant a massage, and it entered English in the colonial era.",
+      "note": "'Jungle' comes from the Sanskrit 'jangala', meaning rough and arid; 'bungalow' meant a house in the Bengal style.",
+      "subjects": [
+        "wd:Q180204",
+        "wd:Q850107",
+        "wd:Q191086",
+        "wd:Q668"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Shampoo"
+    },
+    {
+      "id": "lng-0002",
+      "tier": 1,
+      "format": "translate",
+      "q": "Which 2007 Hindi film's title literally means 'Stars on the Earth'?",
+      "a": "Taare Zameen Par",
+      "alt": [
+        "Tare Zameen Par",
+        "Taare Zamin Par"
+      ],
+      "hint": "Aamir Khan directed it and plays an art teacher in it.",
+      "note": "Taare means stars, zameen means earth or ground, and par means on. The film follows Ishaan, a gifted boy whose art teacher spots his dyslexia.",
+      "subjects": [
+        "wd:Q1043614"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Taare_Zameen_Par"
+    },
+    {
+      "id": "lng-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "Hindi is an Indo-Aryan language. To which language family does Tamil belong?",
+      "a": "Dravidian",
+      "alt": [
+        "Dravidian languages",
+        "Dravidian family"
+      ],
+      "hint": "Telugu, Kannada and Malayalam belong to the same family.",
+      "note": "Tamil is spoken mainly in Tamil Nadu and Puducherry in India, and in northern and eastern Sri Lanka.",
+      "subjects": [
+        "wd:Q5885",
+        "wd:Q33311",
+        "wd:Q1568"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Tamil_language"
+    },
+    {
+      "id": "lng-0004",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which ancient script, ancestor of Devanagari, did East India Company official James Prinsep decipher?",
+      "a": "Brahmi",
+      "alt": [
+        "Brahmi script",
+        "Brāhmī",
+        "Ashokan Brahmi"
+      ],
+      "hint": "Many of Emperor Ashoka's rock-cut edicts are written in it.",
+      "note": "Prinsep noticed Sanchi donor inscriptions ending in the same two letters and read them as 'danam', Sanskrit for 'gift'.",
+      "subjects": [
+        "wd:Q185083",
+        "wd:Q740234"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Brahmi_script"
+    },
+    {
+      "id": "lng-0005",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Kannada lexicographer wrote 'Igo Kannada', a Prajavani newspaper column later collected as a dictionary of idioms?",
+      "a": "G. Venkatasubbiah",
+      "alt": [
+        "G. Venkatasubbaiah",
+        "Ganjam Venkatasubbiah",
+        "Ganjam Venkatasubbaiah",
+        "Venkatasubbiah",
+        "Venkatasubbaiah",
+        "GV"
+      ],
+      "hint": "He was chief editor of the monumental 'Kannada-Kannada Nighantu' dictionary.",
+      "note": "He was popularly called a 'walking encyclopedia of Kannada language and culture'.",
+      "subjects": [
+        "wd:Q4273064"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.thehindu.com/todays-paper/tp-features/tp-fridayreview/Kannada-is-the-elixir-of-his-life/article15526282.ece"
+    },
+    {
+      "id": "lng-0006",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which script did Pandit Raghunath Murmu invent for writing the Santali language?",
+      "a": "Ol Chiki",
+      "alt": [
+        "Ol Chiki script",
+        "Ol Ciki",
+        "Ol Chemet",
+        "Ol Cemet"
+      ],
+      "hint": "Its name joins the Santali words for 'writing' and 'symbol'.",
+      "note": "Each letter's shape reflects its name, a word for an object or action. Santali Wikipedia is written in it.",
+      "subjects": [
+        "wd:Q201688",
+        "wd:Q2127253",
+        "wd:Q33965"
+      ],
+      "added": "2026-12-06",
+      "src": "https://timesofindia.indiatimes.com/city/bhubaneswar/Naveen-declares-birthday-of-Raghunath-Murmu-a-holiday/articleshow/52329861.cms"
+    },
+    {
+      "id": "lng-0007",
+      "tier": 2,
+      "format": "qa",
+      "q": "The name 'Himalaya' joins two Sanskrit words. What is its English meaning?",
+      "a": "Abode of snow",
+      "alt": [
+        "Home of snow",
+        "Abode of the snow",
+        "Dwelling of snow",
+        "House of snow",
+        "Abode of frost",
+        "Abode of ice",
+        "Abode of cold"
+      ],
+      "hint": "Its second word also ends the name of the state Meghalaya.",
+      "note": "The name was once transcribed 'Himmaleh', as in Emily Dickinson's poetry and Henry David Thoreau's essays.",
+      "subjects": [
+        "wd:Q5451"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Himalayas"
+    },
+    {
+      "id": "lng-0008",
+      "tier": 3,
+      "format": "qa",
+      "q": "Hindi 'cheeta' gave English 'cheetah'. What does its Sanskrit root, 'chitra', mean in this name?",
+      "a": "Spotted, or variegated",
+      "alt": [
+        "Spotted",
+        "Spot",
+        "Spots",
+        "Variegated",
+        "Speckled",
+        "Painted",
+        "Adorned",
+        "Bright",
+        "Multicoloured"
+      ],
+      "hint": "The chital deer's name has a similar origin.",
+      "note": "Cheetahs were once trained to hunt in India and the Arabian Peninsula.",
+      "subjects": [
+        "wd:Q23907"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.collinsdictionary.com/dictionary/english/cheetah"
+    },
+    {
+      "id": "lng-0009",
+      "tier": 3,
+      "format": "qa",
+      "q": "In Kannada, one stage of the language is called 'Halegannada'. What does the name mean?",
+      "a": "Old Kannada",
+      "alt": [
+        "Old",
+        "Ancient Kannada"
+      ],
+      "hint": "The Pampa Bharata, an epic by the poet Pampa, is written in it.",
+      "note": "'Hale' is Kannada for old. This stage was often revived in courtly literature, as Kesiraja's grammar Shabdamanidarpana remained the standard for literary Kannada into the early modern period.",
+      "subjects": [
+        "wd:Q15723156"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Old_Kannada"
+    }
+  ]
+}

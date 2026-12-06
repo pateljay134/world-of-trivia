@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "preview": false,
-  "total": 331,
+  "total": 437,
   "cats": {
     "bollywood-retro": {
       "count": 10,
@@ -540,121 +540,139 @@
       "newest": null
     },
     "bengali-cinema": {
-      "count": 0,
+      "count": 9,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
+        "1": 1,
+        "2": 2,
+        "3": 2,
+        "4": 4,
         "5": 0
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/bengali-cinema.json"
+      ],
+      "hash": "d052458193ba",
+      "newest": "2026-12-06"
     },
     "marathi-cinema": {
-      "count": 0,
+      "count": 10,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/marathi-cinema.json"
+      ],
+      "hash": "27890aa7c69b",
+      "newest": "2026-12-06"
     },
     "indian-tv": {
-      "count": 0,
+      "count": 10,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/indian-tv.json"
+      ],
+      "hash": "2096945e7253",
+      "newest": "2026-12-06"
     },
     "cartoons-comics": {
-      "count": 0,
+      "count": 10,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 2,
+        "3": 3,
+        "4": 1,
+        "5": 2
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/cartoons-comics.json"
+      ],
+      "hash": "de7d6dfd5211",
+      "newest": "2026-12-06"
     },
     "classical-arts": {
-      "count": 0,
+      "count": 7,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 1,
+        "3": 2,
+        "4": 1,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/classical-arts.json"
+      ],
+      "hash": "9889d680e807",
+      "newest": "2026-12-06"
     },
     "indie-pop-folk": {
-      "count": 0,
+      "count": 9,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 1,
+        "5": 2
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/indie-pop-folk.json"
+      ],
+      "hash": "3666d530b5e3",
+      "newest": "2026-12-06"
     },
     "states-cities": {
-      "count": 0,
+      "count": 8,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 1,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/states-cities.json"
+      ],
+      "hash": "fade129122d8",
+      "newest": "2026-12-06"
     },
     "monuments-heritage": {
-      "count": 0,
+      "count": 9,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 1,
+        "2": 3,
+        "3": 2,
+        "4": 2,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/monuments-heritage.json"
+      ],
+      "hash": "04cafe1e5efb",
+      "newest": "2026-12-06"
     },
     "nature-wildlife": {
-      "count": 0,
+      "count": 8,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 1,
+        "2": 2,
+        "3": 1,
+        "4": 2,
+        "5": 2
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/nature-wildlife.json"
+      ],
+      "hash": "67a847ecfa3b",
+      "newest": "2026-12-06"
     },
     "space-isro": {
       "count": 7,
@@ -672,43 +690,49 @@
       "newest": "2026-12-06"
     },
     "languages-words": {
-      "count": 0,
+      "count": 9,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
+        "1": 2,
+        "2": 2,
+        "3": 3,
         "4": 0,
-        "5": 0
+        "5": 2
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/languages-words.json"
+      ],
+      "hash": "22873d7fa965",
+      "newest": "2026-12-06"
     },
     "literature-books": {
-      "count": 0,
+      "count": 9,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 1,
+        "2": 3,
+        "3": 2,
+        "4": 1,
+        "5": 2
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/literature-books.json"
+      ],
+      "hash": "8ec5ac290b57",
+      "newest": "2026-12-06"
     },
     "art-crafts": {
-      "count": 0,
+      "count": 8,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 1,
+        "3": 2,
+        "4": 2,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/art-crafts.json"
+      ],
+      "hash": "a8e8b3d34ab2",
+      "newest": "2026-12-06"
     }
   },
   "shared": {

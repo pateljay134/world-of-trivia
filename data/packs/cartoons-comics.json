@@ -1,0 +1,202 @@
+{
+  "schema": 1,
+  "cat": "cartoons-comics",
+  "count": 10,
+  "questions": [
+    {
+      "id": "cmc-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "In the cartoon Chhota Bheem, which sweet is Bheem's favourite food and powers up his strength?",
+      "a": "Laddu",
+      "alt": [
+        "Laddoo",
+        "Ladoo",
+        "Laddoos",
+        "Ladoos",
+        "Laddus",
+        "Ladu"
+      ],
+      "hint": "Chutki's mother, Tuntun Mausi, sells them in her sweet shop.",
+      "note": "Hyderabad's Green Gold Animation created the show, which first aired on Pogo in 2008.",
+      "subjects": [
+        "wd:Q3530198",
+        "wd:Q1759289"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Chhota_Bheem"
+    },
+    {
+      "id": "cmc-0002",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which comic-book hero created by cartoonist Pran is famous for the saying that his brain works faster than a computer?",
+      "a": "Chacha Chaudhary",
+      "alt": [
+        "Chacha Choudhary",
+        "Chacha Chowdhary",
+        "Chacha Chaudhry"
+      ],
+      "hint": "A giant alien from Jupiter named Sabu lives with him.",
+      "note": "He wears a red turban and carries a wooden stick, and his faithful street dog is called Rocket.",
+      "subjects": [
+        "wd:Q3635511",
+        "wd:Q7238289"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Chacha_Chaudhary"
+    },
+    {
+      "id": "cmc-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "Anant Pai started which comic series in 1967 so that Indian children would learn about their own epics and heritage?",
+      "a": "Amar Chitra Katha",
+      "alt": [
+        "ACK",
+        "ACK Comics",
+        "Amar Chitra Katha comics"
+      ],
+      "hint": "Pai himself wrote its comic telling the story of Krishna.",
+      "note": "By the popular story, Pai was spurred by a Doordarshan quiz whose contestants knew Greek myths but could not say who Rama's mother was in the Ramayana.",
+      "subjects": [
+        "wd:Q3595277",
+        "wd:Q3518958"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.thehindu.com/books/Amar-Chitra-Katha-creator-Anant-Pai-passes-away/article15458443.ece"
+    },
+    {
+      "id": "cmc-0004",
+      "tier": 2,
+      "format": "qa",
+      "q": "Suppandi and Shikari Shambu are favourite characters of which Indian children's comic magazine?",
+      "a": "Tinkle",
+      "alt": [
+        "Tinkle magazine",
+        "Tinkle Comics"
+      ],
+      "hint": "Kalia the Crow and Tantri the Mantri also appear in it.",
+      "note": "Suppandi, the lovable simpleton, was created by a reader and arrived at Tinkle through a write-in contest.",
+      "subjects": [
+        "wd:Q4357845",
+        "wd:Q7644416",
+        "wd:Q7496547"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.thehindu.com/books/childrens-magazine-tinkle-turns-40/article33084075.ece"
+    },
+    {
+      "id": "cmc-0005",
+      "tier": 3,
+      "format": "qa",
+      "q": "Who wrote the lyrics of 'Jungle Jungle Baat Chali Hai', the Hindi title song of the Jungle Book cartoon shown on Doordarshan?",
+      "a": "Gulzar",
+      "alt": [
+        "Sampooran Singh Kalra"
+      ],
+      "hint": "He won an Oscar for the lyrics of 'Jai Ho' from Slumdog Millionaire.",
+      "note": "Vishal Bhardwaj composed the tune, and the pair re-recorded it for the Indian release of Disney's The Jungle Book (2016).",
+      "subjects": [
+        "wd:Q2296189",
+        "wd:Q468339"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/The_Jungle_Book_(1989_TV_series)"
+    },
+    {
+      "id": "cmc-0006",
+      "tier": 3,
+      "format": "qa",
+      "q": "In the cartoon Motu Patlu, which main villain keeps trying to become a big gangster but always fails?",
+      "a": "John the Don",
+      "alt": [
+        "John",
+        "John Don"
+      ],
+      "hint": "His two henchmen are called Number 1 and Number 2.",
+      "note": "The Nickelodeon show is adapted from a classic comic strip in Lotpot, where artist Kripa Shankar Bhardwaj created Motu and Patlu.",
+      "subjects": [
+        "wd:Q6918728"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Motu_Patlu"
+    },
+    {
+      "id": "cmc-0007",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which low-cost airline had R. K. Laxman's Common Man, the silent witness of his cartoons, as its mascot?",
+      "a": "Air Deccan",
+      "alt": [
+        "Simplifly Deccan"
+      ],
+      "hint": "Captain G. R. Gopinath founded it.",
+      "note": "The Common Man appeared in Laxman's daily strip You Said It in The Times of India.",
+      "subjects": [
+        "wd:Q7727013",
+        "wd:Q48723676",
+        "wd:Q3519488"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/The_Common_Man"
+    },
+    {
+      "id": "cmc-0008",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which 2014 Punjabi animated film tells the story of the four sons of Guru Gobind Singh, the tenth Sikh Guru?",
+      "a": "Chaar Sahibzaade",
+      "alt": [
+        "Char Sahibzaade",
+        "Chaar Sahibzade",
+        "Char Sahibzade"
+      ],
+      "hint": "Om Puri narrated it.",
+      "note": "Harry Baweja wrote and directed it, and because of its religious subject the other voice artists stayed anonymous.",
+      "subjects": [
+        "wd:Q18534280"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.hindustantimes.com/chandigarh/chaar-sahibzaade-sequel-in-the-making-will-take-two-years/story-4XzVS2rJE5EJQnT61xA2OP.html"
+    },
+    {
+      "id": "cmc-0009",
+      "tier": 5,
+      "format": "qa",
+      "q": "Who produced and directed the Indo-Japanese anime film Ramayana: The Legend of Prince Rama?",
+      "a": "Yugo Sako",
+      "alt": [
+        "Sako",
+        "Yūgo Sakō",
+        "Yugo Sakō"
+      ],
+      "hint": "He came upon the epic while making a documentary on archaeological digs in Uttar Pradesh.",
+      "note": "Indian animator Ram Mohan co-directed it, and a 4K version reached Indian cinemas on 24 January 2025.",
+      "subjects": [
+        "wd:Q3418385",
+        "wd:Q16019545"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Ramayana:_The_Legend_of_Prince_Rama"
+    },
+    {
+      "id": "cmc-0010",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Indrajal Comics hero, created by Aabid Surti, set up a citizens' force to help police fight dacoits?",
+      "a": "Bahadur",
+      "alt": [
+        "Bahadur (comics)"
+      ],
+      "hint": "He wore a saffron kurta with jeans.",
+      "note": "Bahadur first appeared in 1976; Surti says his publisher wanted an Indian hero to take on foreign comics such as The Phantom and Mandrake.",
+      "subjects": [
+        "wd:Q4842241",
+        "wd:Q9457"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Bahadur_(comics)"
+    }
+  ]
+}

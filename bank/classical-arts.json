@@ -1,0 +1,657 @@
+{
+  "category": "classical-arts",
+  "next": 8,
+  "questions": [
+    {
+      "id": "cls-0001",
+      "cat": "classical-arts",
+      "tier": 1,
+      "format": "qa",
+      "q": "At India's independence in 1947, Hindustani maestro Bismillah Khan played which instrument at Delhi's Red Fort?",
+      "a": "Shehnai",
+      "alt": [
+        "Shenai",
+        "Shehnaai",
+        "Sahnai"
+      ],
+      "options": [],
+      "hint": "A reed woodwind, it was mostly a folk and ceremonial instrument until he brought it to the concert stage.",
+      "note": "His 1937 performance at the All India Music Conference in Calcutta brought the shehnai to centre stage.",
+      "subjects": [
+        "wd:Q379707",
+        "wd:Q847911"
+      ],
+      "angle": "instrument (Independence Day 1947 performance)",
+      "time": {
+        "kind": "stable",
+        "why": "A historical performance in 1947."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "He performed at Delhi's Red Fort at India's independence on 15 August 1947.",
+          "url": "https://en.wikipedia.org/wiki/Bismillah_Khan",
+          "rev": 1388903945,
+          "quote": "Owing to his fame, he was selected to perform for the ceremony at Delhi's historic Red Fort as the Indian flag unfurled at the hour of India's independence on 15 August 1947."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: he played at Delhi's Red Fort at India's independence in 1947.",
+          "url": "https://news.bbc.co.uk/1/hi/world/south_asia/5270968.stm",
+          "quote": "Among the high points in his career was when he played at Delhi's Red Fort on the eve of India's Independence in 1947."
+        },
+        {
+          "field": "q",
+          "claim": "He was a Hindustani classical musician.",
+          "url": "https://en.wikipedia.org/wiki/Bismillah_Khan",
+          "rev": 1388903945,
+          "quote": "His virtuosity made him a leading Hindustani classical music artist."
+        },
+        {
+          "field": "a",
+          "claim": "The instrument he played at the Red Fort in 1947 was the shehnai.",
+          "url": "https://en.wikipedia.org/wiki/Bismillah_Khan",
+          "rev": 1388903945,
+          "quote": "Was invited by then Prime Minister of India Pandit Jawaharlal Nehru to play shehnai on the first Independence Day (15 August 1947) in Delhi's Red Fort."
+        },
+        {
+          "field": "hint",
+          "claim": "The shehnai is a reed woodwind instrument.",
+          "url": "https://en.wikipedia.org/wiki/Bismillah_Khan",
+          "rev": 1388903945,
+          "quote": "was an Indian musician credited with popularizing the shehnai, a reeded woodwind instrument."
+        },
+        {
+          "field": "hint",
+          "claim": "It was a folk and ceremonial instrument until he brought it to the concert stage.",
+          "url": "https://en.wikipedia.org/wiki/Bismillah_Khan",
+          "rev": 1388903945,
+          "quote": "While the shehnai had importance as a folk instrument played primarily by musicians schooled in traditional ceremonies, Khan elevated its status and brought it to the concert stage."
+        },
+        {
+          "field": "note",
+          "claim": "His 1937 performance at the All India Music Conference in Calcutta brought the shehnai to centre stage.",
+          "url": "https://news.bbc.co.uk/1/hi/world/south_asia/5270968.stm",
+          "quote": "Khan's 1937 performance at the All India Music Conference in the eastern city of Calcutta brought shehnai to the centre stage of Indian classical music."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: he got his first major break at the All India Music Conference in Calcutta in 1937.",
+          "url": "https://en.wikipedia.org/wiki/Bismillah_Khan",
+          "rev": 1388903945,
+          "quote": "He got his first major break in 1937, when he played at a concert at All India Music Conference in Kolkata or Calcutta."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "f02a0e8b2df8591e"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "cls-0002",
+      "cat": "classical-arts",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Indian classical dance is known for tribhanga, an S-shaped pose with the torso bent one way and the head and hips the other?",
+      "a": "Odissi",
+      "alt": [
+        "Orissi"
+      ],
+      "options": [],
+      "hint": "Guru Kelucharan Mohapatra was one of the gurus who revived it.",
+      "note": "Jayadeva's Gitagovinda shaped the focus and growth of modern Odissi.",
+      "subjects": [
+        "wd:Q2014687",
+        "wd:Q1088342"
+      ],
+      "angle": "signature pose",
+      "time": {
+        "kind": "stable",
+        "why": "A defining feature of a classical dance form."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Tribhanga is an S-shaped bend with the torso one way and the head and hips the other.",
+          "url": "https://en.wikipedia.org/wiki/Odissi",
+          "rev": 1388882291,
+          "quote": "Tribhanga – is an S-shaped three-fold bending of body, with torso deflecting in one direction while the head and hips deflecting in the opposite direction of torso."
+        },
+        {
+          "field": "a",
+          "claim": "Tribhanga postures are distinctive to Odissi.",
+          "url": "https://en.wikipedia.org/wiki/Odissi",
+          "rev": 1388882291,
+          "quote": "tribhanga postures developed most in and are distinctive to Odissi, and they are found in historic Hindu temple reliefs."
+        },
+        {
+          "field": "hint",
+          "claim": "Kelucharan Mohapatra was one of the gurus who revived Odissi.",
+          "url": "https://en.wikipedia.org/wiki/Odissi",
+          "rev": 1388882291,
+          "quote": "Kelucharan Mohapatra, Pankaj Charan Das, Deba Prasad Das and Raghunath Dutta were the four major gurus who revived Odissi in the late forties and early fifties."
+        },
+        {
+          "field": "note",
+          "claim": "Jayadeva's Gitagovinda influenced the focus and growth of modern Odissi.",
+          "url": "https://en.wikipedia.org/wiki/Odissi",
+          "rev": 1388882291,
+          "quote": "particularly of divine love inspired Gitagovinda by 12th-century Jayadeva influenced the focus and growth of modern Odissi."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "2822558e8d39b34c"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "cls-0003",
+      "cat": "classical-arts",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which classical dancer founded the Darpana Academy of Performing Arts in Ahmedabad?",
+      "a": "Mrinalini Sarabhai",
+      "alt": [
+        "Mrinalini Vikram Sarabhai"
+      ],
+      "options": [],
+      "hint": "She studied at Shantiniketan and was an expert in Bharatanatyam and Kathakali.",
+      "note": "She received the Padma Shri in 1965 and the Padma Bhushan in 1992.",
+      "subjects": [
+        "wd:Q3595821",
+        "wd:Q5224205"
+      ],
+      "angle": "founder of an institution",
+      "time": {
+        "kind": "stable",
+        "why": "Who founded the academy cannot change. The founding year is left out because sources differ (1948 or 1949)."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "She founded the Darpana Academy of Performing Arts in Ahmedabad.",
+          "url": "https://en.wikipedia.org/wiki/Mrinalini_Sarabhai",
+          "rev": 1387725358,
+          "quote": "She was the founder and director of the Darpana Academy of Performing Arts, an institute for imparting training in dance, drama, music and puppetry, in the city of Ahmedabad."
+        },
+        {
+          "field": "a",
+          "claim": "Mrinalini Sarabhai was an Indian classical dancer.",
+          "url": "https://en.wikipedia.org/wiki/Mrinalini_Sarabhai",
+          "rev": 1387725358,
+          "quote": "Mrinalini Vikram Sarabhai (11 May 1918 – 21 January 2016) was an Indian classical dancer, choreographer and instructor."
+        },
+        {
+          "field": "a",
+          "claim": "Second source: Mrinalini Sarabhai was a renowned Indian classical dancer.",
+          "url": "https://www.thehindu.com/entertainment/dance/google-doodle-who-is-mrinalini-sarabhai/article23847723.ece",
+          "quote": "commemorated the 100th birth anniversary of Mrinalini Sarabhai, a renowned Indian classical dancer, with a doodle."
+        },
+        {
+          "field": "a",
+          "claim": "Second source: she founded the Darpana Academy of Performing Arts.",
+          "url": "https://www.thehindu.com/entertainment/dance/google-doodle-who-is-mrinalini-sarabhai/article23847723.ece",
+          "quote": "She was an expert on two south Indian dance forms of Bharatanatyam and Kathakali, founded the Darpana Academy of Performing Arts"
+        },
+        {
+          "field": "hint",
+          "claim": "She studied at Shantiniketan.",
+          "url": "https://www.thehindu.com/entertainment/dance/google-doodle-who-is-mrinalini-sarabhai/article23847723.ece",
+          "quote": "She also studied at Shantiniketan in India before enrolling at the American Academy of Dramatic Arts."
+        },
+        {
+          "field": "hint",
+          "claim": "She was an expert in Bharatanatyam and Kathakali.",
+          "url": "https://www.thehindu.com/entertainment/dance/google-doodle-who-is-mrinalini-sarabhai/article23847723.ece",
+          "quote": "She was an expert on two south Indian dance forms of Bharatanatyam and Kathakali, founded the Darpana Academy of Performing Arts"
+        },
+        {
+          "field": "note",
+          "claim": "She received the Padma Shri in 1965 and the Padma Bhushan in 1992.",
+          "url": "https://www.thehindu.com/entertainment/dance/google-doodle-who-is-mrinalini-sarabhai/article23847723.ece",
+          "quote": "She received the Padma Shri in 1965, Padma Bhushan in 1992"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: Padma Bhushan in 1992, Padma Shri in 1965.",
+          "url": "https://en.wikipedia.org/wiki/Mrinalini_Sarabhai",
+          "rev": 1387725358,
+          "quote": "She received Padma Bhushan in 1992 and Padma Shri in 1965."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "99c4d497d9fd0cd0"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "cls-0004",
+      "cat": "classical-arts",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Hindustani sitar maestro received the Bharat Ratna, India's highest civilian honour, in 1999?",
+      "a": "Ravi Shankar",
+      "alt": [
+        "Pandit Ravi Shankar",
+        "Pt. Ravi Shankar"
+      ],
+      "options": [],
+      "hint": "He played at the Woodstock festival.",
+      "note": "He collaborated with violinist Yehudi Menuhin on West Meets East, and jazz saxophonist John Coltrane named his son Ravi after him.",
+      "subjects": [
+        "wd:Q103774",
+        "wd:Q322132"
+      ],
+      "angle": "award (Bharat Ratna 1999)",
+      "time": {
+        "kind": "stable",
+        "why": "An award given in 1999 cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Ravi Shankar was a sitar virtuoso and a leading exponent of Hindustani classical music.",
+          "url": "https://en.wikipedia.org/wiki/Ravi_Shankar",
+          "rev": 1388158375,
+          "quote": "Ravi Shankar was born in Banaras. A sitar virtuoso, he was, together with sarod virtuoso Ali Akbar Khan, among the most prominent exponents of Hindustani classical music"
+        },
+        {
+          "field": "q",
+          "claim": "He received the Bharat Ratna, India's highest civilian honour, in 1999.",
+          "url": "https://en.wikipedia.org/wiki/Ravi_Shankar",
+          "rev": 1388158375,
+          "quote": "He was awarded India's highest civilian honour, the Bharat Ratna, in 1999."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: Shankar received the Bharat Ratna in 1999.",
+          "url": "https://www.bbc.com/news/world-asia-india-20690632",
+          "quote": "In 1999, Shankar was awarded the highest civilian citation in India - the Bharat Ratna, or Jewel of India."
+        },
+        {
+          "field": "hint",
+          "claim": "He performed at the Woodstock festival.",
+          "url": "https://en.wikipedia.org/wiki/Ravi_Shankar",
+          "rev": 1388158375,
+          "quote": "He performed at the Woodstock Festival in August 1969, and found he disliked the venue."
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: he played at Woodstock.",
+          "url": "https://www.bbc.com/news/world-asia-india-20690632",
+          "quote": "He played at Woodstock and the 1967 Monterey Pop festival"
+        },
+        {
+          "field": "note",
+          "claim": "West Meets East was a collaboration between Shankar and violinist Yehudi Menuhin.",
+          "url": "https://en.wikipedia.org/wiki/Ravi_Shankar",
+          "rev": 1388158375,
+          "quote": "Shankar won a Grammy Award for Best Chamber Music Performance for West Meets East, a collaboration with Yehudi Menuhin."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: he collaborated with violinist Yehudi Menuhin.",
+          "url": "https://www.bbc.com/news/world-asia-india-20690632",
+          "quote": "also collaborated with violinist Yehudi Menuhin"
+        },
+        {
+          "field": "note",
+          "claim": "John Coltrane named his son Ravi after Shankar.",
+          "url": "https://en.wikipedia.org/wiki/Ravi_Shankar",
+          "rev": 1388158375,
+          "quote": "American jazz saxophonist John Coltrane named his son Ravi Coltrane after Shankar."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "4bb98903acfd8f81"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "cls-0005",
+      "cat": "classical-arts",
+      "tier": 2,
+      "format": "qa",
+      "q": "Gaddam Padmaja Reddy won the Sangeet Natak Akademi Award for which classical dance from Andhra Pradesh?",
+      "a": "Kuchipudi",
+      "alt": [
+        "Kuchipudi dance"
+      ],
+      "options": [],
+      "hint": "The dance takes its name from a village in Krishna district.",
+      "note": "Her ballets take on contemporary social issues as well as mythological themes.",
+      "subjects": [
+        "wd:Q31496209",
+        "wd:Q1145471"
+      ],
+      "angle": "dance form of a dancer",
+      "time": {
+        "kind": "stable",
+        "why": "A past award and the dancer's art form do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "She received the Sangeet Natak Akademi Award for her contributions to Kuchipudi.",
+          "url": "https://en.wikipedia.org/wiki/Gaddam_Padmaja_Reddy",
+          "rev": 1388002589,
+          "quote": "She was awarded the Sangeet Natak Akademi Award, the highest award in arts in India, for her contributions to Kuchipudi in 2015"
+        },
+        {
+          "field": "q",
+          "claim": "Second source (the Akademi's own awardee citation): she received the Sangeet Natak Akademi Award for Kuchipudi.",
+          "url": "https://sangeetnatak.gov.in/public/uploads/awardees/docs/G_Padmaja_Reddy.pdf",
+          "quote": "Shrimati G. Padmaja Reddy receives the Sangeet Natak Akademi Award for her contribution to Kuchipudi."
+        },
+        {
+          "field": "q",
+          "claim": "Third source: she was selected for the Akademi Award for Kuchipudi.",
+          "url": "https://www.millenniumpost.in/sangeet-natak-akademi-announces-winners-140154",
+          "quote": "nine eminent artists have been selected for the Akademi awards 2015, such as Ranganayaki Jayaraman for Bharatanatyam; K Kunhiraman Nair for Kathakali; G Padmaja Reddy for Kuchipudi Dance"
+        },
+        {
+          "field": "a",
+          "claim": "Gaddam Padmaja Reddy is a Kuchipudi exponent.",
+          "url": "https://en.wikipedia.org/wiki/Gaddam_Padmaja_Reddy",
+          "rev": 1388002589,
+          "quote": "Gaddam Padmaja Reddy (born 1 January 1967) is an Indian Kuchipudi exponent and music teacher."
+        },
+        {
+          "field": "a",
+          "claim": "Second source: she is a Kuchipudi exponent.",
+          "url": "https://timesofindia.indiatimes.com/city/hyderabad/meet-telanganas-first-sangeeta-nataka-akademi-award-winner/articleshow/54628848.cms",
+          "quote": "Hyderabadi kuchipudi exponent padmaja reddy is all set to receive the award from the President on October 4"
+        },
+        {
+          "field": "q",
+          "claim": "Kuchipudi is a classical dance that originated in Andhra Pradesh.",
+          "url": "https://en.wikipedia.org/wiki/Kuchipudi",
+          "rev": 1388020260,
+          "quote": "is one of the eight major Indian classical dance forms. It originated in Kuchipudi, a village in the Indian state of Andhra Pradesh."
+        },
+        {
+          "field": "hint",
+          "claim": "The dance is named after a village in Krishna district.",
+          "url": "https://en.wikipedia.org/wiki/Kuchipudi",
+          "rev": 1388020260,
+          "quote": "Kuchipudi is named after the village in Krishna district of Andhra Pradesh named Kuchipudi"
+        },
+        {
+          "field": "note",
+          "claim": "Her ballets cover mythological themes and contemporary social issues.",
+          "url": "https://en.wikipedia.org/wiki/Gaddam_Padmaja_Reddy",
+          "rev": 1388002589,
+          "quote": "She performs ballets on mythological themes and contemporary social issues."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "a5b3bb92d6af59fd"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "cls-0006",
+      "cat": "classical-arts",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Carnatic drum's name is traced to the Sanskrit words for 'clay' and 'limb'?",
+      "a": "Mridangam",
+      "alt": [
+        "Mridanga",
+        "Mrudangam",
+        "Mirudangam"
+      ],
+      "options": [],
+      "hint": "Its body is usually made from a hollowed piece of jackfruit wood.",
+      "note": "It is the main rhythmic accompaniment in a Carnatic music ensemble; in percussion ensembles it is often joined by the ghatam, kanjira and morsing.",
+      "subjects": [
+        "wd:Q744831"
+      ],
+      "angle": "etymology",
+      "time": {
+        "kind": "stable",
+        "why": "The origin of an instrument's name does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "The name Mridangam joins the Sanskrit words mrd (clay or earth) and anga (limb).",
+          "url": "https://en.wikipedia.org/wiki/Mridangam",
+          "rev": 1388683821,
+          "quote": "The word \"Mridangam\" is formulated by the union (sandhi) of the two Sanskrit words mŗd (clay or earth) and anga (limb)"
+        },
+        {
+          "field": "q",
+          "claim": "The mrit-and-anga (clay and limb) derivation of the name is accepted by many.",
+          "url": "https://en.wikipedia.org/wiki/Mridangam",
+          "rev": 1388683821,
+          "quote": "Even though the original version of Mrit and Anga is accepted by many"
+        },
+        {
+          "field": "q",
+          "claim": "The mridangam is the main drum of Carnatic music.",
+          "url": "https://en.wikipedia.org/wiki/Mridangam",
+          "rev": 1388683821,
+          "quote": "It is the primary rhythmic accompaniment in a Carnatic music ensemble."
+        },
+        {
+          "field": "hint",
+          "claim": "Its body is usually made from a hollowed piece of jackfruit wood.",
+          "url": "https://en.wikipedia.org/wiki/Mridangam",
+          "rev": 1388683821,
+          "quote": "The mridangam is a double-sided drum whose body is usually made using a hollowed piece of jackfruit wood about an inch thick."
+        },
+        {
+          "field": "note",
+          "claim": "It is the main rhythmic accompaniment in a Carnatic ensemble.",
+          "url": "https://en.wikipedia.org/wiki/Mridangam",
+          "rev": 1388683821,
+          "quote": "It is the primary rhythmic accompaniment in a Carnatic music ensemble."
+        },
+        {
+          "field": "note",
+          "claim": "In a percussion ensemble it is often accompanied by the ghatam, kanjira and morsing.",
+          "url": "https://en.wikipedia.org/wiki/Mridangam",
+          "rev": 1388683821,
+          "quote": "During a percussion ensemble, the mridangam is often accompanied by the ghatam, the kanjira, and the morsing."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "a364d571cebb879a"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "cls-0007",
+      "cat": "classical-arts",
+      "tier": 5,
+      "format": "qa",
+      "q": "Saying the selectors were not competent to judge his music, which Hindustani sitar maestro refused the Padma Shri and Padma Bhushan?",
+      "a": "Vilayat Khan",
+      "alt": [
+        "Ustad Vilayat Khan"
+      ],
+      "options": [],
+      "hint": "He scored Satyajit Ray's 1958 film Jalsaghar.",
+      "note": "He also turned down the Padma Vibhushan in 2000.",
+      "subjects": [
+        "wd:Q1395417",
+        "wd:Q949193"
+      ],
+      "angle": "refused honours",
+      "time": {
+        "kind": "stable",
+        "why": "Refusals in 1964 and 1968; he died in 2004, so this cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Vilayat Khan was awarded the Padma Shri and Padma Bhushan.",
+          "url": "https://en.wikipedia.org/wiki/Vilayat_Khan",
+          "rev": 1387768018,
+          "quote": "In 1964 and 1968, respectively, Vilayat was awarded the Padma Shri and Padma Bhushan awards"
+        },
+        {
+          "field": "q",
+          "claim": "He refused them, calling the committee musically incompetent to judge him.",
+          "url": "https://en.wikipedia.org/wiki/Vilayat_Khan",
+          "rev": 1387768018,
+          "quote": "but refused to accept them, declaring the committee musically incompetent to judge him."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: he turned down national awards, saying the committees were not competent to judge his music.",
+          "url": "https://www.latimes.com/archives/la-xpm-2004-mar-16-me-khan16-story.html",
+          "quote": "He turned down national awards in 1964 and 1968, saying that members of the award committees were not competent to judge his music."
+        },
+        {
+          "field": "q",
+          "claim": "Third source: he refused the Padma Shri and Padma Bhushan.",
+          "url": "https://www.tribuneindia.com/2004/20040321/spectrum/main7.htm",
+          "quote": "He had refused several top awards, including the Padma Shri, Padma Vibushan and Padma Bhushan"
+        },
+        {
+          "field": "q",
+          "claim": "He was a sitar player.",
+          "url": "https://en.wikipedia.org/wiki/Vilayat_Khan",
+          "rev": 1387768018,
+          "quote": "Vilayat Khan (28 August 1928[1] – 13 March 2004) was an Indian classical sitar player"
+        },
+        {
+          "field": "q",
+          "claim": "His sitar style is rooted in Hindustani classical music (gayaki ang).",
+          "url": "https://en.wikipedia.org/wiki/Vilayat_Khan",
+          "rev": 1387768018,
+          "quote": "he is credited with the creation and development of gayaki ang (a technique that emulates the vocal melisma of Hindustani classical music) on the sitar."
+        },
+        {
+          "field": "hint",
+          "claim": "He scored Satyajit Ray's Jalsaghar (1958).",
+          "url": "https://en.wikipedia.org/wiki/Vilayat_Khan",
+          "rev": 1387768018,
+          "quote": "Vilayat composed and conducted the score for three feature films – Satyajit Ray's Jalsaghar (1958) in Bengali"
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: he made music for Ray's Jalsaghar (1958).",
+          "url": "https://www.theguardian.com/news/2004/mar/25/guardianobituaries.artsobituaries",
+          "quote": "contributing music for Satyajit Ray's Jalsaghar (The Music Room, 1958)"
+        },
+        {
+          "field": "note",
+          "claim": "He refused the Padma Vibhushan in January 2000.",
+          "url": "https://en.wikipedia.org/wiki/Vilayat_Khan",
+          "rev": 1387768018,
+          "quote": "In January 2000, when he was awarded the Padma Vibhushan, the second-highest civilian award, he again refused"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: he declined the Padma Vibhushan in 2000.",
+          "url": "https://www.tribuneindia.com/news/anniversary/ustad-vilayat-khan-aftab-e-sitar-of-india/",
+          "quote": "in 2000, when he was awarded the Padma Vibhushan, he again declined it"
+        },
+        {
+          "field": "note",
+          "claim": "Third source: he refused the Padma Vibhushan.",
+          "url": "https://www.tribuneindia.com/2004/20040321/spectrum/main7.htm",
+          "quote": "He had refused several top awards, including the Padma Shri, Padma Vibushan and Padma Bhushan"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "b46f1fb4747d0bda"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "cat": "states-cities",
+  "count": 8,
+  "questions": [
+    {
+      "id": "stc-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Cherrapunji, a town famous for heavy rain and living root bridges, is in which Indian state?",
+      "a": "Meghalaya",
+      "alt": [],
+      "hint": "The state's capital is Shillong.",
+      "note": "Cherrapunji is also called Sohra, and the living root bridges nearby are handmade from the aerial roots of rubber fig trees.",
+      "subjects": [
+        "wd:Q211030",
+        "wd:Q1195"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Cherrapunji"
+    },
+    {
+      "id": "stc-0002",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Maharashtra hill station, once the summer capital of the Bombay Presidency, is famous for its strawberries?",
+      "a": "Mahabaleshwar",
+      "alt": [],
+      "hint": "Its strawberry belt extends to nearby Panchgani.",
+      "note": "The British brought strawberries to the area from Australia.",
+      "subjects": [
+        "wd:Q463273",
+        "wd:Q24945114"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.thehindu.com/features/metroplus/travel/berry-bounty/article3384072.ece"
+    },
+    {
+      "id": "stc-0003",
+      "tier": 3,
+      "format": "qa",
+      "q": "Murudeshwar, a seaside temple town with a towering statue of Shiva, is in which state?",
+      "a": "Karnataka",
+      "alt": [],
+      "hint": "It lies in the same district as Gokarna, another temple town sacred to Shiva.",
+      "note": "Businessman R. N. Shetty paid for the statue, which is designed to catch direct sunlight so that it sparkles.",
+      "subjects": [
+        "wd:Q2992986",
+        "wd:Q1185"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Murdeshwar"
+    },
+    {
+      "id": "stc-0004",
+      "tier": 3,
+      "format": "qa",
+      "q": "Keoladeo National Park, a bird sanctuary on UNESCO's World Heritage list, is in which Rajasthan city?",
+      "a": "Bharatpur",
+      "alt": [
+        "Bharatpur, Rajasthan"
+      ],
+      "hint": "The city lies west of Agra, close to Mathura.",
+      "note": "Once a royal duck-shooting reserve, it became a national park in 1982 and a UNESCO World Heritage Site in 1985.",
+      "subjects": [
+        "wd:Q235878",
+        "wd:Q559834"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://www.hindustantimes.com/jaipur/indian-s-lead-footfall-at-keoladeo-push-revenue-to-an-all-time-high/story-Xk2hVDrrGr2ayRQBKxKOWJ.html"
+    },
+    {
+      "id": "stc-0005",
+      "tier": 4,
+      "format": "qa",
+      "q": "Rang Ghar, the pavilion from which Ahom kings watched games during Bihu, stands in which Assam town?",
+      "a": "Sivasagar",
+      "alt": [
+        "Sibsagar",
+        "Sivsagar"
+      ],
+      "hint": "The town, then called Rangpur, was the capital of the Ahom kingdom.",
+      "note": "The town is also home to the Sivadol, a Shiva temple built by the Ahom queen Ambika beside the Sivasagar tank.",
+      "subjects": [
+        "wd:Q10967495",
+        "wd:Q1284453"
+      ],
+      "added": "2026-12-06",
+      "src": "https://timesofindia.indiatimes.com/city/guwahati/rang-ghar-to-be-developed-into-intl-tourist-hub/articleshow/91273514.cms"
+    },
+    {
+      "id": "stc-0006",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Karnataka village, called the 'Cherrapunji of South India', has a rainforest research station that studies king cobras?",
+      "a": "Agumbe",
+      "alt": [],
+      "hint": "Many episodes of the TV serial Malgudi Days were filmed here.",
+      "note": "Herpetologist Romulus Whitaker founded the research station, and the king cobra is its flagship species.",
+      "subjects": [
+        "wd:Q607045",
+        "wd:Q4694577"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Agumbe"
+    },
+    {
+      "id": "stc-0007",
+      "tier": 2,
+      "format": "qa",
+      "q": "In British times, which city on the Hooghly River was nicknamed the 'City of Palaces'?",
+      "a": "Kolkata",
+      "alt": [
+        "Calcutta"
+      ],
+      "hint": "In 2021, UNESCO added the city's Durga Puja to its Intangible Cultural Heritage list.",
+      "note": "Calcutta was British India's capital until 1911, when King George V announced the move to Delhi.",
+      "subjects": [
+        "wd:Q1348"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kolkata"
+    },
+    {
+      "id": "stc-0008",
+      "tier": 4,
+      "format": "qa",
+      "q": "DakshinaChitra, a heritage museum of relocated traditional South Indian homes, lies just south of which city?",
+      "a": "Chennai",
+      "alt": [
+        "Madras"
+      ],
+      "hint": "It stands on the East Coast Road, overlooking the Bay of Bengal.",
+      "note": "Its name means 'a picture of the south', and craftspeople there show visitors how they make their wares.",
+      "subjects": [
+        "wd:Q5210095",
+        "wd:Q1352"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/DakshinaChitra"
+    }
+  ]
+}

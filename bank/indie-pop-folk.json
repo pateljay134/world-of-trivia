@@ -1,0 +1,895 @@
+{
+  "category": "indie-pop-folk",
+  "next": 10,
+  "questions": [
+    {
+      "id": "pop-0001",
+      "cat": "indie-pop-folk",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Gujarati folk dance is performed in circles during Navratri, around an earthen pot with a lamp burning inside?",
+      "a": "Garba",
+      "alt": [
+        "Garba dance"
+      ],
+      "options": [],
+      "hint": "Its sibling dance, in which players hold a stick in each hand, is dandiya raas.",
+      "note": "The flame in the pot symbolises the soul in the womb. UNESCO added Garba to its intangible heritage list in December 2023.",
+      "subjects": [
+        "wd:Q882985",
+        "wd:Q1061",
+        "wd:Q10269"
+      ],
+      "angle": "folk dance of a state",
+      "time": {
+        "kind": "stable",
+        "why": "A traditional dance; the UNESCO listing is a dated past event."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Garba is a circle dance that originated in Gujarat.",
+          "url": "https://en.wikipedia.org/wiki/Garba_(dance)",
+          "rev": 1389436953,
+          "quote": "It is a form of circle and social dance originating in Gujarat"
+        },
+        {
+          "field": "q",
+          "claim": "Garba is danced around a perforated earthen pot lit with an oil lamp.",
+          "url": "https://timesofindia.indiatimes.com/india/unesco-declares-gujarats-garba-as-intangible-cultural-heritage/articleshow/105786410.cms",
+          "quote": "The dance takes place around a perforated earthenware pot lit with an oil lamp, or an image of the mother goddess Amba."
+        },
+        {
+          "field": "a",
+          "claim": "Garba is part of the Navratri festival.",
+          "url": "https://en.wikipedia.org/wiki/Garba_(dance)",
+          "rev": 1389436953,
+          "quote": "Garba is part of the annual Hindu festival of Navaratri"
+        },
+        {
+          "field": "a",
+          "claim": "Garba is performed during Navratri (second source).",
+          "url": "https://timesofindia.indiatimes.com/india/unesco-declares-gujarats-garba-as-intangible-cultural-heritage/articleshow/105786410.cms",
+          "quote": "Garba is a ritualistic and devotional dance that is performed on the occasion of the Hindu festival of Navaratri."
+        },
+        {
+          "field": "hint",
+          "claim": "Dandiya raas is Garba's sibling circle dance, played with a stick in each hand.",
+          "url": "https://en.wikipedia.org/wiki/Garba_(dance)",
+          "rev": 1389436953,
+          "quote": "plays dandiya raas , a sibling circle-dance form, in which players hold a stick in each hand"
+        },
+        {
+          "field": "note",
+          "claim": "The flame inside the pot symbolises the soul inside the womb.",
+          "url": "https://en.wikipedia.org/wiki/Garba_(dance)",
+          "rev": 1389436953,
+          "quote": "It is played around an earthen pot with holes on the sides, revealing a flame inside (a symbol of the jiva or soul inside the womb)."
+        },
+        {
+          "field": "note",
+          "claim": "UNESCO inscribed Garba of Gujarat on its intangible heritage list in December 2023.",
+          "url": "https://en.wikipedia.org/wiki/Garba_(dance)",
+          "rev": 1389436953,
+          "quote": "In December 2023, during its 18th session in Kasane, Botswana, UNESCO inscribed the \"Garba of Gujarat\" on the Representative List of the Intangible Culture Heritage of Humanity"
+        },
+        {
+          "field": "note",
+          "claim": "UNESCO confirms the inscription at its December 2023 session.",
+          "url": "https://www.unesco.org/en/articles/garba-gujarat-inscribed-unesco-representative-list-intangible-cultural-heritage-humanity",
+          "quote": "inscribed ‘Garba of Gujarat’ on the Representative List of the Intangible Cultural Heritage of Humanity during its 18th session, taking place in Kasane, Botswana from 5 to 9 December 2023."
+        },
+        {
+          "field": "note",
+          "claim": "The Times of India reported the UNESCO declaration.",
+          "url": "https://timesofindia.indiatimes.com/india/unesco-declares-gujarats-garba-as-intangible-cultural-heritage/articleshow/105786410.cms",
+          "quote": "Garba, the famed traditional dance form of Gujarat has been declared as an Intangible Heritage by the United Nations Educational, Scientific and Cultural Organisation."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "434b8638e548a487"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "pop-0002",
+      "cat": "indie-pop-folk",
+      "tier": 1,
+      "format": "qa",
+      "q": "In which Daler Mehndi music video does the singer himself play characters representing earth, fire, wind and water?",
+      "a": "Tunak Tunak Tun",
+      "alt": [
+        "Tunak Tunak"
+      ],
+      "options": [],
+      "hint": "Its title words echo the sound of the tumbi, a traditional instrument from Punjab.",
+      "note": "Mehndi says critics credited his success to the dancing women in his videos, so he made one featuring nobody but himself.",
+      "subjects": [
+        "wd:Q7852806",
+        "wd:Q464185"
+      ],
+      "angle": "music video",
+      "time": {
+        "kind": "stable",
+        "why": "A past release; the video's content cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "In the video, Mehndi plays four men who represent the classical elements.",
+          "url": "https://en.wikipedia.org/wiki/Tunak_Tunak_Tun",
+          "rev": 1383479309,
+          "quote": "The music video follows a simple plot about four men, all played by Mehndi, who represent the four classical elements and dress in lavish Indian clothing."
+        },
+        {
+          "field": "q",
+          "claim": "The characters stand for earth, fire, wind and water.",
+          "url": "https://en.wikipedia.org/wiki/Tunak_Tunak_Tun",
+          "rev": 1383479309,
+          "quote": "The earth Mehndi wears red/maroon, the fire Mehndi wears orange, the wind Mehndi wears brown, and the water Mehndi wears green."
+        },
+        {
+          "field": "a",
+          "claim": "Tunak Tunak Tun is a song by Daler Mehndi.",
+          "url": "https://en.wikipedia.org/wiki/Tunak_Tunak_Tun",
+          "rev": 1383479309,
+          "quote": "\" Tunak Tunak Tun \" or simply \" Tunak Tunak \", is a Bhangra and Indi-pop song by Indian Punjabi artist Daler Mehndi"
+        },
+        {
+          "field": "hint",
+          "claim": "The title lyrics refer to the sound of the tumbi, a traditional Punjabi instrument.",
+          "url": "https://en.wikipedia.org/wiki/Tunak_Tunak_Tun",
+          "rev": 1383479309,
+          "quote": "The \"Tunak Tunak Tun\" lyrics are a reference to the sounds made by a tumbi (also called tumba), a traditional musical instrument from the Punjab region"
+        },
+        {
+          "field": "note",
+          "claim": "Mehndi says critics put his popularity down to the dancing women in his videos.",
+          "url": "https://en.wikipedia.org/wiki/Tunak_Tunak_Tun",
+          "rev": 1383479309,
+          "quote": "Mehndi claims his music was often criticized for only being popular due to the abundance of beautiful, dancing women in his videos."
+        },
+        {
+          "field": "note",
+          "claim": "He responded with a video featuring nobody but himself.",
+          "url": "https://en.wikipedia.org/wiki/Tunak_Tunak_Tun",
+          "rev": 1383479309,
+          "quote": "The singer responded by creating a video that featured nobody but himself."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "822a39c828c44a22"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "pop-0003",
+      "cat": "indie-pop-folk",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which 1998 Shankar Mahadevan song, with lyrics by Javed Akhtar, is famous for sounding as if it is sung without a pause?",
+      "a": "Breathless",
+      "alt": [],
+      "options": [],
+      "hint": "It is the title track of his debut album, which won Best Non-film Album at the Screen Awards.",
+      "note": "He did not really sing it in one breath: the unbroken flow was created through studio editing.",
+      "subjects": [
+        "wd:Q4959927",
+        "wd:Q2049494",
+        "wd:Q2319562"
+      ],
+      "angle": "song",
+      "time": {
+        "kind": "stable",
+        "why": "A 1998 release and a past award."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Breathless was Shankar Mahadevan's 1998 debut album.",
+          "url": "https://en.wikipedia.org/wiki/Breathless_(Shankar_Mahadevan_album)",
+          "rev": 1305649270,
+          "quote": "Breathless is the 1998 debut Indi-pop studio album by Indian singer-composer Shankar Mahadevan"
+        },
+        {
+          "field": "q",
+          "claim": "The song Breathless was released in 1998 (second source).",
+          "url": "https://indianexpress.com/article/trending/trending-in-india/shankar-mahadevans-breathless-cover-8824124/",
+          "quote": "The song “Breathless” was released in 1998 as part of Mahadevan’s indie-pop album of the same name."
+        },
+        {
+          "field": "q",
+          "claim": "Javed Akhtar wrote the lyrics.",
+          "url": "https://en.wikipedia.org/wiki/Breathless_(Shankar_Mahadevan_album)",
+          "rev": 1305649270,
+          "quote": "Indian singer-composer Shankar Mahadevan with the tracks written by lyricist Javed Akhtar"
+        },
+        {
+          "field": "q",
+          "claim": "Javed Akhtar was the lyricist (second source).",
+          "url": "https://indianexpress.com/article/trending/trending-in-india/shankar-mahadevans-breathless-cover-8824124/",
+          "quote": "Mahadevan made the album in collaboration with famed lyricist Javed Akhtar"
+        },
+        {
+          "field": "a",
+          "claim": "The title track Breathless runs on without a break.",
+          "url": "https://en.wikipedia.org/wiki/Breathless_(Shankar_Mahadevan_album)",
+          "rev": 1305649270,
+          "quote": "The title track \"Breathless\", is a steady stream of a song that goes on without a break, stanzas or verse."
+        },
+        {
+          "field": "hint",
+          "claim": "It is the title track of his debut album.",
+          "url": "https://en.wikipedia.org/wiki/Breathless_(Shankar_Mahadevan_album)",
+          "rev": 1305649270,
+          "quote": "Breathless is the 1998 debut Indi-pop studio album by Indian singer-composer Shankar Mahadevan"
+        },
+        {
+          "field": "hint",
+          "claim": "The album won Best Non-film Album at the Screen Awards.",
+          "url": "https://en.wikipedia.org/wiki/Breathless_(Shankar_Mahadevan_album)",
+          "rev": 1305649270,
+          "quote": "The album won the award for Best Non-film album at the 1998 Screen Awards"
+        },
+        {
+          "field": "hint",
+          "claim": "The Screen Award win (second source).",
+          "url": "https://indianexpress.com/article/trending/trending-in-india/shankar-mahadevans-breathless-cover-8824124/",
+          "quote": "It won the Best Non-film Album at the 1998 Screen Awards."
+        },
+        {
+          "field": "note",
+          "claim": "He did not sing it in one breath; studio editing created the unbroken flow.",
+          "url": "https://en.wikipedia.org/wiki/Breathless_(Shankar_Mahadevan_album)",
+          "rev": 1305649270,
+          "quote": "However, Shankar didn't sing in one continuous breath. The song's audibly unbroken flow is achieved through studio editing and clever manipulation of the recording."
+        },
+        {
+          "field": "note",
+          "claim": "It was not recorded in a single breath (second source).",
+          "url": "https://www.timesnownews.com/viral/shankar-mahadevan-fans-devastated-breathless-was-not-recorded-in-one-breath-article-151739685",
+          "quote": "“Breathless”, the breakthrough 1998 single that thrust singer Shankar Mahadevan from obscurity to mainstream fame, was not recorded in a single breath."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "d96184d8ee3c1c43"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "pop-0004",
+      "cat": "indie-pop-folk",
+      "tier": 3,
+      "format": "qa",
+      "q": "Euphoria's lead singer Palash Sen holds degrees qualifying him for which career outside music?",
+      "a": "Medicine (he is a doctor)",
+      "alt": [
+        "Doctor",
+        "Medicine",
+        "Physician",
+        "Medical doctor",
+        "Orthopaedic surgeon",
+        "Orthopedic surgeon"
+      ],
+      "options": [],
+      "hint": "He was born into a family that has followed this career for generations.",
+      "note": "He studied medicine at the University College of Medical Sciences, founded Euphoria while in college, and calls himself 'a doctor who sings'.",
+      "subjects": [
+        "wd:Q3348185",
+        "wd:Q172367"
+      ],
+      "angle": "profession",
+      "time": {
+        "kind": "stable",
+        "why": "His qualifications are a fixed past fact."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Palash Sen is Euphoria's founding member and lead vocalist.",
+          "url": "https://www.thehindu.com/features/friday-review/music/songs-then-and-now/article2619106.ece",
+          "quote": "Dr. Palash Sen, Euphoria's founding member and lead vocalist"
+        },
+        {
+          "field": "q",
+          "claim": "He holds MBBS and MS degrees.",
+          "url": "https://en.wikipedia.org/wiki/Palash_Sen",
+          "rev": 1388045763,
+          "quote": "and received his M.B.B.S. and M.S. in Orthopedics"
+        },
+        {
+          "field": "a",
+          "claim": "Palash Sen is a physician as well as a singer.",
+          "url": "https://en.wikipedia.org/wiki/Palash_Sen",
+          "rev": 1388045763,
+          "quote": "Palash Sen is an Indian singer, songwriter, musician, composer, physician, director and actor."
+        },
+        {
+          "field": "a",
+          "claim": "He calls himself a doctor who sings (second source).",
+          "url": "https://www.thehindu.com/features/friday-review/music/songs-then-and-now/article2619106.ece",
+          "quote": "Despite the euphoric journey, Sen refers to himself as “a doctor who sings.”"
+        },
+        {
+          "field": "hint",
+          "claim": "He comes from a family of doctors going back generations.",
+          "url": "https://en.wikipedia.org/wiki/Palash_Sen",
+          "rev": 1388045763,
+          "quote": "Born in a family of doctors, he comes from a family of Rajvaidyas (Sen Sharma) and is the 17th generation physician of his family."
+        },
+        {
+          "field": "note",
+          "claim": "He studied medicine at the University College of Medical Sciences.",
+          "url": "https://en.wikipedia.org/wiki/Palash_Sen",
+          "rev": 1388045763,
+          "quote": "Thereafter he studied medicine at the University College of Medical Sciences"
+        },
+        {
+          "field": "note",
+          "claim": "He founded Euphoria while in college.",
+          "url": "https://en.wikipedia.org/wiki/Palash_Sen",
+          "rev": 1388045763,
+          "quote": "While in college, Sen founded his band Euphoria"
+        },
+        {
+          "field": "note",
+          "claim": "He calls himself 'a doctor who sings'.",
+          "url": "https://www.thehindu.com/features/friday-review/music/songs-then-and-now/article2619106.ece",
+          "quote": "Despite the euphoric journey, Sen refers to himself as “a doctor who sings.”"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "d4e2060f9bf98ebe"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "pop-0005",
+      "cat": "indie-pop-folk",
+      "tier": 5,
+      "format": "qa",
+      "q": "Teejan Bai of Chhattisgarh performed which folk singing style, in which tales from the Mahabharata are sung and acted out?",
+      "a": "Pandavani",
+      "alt": [
+        "Pandwani",
+        "Pandvani"
+      ],
+      "options": [],
+      "hint": "Bhima is the hero of the stories told in this style.",
+      "note": "Breaking with tradition, Teejan Bai sang it standing, in the Kapalik style.",
+      "subjects": [
+        "wd:Q7130527",
+        "wd:Q7694210",
+        "wd:Q1168"
+      ],
+      "angle": "folk singing style",
+      "time": {
+        "kind": "stable",
+        "why": "A traditional art form and a past career."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Teejan Bai's art form comes from Chhattisgarh.",
+          "url": "https://en.wikipedia.org/wiki/Teejan_Bai",
+          "rev": 1387761045,
+          "quote": "a traditional performing art form, from Chhattisgarh"
+        },
+        {
+          "field": "q",
+          "claim": "She enacted tales from the Mahabharata.",
+          "url": "https://en.wikipedia.org/wiki/Teejan_Bai",
+          "rev": 1387761045,
+          "quote": "in which she enacted tales from the Mahabharata"
+        },
+        {
+          "field": "a",
+          "claim": "Teejan Bai was an exponent of Pandavani.",
+          "url": "https://en.wikipedia.org/wiki/Teejan_Bai",
+          "rev": 1387761045,
+          "quote": "exponent of Pandavani"
+        },
+        {
+          "field": "a",
+          "claim": "Pandavani is a folk singing style narrating tales from the Mahabharata.",
+          "url": "https://en.wikipedia.org/wiki/Pandavani",
+          "rev": 1388046194,
+          "quote": "Pandavani (lit.: Songs and Stories of the Pandavas) is a folk singing style involving narration of tales from the ancient Indian epic Mahabharata"
+        },
+        {
+          "field": "q",
+          "claim": "Pandavani is popular in Chhattisgarh.",
+          "url": "https://en.wikipedia.org/wiki/Pandavani",
+          "rev": 1388046194,
+          "quote": "This form of folk theatre is popular in the central Indian state of Chhattisgarh"
+        },
+        {
+          "field": "hint",
+          "claim": "Bhima is the hero of the story in this style.",
+          "url": "https://en.wikipedia.org/wiki/Pandavani",
+          "rev": 1388046194,
+          "quote": "Bhima , the second of the Pandava is the hero of the story in this style"
+        },
+        {
+          "field": "note",
+          "claim": "Contrary to tradition, she performed standing.",
+          "url": "https://en.wikipedia.org/wiki/Teejan_Bai",
+          "rev": 1387761045,
+          "quote": "Contrary to the tradition, she performed standing"
+        },
+        {
+          "field": "note",
+          "claim": "She sang in the Kapalik style.",
+          "url": "https://en.wikipedia.org/wiki/Teejan_Bai",
+          "rev": 1387761045,
+          "quote": "singing in the Kapalik style of 'Pandavani'"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "ff1e54daab0bb43b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "pop-0006",
+      "cat": "indie-pop-folk",
+      "tier": 2,
+      "format": "qa",
+      "q": "In April 2023, which singer became the first Punjabi artist from India to perform at the Coachella music festival in California?",
+      "a": "Diljit Dosanjh",
+      "alt": [
+        "Diljit"
+      ],
+      "options": [],
+      "hint": "He played the title role in Imtiaz Ali's film Amar Singh Chamkila.",
+      "note": "He performed in a black kurta and tamba, a traditional Punjabi outfit, and fans called it a historic moment.",
+      "subjects": [
+        "wd:Q5276830",
+        "wd:Q889872"
+      ],
+      "angle": "first / milestone",
+      "time": {
+        "kind": "stable",
+        "why": "A first tied to April 2023, a past event that cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Dosanjh performed at Coachella in April 2023.",
+          "url": "https://en.wikipedia.org/wiki/Diljit_Dosanjh",
+          "rev": 1388866284,
+          "quote": "In April 2023, Dosanjh performed at Coachella Valley Music and Arts Festival"
+        },
+        {
+          "field": "q",
+          "claim": "The Indian Express report on the performance is dated April 16, 2023 (second source for the date).",
+          "url": "https://indianexpress.com/article/entertainment/music/diljit-dosanjh-coachella-stage-by-storm-performs-punjabi-songs-as-fans-call-it-a-historic-moment-watch-8559167/",
+          "quote": "This is an archive article published on April 16, 2023"
+        },
+        {
+          "field": "a",
+          "claim": "Performing at Coachella in April 2023 made Dosanjh the first Indian Punjabi artist to play the festival.",
+          "url": "https://en.wikipedia.org/wiki/Diljit_Dosanjh",
+          "rev": 1388866284,
+          "quote": "making him the first Indian Punjabi artist to do so."
+        },
+        {
+          "field": "a",
+          "claim": "Coachella 2023 featured a Punjabi artist from India, Diljit Dosanjh, for the first time (second page).",
+          "url": "https://en.wikipedia.org/wiki/Coachella_2023",
+          "rev": 1383699456,
+          "quote": "Coachella 2023 also featured acts fully sung in Arabic and Punjabi artist Diljit Dosanjh from India for the first time"
+        },
+        {
+          "field": "a",
+          "claim": "Outside source: The Indian Express reports him as the first Punjabi singer to perform at Coachella, which covers the narrower claim that he was the first from India.",
+          "url": "https://indianexpress.com/article/entertainment/music/diljit-dosanjh-coachella-stage-by-storm-performs-punjabi-songs-as-fans-call-it-a-historic-moment-watch-8559167/",
+          "quote": "Diljit Dosanjh left his fans rejoicing as he became the first Punjabi singer to perform at the Coachella Valley Music & Arts Festival."
+        },
+        {
+          "field": "a",
+          "claim": "Second outside source: The Independent reports him as the first Punjabi artist to perform at Coachella and calls it a historic moment for India.",
+          "url": "https://www.independent.co.uk/arts-entertainment/music/news/diljit-dosanjh-coachella-punjabi-india-diplo-b2321018.html",
+          "quote": "The 39-year-old singer made history by becoming the first Punjabi artist to perform at Coachella, with fans calling it a “proud historic moment” for India."
+        },
+        {
+          "field": "q",
+          "claim": "Coachella is held in Indio, California.",
+          "url": "https://indianexpress.com/article/entertainment/music/diljit-dosanjh-coachella-stage-by-storm-performs-punjabi-songs-as-fans-call-it-a-historic-moment-watch-8559167/",
+          "quote": "He is also the first Punjabi singer to perform at the Coachella Valley Music & Arts Festival in Indio, California."
+        },
+        {
+          "field": "hint",
+          "claim": "He played Amar Singh Chamkila in Imtiaz Ali's film of that name.",
+          "url": "https://en.wikipedia.org/wiki/Diljit_Dosanjh",
+          "rev": 1388866284,
+          "quote": "In 2024, Dosanjh played Punjabi singer Amar Singh Chamkila opposite Parineeti Chopra in Imtiaz Ali film Amar Singh Chamkila"
+        },
+        {
+          "field": "note",
+          "claim": "He wore a black kurta and tamba, a traditional Punjabi outfit.",
+          "url": "https://indianexpress.com/article/entertainment/music/diljit-dosanjh-coachella-stage-by-storm-performs-punjabi-songs-as-fans-call-it-a-historic-moment-watch-8559167/",
+          "quote": "Diljit looked handsome in his black kurta and tamba, Punjab’s traditional outfit, during his performance."
+        },
+        {
+          "field": "note",
+          "claim": "Fans called it a historic moment.",
+          "url": "https://indianexpress.com/article/entertainment/music/diljit-dosanjh-coachella-stage-by-storm-performs-punjabi-songs-as-fans-call-it-a-historic-moment-watch-8559167/",
+          "quote": "fans call it a ‘historic moment’"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "29f7eff653d72301"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "pop-0007",
+      "cat": "indie-pop-folk",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Sufi poet of Punjab wrote the kafi behind the chart-topping hit on Rabbi Shergill's debut album?",
+      "a": "Bulleh Shah",
+      "alt": [
+        "Bulla Shah",
+        "Bullah Shah",
+        "Bulle Shah",
+        "Baba Bulleh Shah"
+      ],
+      "options": [],
+      "hint": "He spent most of his life in Kasur.",
+      "note": "The song is 'Bulla Ki Jaana'; the same album, Rabbi, also set verses by Waris Shah and Shiv Kumar Batalvi.",
+      "subjects": [
+        "wd:Q3351571",
+        "wd:Q2689581",
+        "wd:Q4996664"
+      ],
+      "angle": "poet behind a song",
+      "time": {
+        "kind": "stable",
+        "why": "Authorship of the poem and the song's release are fixed."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Rabbi was Shergill's debut album.",
+          "url": "https://en.wikipedia.org/wiki/Rabbi_Shergill",
+          "rev": 1386874666,
+          "quote": "before finally releasing his debut album Rabbi in 2004 under Phat Phish Records"
+        },
+        {
+          "field": "q",
+          "claim": "Shergill is known for the debut album Rabbi and its chart-topping song Bullah Ki Jaana.",
+          "url": "https://en.wikipedia.org/wiki/Rabbi_Shergill",
+          "rev": 1386874666,
+          "quote": "well known for his debut album Rabbi and the chart-topper song of 2004, Bullah Ki Jaana"
+        },
+        {
+          "field": "q",
+          "claim": "Outside source: Bullah Ki Jaana was Shergill's chart-topping debut song.",
+          "url": "https://indianexpress.com/article/lifestyle/art-and-culture/artiste-cringe-rabbi-shergill-bullah-ki-jaana-punjabi-sufi-rock-music-ranu-mondal-sexist-songs-6116126/",
+          "quote": "Rabbi Shergill, known for his chart-topping debut song Bullah Ki Jaana, was in Gurugram recently for a performance."
+        },
+        {
+          "field": "a",
+          "claim": "The album's song Bullah Ki Jaana is based on a kafi by the Punjabi Sufi saint Bulleh Shah.",
+          "url": "https://en.wikipedia.org/wiki/Rabbi_Shergill",
+          "rev": 1386874666,
+          "quote": "Most of the songs in the album were composed and written by Shergill himself except for \"Bullah Ki Jaana\" based on the Kafi poem written by the Punjabi Sufi saint Bulleh Shah"
+        },
+        {
+          "field": "a",
+          "claim": "Bullah Ki Jaana is a kafi by Bulleh Shah (second page).",
+          "url": "https://en.wikipedia.org/wiki/Bullah_Ki_Jaana",
+          "rev": 1281997871,
+          "quote": "is a kafi poem written by Punjabi Sufi poet and philosopher Bulleh Shah"
+        },
+        {
+          "field": "hint",
+          "claim": "Bulleh Shah spent most of his life in Kasur.",
+          "url": "https://en.wikipedia.org/wiki/Bulleh_Shah",
+          "rev": 1386688754,
+          "quote": "He spent most of his life in Kasur"
+        },
+        {
+          "field": "note",
+          "claim": "Rabbi Shergill's track is known as Bulla Ki Jaana.",
+          "url": "https://www.indiatoday.in/magazine/supplement/story/20190401-i-m-an-outsider-and-uncomfortable-by-choice-rabbi-shergill-1484172-2019-03-22",
+          "quote": "The other day, they were playing Bulla Ki Jaana on FM."
+        },
+        {
+          "field": "note",
+          "claim": "The album is called Rabbi.",
+          "url": "https://en.wikipedia.org/wiki/Rabbi_Shergill",
+          "rev": 1386874666,
+          "quote": "before finally releasing his debut album Rabbi in 2004 under Phat Phish Records"
+        },
+        {
+          "field": "note",
+          "claim": "The album also used verses by Waris Shah and Shiv Kumar Batalvi.",
+          "url": "https://en.wikipedia.org/wiki/Rabbi_Shergill",
+          "rev": 1386874666,
+          "quote": "\"Heer\" from \"Heer\" by Waris Shah and \"Ishtihar\" by Shiv Kumar Batalvi"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "531ed1f012410686"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "pop-0008",
+      "cat": "indie-pop-folk",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which music genre, developed among people of Indian descent in Trinidad and Tobago, blends Bhojpuri folk music with calypso and soca?",
+      "a": "Chutney music",
+      "alt": [
+        "Chutney",
+        "Chutney soca"
+      ],
+      "options": [],
+      "hint": "Its name is borrowed from the Indian kitchen.",
+      "note": "Sundar Popo, known as the 'King of Chutney', modernised it with western guitars and early electronics.",
+      "subjects": [
+        "wd:Q1090048",
+        "wd:Q754",
+        "wd:Q7639216"
+      ],
+      "angle": "genre",
+      "time": {
+        "kind": "stable",
+        "why": "The genre's origins and name are historical facts."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Chutney music is a fusion genre built on Indian folk music.",
+          "url": "https://en.wikipedia.org/wiki/Chutney_music",
+          "rev": 1386667987,
+          "quote": "Chutney music is a fusion genre that blends Indian classical and folk music"
+        },
+        {
+          "field": "q",
+          "claim": "It blends Bhojpuri folk music with calypso and soca.",
+          "url": "https://en.wikipedia.org/wiki/Chutney_music",
+          "rev": 1386667987,
+          "quote": "including Bhojpuri folk music, with Indian filmi music and Caribbean calypso and soca music"
+        },
+        {
+          "field": "q",
+          "claim": "It developed among Indo-Trinidadians in Trinidad and Tobago.",
+          "url": "https://en.wikipedia.org/wiki/Chutney_music",
+          "rev": 1386667987,
+          "quote": "This genre of music that developed in Trinidad and Tobago amongst Indo-Trinidadians"
+        },
+        {
+          "field": "hint",
+          "claim": "The genre's name comes from chatni, a Hindi word.",
+          "url": "https://en.wikipedia.org/wiki/Chutney_music",
+          "rev": 1386667987,
+          "quote": "The term chutney is derived from the Hindi word chatni"
+        },
+        {
+          "field": "hint",
+          "claim": "Chatni names spiced South Asian condiments, so the genre's name is borrowed from the kitchen.",
+          "url": "https://en.wikipedia.org/wiki/Chutney_music",
+          "rev": 1386667987,
+          "quote": "referring to South Asian condiments made of spices"
+        },
+        {
+          "field": "note",
+          "claim": "Sundar Popo is known as the King of Chutney.",
+          "url": "https://en.wikipedia.org/wiki/Chutney_music",
+          "rev": 1386667987,
+          "quote": "Although Popo became known as the \"Father of Chutney\" and the \"King of Chutney\""
+        },
+        {
+          "field": "note",
+          "claim": "Popo modernised the music with western guitars and early electronics.",
+          "url": "https://en.wikipedia.org/wiki/Chutney_music",
+          "rev": 1386667987,
+          "quote": "Sundar Popo modernised the music by including western guitars and early electronics into his music."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "ae64adce874b7f95"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "pop-0009",
+      "cat": "indie-pop-folk",
+      "tier": 5,
+      "format": "qa",
+      "q": "Hojagiri, a folk dance in which young women perform balancing acts with earthen pitchers and lamps, comes from which north-eastern state?",
+      "a": "Tripura",
+      "alt": [],
+      "options": [],
+      "hint": "Bangladesh borders it to the north, south and west.",
+      "note": "It is danced by young women of the Reang community, who sing while balancing a bottle or pitcher on the head and lamps in their hands.",
+      "subjects": [
+        "wd:Q1363",
+        "wd:Q17071491",
+        "dance:hojagiri"
+      ],
+      "angle": "home state of a folk dance",
+      "time": {
+        "kind": "stable",
+        "why": "A traditional dance tied to its home state."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Hojagiri is danced in Tripura.",
+          "url": "https://en.wikipedia.org/wiki/List_of_Indian_folk_dances",
+          "rev": 1389931773,
+          "quote": "Hojagiri is danced by the Tripuri reang(Bru) clan in Tripura"
+        },
+        {
+          "field": "q",
+          "claim": "Hojagiri is performed by young girls balanced on earthen pitchers.",
+          "url": "https://en.wikipedia.org/wiki/Tripura",
+          "rev": 1388082625,
+          "quote": "is noted for its hojagiri dance that is performed by young girls balanced on earthen pitchers"
+        },
+        {
+          "field": "q",
+          "claim": "The dancers balance a bottle or pitcher on the head and lamps in their hands.",
+          "url": "https://en.wikipedia.org/wiki/Dances_of_Tripura",
+          "rev": 1386947015,
+          "quote": "such as a bottle or an earthen pitcher on the head; and lamps on the hands"
+        },
+        {
+          "field": "q",
+          "claim": "Tripura is in northeastern India.",
+          "url": "https://en.wikipedia.org/wiki/Dances_of_Tripura",
+          "rev": 1386947015,
+          "quote": "There are several forms of folk dance performed in the state of Tripura in northeastern India"
+        },
+        {
+          "field": "hint",
+          "claim": "Tripura is bordered by Bangladesh to the north, south and west.",
+          "url": "https://en.wikipedia.org/wiki/Tripura",
+          "rev": 1388082625,
+          "quote": "It is bordered by Assam and Mizoram to the east, and by Bangladesh to the north, south and west."
+        },
+        {
+          "field": "note",
+          "claim": "Hojagiri is performed by young women of the Reang community.",
+          "url": "https://en.wikipedia.org/wiki/Dances_of_Tripura",
+          "rev": 1386947015,
+          "quote": "Hojagiri is a folk dance performed by young women of the Tripuri people of Reang clan"
+        },
+        {
+          "field": "note",
+          "claim": "The dancers sing while balancing objects on their heads and hands.",
+          "url": "https://en.wikipedia.org/wiki/Dances_of_Tripura",
+          "rev": 1386947015,
+          "quote": "singing and balancing various objects or props on their head and hands"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "e2c1bf695ff4a093"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    }
+  ]
+}

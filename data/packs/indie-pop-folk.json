@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "cat": "indie-pop-folk",
+  "count": 9,
+  "questions": [
+    {
+      "id": "pop-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Gujarati folk dance is performed in circles during Navratri, around an earthen pot with a lamp burning inside?",
+      "a": "Garba",
+      "alt": [
+        "Garba dance"
+      ],
+      "hint": "Its sibling dance, in which players hold a stick in each hand, is dandiya raas.",
+      "note": "The flame in the pot symbolises the soul in the womb. UNESCO added Garba to its intangible heritage list in December 2023.",
+      "subjects": [
+        "wd:Q882985",
+        "wd:Q1061",
+        "wd:Q10269"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Garba_(dance)"
+    },
+    {
+      "id": "pop-0002",
+      "tier": 1,
+      "format": "qa",
+      "q": "In which Daler Mehndi music video does the singer himself play characters representing earth, fire, wind and water?",
+      "a": "Tunak Tunak Tun",
+      "alt": [
+        "Tunak Tunak"
+      ],
+      "hint": "Its title words echo the sound of the tumbi, a traditional instrument from Punjab.",
+      "note": "Mehndi says critics credited his success to the dancing women in his videos, so he made one featuring nobody but himself.",
+      "subjects": [
+        "wd:Q7852806",
+        "wd:Q464185"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Tunak_Tunak_Tun"
+    },
+    {
+      "id": "pop-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which 1998 Shankar Mahadevan song, with lyrics by Javed Akhtar, is famous for sounding as if it is sung without a pause?",
+      "a": "Breathless",
+      "alt": [],
+      "hint": "It is the title track of his debut album, which won Best Non-film Album at the Screen Awards.",
+      "note": "He did not really sing it in one breath: the unbroken flow was created through studio editing.",
+      "subjects": [
+        "wd:Q4959927",
+        "wd:Q2049494",
+        "wd:Q2319562"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Breathless_(Shankar_Mahadevan_album)"
+    },
+    {
+      "id": "pop-0004",
+      "tier": 3,
+      "format": "qa",
+      "q": "Euphoria's lead singer Palash Sen holds degrees qualifying him for which career outside music?",
+      "a": "Medicine (he is a doctor)",
+      "alt": [
+        "Doctor",
+        "Medicine",
+        "Physician",
+        "Medical doctor",
+        "Orthopaedic surgeon",
+        "Orthopedic surgeon"
+      ],
+      "hint": "He was born into a family that has followed this career for generations.",
+      "note": "He studied medicine at the University College of Medical Sciences, founded Euphoria while in college, and calls himself 'a doctor who sings'.",
+      "subjects": [
+        "wd:Q3348185",
+        "wd:Q172367"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Palash_Sen"
+    },
+    {
+      "id": "pop-0005",
+      "tier": 5,
+      "format": "qa",
+      "q": "Teejan Bai of Chhattisgarh performed which folk singing style, in which tales from the Mahabharata are sung and acted out?",
+      "a": "Pandavani",
+      "alt": [
+        "Pandwani",
+        "Pandvani"
+      ],
+      "hint": "Bhima is the hero of the stories told in this style.",
+      "note": "Breaking with tradition, Teejan Bai sang it standing, in the Kapalik style.",
+      "subjects": [
+        "wd:Q7130527",
+        "wd:Q7694210",
+        "wd:Q1168"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Teejan_Bai"
+    },
+    {
+      "id": "pop-0006",
+      "tier": 2,
+      "format": "qa",
+      "q": "In April 2023, which singer became the first Punjabi artist from India to perform at the Coachella music festival in California?",
+      "a": "Diljit Dosanjh",
+      "alt": [
+        "Diljit"
+      ],
+      "hint": "He played the title role in Imtiaz Ali's film Amar Singh Chamkila.",
+      "note": "He performed in a black kurta and tamba, a traditional Punjabi outfit, and fans called it a historic moment.",
+      "subjects": [
+        "wd:Q5276830",
+        "wd:Q889872"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Diljit_Dosanjh"
+    },
+    {
+      "id": "pop-0007",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Sufi poet of Punjab wrote the kafi behind the chart-topping hit on Rabbi Shergill's debut album?",
+      "a": "Bulleh Shah",
+      "alt": [
+        "Bulla Shah",
+        "Bullah Shah",
+        "Bulle Shah",
+        "Baba Bulleh Shah"
+      ],
+      "hint": "He spent most of his life in Kasur.",
+      "note": "The song is 'Bulla Ki Jaana'; the same album, Rabbi, also set verses by Waris Shah and Shiv Kumar Batalvi.",
+      "subjects": [
+        "wd:Q3351571",
+        "wd:Q2689581",
+        "wd:Q4996664"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Rabbi_Shergill"
+    },
+    {
+      "id": "pop-0008",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which music genre, developed among people of Indian descent in Trinidad and Tobago, blends Bhojpuri folk music with calypso and soca?",
+      "a": "Chutney music",
+      "alt": [
+        "Chutney",
+        "Chutney soca"
+      ],
+      "hint": "Its name is borrowed from the Indian kitchen.",
+      "note": "Sundar Popo, known as the 'King of Chutney', modernised it with western guitars and early electronics.",
+      "subjects": [
+        "wd:Q1090048",
+        "wd:Q754",
+        "wd:Q7639216"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Chutney_music"
+    },
+    {
+      "id": "pop-0009",
+      "tier": 5,
+      "format": "qa",
+      "q": "Hojagiri, a folk dance in which young women perform balancing acts with earthen pitchers and lamps, comes from which north-eastern state?",
+      "a": "Tripura",
+      "alt": [],
+      "hint": "Bangladesh borders it to the north, south and west.",
+      "note": "It is danced by young women of the Reang community, who sing while balancing a bottle or pitcher on the head and lamps in their hands.",
+      "subjects": [
+        "wd:Q1363",
+        "wd:Q17071491",
+        "dance:hojagiri"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/List_of_Indian_folk_dances"
+    }
+  ]
+}

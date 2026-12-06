@@ -1,0 +1,974 @@
+{
+  "category": "bengali-cinema",
+  "next": 10,
+  "questions": [
+    {
+      "id": "ben-0001",
+      "cat": "bengali-cinema",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Satyajit Ray film, his first as a director, introduced the boy Apu and his elder sister Durga?",
+      "a": "Pather Panchali",
+      "alt": [
+        "Song of the Little Road"
+      ],
+      "options": [],
+      "hint": "It is based on a novel by Bibhutibhushan Bandyopadhyay.",
+      "note": "Released in 1955, it won a special 'Best Human Document' prize at the 1956 Cannes Film Festival.",
+      "subjects": [
+        "wd:Q622380",
+        "wd:Q622284"
+      ],
+      "angle": "debut film",
+      "industry": "bn",
+      "time": {
+        "kind": "stable",
+        "why": "A 1955 debut film and a 1956 award are fixed history."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Pather Panchali was Satyajit Ray's directorial debut.",
+          "url": "https://en.wikipedia.org/wiki/Pather_Panchali",
+          "rev": 1388600219,
+          "quote": "is a 1955 Indian drama film written and directed by Satyajit Ray in his directorial debut."
+        },
+        {
+          "field": "q",
+          "claim": "As the first film of the Apu Trilogy, it follows the boy Apu and his elder sister Durga.",
+          "url": "https://en.wikipedia.org/wiki/Pather_Panchali",
+          "rev": 1388600219,
+          "quote": "As the first instalment of The Apu Trilogy, the film depicts the childhood hardships of the protagonist Apu and his elder sister Durga"
+        },
+        {
+          "field": "a",
+          "claim": "Pather Panchali is Ray's debut film and the first of the Apu trilogy.",
+          "url": "https://satyajitray.org/pather-panchali/",
+          "quote": "Pather Panchali is Ray’s debut film, and the first film of his ‘The Apu trilogy’."
+        },
+        {
+          "field": "hint",
+          "claim": "The film adapts a novel by Bibhutibhushan Bandyopadhyay.",
+          "url": "https://en.wikipedia.org/wiki/Pather_Panchali",
+          "rev": 1388600219,
+          "quote": "It is an adaptation of Bibhutibhushan Bandyopadhyay's 1929 Bengali novel of the same name."
+        },
+        {
+          "field": "note",
+          "claim": "The film was released in a Calcutta cinema in 1955.",
+          "url": "https://en.wikipedia.org/wiki/Pather_Panchali",
+          "rev": 1388600219,
+          "quote": "Pather Panchali was released in Basusree, a Calcutta cinema on 26 August 1955"
+        },
+        {
+          "field": "note",
+          "claim": "The film is from 1955.",
+          "url": "https://satyajitray.org/pather-panchali/",
+          "quote": "1955, India. 115 min, B/W, In Bengali with subtitles."
+        },
+        {
+          "field": "note",
+          "claim": "It won the Best Human Document award at the 1956 Cannes Film Festival.",
+          "url": "https://en.wikipedia.org/wiki/Pather_Panchali",
+          "rev": 1388600219,
+          "quote": "the Best Human Document award at the 1956 Cannes Film Festival"
+        },
+        {
+          "field": "note",
+          "claim": "At Cannes it won a special jury prize for the Best Human Document.",
+          "url": "https://satyajitray.org/triumph-of-pather-panchali/",
+          "quote": "The film won the special jury prize for “the Best Human Document”."
+        },
+        {
+          "field": "note",
+          "claim": "The film was entered at the 1956 Cannes festival.",
+          "url": "https://satyajitray.org/triumph-of-pather-panchali/",
+          "quote": "ensured that Pather Panchali was entered in the Cannes Films festival, 1956"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "c3a8fa49694f19c9"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "ben-0002",
+      "cat": "bengali-cinema",
+      "tier": 2,
+      "format": "qa",
+      "q": "Bengali cinema called Suchitra Sen 'Mahanayika'. Which actor, her frequent co-star, was hailed as 'Mahanayak'?",
+      "a": "Uttam Kumar",
+      "alt": [
+        "Uttam"
+      ],
+      "options": [],
+      "hint": "A Kolkata Metro station is named after him.",
+      "note": "Born Arun Kumar Chattopadhyay, he won the National Award for Best Actor for Antony Firingee and Chiriyakhana.",
+      "subjects": [
+        "wd:Q1476759",
+        "wd:Q467343"
+      ],
+      "angle": "screen title and co-star",
+      "industry": "bn",
+      "time": {
+        "kind": "stable",
+        "why": "His title, co-star and award are fixed history."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Suchitra Sen is widely known as the Mahanayika.",
+          "url": "https://en.wikipedia.org/wiki/Suchitra_Sen",
+          "rev": 1388074281,
+          "quote": "widely known as the Mahanayika, was worked in Bengali and Hindi cinema."
+        },
+        {
+          "field": "q",
+          "claim": "Suchitra Sen was Uttam Kumar's frequent co-star.",
+          "url": "https://en.wikipedia.org/wiki/Uttam_Kumar",
+          "rev": 1389099235,
+          "quote": "in which he starred opposite his frequent co-star Suchitra Sen"
+        },
+        {
+          "field": "a",
+          "claim": "Uttam Kumar was referred to as Mahanayak.",
+          "url": "https://en.wikipedia.org/wiki/Uttam_Kumar",
+          "rev": 1389099235,
+          "quote": "Kumar dominated Bengali cinema from the 1950s throughout the 1970s, being referred to as \"Mahanayak\"."
+        },
+        {
+          "field": "a",
+          "claim": "Uttam Kumar is called Bengal's Mahanayak.",
+          "url": "https://scroll.in/reel/837412/films-that-are-50-uttam-kumar-is-at-the-top-of-his-game-as-a-folk-singer-in-antony-firingee",
+          "quote": "the extraordinary life of Bengal’s Mahanayak"
+        },
+        {
+          "field": "hint",
+          "claim": "A Kolkata metro station is named after him.",
+          "url": "https://en.wikipedia.org/wiki/Uttam_Kumar",
+          "rev": 1389099235,
+          "quote": "He is the namesake of Mahanayak Uttam Kumar metro station in Tollygunge"
+        },
+        {
+          "field": "note",
+          "claim": "He was born Arun Kumar Chattopadhyay.",
+          "url": "https://en.wikipedia.org/wiki/Uttam_Kumar",
+          "rev": 1389099235,
+          "quote": "Uttam Kumar was born as Arun Kumar Chattopadhyay on 3 September 1926"
+        },
+        {
+          "field": "note",
+          "claim": "He won the National Award for Best Actor for Antony Firingee and Chiriyakhana.",
+          "url": "https://en.wikipedia.org/wiki/Uttam_Kumar",
+          "rev": 1389099235,
+          "quote": "Kumar was the first recipient of the National Award in the Best Actor category for his work in Antony Firingee and Chiriyakhana."
+        },
+        {
+          "field": "note",
+          "claim": "The two films in question were Antony Firingee and Chiriakhana.",
+          "url": "https://scroll.in/reel/837412/films-that-are-50-uttam-kumar-is-at-the-top-of-his-game-as-a-folk-singer-in-antony-firingee",
+          "quote": "Apart from the success of Antony Firingee , it saw the star reunite with Satyajit Ray (after Nayak ) to play the detective Byomkesh Bakshi in Chiriakhana"
+        },
+        {
+          "field": "note",
+          "claim": "Those two films won him the National Award for Best Actor.",
+          "url": "https://scroll.in/reel/837412/films-that-are-50-uttam-kumar-is-at-the-top-of-his-game-as-a-folk-singer-in-antony-firingee",
+          "quote": "His work in both these films secured him a National Award for Best Actor the following year, the only time he received this accolade."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a0c537b426a88811"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "ben-0003",
+      "cat": "bengali-cinema",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Bollywood star played the young widow Binodini in Rituparno Ghosh's Bengali film Chokher Bali?",
+      "a": "Aishwarya Rai",
+      "alt": [
+        "Aishwarya Rai Bachchan",
+        "Aishwarya"
+      ],
+      "options": [],
+      "hint": "She played Paro in Sanjay Leela Bhansali's Devdas.",
+      "note": "The film adapts Rabindranath Tagore's novel, and her voice in it was dubbed by Sreela Majumdar.",
+      "subjects": [
+        "wd:Q47059",
+        "wd:Q1637583"
+      ],
+      "angle": "lead actress",
+      "industry": "bn",
+      "time": {
+        "kind": "stable",
+        "why": "The casting of a released film does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Chokher Bali is a Bengali-language film directed by Rituparno Ghosh.",
+          "url": "https://en.wikipedia.org/wiki/Chokher_Bali_(2003_film)",
+          "rev": 1387139714,
+          "quote": "is a 2003 Indian Bengali-language epic period romantic drama film co-written and directed by Rituparno Ghosh"
+        },
+        {
+          "field": "q",
+          "claim": "Binodini is a young widow.",
+          "url": "https://en.wikipedia.org/wiki/Chokher_Bali_(2003_film)",
+          "rev": 1387139714,
+          "quote": "Binodini (Rai), a young widow, and Mahendra (Prosenjit), an old suitor of hers"
+        },
+        {
+          "field": "q",
+          "claim": "Aishwarya Rai is known mainly for Hindi (and Tamil) films.",
+          "url": "https://en.wikipedia.org/wiki/Aishwarya_Rai",
+          "rev": 1387972066,
+          "quote": "is an Indian actress who is primarily known for her work in Hindi and Tamil films"
+        },
+        {
+          "field": "a",
+          "claim": "Aishwarya Rai played Binodini.",
+          "url": "https://en.wikipedia.org/wiki/Chokher_Bali_(2003_film)",
+          "rev": 1387139714,
+          "quote": "Aishwarya Rai as Binodini (Voice dubbed by Sreela Majumdar)"
+        },
+        {
+          "field": "a",
+          "claim": "Aishwarya Rai starred in Rituparno Ghosh's Bengali film Chokher Bali.",
+          "url": "https://en.wikipedia.org/wiki/Aishwarya_Rai",
+          "rev": 1387972066,
+          "quote": "She was later noted for her starring role in Rituparno Ghosh's independent Bengali film Chokher Bali, an adaptation of Rabindranath Tagore's eponymous novel."
+        },
+        {
+          "field": "hint",
+          "claim": "She appeared in Sanjay Leela Bhansali's Devdas.",
+          "url": "https://en.wikipedia.org/wiki/Aishwarya_Rai",
+          "rev": 1387972066,
+          "quote": "in Sanjay Leela Bhansali's period romantic drama Devdas"
+        },
+        {
+          "field": "hint",
+          "claim": "She played Paro in Devdas.",
+          "url": "https://en.wikipedia.org/wiki/Aishwarya_Rai",
+          "rev": 1387972066,
+          "quote": "Rai played the role of Paro (Parvati), the love interest of the protagonist (Khan)."
+        },
+        {
+          "field": "note",
+          "claim": "The film is based on Rabindranath Tagore's novel.",
+          "url": "https://en.wikipedia.org/wiki/Chokher_Bali_(2003_film)",
+          "rev": 1387139714,
+          "quote": "the film is based on Rabindranath Tagore's 1903 eponymous novel"
+        },
+        {
+          "field": "note",
+          "claim": "Sreela Majumdar dubbed Aishwarya Rai's voice.",
+          "url": "https://en.wikipedia.org/wiki/Chokher_Bali_(2003_film)",
+          "rev": 1387139714,
+          "quote": "Sreela Majumdar dubbed for Aishwarya Rai and Sudipta Chakraborty dubbed for Raima Sen."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "8940d4b98d143a52"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "ben-0004",
+      "cat": "bengali-cinema",
+      "tier": 3,
+      "format": "plot",
+      "q": "A bad singer and a bad drummer, each exiled from his village, delight a band of ghosts. The ghost king rewards them with food and clothes at a clap, magic slippers that take them anywhere, and music that freezes listeners. They use these gifts to stop a king attacking his twin brother's kingdom. Name this Satyajit Ray film.",
+      "a": "Goopy Gyne Bagha Byne",
+      "alt": [
+        "Goopy Gayen Bagha Bayen",
+        "Goopi Gyne Bagha Byne"
+      ],
+      "options": [],
+      "hint": "Its story comes from the director's grandfather, Upendrakishore Ray Chowdhury.",
+      "note": "Ray also composed the music and wrote the lyrics, and the sequel Hirak Rajar Deshe followed.",
+      "subjects": [
+        "wd:Q639416"
+      ],
+      "angle": "plot",
+      "industry": "bn",
+      "time": {
+        "kind": "stable",
+        "why": "The plot of a released film is fixed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Goopy sings terribly.",
+          "url": "https://en.wikipedia.org/wiki/Goopy_Gyne_Bagha_Byne",
+          "rev": 1389018132,
+          "quote": "Goopy wants to become a singer, but he sings terribly without melody, rhythm or tune."
+        },
+        {
+          "field": "q",
+          "claim": "Goopy is driven out of his village.",
+          "url": "https://en.wikipedia.org/wiki/Goopy_Gyne_Bagha_Byne",
+          "rev": 1389018132,
+          "quote": "the king humiliates him and orders for him to be driven out of Amloki on a donkey"
+        },
+        {
+          "field": "q",
+          "claim": "Bagha was exiled from his village for drumming badly.",
+          "url": "https://en.wikipedia.org/wiki/Goopy_Gyne_Bagha_Byne",
+          "rev": 1389018132,
+          "quote": "Like Goopy, Bagha had been exiled from his village for playing the drum badly."
+        },
+        {
+          "field": "q",
+          "claim": "The pleased king of the ghosts grants them boons.",
+          "url": "https://en.wikipedia.org/wiki/Goopy_Gyne_Bagha_Byne",
+          "rev": 1389018132,
+          "quote": "Happy with their performance, the king of the ghosts (Bhooter Raja) grants them three boons."
+        },
+        {
+          "field": "q",
+          "claim": "They get food and clothing by clapping.",
+          "url": "https://en.wikipedia.org/wiki/Goopy_Gyne_Bagha_Byne",
+          "rev": 1389018132,
+          "quote": "They can get any food or clothing they want by clapping their hands with each other."
+        },
+        {
+          "field": "q",
+          "claim": "Magic slippers let them travel anywhere.",
+          "url": "https://en.wikipedia.org/wiki/Goopy_Gyne_Bagha_Byne",
+          "rev": 1389018132,
+          "quote": "They are given a pair of magic slippers, which, when worn, will allow them to travel anywhere."
+        },
+        {
+          "field": "q",
+          "claim": "Their music makes listeners motionless.",
+          "url": "https://en.wikipedia.org/wiki/Goopy_Gyne_Bagha_Byne",
+          "rev": 1389018132,
+          "quote": "(literally, their music renders people motionless)"
+        },
+        {
+          "field": "q",
+          "claim": "The king of Halla plans to attack the kingdom of his twin brother.",
+          "url": "https://en.wikipedia.org/wiki/Goopy_Gyne_Bagha_Byne",
+          "rev": 1389018132,
+          "quote": "the king of Halla (the long lost twin brother of Shundi's king), is planning to attack Shundi"
+        },
+        {
+          "field": "q",
+          "claim": "The attack is called off and the brothers reunite.",
+          "url": "https://en.wikipedia.org/wiki/Goopy_Gyne_Bagha_Byne",
+          "rev": 1389018132,
+          "quote": "who drops the idea of capturing Shundi, and reunites happily with his brother"
+        },
+        {
+          "field": "a",
+          "claim": "Goopy Gyne Bagha Byne was directed by Satyajit Ray from a story by his grandfather Upendrakishore Ray Chowdhury.",
+          "url": "https://en.wikipedia.org/wiki/Goopy_Gyne_Bagha_Byne",
+          "rev": 1389018132,
+          "quote": "Goopy Gyne Bagha Byne () is a 1969 Bengali satirical superhero film written and directed by Satyajit Ray and based on a story by his grandfather Upendrakishore Ray Chowdhury."
+        },
+        {
+          "field": "hint",
+          "claim": "The story is by Ray's grandfather Upendrakishore Ray Chowdhury.",
+          "url": "https://en.wikipedia.org/wiki/Goopy_Gyne_Bagha_Byne",
+          "rev": 1389018132,
+          "quote": "Goopy Gyne Bagha Byne () is a 1969 Bengali satirical superhero film written and directed by Satyajit Ray and based on a story by his grandfather Upendrakishore Ray Chowdhury."
+        },
+        {
+          "field": "note",
+          "claim": "Ray composed the music and wrote the lyrics.",
+          "url": "https://en.wikipedia.org/wiki/Goopy_Gyne_Bagha_Byne",
+          "rev": 1389018132,
+          "quote": "It is a fantasy musical, with music and lyrics composed and written by Ray himself."
+        },
+        {
+          "field": "note",
+          "claim": "Hirak Rajar Deshe is a sequel.",
+          "url": "https://en.wikipedia.org/wiki/Goopy_Gyne_Bagha_Byne",
+          "rev": 1389018132,
+          "quote": "This is the first film of the Goopy–Bagha series, and there are two sequels – Hirak Rajar Deshe, which was released in 1980"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "213d6fdec4b734fe"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "ben-0005",
+      "cat": "bengali-cinema",
+      "tier": 4,
+      "format": "qa",
+      "q": "After watching which Vittorio De Sica film in London did Satyajit Ray decide to become a filmmaker?",
+      "a": "Bicycle Thieves",
+      "alt": [
+        "Ladri di biciclette",
+        "The Bicycle Thief"
+      ],
+      "options": [],
+      "hint": "It follows a poor father and his young son in post-war Rome.",
+      "note": "It reconfirmed Ray's belief that realistic cinema could be made with an almost entirely amateur cast and real locations.",
+      "subjects": [
+        "wd:Q8873",
+        "wd:Q172837"
+      ],
+      "angle": "influence",
+      "industry": "bn",
+      "time": {
+        "kind": "stable",
+        "why": "Ray's viewing of the film in London is settled history."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Ray saw De Sica's Bicycle Thieves during a visit to London.",
+          "url": "https://en.wikipedia.org/wiki/Satyajit_Ray",
+          "rev": 1389716544,
+          "quote": "viewing Vittorio De Sica's Italian neorealist film Bicycle Thieves (1948) during a visit to London"
+        },
+        {
+          "field": "q",
+          "claim": "Ray left the theatre determined to become a filmmaker.",
+          "url": "https://en.wikipedia.org/wiki/Satyajit_Ray",
+          "rev": 1389716544,
+          "quote": "Ray later said that he walked out of the theatre determined to become a filmmaker."
+        },
+        {
+          "field": "a",
+          "claim": "The film that most affected Ray was De Sica's Bicycle Thieves.",
+          "url": "https://en.wikipedia.org/wiki/Satyajit_Ray",
+          "rev": 1389716544,
+          "quote": "the film that had the most profound effect on him was the neorealist film Ladri di biciclette (Bicycle Thieves) (1948) by Vittorio De Sica"
+        },
+        {
+          "field": "a",
+          "claim": "Ray said the lessons of Bicycle Thieves stayed with him in London.",
+          "url": "https://satyajitray.org/bicycle-thieves-effect/",
+          "quote": "All through my stay in London, the lessons of Bicycle Thieves and neo-realist cinema stayed with me"
+        },
+        {
+          "field": "hint",
+          "claim": "The film follows a poor father in post-war Rome.",
+          "url": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
+          "rev": 1387064735,
+          "quote": "It follows the story of a poor father searching in post–World War II Rome for his stolen bicycle"
+        },
+        {
+          "field": "hint",
+          "claim": "The father's young son is a main character.",
+          "url": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
+          "rev": 1387064735,
+          "quote": "starring Lamberto Maggiorani as the desperate father and Enzo Staiola as his plucky young son"
+        },
+        {
+          "field": "note",
+          "claim": "The film reconfirmed Ray's belief in amateur casts and real locations.",
+          "url": "https://satyajitray.org/bicycle-thieves-effect/",
+          "quote": "The film had reconfirmed his conviction that it was possible to make realistic cinema with an almost entirely amateur cast and shooting at actual locations."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "558dda28925ad0c5"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "ben-0006",
+      "cat": "bengali-cinema",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which Bangladeshi actress reprises her role as Meghna in Kaushik Ganguly's sequel Aajo Ardhangini?",
+      "a": "Jaya Ahsan",
+      "alt": [],
+      "options": [],
+      "hint": "She also starred in Kaushik Ganguly's earlier film Bishorjan.",
+      "note": "Churni Ganguly and Kaushik Sen also return, and the title means 'Better Half Even Today'.",
+      "subjects": [
+        "wd:Q6297352",
+        "wd:Q140781948"
+      ],
+      "angle": "cast",
+      "industry": "bn",
+      "time": {
+        "kind": "stable",
+        "why": "The casting of a released film is fixed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Aajo Ardhangini is a Bengali film written and directed by Kaushik Ganguly.",
+          "url": "https://en.wikipedia.org/wiki/Aajo_Ardhangini",
+          "rev": 1389719275,
+          "quote": "Better Half Even Today) is a 2026 Indian Bengali drama film written and directed by Kaushik Ganguly."
+        },
+        {
+          "field": "q",
+          "claim": "The film is a sequel in which Jaya Ahsan reprises her role.",
+          "url": "https://en.wikipedia.org/wiki/Aajo_Ardhangini",
+          "rev": 1389719275,
+          "quote": "A direct sequel to the Ardhangini (2023), the film stars Churni Ganguly, Jaya Ahsan and Kaushik Sen in the lead, reprising their roles from the prequel."
+        },
+        {
+          "field": "a",
+          "claim": "Jaya Ahsan plays Meghna.",
+          "url": "https://en.wikipedia.org/wiki/Aajo_Ardhangini",
+          "rev": 1389719275,
+          "quote": "Jaya Ahsan as Meghna Mustafizur, Suman's current wife"
+        },
+        {
+          "field": "a",
+          "claim": "Jaya Ahsan portrays Meghna in the new film.",
+          "url": "https://www.thedailystar.net/culture/entertainment/news/jaya-ahsan-eyes-another-kolkata-success-aajo-ardhangini-4220671",
+          "quote": "In the new film, Jaya portrays Meghna, sharing the screen with veteran actor Churni Ganguly"
+        },
+        {
+          "field": "q",
+          "claim": "Jaya Ahsan is a Bangladeshi actress.",
+          "url": "https://en.wikipedia.org/wiki/Jaya_Ahsan",
+          "rev": 1384438334,
+          "quote": "is a Bangladeshi film actress, model, producer and playback singer"
+        },
+        {
+          "field": "hint",
+          "claim": "Jaya Ahsan acted in Kaushik Ganguly's Bishorjan.",
+          "url": "https://en.wikipedia.org/wiki/Jaya_Ahsan",
+          "rev": 1384438334,
+          "quote": "In 2017, Ahsan acted in Bishorjan alongside Abir Chatterjee and Kaushik Ganguly directed by Kaushik Ganguly himself"
+        },
+        {
+          "field": "note",
+          "claim": "Churni Ganguly and Kaushik Sen also reprise their roles.",
+          "url": "https://en.wikipedia.org/wiki/Aajo_Ardhangini",
+          "rev": 1389719275,
+          "quote": "A direct sequel to the Ardhangini (2023), the film stars Churni Ganguly, Jaya Ahsan and Kaushik Sen in the lead, reprising their roles from the prequel."
+        },
+        {
+          "field": "note",
+          "claim": "The title translates as 'Better Half Even Today'.",
+          "url": "https://en.wikipedia.org/wiki/Aajo_Ardhangini",
+          "rev": 1389719275,
+          "quote": "Better Half Even Today) is a 2026 Indian Bengali drama film written and directed by Kaushik Ganguly."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a56ac5b4064a2169"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "ben-0007",
+      "cat": "bengali-cinema",
+      "tier": 3,
+      "format": "qa",
+      "q": "In Vijaynagar'er Hirey, Prosenjit Chatterjee hunts a lost diamond in Hampi as which Sunil Gangopadhyay adventurer?",
+      "a": "Kakababu",
+      "alt": [
+        "Raja Roy Chowdhury",
+        "Raja Roychowdhury",
+        "Kaka Babu"
+      ],
+      "options": [],
+      "hint": "He is a former director of the Archaeological Survey of India.",
+      "note": "Chandrasish Ray took over as director for this instalment, which adapts Sunil Gangopadhyay's novel of the same name.",
+      "subjects": [
+        "wd:Q136825829",
+        "wd:Q6349117"
+      ],
+      "angle": "character",
+      "industry": "bn",
+      "time": {
+        "kind": "stable",
+        "why": "The casting and source novel of a released film are fixed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The film is based on a Sunil Gangopadhyay novel from his Kakababu series.",
+          "url": "https://en.wikipedia.org/wiki/Vijaynagar'er_Hirey",
+          "rev": 1389296133,
+          "quote": "the film is based on the 1988 eponymous novel by Sunil Gangopadhyay, from his Kakababu series"
+        },
+        {
+          "field": "q",
+          "claim": "The story is a quest for a lost diamond of the Vijayanagara Empire.",
+          "url": "https://en.wikipedia.org/wiki/Vijaynagar'er_Hirey",
+          "rev": 1389296133,
+          "quote": "The narrative follows Kakababu and Shontu embarking on a perilous quest for a lost diamond in the Vijayanagara Empire."
+        },
+        {
+          "field": "q",
+          "claim": "The adventure takes Kakababu to Hampi.",
+          "url": "https://en.wikipedia.org/wiki/Vijaynagar'er_Hirey",
+          "rev": 1389296133,
+          "quote": "But Kakababu enters in Hampi, to visit the Hampi Group of Monuments"
+        },
+        {
+          "field": "a",
+          "claim": "Prosenjit Chatterjee plays Kakababu.",
+          "url": "https://en.wikipedia.org/wiki/Vijaynagar'er_Hirey",
+          "rev": 1389296133,
+          "quote": "it stars Prosenjit Chatterjee and Aryann Bhowmik reprising their roles as Kakababu and Shontu respectively"
+        },
+        {
+          "field": "a",
+          "claim": "Prosenjit Chatterjee continues as Kakababu in this film.",
+          "url": "https://timesofindia.indiatimes.com/entertainment/bengali/movies/news/chandrasish-ray-to-direct-kakababu/articleshow/118472439.cms",
+          "quote": "Actor Prosenjit Chatterjee continues his role as Kakababu, promising a fresh blend of history, adventure, and twists."
+        },
+        {
+          "field": "a",
+          "claim": "Kakababu is an adventurer created by Sunil Gangopadhyay.",
+          "url": "https://en.wikipedia.org/wiki/Kakababu",
+          "rev": 1389728978,
+          "quote": "Kakababu, or Raja Roy Chowdhury, is a fictional adventurer created by Bengali author Sunil Gangopadhyay."
+        },
+        {
+          "field": "hint",
+          "claim": "Kakababu is a former Director of the Archaeological Survey of India.",
+          "url": "https://en.wikipedia.org/wiki/Kakababu",
+          "rev": 1389728978,
+          "quote": "Kakababu is the disabled former Director of the Archaeological Survey of India"
+        },
+        {
+          "field": "hint",
+          "claim": "Kakababu is a former director of the Archaeological Survey of India.",
+          "url": "https://en.wikipedia.org/wiki/List_of_fictional_detectives",
+          "rev": 1384708269,
+          "quote": "Kakababu – former director of the Archaeological Survey of India, created by Sunil Gangopadhyay"
+        },
+        {
+          "field": "note",
+          "claim": "Chandrasish Ray took over as director.",
+          "url": "https://timesofindia.indiatimes.com/entertainment/bengali/movies/news/chandrasish-ray-to-direct-kakababu/articleshow/118472439.cms",
+          "quote": "Vijaynagar’er Hirey marks a significant shift in the iconic Kakababu franchise, with Chandrasish Ray taking over the director’s chair."
+        },
+        {
+          "field": "note",
+          "claim": "The film adapts Sunil Gangopadhyay's novel of the same name.",
+          "url": "https://en.wikipedia.org/wiki/Vijaynagar'er_Hirey",
+          "rev": 1389296133,
+          "quote": "the film is based on the 1988 eponymous novel by Sunil Gangopadhyay, from his Kakababu series"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "523a994a2101aeff"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "ben-0008",
+      "cat": "bengali-cinema",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which actor played the nervous thriller writer Jatayu in Satyajit Ray's Feluda films Sonar Kella and Joi Baba Felunath?",
+      "a": "Santosh Dutta",
+      "alt": [
+        "Santosh Datta"
+      ],
+      "options": [],
+      "hint": "In Ray's Goopy Gyne Bagha Byne, he played both the King of Shundi and the King of Halla.",
+      "note": "After Sonar Kella, Ray began drawing Jatayu in the Feluda books to look like him.",
+      "subjects": [
+        "wd:Q3348752",
+        "wd:Q6164519"
+      ],
+      "angle": "actor in a role",
+      "industry": "bn",
+      "time": {
+        "kind": "stable",
+        "why": "The casting of the Feluda films is fixed."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Santosh Dutta played Jatayu in Ray's Feluda films Sonar Kella and Joi Baba Felunath.",
+          "url": "https://en.wikipedia.org/wiki/Santosh_Dutta",
+          "rev": 1359610383,
+          "quote": "best known for playing the character of Jatayu in Satyajit Ray's Feluda movie series Sonar Kella and Joi Baba Felunath"
+        },
+        {
+          "field": "q",
+          "claim": "Jatayu writes pulp crime thrillers and is nervous in real life.",
+          "url": "https://en.wikipedia.org/wiki/Lalmohan_Ganguly",
+          "rev": 1357111465,
+          "quote": "He writes pulp crime thrillers, but is quite weak and nervous in real life."
+        },
+        {
+          "field": "q",
+          "claim": "Jatayu is a character in Satyajit Ray's Feluda stories.",
+          "url": "https://en.wikipedia.org/wiki/Lalmohan_Ganguly",
+          "rev": 1357111465,
+          "quote": "is a fictional character in the Feluda stories written by Satyajit Ray"
+        },
+        {
+          "field": "hint",
+          "claim": "Santosh Dutta played the dual roles of the kings of Halla and Shundi.",
+          "url": "https://en.wikipedia.org/wiki/Santosh_Dutta",
+          "rev": 1359610383,
+          "quote": "Dutta played dual roles of the kings of \"Halla\" and \"Shundi\""
+        },
+        {
+          "field": "hint",
+          "claim": "In Goopy Gyne Bagha Byne, Santosh Dutta played the King of Shundi and the King of Halla.",
+          "url": "https://en.wikipedia.org/wiki/Goopy_Gyne_Bagha_Byne",
+          "rev": 1389018132,
+          "quote": "Santosh Dutta - King of Shundi and King of Halla"
+        },
+        {
+          "field": "hint",
+          "claim": "Goopy Gyne Bagha Byne is a Satyajit Ray film in which Dutta had a major role.",
+          "url": "https://en.wikipedia.org/wiki/Santosh_Dutta",
+          "rev": 1359610383,
+          "quote": "Dutta played crucial roles in Satyajit Ray's masterpieces for children like Goopy Gyne Bagha Byne and Hirak Rajar Deshe"
+        },
+        {
+          "field": "note",
+          "claim": "After Sonar Kella he became closely associated with Jatayu.",
+          "url": "https://en.wikipedia.org/wiki/Santosh_Dutta",
+          "rev": 1359610383,
+          "quote": "After Sonar Kella, he became so associated with the role of \"Jatayu\""
+        },
+        {
+          "field": "note",
+          "claim": "Ray began sketching Jatayu to resemble Dutta in the Feluda books.",
+          "url": "https://en.wikipedia.org/wiki/Santosh_Dutta",
+          "rev": 1359610383,
+          "quote": "Satyajit Ray later reframed the appearance of Jatayu and started making the sketches of Jatayu resembling Dutta in Feluda novels."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "f33be719da8a1614"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "ben-0009",
+      "cat": "bengali-cinema",
+      "tier": 4,
+      "format": "qa",
+      "q": "Srijit Mukherji's film Emperor vs Sarat Chandra centres on which Sarat Chandra Chattopadhyay novel, banned by the British?",
+      "a": "Pather Dabi",
+      "alt": [
+        "Pather Dabee"
+      ],
+      "options": [],
+      "hint": "Uttam Kumar starred in an earlier film version of it, titled Sabyasachi.",
+      "note": "Tota Roy Chowdhury plays the novelist, and Abir Chatterjee plays the revolutionary Sabyasachi.",
+      "subjects": [
+        "wd:Q138307614",
+        "wd:Q13058459"
+      ],
+      "angle": "source novel",
+      "industry": "bn",
+      "time": {
+        "kind": "stable",
+        "why": "The source novel of a released film is fixed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Emperor vs Sarat Chandra is a Bengali film directed by Srijit Mukherji.",
+          "url": "https://en.wikipedia.org/wiki/Emperor_vs_Sarat_Chandra",
+          "rev": 1389841751,
+          "quote": "Emperor vs Sarat Chandra is a 2026 Bengali-language epic historical drama film written and directed by Srijit Mukherji"
+        },
+        {
+          "field": "a",
+          "claim": "The film is based on Sarat Chandra Chattopadhyay's novel Pather Dabi and its ban.",
+          "url": "https://en.wikipedia.org/wiki/Emperor_vs_Sarat_Chandra",
+          "rev": 1389841751,
+          "quote": "It is based on Pather Dabi, a 1926 novel (novella) written by Sarat Chandra Chattopadhyay, the subsequent ban on the book"
+        },
+        {
+          "field": "q",
+          "claim": "The British colonial government banned the novel.",
+          "url": "https://en.wikipedia.org/wiki/Emperor_vs_Sarat_Chandra",
+          "rev": 1389841751,
+          "quote": "In January 1927, the novel was banned by the British colonial government for its revolutionary theme"
+        },
+        {
+          "field": "q",
+          "claim": "The British government in India banned the novel.",
+          "url": "https://indianexpress.com/article/research/sarat-chandra-chattopadhyay-and-a-novel-that-shook-the-british-empire-10229792/",
+          "quote": "the novel was banned by the British government in India for being seditious"
+        },
+        {
+          "field": "a",
+          "claim": "Pather Dabi is a novel by Sarat Chandra Chattopadhyay.",
+          "url": "https://indianexpress.com/article/research/sarat-chandra-chattopadhyay-and-a-novel-that-shook-the-british-empire-10229792/",
+          "quote": "Pather Dabi (The Call of the Road), a controversial novel by Bengali writer Sarat Chandra Chattopadhyay"
+        },
+        {
+          "field": "hint",
+          "claim": "The novel was adapted earlier as the film Sabyasachi, with Uttam Kumar in the lead.",
+          "url": "https://indianexpress.com/article/research/sarat-chandra-chattopadhyay-and-a-novel-that-shook-the-british-empire-10229792/",
+          "quote": "In 1977, director Pijush Bose adapted the novel, calling it Sabyasachi , with actor Uttam Kumar in the lead."
+        },
+        {
+          "field": "hint",
+          "claim": "The film Sabyasachi is based on Pather Dabi.",
+          "url": "https://en.wikipedia.org/wiki/Sabyasachi_(1977_film)",
+          "rev": 1384933080,
+          "quote": "Based on the novel Pather Dabi written by Sarat Chandra Chattopadhyay"
+        },
+        {
+          "field": "hint",
+          "claim": "Uttam Kumar stars in Sabyasachi.",
+          "url": "https://en.wikipedia.org/wiki/Sabyasachi_(1977_film)",
+          "rev": 1384933080,
+          "quote": "It stars Uttam Kumar in the titular role"
+        },
+        {
+          "field": "note",
+          "claim": "Tota Roy Chowdhury plays Sarat Chandra Chattopadhyay.",
+          "url": "https://en.wikipedia.org/wiki/Emperor_vs_Sarat_Chandra",
+          "rev": 1389841751,
+          "quote": "Sarat Chandra Chattopadhyay (Tota Roy Chowdhury), a novelist and writer yearning independence by writing books and novels"
+        },
+        {
+          "field": "note",
+          "claim": "Tota Roy Chowdhury appears as Sarat Chandra Chattopadhyay in the film.",
+          "url": "https://timesofindia.indiatimes.com/entertainment/srijit-mukherji-makes-his-composition-debut-with-shoite-shoite/articleshow/134068133.cms",
+          "quote": "Tota Roy Choudhury as Sarat Chandra Chattopadhyay in a still from the song"
+        },
+        {
+          "field": "note",
+          "claim": "Abir Chatterjee plays the revolutionary Sabyasachi Mallick.",
+          "url": "https://en.wikipedia.org/wiki/Emperor_vs_Sarat_Chandra",
+          "rev": 1389841751,
+          "quote": "Sabyasachi Mallick (Abir Chatterjee), a revolutionary and fighter whose ambition for independence frequently results in run-ins with the British"
+        },
+        {
+          "field": "note",
+          "claim": "Abir Chatterjee plays Sabyasachi.",
+          "url": "https://en.wikipedia.org/wiki/Emperor_vs_Sarat_Chandra",
+          "rev": 1389841751,
+          "quote": "According to ETV Bharat, Abir Chatterjee is playing the role of Sabyasachi."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "1984adb3969d7b7b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    }
+  ]
+}

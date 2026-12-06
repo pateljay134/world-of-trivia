@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "cat": "monuments-heritage",
+  "count": 9,
+  "questions": [
+    {
+      "id": "mon-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "The Himalayan temples of Kedarnath and Badrinath are in which Indian state?",
+      "a": "Uttarakhand",
+      "alt": [
+        "Uttaranchal"
+      ],
+      "hint": "Gangotri and Yamunotri, stops on the same pilgrimage circuit, are in this state too.",
+      "note": "Kedarnath is dedicated to Shiva and Badrinath to Vishnu.",
+      "subjects": [
+        "wd:Q866014",
+        "wd:Q799695",
+        "wd:Q1499"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kedarnath_Temple"
+    },
+    {
+      "id": "mon-0002",
+      "tier": 2,
+      "format": "qa",
+      "q": "The Vivekananda Rock Memorial stands in the sea just off which Tamil Nadu town?",
+      "a": "Kanyakumari",
+      "alt": [
+        "Kanniyakumari",
+        "Cape Comorin",
+        "Vavathurai"
+      ],
+      "hint": "The Bay of Bengal, the Arabian Sea and the Indian Ocean meet here.",
+      "note": "It honours Swami Vivekananda, who is said to have swum out to the rock and meditated there for three days and nights.",
+      "subjects": [
+        "wd:Q3344887",
+        "wd:Q222267"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Vivekananda_Rock_Memorial"
+    },
+    {
+      "id": "mon-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "Akbar's towering Buland Darwaza is the main gateway to the Jama Masjid of which former Mughal capital?",
+      "a": "Fatehpur Sikri",
+      "alt": [
+        "Fatehpur-Sikri"
+      ],
+      "hint": "The white marble tomb of the Sufi saint Salim Chishti stands in the mosque's courtyard.",
+      "note": "Akbar built the gate to mark his victory in Gujarat, and the city came to be called 'The City of Victory'.",
+      "subjects": [
+        "wd:Q3535264",
+        "wd:Q179046"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Buland_Darwaza"
+    },
+    {
+      "id": "mon-0004",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Eastern Ganga king is credited with building the Konark Sun Temple in Odisha?",
+      "a": "Narasingha Deva I",
+      "alt": [
+        "Narasimhadeva I",
+        "Narasimha Deva I",
+        "Narasimha I",
+        "Langula Narasimha Deva",
+        "Narasingha Deva",
+        "Narasimhadeva"
+      ],
+      "hint": "He reigned from 1238 to 1264.",
+      "note": "The temple is carved as the Sun god's chariot on 24 stone wheels. In 2018 the RBI announced a new ₹10 note showing it on the back.",
+      "subjects": [
+        "wd:Q6965420",
+        "wd:Q752091"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Konark_Sun_Temple"
+    },
+    {
+      "id": "mon-0005",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which state is home to Khajuraho's Hindu and Jain temples, built by the Chandela dynasty?",
+      "a": "Madhya Pradesh",
+      "alt": [
+        "MP"
+      ],
+      "hint": "The temples lie in the Bundelkhand region, which this state shares with Uttar Pradesh.",
+      "note": "The Khajuraho temples were inscribed on UNESCO's World Heritage List in 1986.",
+      "subjects": [
+        "wd:Q167298",
+        "wd:Q1188"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments"
+    },
+    {
+      "id": "mon-0006",
+      "tier": 3,
+      "format": "qa",
+      "q": "The Golden Temple's main shrine stands in the middle of which holy pool?",
+      "a": "Amrit Sarovar",
+      "alt": [
+        "Amritsar",
+        "Amritsarovar",
+        "Amrita Sarovar",
+        "Amrita Sarovara",
+        "Amritsar Sarovar"
+      ],
+      "hint": "Guru Ram Das completed it.",
+      "note": "Its name means 'pool of nectar', and the city of Amritsar takes its name from it.",
+      "subjects": [
+        "wd:Q180422",
+        "place:amrit-sarovar"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Golden_Temple"
+    },
+    {
+      "id": "mon-0007",
+      "tier": 3,
+      "format": "qa",
+      "q": "At Ellora, carvers began at the top of the rock and dug downward to create which temple?",
+      "a": "Kailasa Temple",
+      "alt": [
+        "Kailasa Temple, Ellora",
+        "Kailash Temple",
+        "Kailasanatha Temple",
+        "Kailashnath Temple",
+        "Cave 16"
+      ],
+      "hint": "It is dedicated to Shiva and is generally credited to the Rashtrakuta king Krishna I.",
+      "note": "It is Cave 16 at Ellora and was inspired by Mount Kailash, which Hindu literature calls Shiva's abode.",
+      "subjects": [
+        "wd:Q1268562",
+        "wd:Q189616"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora"
+    },
+    {
+      "id": "mon-0008",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which group of white-marble Jain temples in Rajasthan includes the Vimal Vasahi and the Luna Vasahi?",
+      "a": "Dilwara Temples",
+      "alt": [
+        "Dilwara",
+        "Delwara Temples",
+        "Delwada Temples",
+        "Delvada Temples",
+        "Dilwara Jain Temples"
+      ],
+      "hint": "They stand a short way from the hill station of Mount Abu.",
+      "note": "Vimal Shah, a Jain minister of the Solanki king Bhima I, built most of the Vimal Vasahi; the minister Vastupala later added to the temples.",
+      "subjects": [
+        "wd:Q2712405"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Dilwara_Temples"
+    },
+    {
+      "id": "mon-0009",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which sultan of Golconda built Hyderabad's Charminar?",
+      "a": "Muhammad Quli Qutb Shah",
+      "alt": [
+        "Mohammed Quli Qutb Shah",
+        "Mohammad Quli Qutb Shah",
+        "Muhammad Quli Qutub Shah"
+      ],
+      "hint": "He also founded the city of Hyderabad.",
+      "note": "He built it in 1591 after moving his capital from Golconda to the new city. He was also a poet who wrote in Persian, Telugu and Urdu.",
+      "subjects": [
+        "wd:Q2467539",
+        "wd:Q1771696"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Charminar"
+    }
+  ]
+}

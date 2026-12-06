@@ -1,0 +1,778 @@
+{
+  "category": "states-cities",
+  "next": 9,
+  "questions": [
+    {
+      "id": "stc-0001",
+      "cat": "states-cities",
+      "tier": 1,
+      "format": "qa",
+      "q": "Cherrapunji, a town famous for heavy rain and living root bridges, is in which Indian state?",
+      "a": "Meghalaya",
+      "alt": [],
+      "options": [],
+      "hint": "The state's capital is Shillong.",
+      "note": "Cherrapunji is also called Sohra, and the living root bridges nearby are handmade from the aerial roots of rubber fig trees.",
+      "subjects": [
+        "wd:Q211030",
+        "wd:Q1195"
+      ],
+      "angle": "state of a famous town",
+      "time": {
+        "kind": "stable",
+        "why": "The town's state and its rainy reputation are settled geography."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Cherrapunji is famous as an extremely wet place.",
+          "url": "https://en.wikipedia.org/wiki/Cherrapunji",
+          "rev": 1378796655,
+          "quote": "in spite of the town's fame as an extremely wet place"
+        },
+        {
+          "field": "q",
+          "claim": "There are living root bridges in villages near the town.",
+          "url": "https://en.wikipedia.org/wiki/Cherrapunji",
+          "rev": 1378796655,
+          "quote": "There are some interesting living root bridges in villages near Sohra"
+        },
+        {
+          "field": "a",
+          "claim": "Cherrapunji (Sohra) is a town in Meghalaya.",
+          "url": "https://en.wikipedia.org/wiki/Cherrapunji",
+          "rev": 1378796655,
+          "quote": "also known as Sohra, is a sub-divisional town (Proposed District) in the East Khasi Hills district in the Indian state of Meghalaya."
+        },
+        {
+          "field": "hint",
+          "claim": "Shillong is the capital of Meghalaya.",
+          "url": "https://en.wikipedia.org/wiki/Meghalaya",
+          "rev": 1388619003,
+          "quote": "is a state in northeast India, with Shillong as its capital city."
+        },
+        {
+          "field": "note",
+          "claim": "Cherrapunji is also known as Sohra.",
+          "url": "https://en.wikipedia.org/wiki/Cherrapunji",
+          "rev": 1378796655,
+          "quote": "also known as Sohra, is a sub-divisional town (Proposed District) in the East Khasi Hills district in the Indian state of Meghalaya."
+        },
+        {
+          "field": "note",
+          "claim": "Living root bridges are handmade from the aerial roots of rubber fig trees.",
+          "url": "https://en.wikipedia.org/wiki/Living_root_bridge",
+          "rev": 1386948144,
+          "quote": "The structures are handmade from the aerial roots of rubber fig trees (Ficus elastica)"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "82f2d3c58d88a5d1"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "stc-0002",
+      "cat": "states-cities",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Maharashtra hill station, once the summer capital of the Bombay Presidency, is famous for its strawberries?",
+      "a": "Mahabaleshwar",
+      "alt": [],
+      "options": [],
+      "hint": "Its strawberry belt extends to nearby Panchgani.",
+      "note": "The British brought strawberries to the area from Australia.",
+      "subjects": [
+        "wd:Q463273",
+        "wd:Q24945114"
+      ],
+      "angle": "food a place is known for",
+      "time": {
+        "kind": "stable",
+        "why": "The hill station's colonial role and its strawberry fame are settled facts."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Mahabaleshwar is a hill station that served as the summer capital of the Bombay Presidency.",
+          "url": "https://en.wikipedia.org/wiki/Mahabaleshwar",
+          "rev": 1388027083,
+          "quote": "The British colonial rulers developed the town as a hill station, and it served as the summer capital of the Bombay Presidency during the colonial rule."
+        },
+        {
+          "field": "q",
+          "claim": "Mahabaleshwar was the summer capital of the Bombay Presidency.",
+          "url": "https://en.wikipedia.org/wiki/Mahabaleshwar_strawberry",
+          "rev": 1387718255,
+          "quote": "Mahabaleshwar was the summer capital of the Bombay Presidency under British Raj."
+        },
+        {
+          "field": "a",
+          "claim": "Mahabaleshwar is a strawberry hotspot.",
+          "url": "https://www.thehindu.com/features/metroplus/travel/berry-bounty/article3384072.ece",
+          "quote": "The hotspot of strawberries, Mahabaleshwar offers Kavita Kanan Chandra some adventure as well."
+        },
+        {
+          "field": "a",
+          "claim": "The Mahabaleshwar strawberry is grown on the slopes of Mahabaleshwar.",
+          "url": "https://en.wikipedia.org/wiki/Mahabaleshwar_strawberry",
+          "rev": 1387718255,
+          "quote": "The Mahabaleshwar strawberry is a strawberry grown in the hilly slopes of Mahabaleshwar, India"
+        },
+        {
+          "field": "hint",
+          "claim": "The strawberries grow in the Mahabaleshwar-Panchgani belt.",
+          "url": "https://en.wikipedia.org/wiki/Mahabaleshwar_strawberry",
+          "rev": 1387718255,
+          "quote": "The Mahabaleshwar strawberry is grown mainly in the hilly Mahabaleshwar-Panchgani belt in western Maharashtra."
+        },
+        {
+          "field": "hint",
+          "claim": "Second source for the Mahabaleshwar-Panchgani strawberry region.",
+          "url": "https://www.thehindu.com/features/metroplus/travel/berry-bounty/article3384072.ece",
+          "quote": "all the strawberries grown in the Mahabaleshwar-Panchgani region of western Maharashtra are sought after"
+        },
+        {
+          "field": "note",
+          "claim": "Strawberries came to the region from Australia under British rule.",
+          "url": "https://en.wikipedia.org/wiki/Mahabaleshwar_strawberry",
+          "rev": 1387718255,
+          "quote": "Strawberries were brought to the region from Australia during the British colonial rule."
+        },
+        {
+          "field": "note",
+          "claim": "The British brought the strawberry plantations from Australia.",
+          "url": "https://www.thehindu.com/features/metroplus/travel/berry-bounty/article3384072.ece",
+          "quote": "The British had brought these strawberry plantations from Australia."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "4343a99482a72f8d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "stc-0003",
+      "cat": "states-cities",
+      "tier": 3,
+      "format": "qa",
+      "q": "Murudeshwar, a seaside temple town with a towering statue of Shiva, is in which state?",
+      "a": "Karnataka",
+      "alt": [],
+      "options": [],
+      "hint": "It lies in the same district as Gokarna, another temple town sacred to Shiva.",
+      "note": "Businessman R. N. Shetty paid for the statue, which is designed to catch direct sunlight so that it sparkles.",
+      "subjects": [
+        "wd:Q2992986",
+        "wd:Q1185"
+      ],
+      "angle": "state of a temple town",
+      "time": {
+        "kind": "stable",
+        "why": "The town's state and its statue do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "A huge statue of Shiva stands in the Murudeshwar temple complex.",
+          "url": "https://en.wikipedia.org/wiki/Murdeshwar",
+          "rev": 1388684394,
+          "quote": "A huge towering statue of Shiva, visible from great distances, is present in the temple complex."
+        },
+        {
+          "field": "a",
+          "claim": "Murudeshwar is a coastal town in Uttara Kannada district, Karnataka.",
+          "url": "https://en.wikipedia.org/wiki/Murdeshwar",
+          "rev": 1388684394,
+          "quote": "Murdeshwar or Murudeshwara is a town in Uttara Kannada district in the state of Karnataka, India, and lies on the coast of the Arabian Sea."
+        },
+        {
+          "field": "hint",
+          "claim": "Gokarna is a temple town in the same Uttara Kannada district.",
+          "url": "https://en.wikipedia.org/wiki/Gokarna,_Karnataka",
+          "rev": 1388684538,
+          "quote": "Gokarna is a historical temple town located in the Uttara Kannada district of Karnataka state in southern India"
+        },
+        {
+          "field": "hint",
+          "claim": "Gokarna is famous for a temple dedicated to Shiva.",
+          "url": "https://en.wikipedia.org/wiki/Gokarna,_Karnataka",
+          "rev": 1388684538,
+          "quote": "The town is famous for the 4th century Mahabaleshwar Temple, dedicated to the Hindu God Shiva"
+        },
+        {
+          "field": "note",
+          "claim": "The statue was financed by businessman R. N. Shetty.",
+          "url": "https://en.wikipedia.org/wiki/Murdeshwar",
+          "rev": 1388684394,
+          "quote": "financed by businessman and philanthropist R. N. Shetty"
+        },
+        {
+          "field": "note",
+          "claim": "The statue is designed to catch direct sunlight and sparkle.",
+          "url": "https://en.wikipedia.org/wiki/Murdeshwar",
+          "rev": 1388684394,
+          "quote": "The idol is designed such that it gets the sunlight directly and thus appears sparkling."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "8343e3aa99fed0f2"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "stc-0004",
+      "cat": "states-cities",
+      "tier": 3,
+      "format": "qa",
+      "q": "Keoladeo National Park, a bird sanctuary on UNESCO's World Heritage list, is in which Rajasthan city?",
+      "a": "Bharatpur",
+      "alt": [
+        "Bharatpur, Rajasthan"
+      ],
+      "options": [],
+      "hint": "The city lies west of Agra, close to Mathura.",
+      "note": "Once a royal duck-shooting reserve, it became a national park in 1982 and a UNESCO World Heritage Site in 1985.",
+      "subjects": [
+        "wd:Q235878",
+        "wd:Q559834"
+      ],
+      "angle": "wildlife site a city is known for",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "World Heritage status can in principle be withdrawn."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Keoladeo National Park is a UNESCO World Heritage Site.",
+          "url": "https://en.wikipedia.org/wiki/Keoladeo_National_Park",
+          "rev": 1382294856,
+          "quote": "Due to its exceptional avian biodiversity, it has also been declared a UNESCO World Heritage Site (1985)."
+        },
+        {
+          "field": "q",
+          "claim": "UNESCO lists Keoladeo National Park, inscribed in 1985.",
+          "url": "https://whc.unesco.org/en/list/340",
+          "quote": "**Date of Inscription:** 1985"
+        },
+        {
+          "field": "q",
+          "claim": "The park is a major wintering area for birds.",
+          "url": "https://whc.unesco.org/en/list/340",
+          "quote": "This former duck-hunting reserve of the Maharajas is one of the major wintering areas for large numbers of aquatic birds from Afghanistan, Turkmenistan, China and Siberia."
+        },
+        {
+          "field": "a",
+          "claim": "Keoladeo National Park is in Bharatpur.",
+          "url": "https://www.hindustantimes.com/jaipur/indian-s-lead-footfall-at-keoladeo-push-revenue-to-an-all-time-high/story-Xk2hVDrrGr2ayRQBKxKOWJ.html",
+          "quote": "The Keoladeo National Park (KNP) in Bharatpur"
+        },
+        {
+          "field": "a",
+          "claim": "The park adjoins the city of Bharatpur.",
+          "url": "https://whc.unesco.org/en/list/340",
+          "quote": "possible air and water pollution effects from the adjacent city of Bharatpur"
+        },
+        {
+          "field": "hint",
+          "claim": "Bharatpur lies west of Agra and near Mathura.",
+          "url": "https://en.wikipedia.org/wiki/Bharatpur,_Rajasthan",
+          "rev": 1378654472,
+          "quote": "56 km (35 mi) west of Agra of Uttar Pradesh and 36 km (22 mi) from Mathura of Uttar Pradesh"
+        },
+        {
+          "field": "note",
+          "claim": "The area was a duck-shooting reserve of Bharatpur State.",
+          "url": "https://en.wikipedia.org/wiki/Keoladeo_National_Park",
+          "rev": 1382294856,
+          "quote": "The area was developed into a duck shooting reserve in 1899 by the administrator of the Bharatpur State."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: a former duck-hunting reserve of the Maharajas.",
+          "url": "https://whc.unesco.org/en/list/340",
+          "quote": "This former duck-hunting reserve of the Maharajas is one of the major wintering areas for large numbers of aquatic birds from Afghanistan, Turkmenistan, China and Siberia."
+        },
+        {
+          "field": "note",
+          "claim": "It became a national park in 1982.",
+          "url": "https://en.wikipedia.org/wiki/Keoladeo_National_Park",
+          "rev": 1382294856,
+          "quote": "established as the Keoladeo National Park on 10 March 1982"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: declared a national park in 1982.",
+          "url": "https://whc.unesco.org/en/list/340",
+          "quote": "While hunting has ceased and the area declared a national park in 1982"
+        },
+        {
+          "field": "note",
+          "claim": "It became a World Heritage Site in 1985.",
+          "url": "https://en.wikipedia.org/wiki/Keoladeo_National_Park",
+          "rev": 1382294856,
+          "quote": "Due to its exceptional avian biodiversity, it has also been declared a UNESCO World Heritage Site (1985)."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: inscribed in 1985.",
+          "url": "https://whc.unesco.org/en/list/340",
+          "quote": "**Date of Inscription:** 1985"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "072232f42252b49d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "stc-0005",
+      "cat": "states-cities",
+      "tier": 4,
+      "format": "qa",
+      "q": "Rang Ghar, the pavilion from which Ahom kings watched games during Bihu, stands in which Assam town?",
+      "a": "Sivasagar",
+      "alt": [
+        "Sibsagar",
+        "Sivsagar"
+      ],
+      "options": [],
+      "hint": "The town, then called Rangpur, was the capital of the Ahom kingdom.",
+      "note": "The town is also home to the Sivadol, a Shiva temple built by the Ahom queen Ambika beside the Sivasagar tank.",
+      "subjects": [
+        "wd:Q10967495",
+        "wd:Q1284453"
+      ],
+      "angle": "monument and festival a town is known for",
+      "time": {
+        "kind": "stable",
+        "why": "An 18th-century monument's location and history do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Rang Ghar was the royal sports pavilion from which Ahom kings watched games.",
+          "url": "https://en.wikipedia.org/wiki/Rang_Ghar",
+          "rev": 1343920841,
+          "quote": "once served as the royal sports-pavilion where Ahom kings and nobles were spectators at games like buffalo fights and other sports at Rupahi Pathar"
+        },
+        {
+          "field": "q",
+          "claim": "The games were held particularly during Rongali Bihu.",
+          "url": "https://en.wikipedia.org/wiki/Rang_Ghar",
+          "rev": 1343920841,
+          "quote": "particularly during the Rongali Bihu festival in the Ahom capital of Rangpur"
+        },
+        {
+          "field": "a",
+          "claim": "Rang Ghar is in Sivasagar.",
+          "url": "https://timesofindia.indiatimes.com/city/guwahati/rang-ghar-to-be-developed-into-intl-tourist-hub/articleshow/91273514.cms",
+          "quote": "the iconic Rang Ghar in Sivasagar that once served as the royal sports pavilion for Ahom kings and nobles"
+        },
+        {
+          "field": "a",
+          "claim": "Rang Ghar is close to the centre of Sivasagar town.",
+          "url": "https://en.wikipedia.org/wiki/Rang_Ghar",
+          "rev": 1343920841,
+          "quote": "It is three kilometres (1.9 mi) away from the center of Sivasagar Town."
+        },
+        {
+          "field": "hint",
+          "claim": "Sivasagar, formerly Rangpur, was the Ahom capital.",
+          "url": "https://en.wikipedia.org/wiki/Sivasagar",
+          "rev": 1383165938,
+          "quote": "Sivasagar, formerly known as Rangpur, was the capital of the Ahom Kingdom from 1699 to 1788."
+        },
+        {
+          "field": "note",
+          "claim": "The Sivadol is a Shiva temple in the group.",
+          "url": "https://en.wikipedia.org/wiki/Sivasagar_Sivadol",
+          "rev": 1385201398,
+          "quote": "Shiva dol (meaning the temple of Shiva) is a group of structures comprising three Hindu temples of Sivadol, Vishnudol (temple of Vishnu) and Devidol"
+        },
+        {
+          "field": "note",
+          "claim": "The temples stand on the banks of the Sivasagar tank in Sivasagar.",
+          "url": "https://en.wikipedia.org/wiki/Sivasagar_Sivadol",
+          "rev": 1385201398,
+          "quote": "These are located on the banks of the Sivasagar (\"the ocean of the god Shiva\") tank, also known as the Borpukhuri tank, in the heart of Sivasagar"
+        },
+        {
+          "field": "note",
+          "claim": "The temples were built by Ambika, queen of an Ahom king.",
+          "url": "https://en.wikipedia.org/wiki/Sivasagar_Sivadol",
+          "rev": 1385201398,
+          "quote": "the temples were built in 1734 by Bar Raja Ambika, queen of Ahom king Swargadeo Siva Singha (1714–1744)"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "eead24d840af3f5b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "stc-0006",
+      "cat": "states-cities",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Karnataka village, called the 'Cherrapunji of South India', has a rainforest research station that studies king cobras?",
+      "a": "Agumbe",
+      "alt": [],
+      "options": [],
+      "hint": "Many episodes of the TV serial Malgudi Days were filmed here.",
+      "note": "Herpetologist Romulus Whitaker founded the research station, and the king cobra is its flagship species.",
+      "subjects": [
+        "wd:Q607045",
+        "wd:Q4694577"
+      ],
+      "angle": "nickname and wildlife a village is known for",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "The research station is a working institution that could close or change focus."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Agumbe is a village in Shivamogga district, Karnataka.",
+          "url": "https://en.wikipedia.org/wiki/Agumbe",
+          "rev": 1387548398,
+          "quote": "Agumbe is a village situated in the Thirthahalli taluka of Shivamogga district, Karnataka, India."
+        },
+        {
+          "field": "q",
+          "claim": "Agumbe is called the Cherrapunji of South India.",
+          "url": "https://en.wikipedia.org/wiki/Agumbe",
+          "rev": 1387548398,
+          "quote": "Owing to its high rainfall, it has received the epithet of \"The Cherrapunji of South India\""
+        },
+        {
+          "field": "q",
+          "claim": "The Agumbe Rainforest Research Station centres on the king cobra.",
+          "url": "https://en.wikipedia.org/wiki/Agumbe",
+          "rev": 1387548398,
+          "quote": "The Agumbe Rainforest Research Station was established as a sanctuary for the king cobra, Agumbe's flagship species."
+        },
+        {
+          "field": "q",
+          "claim": "The Agumbe station studies the king cobra.",
+          "url": "https://www.thehindu.com/education/careers/if-you-have-a-wild-streak-go-to-agumbe/article14596391.ece1",
+          "quote": "when they decided to make Agumbe the field station base to run the very first snake telemetry project in the world, to study the elusive king cobra"
+        },
+        {
+          "field": "hint",
+          "claim": "Many Malgudi Days episodes were filmed in Agumbe.",
+          "url": "https://en.wikipedia.org/wiki/Agumbe",
+          "rev": 1387548398,
+          "quote": "Malgudi Days (1985) is a television serial directed by Shankar Nag. It was based on novels written by R. K. Narayan. Many episodes were filmed in Agumbe."
+        },
+        {
+          "field": "note",
+          "claim": "Herpetologist Romulus Whitaker founded the station.",
+          "url": "https://en.wikipedia.org/wiki/Agumbe",
+          "rev": 1387548398,
+          "quote": "The Agumbe Rainforest Research Station was founded in 2005 by Romulus Whitaker, a herpetologist."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: ARRS was founded by herpetologist Romulus Whitaker.",
+          "url": "https://www.thehindu.com/education/careers/if-you-have-a-wild-streak-go-to-agumbe/article14596391.ece1",
+          "quote": "ARRS, founded by leading Indian herpetologist, Romulus Whitaker"
+        },
+        {
+          "field": "note",
+          "claim": "The king cobra is the station's flagship species.",
+          "url": "https://en.wikipedia.org/wiki/Agumbe",
+          "rev": 1387548398,
+          "quote": "The Agumbe Rainforest Research Station was established as a sanctuary for the king cobra, Agumbe's flagship species."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "de69d2d00efa005b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "stc-0007",
+      "cat": "states-cities",
+      "tier": 2,
+      "format": "qa",
+      "q": "In British times, which city on the Hooghly River was nicknamed the 'City of Palaces'?",
+      "a": "Kolkata",
+      "alt": [
+        "Calcutta"
+      ],
+      "options": [],
+      "hint": "In 2021, UNESCO added the city's Durga Puja to its Intangible Cultural Heritage list.",
+      "note": "Calcutta was British India's capital until 1911, when King George V announced the move to Delhi.",
+      "subjects": [
+        "wd:Q1348"
+      ],
+      "angle": "nickname",
+      "time": {
+        "kind": "stable",
+        "why": "A historical nickname, the 1911 capital move and the 2021 UNESCO listing are settled facts."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "In British India, Calcutta was called the City of Palaces.",
+          "url": "https://en.wikipedia.org/wiki/History_of_Kolkata",
+          "rev": 1386107474,
+          "quote": "In the time of British India, Calcutta was \"the second city of the British Empire\" (after London) and was aptly renamed \"City of Palaces\""
+        },
+        {
+          "field": "q",
+          "claim": "Kolkata lies on the Hooghly River.",
+          "url": "https://en.wikipedia.org/wiki/Kolkata",
+          "rev": 1388327088,
+          "quote": "It lies on the eastern bank of the Hooghly River"
+        },
+        {
+          "field": "a",
+          "claim": "Kolkata is the city formerly called Calcutta.",
+          "url": "https://en.wikipedia.org/wiki/Kolkata",
+          "rev": 1388327088,
+          "quote": "Kolkata, also known as Calcutta (its official name until 2001), is the capital and largest city of the Indian state of West Bengal."
+        },
+        {
+          "field": "a",
+          "claim": "Calcutta was the city called the City of Palaces in British times.",
+          "url": "https://en.wikipedia.org/wiki/History_of_Kolkata",
+          "rev": 1386107474,
+          "quote": "In the time of British India, Calcutta was \"the second city of the British Empire\" (after London) and was aptly renamed \"City of Palaces\""
+        },
+        {
+          "field": "hint",
+          "claim": "In 2021, Kolkata's Durga Puja was inscribed on UNESCO's Intangible Cultural Heritage list.",
+          "url": "https://en.wikipedia.org/wiki/Durga_Puja",
+          "rev": 1388922723,
+          "quote": "In 2021, Durga Puja in Kolkata was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity."
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: The Times of India reported the recognition of Kolkata's Durga Puja on 16 December 2021.",
+          "url": "https://timesofindia.indiatimes.com/city/kolkata/kolkata-durga-puja-finds-place-on-unesco-intangible-cultural-heritage-list/articleshow/88308601.cms",
+          "quote": "Kolkata’s Durga Puja gets world heritage tag Subhro Niyogi / TNN / Updated: Dec 16, 2021"
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: the recognition came from UNESCO's Intangible Cultural Heritage committee.",
+          "url": "https://timesofindia.indiatimes.com/city/kolkata/kolkata-durga-puja-finds-place-on-unesco-intangible-cultural-heritage-list/articleshow/88308601.cms",
+          "quote": "'Durga Puja of Kolkata' is now a World Heritage site. The 16th Committee of Unesco for safeguarding of the Intangible Cultural Heritage (ICH)"
+        },
+        {
+          "field": "note",
+          "claim": "Calcutta was the capital of British India until 1911.",
+          "url": "https://en.wikipedia.org/wiki/Kolkata",
+          "rev": 1388327088,
+          "quote": "Under company and later crown rule, Calcutta served as the de facto capital of India until 1911."
+        },
+        {
+          "field": "note",
+          "claim": "In 1911 the capital was relocated from Calcutta to Delhi.",
+          "url": "https://en.wikipedia.org/wiki/History_of_Kolkata",
+          "rev": 1386107474,
+          "quote": "Kolkata was the capital of the British India until 1911, when the capital was relocated to Delhi."
+        },
+        {
+          "field": "note",
+          "claim": "The King-Emperor announced the move of the capital from Calcutta to Delhi at the Delhi Durbar.",
+          "url": "https://en.wikipedia.org/wiki/Delhi_Durbar",
+          "rev": 1387099136,
+          "quote": "the King-Emperor announced the move of India's capital from Calcutta to Delhi."
+        },
+        {
+          "field": "note",
+          "claim": "Second source (Hindustan Times): King George V made the announcement on 12 December 1911.",
+          "url": "https://web.archive.org/web/20120307130612/http://www.hindustantimes.com/India-news/NewDelhi/Coronation-park-cries-out-for-help/Article1-331231.aspx",
+          "quote": "On December 12, 1911 King George V announced"
+        },
+        {
+          "field": "note",
+          "claim": "Second source (Hindustan Times): the announcement was the transfer of India's capital from Calcutta to Delhi.",
+          "url": "https://web.archive.org/web/20120307130612/http://www.hindustantimes.com/India-news/NewDelhi/Coronation-park-cries-out-for-help/Article1-331231.aspx",
+          "quote": "transfer of India's capital from Calcutta to Delhi and with Queen Mary laying down the foundation stone for Viceroy's residence in Coronation park."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "176cad266e6c22f7"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "stc-0008",
+      "cat": "states-cities",
+      "tier": 4,
+      "format": "qa",
+      "q": "DakshinaChitra, a heritage museum of relocated traditional South Indian homes, lies just south of which city?",
+      "a": "Chennai",
+      "alt": [
+        "Madras"
+      ],
+      "options": [],
+      "hint": "It stands on the East Coast Road, overlooking the Bay of Bengal.",
+      "note": "Its name means 'a picture of the south', and craftspeople there show visitors how they make their wares.",
+      "subjects": [
+        "wd:Q5210095",
+        "wd:Q1352"
+      ],
+      "angle": "museum and crafts near a city",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "A working museum and its resident craftspeople can change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "DakshinaChitra is a heritage village with relocated original South Indian dwellings.",
+          "url": "https://en.wikipedia.org/wiki/DakshinaChitra",
+          "rev": 1387992260,
+          "quote": "Developed as a heritage village, DakshinaChitra has an array of displays and relocated originals of dwellings depicting the life pattern of people in the states of southern India."
+        },
+        {
+          "field": "a",
+          "claim": "DakshinaChitra is south of Chennai.",
+          "url": "https://en.wikipedia.org/wiki/DakshinaChitra",
+          "rev": 1387992260,
+          "quote": "It is located 25 kilometres (16 mi) to the south of Chennai."
+        },
+        {
+          "field": "hint",
+          "claim": "It is on the East Coast Road and the site overlooks the Bay of Bengal.",
+          "url": "https://en.wikipedia.org/wiki/DakshinaChitra",
+          "rev": 1387992260,
+          "quote": "Located at Muttukadu, on the East Coast Road connecting Chennai and Pondicherry, the site overlooks Bay of Bengal."
+        },
+        {
+          "field": "note",
+          "claim": "The name means 'a picture of the south'.",
+          "url": "https://en.wikipedia.org/wiki/DakshinaChitra",
+          "rev": 1387992260,
+          "quote": "DakshinaChitra (\"a picture of the south\") is a living-history museum"
+        },
+        {
+          "field": "note",
+          "claim": "Craftspeople work there and demonstrate how they make their wares.",
+          "url": "https://en.wikipedia.org/wiki/DakshinaChitra",
+          "rev": 1387992260,
+          "quote": "There are craftsmen who permanently work at DakshinaChitra who demonstrate or explain how they make their wares."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "8c018a5a4467354d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    }
+  ]
+}

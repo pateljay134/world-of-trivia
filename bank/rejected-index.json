@@ -122,6 +122,99 @@
       "codes": [
         "hint"
       ]
+    },
+    {
+      "fp": "071a8354aca91c",
+      "cat": "bengali-cinema",
+      "run": "2026-12-06-wave4",
+      "codes": [
+        "hint"
+      ]
+    },
+    {
+      "fp": "065ea529a0cd99",
+      "cat": "classical-arts",
+      "run": "2026-12-06-wave4",
+      "codes": [
+        "wrong-topic"
+      ]
+    },
+    {
+      "fp": "1e5d7f7863ef15",
+      "cat": "classical-arts",
+      "run": "2026-12-06-wave4",
+      "codes": [
+        "other"
+      ]
+    },
+    {
+      "fp": "09082c5033bc13",
+      "cat": "classical-arts",
+      "run": "2026-12-06-wave4",
+      "codes": [
+        "wrong-topic"
+      ]
+    },
+    {
+      "fp": "1a59f826d1ae32",
+      "cat": "indie-pop-folk",
+      "run": "2026-12-06-wave4",
+      "codes": [
+        "hint"
+      ]
+    },
+    {
+      "fp": "008fddc0a6353d",
+      "cat": "states-cities",
+      "run": "2026-12-06-wave4",
+      "codes": [
+        "fact-unsupported"
+      ]
+    },
+    {
+      "fp": "17d63a42f9aa0c",
+      "cat": "nature-wildlife",
+      "run": "2026-12-06-wave4",
+      "codes": [
+        "fact-unsupported"
+      ]
+    },
+    {
+      "fp": "15b4ee0292dc9b",
+      "cat": "nature-wildlife",
+      "run": "2026-12-06-wave4",
+      "codes": [
+        "hint",
+        "other"
+      ]
+    },
+    {
+      "fp": "11252a035b1e07",
+      "cat": "languages-words",
+      "run": "2026-12-06-wave4",
+      "codes": [
+        "hint",
+        "other"
+      ]
+    },
+    {
+      "fp": "14cb73e07d8f32",
+      "cat": "art-crafts",
+      "run": "2026-12-06-wave4",
+      "codes": [
+        "fact-unsupported",
+        "hint",
+        "wrong-topic"
+      ]
+    },
+    {
+      "fp": "1d6b4cc7541185",
+      "cat": "art-crafts",
+      "run": "2026-12-06-wave4",
+      "codes": [
+        "fact-unsupported",
+        "hint"
+      ]
     }
   ]
 }

@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "cat": "art-crafts",
+  "count": 8,
+  "questions": [
+    {
+      "id": "art-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Madhubani painting, made with natural dyes and sometimes with fingers or twigs, comes from which Indian state?",
+      "a": "Bihar",
+      "alt": [],
+      "hint": "It is also called Mithila art, after a region that stretches into Nepal.",
+      "note": "The skill was traditionally passed down in families, mainly by women. Bihar's Madhubani artists have even painted deities on trees to save them from being cut down.",
+      "subjects": [
+        "wd:Q2547125"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Madhubani_art"
+    },
+    {
+      "id": "art-0002",
+      "tier": 1,
+      "format": "qa",
+      "q": "Chikankari, an embroidery style that began as white thread on white cloth, comes from which Indian city?",
+      "a": "Lucknow",
+      "alt": [],
+      "hint": "The Gomti river winds through this city.",
+      "note": "A popular origin story credits Mughal empress Noor Jahan with bringing chikankari to India. Lucknow received a GI tag for it in December 2008.",
+      "subjects": [
+        "wd:Q10950828"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Chikankari"
+    },
+    {
+      "id": "art-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "Bandha, the ikat of Sambalpuri sarees, has its threads dyed in patterns before they reach the loom. Which state is it from?",
+      "a": "Odisha",
+      "alt": [
+        "Orissa"
+      ],
+      "hint": "India's national anthem mentions this region as Utkala.",
+      "note": "Its design process has been called 'poetry on the loom'. Khandua, Pasapali and Kataki sarees are bandha weaves too.",
+      "subjects": [
+        "wd:Q22339240"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Odisha_Ikat"
+    },
+    {
+      "id": "art-0004",
+      "tier": 3,
+      "format": "qa",
+      "q": "Mahabalipuram's monolithic rathas and the giant 'Descent of the Ganges' rock relief were carved under which dynasty?",
+      "a": "Pallava dynasty",
+      "alt": [
+        "Pallavas",
+        "Pallava",
+        "Pallava kings"
+      ],
+      "hint": "The town's other name, Mamallapuram, comes from Mamalla, another name of King Narasimhavarman I.",
+      "note": "The monuments are a UNESCO World Heritage Site, and the relief is also called Arjuna's Penance.",
+      "subjects": [
+        "wd:Q3522747",
+        "wd:Q466803"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram"
+    },
+    {
+      "id": "art-0005",
+      "tier": 5,
+      "format": "qa",
+      "q": "The Ramayana and Mahabharata call silk by a Sanskrit word formed from 'kosh', a silkworm's cocoon. What is the word?",
+      "a": "Kausheya",
+      "alt": [
+        "Kauseya",
+        "Kaushika",
+        "Kausheyam",
+        "Kaushey"
+      ],
+      "hint": "The goddess Sita is called by an epithet built on this word, meaning 'one who wears silk garments'.",
+      "note": "Kausheya was a wild variety of ancient Indian silk, and the grammarian Panini explained how the word is formed.",
+      "subjects": [
+        "wd:Q110818514"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kausheya"
+    },
+    {
+      "id": "art-0006",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which painter and his students created the artwork for the original handcrafted Constitution of India?",
+      "a": "Nandalal Bose",
+      "alt": [
+        "Nandalal Basu",
+        "Nanda Lal Bose",
+        "Nandlal Bose"
+      ],
+      "hint": "He was a pupil of Abanindranath Tagore and became principal of Kala Bhavan at Santiniketan.",
+      "note": "Prem Behari Narain Raizada wrote its calligraphy, and Bose's disciple Beohar Rammanohar Sinha decorated the Preamble page.",
+      "subjects": [
+        "wd:Q3348980"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Nandalal_Bose"
+    },
+    {
+      "id": "art-0007",
+      "tier": 4,
+      "format": "qa",
+      "q": "Woven in many parts of India, what is the coarse cotton tape that forms the bed of a charpai called?",
+      "a": "Niwar",
+      "alt": [
+        "Newar",
+        "Nivar",
+        "Navar",
+        "Nuwar",
+        "Nawar"
+      ],
+      "hint": "The same tape is also used on folding beds and in school belts.",
+      "note": "In the Guru Granth Sahib, Kabir lists a niwar bed among luxuries. A weaver of niwar is called a niwar-baf.",
+      "subjects": [
+        "wd:Q105556011"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Niwar_(cotton_tape)"
+    },
+    {
+      "id": "art-0008",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Hindu god appears in several overlapping forms in the Parel Relief, a stone carving found during roadworks in Mumbai?",
+      "a": "Shiva",
+      "alt": [
+        "Siva",
+        "Shiv",
+        "Lord Shiva",
+        "Mahadeva",
+        "Mahadev",
+        "Mahesha",
+        "Mahesh",
+        "Maheshvara",
+        "Maheshwar",
+        "Shankara",
+        "Shankar",
+        "Shambhu",
+        "Rudra",
+        "Hara",
+        "Neelakanta",
+        "Neelkanth",
+        "Bholenath"
+      ],
+      "hint": "The same god is the focus of the cave temples on Elephanta Island in Mumbai Harbour.",
+      "note": "It is thought to have fallen from a boat into what was then shallow water. Apparently at the insistence of an excited crowd, it was moved to the nearby Baradevi Temple.",
+      "subjects": [
+        "wd:Q84135942",
+        "wd:Q11378"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Parel_Relief"
+    }
+  ]
+}

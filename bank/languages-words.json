@@ -1,0 +1,879 @@
+{
+  "category": "languages-words",
+  "next": 10,
+  "questions": [
+    {
+      "id": "lng-0001",
+      "cat": "languages-words",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which country's languages gave English 'shampoo', 'bungalow' and 'jungle'?",
+      "a": "India",
+      "alt": [
+        "Bharat",
+        "Hindustan",
+        "British India"
+      ],
+      "options": [],
+      "hint": "'Shampoo' first meant a massage, and it entered English in the colonial era.",
+      "note": "'Jungle' comes from the Sanskrit 'jangala', meaning rough and arid; 'bungalow' meant a house in the Bengal style.",
+      "subjects": [
+        "wd:Q180204",
+        "wd:Q850107",
+        "wd:Q191086",
+        "wd:Q668"
+      ],
+      "angle": "word origin: English loanwords from India",
+      "time": {
+        "kind": "stable",
+        "why": "Word origins do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "'Shampoo' entered English in colonial-era India",
+          "url": "https://en.wikipedia.org/wiki/Shampoo",
+          "rev": 1388356836,
+          "quote": "The word shampoo entered the English language during the colonial era in India."
+        },
+        {
+          "field": "a",
+          "claim": "'Bungalow' comes from Hindi and Urdu",
+          "url": "https://www.merriam-webster.com/dictionary/bungalow",
+          "quote": "Etymology Hindi _baṅglā_& Urdu _banglā_, literally, (house) in the Bengal style"
+        },
+        {
+          "field": "a",
+          "claim": "'Jungle' came into English through Hindustani",
+          "url": "https://en.wikipedia.org/wiki/Jungle",
+          "rev": 1377697677,
+          "quote": "It came into the English language in the 18th century via the Hindustani word for forest"
+        },
+        {
+          "field": "hint",
+          "claim": "In its earliest English use, 'shampoo' meant massage",
+          "url": "https://www.merriam-webster.com/wordplay/10-english-words-from-hindi-and-urdu",
+          "quote": "and in its earliest use retained the meaning of “massage.”"
+        },
+        {
+          "field": "hint",
+          "claim": "'Shampoo' entered English during the colonial era",
+          "url": "https://en.wikipedia.org/wiki/Shampoo",
+          "rev": 1388356836,
+          "quote": "The word shampoo entered the English language during the colonial era in India."
+        },
+        {
+          "field": "note",
+          "claim": "'Jungle' comes from Sanskrit 'jangala', meaning rough and arid",
+          "url": "https://en.wikipedia.org/wiki/Jungle",
+          "rev": 1377697677,
+          "quote": "The word jungle originates from the Sanskrit word jaṅgala (जङ्गल), meaning rough and arid."
+        },
+        {
+          "field": "note",
+          "claim": "'Bungalow' literally meant a house in the Bengal style",
+          "url": "https://www.merriam-webster.com/dictionary/bungalow",
+          "quote": "Etymology Hindi _baṅglā_& Urdu _banglā_, literally, (house) in the Bengal style"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "9f0e9fbb64df5812"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "lng-0002",
+      "cat": "languages-words",
+      "tier": 1,
+      "format": "translate",
+      "q": "Which 2007 Hindi film's title literally means 'Stars on the Earth'?",
+      "a": "Taare Zameen Par",
+      "alt": [
+        "Tare Zameen Par",
+        "Taare Zamin Par"
+      ],
+      "options": [],
+      "hint": "Aamir Khan directed it and plays an art teacher in it.",
+      "note": "Taare means stars, zameen means earth or ground, and par means on. The film follows Ishaan, a gifted boy whose art teacher spots his dyslexia.",
+      "subjects": [
+        "wd:Q1043614"
+      ],
+      "angle": "film title translation",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A film's title and release year do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Taare Zameen Par is a 2007 Hindi-language film",
+          "url": "https://en.wikipedia.org/wiki/Taare_Zameen_Par",
+          "rev": 1387010816,
+          "quote": "is a 2007 Indian Hindi-language psychological drama film produced and directed by Aamir Khan"
+        },
+        {
+          "field": "q",
+          "claim": "It was released on 21 December 2007",
+          "url": "https://www.bollywoodhungama.com/movie/taare-zameen-par/",
+          "quote": "Taare Zameen Par Release date: 21 December, 2007"
+        },
+        {
+          "field": "q",
+          "claim": "Filmfare dates Taare Zameen Par to 2007",
+          "url": "https://www.filmfare.com/news/bollywood/aamir-khan-starrer-sitaare-zameen-pars-first-look-out-73580.html",
+          "quote": "The movie is set to be a spiritual sequel to the 2007 super hit Taare Zameen Par."
+        },
+        {
+          "field": "a",
+          "claim": "The title literally means 'Stars on the Earth'",
+          "url": "https://en.wikipedia.org/wiki/Taare_Zameen_Par",
+          "rev": 1387010816,
+          "quote": "Taare Zameen Par (lit. 'Stars on the Earth')"
+        },
+        {
+          "field": "note",
+          "claim": "Hindi तारा (tārā) means star",
+          "url": "https://en.wiktionary.org/wiki/तारा",
+          "quote": "तारा • ( tārā ) m or f by sense ( formal plural तारावृंद , Urdu spelling تارا ) star"
+        },
+        {
+          "field": "note",
+          "claim": "तारे (tāre) is the plural of तारा",
+          "url": "https://en.wiktionary.org/wiki/तारा",
+          "quote": "singular plural direct तारा tārā तारे tāre"
+        },
+        {
+          "field": "note",
+          "claim": "Hindi ज़मीन (zamīn) means earth or ground",
+          "url": "https://en.wiktionary.org/wiki/ज़मीन",
+          "quote": "ज़मीन • ( zamīn ) f ( Urdu spelling زمین ) earth , ground"
+        },
+        {
+          "field": "note",
+          "claim": "Hindi पर (par) means on",
+          "url": "https://en.wiktionary.org/wiki/पर",
+          "quote": "पर • ( par ) ( Urdu spelling پر ) on"
+        },
+        {
+          "field": "hint",
+          "claim": "Aamir Khan directed the film",
+          "url": "https://en.wikipedia.org/wiki/Taare_Zameen_Par",
+          "rev": 1387010816,
+          "quote": "psychological drama film produced and directed by Aamir Khan"
+        },
+        {
+          "field": "hint",
+          "claim": "Aamir Khan plays the art teacher Nikumbh",
+          "url": "https://en.wikipedia.org/wiki/Taare_Zameen_Par",
+          "rev": 1387010816,
+          "quote": "where a new art teacher Nikumbh (Aamir Khan) suspects that he is dyslexic and helps him to overcome his reading disorder"
+        },
+        {
+          "field": "note",
+          "claim": "The film follows Ishaan, an artistically gifted boy",
+          "url": "https://en.wikipedia.org/wiki/Taare_Zameen_Par",
+          "rev": 1387010816,
+          "quote": "It explores the life and imagination of Ishaan (Safary), an artistically gifted 8-year-old boy"
+        },
+        {
+          "field": "note",
+          "claim": "His art teacher realises he is dyslexic",
+          "url": "https://en.wikipedia.org/wiki/Taare_Zameen_Par",
+          "rev": 1387010816,
+          "quote": "where a new art teacher Nikumbh (Aamir Khan) suspects that he is dyslexic and helps him to overcome his reading disorder"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "1b478f6270bedcf8"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "lng-0003",
+      "cat": "languages-words",
+      "tier": 2,
+      "format": "qa",
+      "q": "Hindi is an Indo-Aryan language. To which language family does Tamil belong?",
+      "a": "Dravidian",
+      "alt": [
+        "Dravidian languages",
+        "Dravidian family"
+      ],
+      "options": [],
+      "hint": "Telugu, Kannada and Malayalam belong to the same family.",
+      "note": "Tamil is spoken mainly in Tamil Nadu and Puducherry in India, and in northern and eastern Sri Lanka.",
+      "subjects": [
+        "wd:Q5885",
+        "wd:Q33311",
+        "wd:Q1568"
+      ],
+      "angle": "language family",
+      "time": {
+        "kind": "stable",
+        "why": "A language's family does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Hindi is an Indo-Aryan language",
+          "url": "https://en.wikipedia.org/wiki/Hindi",
+          "rev": 1389922230,
+          "quote": "is an Indo-Aryan language of the Indo-European language family, written in the Devanagari script"
+        },
+        {
+          "field": "a",
+          "claim": "Tamil is a Dravidian language",
+          "url": "https://en.wikipedia.org/wiki/Tamil_language",
+          "rev": 1387771952,
+          "quote": "is a Dravidian language spoken by the Tamil people of South Asia where they are concentrated in Tamil Nadu and Pondicherry in India and the Northern and Eastern Provinces in Sri Lanka"
+        },
+        {
+          "field": "hint",
+          "claim": "Telugu, Kannada and Malayalam are Dravidian languages",
+          "url": "https://en.wikipedia.org/wiki/Dravidian_languages",
+          "rev": 1389550507,
+          "quote": "The most commonly spoken Dravidian languages (in descending order) are Telugu, Tamil, Kannada, and Malayalam"
+        },
+        {
+          "field": "note",
+          "claim": "Tamil speakers are concentrated in Tamil Nadu, Puducherry and northern and eastern Sri Lanka",
+          "url": "https://en.wikipedia.org/wiki/Tamil_language",
+          "rev": 1387771952,
+          "quote": "is a Dravidian language spoken by the Tamil people of South Asia where they are concentrated in Tamil Nadu and Pondicherry in India and the Northern and Eastern Provinces in Sri Lanka"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "7ca0b11c04b3798a"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "lng-0004",
+      "cat": "languages-words",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which ancient script, ancestor of Devanagari, did East India Company official James Prinsep decipher?",
+      "a": "Brahmi",
+      "alt": [
+        "Brahmi script",
+        "Brāhmī",
+        "Ashokan Brahmi"
+      ],
+      "options": [],
+      "hint": "Many of Emperor Ashoka's rock-cut edicts are written in it.",
+      "note": "Prinsep noticed Sanchi donor inscriptions ending in the same two letters and read them as 'danam', Sanskrit for 'gift'.",
+      "subjects": [
+        "wd:Q185083",
+        "wd:Q740234"
+      ],
+      "angle": "script decipherment",
+      "time": {
+        "kind": "stable",
+        "why": "A historical decipherment does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Brahmi evolved through Nagari into Devanagari",
+          "url": "https://en.wikipedia.org/wiki/Brahmi_script",
+          "rev": 1385416860,
+          "quote": "The Brahmi script also evolved into the Nagari script, which in turn evolved into Devanagari and Nandinagari."
+        },
+        {
+          "field": "q",
+          "claim": "James Prinsep was an East India Company official",
+          "url": "https://en.wikipedia.org/wiki/Brahmi_script",
+          "rev": 1385416860,
+          "quote": "James Prinsep, an archaeologist, philologist, and official of the East India Company, started to analyse the inscriptions"
+        },
+        {
+          "field": "a",
+          "claim": "James Prinsep deciphered Brahmi",
+          "url": "https://en.wikipedia.org/wiki/Brahmi_script",
+          "rev": 1385416860,
+          "quote": "Brahmi was deciphered by James Prinsep, the secretary of the Society, in a series of scholarly articles in the Society's journal in the 1830s."
+        },
+        {
+          "field": "hint",
+          "claim": "Ashoka's rock-cut edicts are Brahmi inscriptions",
+          "url": "https://en.wikipedia.org/wiki/Brahmi_script",
+          "rev": 1385416860,
+          "quote": "best-known Brahmi inscriptions are the rock-cut edicts of Ashoka in north-central India"
+        },
+        {
+          "field": "note",
+          "claim": "Prinsep saw that Sanchi donor inscriptions ended in the same two characters",
+          "url": "https://en.wikipedia.org/wiki/Brahmi_script",
+          "rev": 1385416860,
+          "quote": "James Prinsep then analysed a large number of donatory inscriptions on the reliefs in Sanchi, and noted that most of them ended with the same two Brahmi characters"
+        },
+        {
+          "field": "note",
+          "claim": "He read them as danam, Sanskrit for gift",
+          "url": "https://en.wikipedia.org/wiki/Brahmi_script",
+          "rev": 1385416860,
+          "quote": "Prinsep guessed correctly that they stood for \"danam\", the Sanskrit word for \"gift\" or \"donation\""
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "385ce8e85bfbd613"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "lng-0005",
+      "cat": "languages-words",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Kannada lexicographer wrote 'Igo Kannada', a Prajavani newspaper column later collected as a dictionary of idioms?",
+      "a": "G. Venkatasubbiah",
+      "alt": [
+        "G. Venkatasubbaiah",
+        "Ganjam Venkatasubbiah",
+        "Ganjam Venkatasubbaiah",
+        "Venkatasubbiah",
+        "Venkatasubbaiah",
+        "GV"
+      ],
+      "options": [],
+      "hint": "He was chief editor of the monumental 'Kannada-Kannada Nighantu' dictionary.",
+      "note": "He was popularly called a 'walking encyclopedia of Kannada language and culture'.",
+      "subjects": [
+        "wd:Q4273064"
+      ],
+      "angle": "lexicographer",
+      "time": {
+        "kind": "stable",
+        "why": "Authorship of a published work does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "He wrote the Igo Kannada column in the daily Prajavani",
+          "url": "https://en.wikipedia.org/wiki/G._Venkatasubbiah",
+          "rev": 1387442295,
+          "quote": "He has been writing the column, Igo Kannada for over a decade in the Kannada daily Prajavani."
+        },
+        {
+          "field": "q",
+          "claim": "The columns were compiled into a book",
+          "url": "https://en.wikipedia.org/wiki/G._Venkatasubbiah",
+          "rev": 1387442295,
+          "quote": "The articles published in Igo Kannada have been compiled into a book in four volumes."
+        },
+        {
+          "field": "q",
+          "claim": "Igo Kannada is a social dictionary of phrases and idioms",
+          "url": "https://en.wikipedia.org/wiki/G._Venkatasubbiah",
+          "rev": 1387442295,
+          "quote": "It is a social dictionary which encompasses an eclectic mix of Kannada phrases, usages, idioms and phrases."
+        },
+        {
+          "field": "q",
+          "claim": "He was a Kannada lexicographer",
+          "url": "https://en.wikipedia.org/wiki/G._Venkatasubbiah",
+          "rev": 1387442295,
+          "quote": "was a Kannada writer, grammarian, editor, lexicographer, and critic"
+        },
+        {
+          "field": "a",
+          "claim": "Igo Kannada is tied to G. Venkatasubbaiah",
+          "url": "https://www.thehindu.com/todays-paper/tp-features/tp-fridayreview/Kannada-is-the-elixir-of-his-life/article15526282.ece",
+          "quote": "would probably be G. Venkatasubbaiah. The name would in all probability be tagged on to the three volume “Igo Kannada”"
+        },
+        {
+          "field": "hint",
+          "claim": "He was chief editor of the Kannada-Kannada Nighantu",
+          "url": "https://www.thehindu.com/todays-paper/tp-features/tp-fridayreview/Kannada-is-the-elixir-of-his-life/article15526282.ece",
+          "quote": "What remains dearest to his heart is the monumental “Kannada-Kannada Nighantu”, for which he was ex-officio, as well as by merit, Chief Editor."
+        },
+        {
+          "field": "note",
+          "claim": "He was popularly called a walking encyclopedia of Kannada language and culture",
+          "url": "https://timesofindia.indiatimes.com/city/bengaluru/karnataka-centenarian-lexicographer-g-venkatasubbaiah-dead/articleshow/82154518.cms",
+          "quote": "who was popular as a 'walking encyclopedia of Kannada language and culture'"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "537d84ac73de126e"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "lng-0006",
+      "cat": "languages-words",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which script did Pandit Raghunath Murmu invent for writing the Santali language?",
+      "a": "Ol Chiki",
+      "alt": [
+        "Ol Chiki script",
+        "Ol Ciki",
+        "Ol Chemet",
+        "Ol Cemet"
+      ],
+      "options": [],
+      "hint": "Its name joins the Santali words for 'writing' and 'symbol'.",
+      "note": "Each letter's shape reflects its name, a word for an object or action. Santali Wikipedia is written in it.",
+      "subjects": [
+        "wd:Q201688",
+        "wd:Q2127253",
+        "wd:Q33965"
+      ],
+      "angle": "script inventor",
+      "time": {
+        "kind": "stable",
+        "why": "A script's inventor does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Pandit Raghunath Murmu invented the official writing system for Santali",
+          "url": "https://en.wikipedia.org/wiki/Ol_Chiki_script",
+          "rev": 1378067646,
+          "quote": "is the official writing system for Santali, an Austroasiatic language recognized as an official regional language in India. It was invented by Pandit Raghunath Murmu in 1925."
+        },
+        {
+          "field": "a",
+          "claim": "Murmu invented the Ol Chiki script for Santali",
+          "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/Naveen-declares-birthday-of-Raghunath-Murmu-a-holiday/articleshow/52329861.cms",
+          "quote": "Murmu is known as the inventor of the ‘Ol Chiki’ script used in Santali language."
+        },
+        {
+          "field": "a",
+          "claim": "Raghunath Murmu created the Ol Chiki script",
+          "url": "https://www.hindustantimes.com/india-news/santhali-becomes-india-s-first-tribal-language-to-get-own-wikipedia-edition/story-fUP5LRZI0lEBlVGNCjW5cK.html",
+          "quote": "The home page of the Santhali edition of Wikipedia carries an article on Raghunath Murmu, who created the Ol Chiki script."
+        },
+        {
+          "field": "hint",
+          "claim": "Ol means writing and chiki means symbol",
+          "url": "https://en.wikipedia.org/wiki/Ol_Chiki_script",
+          "rev": 1378067646,
+          "quote": "The Ol Chiki (ᱚᱞ ᱪᱤᱠᱤ, Santali pronunciation: [ɔl tʃiki], ɔl 'writing', tʃiki 'symbol') script"
+        },
+        {
+          "field": "note",
+          "claim": "Letter shapes reflect their names, which are words for objects or actions",
+          "url": "https://en.wikipedia.org/wiki/Ol_Chiki_script",
+          "rev": 1378067646,
+          "quote": "The shapes of the letters are not arbitrary, but reflect the names for the letters, which are words, usually the names of objects or actions"
+        },
+        {
+          "field": "note",
+          "claim": "Santali has its own Wikipedia edition",
+          "url": "https://www.hindustantimes.com/india-news/santhali-becomes-india-s-first-tribal-language-to-get-own-wikipedia-edition/story-fUP5LRZI0lEBlVGNCjW5cK.html",
+          "quote": "Santhali has become the first Indian tribal language to get a Wikipedia edition in its own script after the Santhali Wikipedia went live earlier this month."
+        },
+        {
+          "field": "note",
+          "claim": "Santali Wikipedia's content is in Ol Chiki",
+          "url": "https://www.hindustantimes.com/india-news/santhali-becomes-india-s-first-tribal-language-to-get-own-wikipedia-edition/story-fUP5LRZI0lEBlVGNCjW5cK.html",
+          "quote": "The content, generated by contributors from India, Bangladesh and Nepal, are in Ol Chiki script."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "b10c50feed6e0674"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "lng-0007",
+      "cat": "languages-words",
+      "tier": 2,
+      "format": "qa",
+      "q": "The name 'Himalaya' joins two Sanskrit words. What is its English meaning?",
+      "a": "Abode of snow",
+      "alt": [
+        "Home of snow",
+        "Abode of the snow",
+        "Dwelling of snow",
+        "House of snow",
+        "Abode of frost",
+        "Abode of ice",
+        "Abode of cold"
+      ],
+      "options": [],
+      "hint": "Its second word also ends the name of the state Meghalaya.",
+      "note": "The name was once transcribed 'Himmaleh', as in Emily Dickinson's poetry and Henry David Thoreau's essays.",
+      "subjects": [
+        "wd:Q5451"
+      ],
+      "angle": "place-name meaning",
+      "time": {
+        "kind": "stable",
+        "why": "The meaning of a name does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Sanskrit Himālaya means 'abode of snow'",
+          "url": "https://en.wikipedia.org/wiki/Himalayas",
+          "rev": 1388348066,
+          "quote": "The name of the range hails from the Sanskrit Himālaya (हिमालय 'abode of snow')"
+        },
+        {
+          "field": "a",
+          "claim": "Hima is glossed 'frost/cold', so 'Abode of frost' and 'Abode of cold' are also accepted",
+          "url": "https://en.wikipedia.org/wiki/Himalayas",
+          "rev": 1388348066,
+          "quote": "from hima (हिम 'frost/cold') and ālaya (आलय 'dwelling/house')"
+        },
+        {
+          "field": "a",
+          "claim": "Hindi him (हिम) means snow, ice or frost, so 'Abode of ice' is also accepted",
+          "url": "https://en.wiktionary.org/wiki/हिम",
+          "quote": "हिम • ( him ) m ( Urdu spelling ہم ) snow , ice , frost"
+        },
+        {
+          "field": "q",
+          "claim": "The name joins two Sanskrit words, hima and ālaya",
+          "url": "https://en.wikipedia.org/wiki/Himalayas",
+          "rev": 1388348066,
+          "quote": "from hima (हिम 'frost/cold') and ālaya (आलय 'dwelling/house')"
+        },
+        {
+          "field": "hint",
+          "claim": "The second word of Himālaya is ālaya (आलय)",
+          "url": "https://en.wikipedia.org/wiki/Himalayas",
+          "rev": 1388348066,
+          "quote": "from hima (हिम 'frost/cold') and ālaya (आलय 'dwelling/house')"
+        },
+        {
+          "field": "hint",
+          "claim": "Meghalaya's name joins megha 'cloud' and the same word alaya (आलय)",
+          "url": "https://en.wikipedia.org/wiki/Meghalaya",
+          "rev": 1388619003,
+          "quote": "The word Meghālaya means \"the abode of clouds\"; the name derives from a compound of the Sanskrit words megha (\"cloud\", मेघ) and alaya (\"abode\", आलय)."
+        },
+        {
+          "field": "hint",
+          "claim": "Meghalaya is a state of India",
+          "url": "https://en.wikipedia.org/wiki/Meghalaya",
+          "rev": 1388619003,
+          "quote": "is a state in northeast India, with Shillong as its capital city"
+        },
+        {
+          "field": "note",
+          "claim": "The name was once transcribed Himmaleh, as in Dickinson's poetry and Thoreau's essays",
+          "url": "https://en.wikipedia.org/wiki/Himalayas",
+          "rev": 1388348066,
+          "quote": "This name was also previously transcribed as Himmaleh, as in Emily Dickinson's poetry and Henry David Thoreau's essays."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "380e19c391900cc0"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "lng-0008",
+      "cat": "languages-words",
+      "tier": 3,
+      "format": "qa",
+      "q": "Hindi 'cheeta' gave English 'cheetah'. What does its Sanskrit root, 'chitra', mean in this name?",
+      "a": "Spotted, or variegated",
+      "alt": [
+        "Spotted",
+        "Spot",
+        "Spots",
+        "Variegated",
+        "Speckled",
+        "Painted",
+        "Adorned",
+        "Bright",
+        "Multicoloured"
+      ],
+      "options": [],
+      "hint": "The chital deer's name has a similar origin.",
+      "note": "Cheetahs were once trained to hunt in India and the Arabian Peninsula.",
+      "subjects": [
+        "wd:Q23907"
+      ],
+      "angle": "word origin: Sanskrit meaning",
+      "time": {
+        "kind": "stable",
+        "why": "Word origins do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "'Cheetah' comes from Hindi chītā",
+          "url": "https://en.wikipedia.org/wiki/Cheetah",
+          "rev": 1389262841,
+          "quote": "The vernacular name \"cheetah\" is derived from Hindustani Urdu: چیتا and Hindi: चीता (ćītā)."
+        },
+        {
+          "field": "q",
+          "claim": "Through Hindi chītā and Sanskrit chitraka, the word goes back to the root chitra",
+          "url": "https://www.collinsdictionary.com/dictionary/english/cheetah",
+          "quote": "Origin: Hindi chītā, leopard < Sans chitraka, spotted <chitra, spot"
+        },
+        {
+          "field": "q",
+          "claim": "Merriam-Webster also traces it through Sanskrit citraka to the root citra",
+          "url": "https://www.merriam-webster.com/dictionary/cheetah",
+          "quote": "Etymology Hindi _cītā_& Urdu _chītā_ leopard, from Sanskrit _citraka_, from _citra_ bright, variegated"
+        },
+        {
+          "field": "a",
+          "claim": "In this etymology chitra means spot, and chitraka spotted",
+          "url": "https://www.collinsdictionary.com/dictionary/english/cheetah",
+          "quote": "Origin: Hindi chītā, leopard < Sans chitraka, spotted <chitra, spot"
+        },
+        {
+          "field": "a",
+          "claim": "In this etymology citra means bright, speckled",
+          "url": "https://www.collinsdictionary.com/dictionary/english/cheetah",
+          "quote": "from Hindi cītā, from Sanskrit citrakāya tiger, from citra bright, speckled + kāya body"
+        },
+        {
+          "field": "a",
+          "claim": "In this etymology citra means bright, variegated",
+          "url": "https://www.merriam-webster.com/dictionary/cheetah",
+          "quote": "Etymology Hindi _cītā_& Urdu _chītā_ leopard, from Sanskrit _citraka_, from _citra_ bright, variegated"
+        },
+        {
+          "field": "a",
+          "claim": "Wikipedia glosses the Sanskrit source Chitra-ya as variegated, adorned or painted",
+          "url": "https://en.wikipedia.org/wiki/Cheetah",
+          "rev": 1389262841,
+          "quote": "This in turn comes from Sanskrit: चित्रय (Chitra-ya) meaning 'variegated', 'adorned' or 'painted'."
+        },
+        {
+          "field": "hint",
+          "claim": "The chital's name comes from Sanskrit citrala, and the cheetah's name has a similar origin",
+          "url": "https://en.wikipedia.org/wiki/Chital",
+          "rev": 1387773718,
+          "quote": "derived from the Sanskrit word citrala (चित्रल), meaning \"variegated\" or \"spotted\". The name of the cheetah has a similar origin."
+        },
+        {
+          "field": "hint",
+          "claim": "The chital is a deer",
+          "url": "https://en.wikipedia.org/wiki/Chital",
+          "rev": 1387773718,
+          "quote": "is a deer species native to the Indian subcontinent"
+        },
+        {
+          "field": "note",
+          "claim": "Cheetahs were trained for hunting in the Arabian Peninsula and India",
+          "url": "https://en.wikipedia.org/wiki/Cheetah",
+          "rev": 1389262841,
+          "quote": "the cheetah had been tamed in ancient Egypt and trained for hunting ungulates in the Arabian Peninsula and India"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "4a38effb821ca908"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "lng-0009",
+      "cat": "languages-words",
+      "tier": 3,
+      "format": "qa",
+      "q": "In Kannada, one stage of the language is called 'Halegannada'. What does the name mean?",
+      "a": "Old Kannada",
+      "alt": [
+        "Old",
+        "Ancient Kannada"
+      ],
+      "options": [],
+      "hint": "The Pampa Bharata, an epic by the poet Pampa, is written in it.",
+      "note": "'Hale' is Kannada for old. This stage was often revived in courtly literature, as Kesiraja's grammar Shabdamanidarpana remained the standard for literary Kannada into the early modern period.",
+      "subjects": [
+        "wd:Q15723156"
+      ],
+      "angle": "language-stage name meaning",
+      "time": {
+        "kind": "stable",
+        "why": "The meaning of a name does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Haḷegannaḍa is the Kannada name of a stage of the language",
+          "url": "https://en.wikipedia.org/wiki/Old_Kannada",
+          "rev": 1387479253,
+          "quote": "Old Kannada (Kannada: ಹಳೆಗನ್ನಡ, romanized: haḷegannaḍa) is the earliest attested stage of the Kannada language"
+        },
+        {
+          "field": "a",
+          "claim": "Haḷegannaḍa is Old Kannada",
+          "url": "https://en.wikipedia.org/wiki/Old_Kannada",
+          "rev": 1387479253,
+          "quote": "Old Kannada (Kannada: ಹಳೆಗನ್ನಡ, romanized: haḷegannaḍa) is the earliest attested stage of the Kannada language"
+        },
+        {
+          "field": "a",
+          "claim": "Kannada haḷe means old",
+          "url": "https://en.wiktionary.org/wiki/ಹಳೆ",
+          "quote": "ಹಳೆ • ( haḷe ) old"
+        },
+        {
+          "field": "hint",
+          "claim": "The Pampa Bharata is an Old Kannada work",
+          "url": "https://en.wikipedia.org/wiki/Old_Kannada",
+          "rev": 1387479253,
+          "quote": "his descriptive grammar of the Old Kannada work, the Pampa Bhārata"
+        },
+        {
+          "field": "hint",
+          "claim": "The Pampa Bharata is one of Pampa's epics",
+          "url": "https://en.wikipedia.org/wiki/Adikavi_Pampa",
+          "rev": 1381646721,
+          "quote": "Pampa is best known for his epics Vikramārjuna Vijaya or Pampa Bharata"
+        },
+        {
+          "field": "hint",
+          "claim": "Pampa was a Kannada poet",
+          "url": "https://en.wikipedia.org/wiki/Adikavi_Pampa",
+          "rev": 1381646721,
+          "quote": "was a Kannada-language Jain poet"
+        },
+        {
+          "field": "note",
+          "claim": "Hale is Kannada for old",
+          "url": "https://en.wiktionary.org/wiki/ಹಳೆ",
+          "quote": "ಹಳೆ • ( haḷe ) old"
+        },
+        {
+          "field": "note",
+          "claim": "Shabdamanidarpana is Kesiraja's grammar of Kannada",
+          "url": "https://en.wikipedia.org/wiki/Old_Kannada",
+          "rev": 1387479253,
+          "quote": "The Śabdamaṇidarpaṇa of Kēśirāja, dating to the 13th century CE, is the earliest systematic grammar of Kannada, which remains authoritative today."
+        },
+        {
+          "field": "note",
+          "claim": "This stage was often revived in courtly literature because the Shabdamanidarpana stayed the standard for literary Kannada well into the early modern period",
+          "url": "https://en.wikipedia.org/wiki/Old_Kannada",
+          "rev": 1387479253,
+          "quote": "this stage of Kannada was frequently revived in courtly literature, as the Śabdamaṇidarpaṇa was the standard for literary Kannada well into the early modern period."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "11ee8b4c463f605e"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    }
+  ]
+}

@@ -1,0 +1,895 @@
+{
+  "category": "literature-books",
+  "next": 10,
+  "questions": [
+    {
+      "id": "lit-0001",
+      "cat": "literature-books",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which author created Malgudi, the fictional South Indian town where many of his stories are set?",
+      "a": "R. K. Narayan",
+      "alt": [
+        "RK Narayan",
+        "R.K. Narayan",
+        "Narayan",
+        "Rasipuram Krishnaswami Narayanaswami"
+      ],
+      "options": [],
+      "hint": "His youngest brother became a famous cartoonist.",
+      "note": "He created Malgudi in his novel Swami and Friends; Shankar Nag later directed the TV series Malgudi Days.",
+      "subjects": [
+        "wd:Q334252",
+        "wd:Q6743219"
+      ],
+      "angle": "creator of a fictional town",
+      "time": {
+        "kind": "stable",
+        "why": "Who created a fictional town in his past books cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Narayan's work is set in the fictional South Indian town of Malgudi",
+          "url": "https://en.wikipedia.org/wiki/R._K._Narayan",
+          "rev": 1388059196,
+          "quote": "was an Indian writer and novelist known for his work set in the fictional South Indian town of Malgudi"
+        },
+        {
+          "field": "a",
+          "claim": "Narayan created Malgudi",
+          "url": "https://en.wikipedia.org/wiki/R._K._Narayan",
+          "rev": 1388059196,
+          "quote": "With this book, Narayan created Malgudi"
+        },
+        {
+          "field": "hint",
+          "claim": "His youngest brother was Laxman",
+          "url": "https://en.wikipedia.org/wiki/R._K._Narayan",
+          "rev": 1388059196,
+          "quote": "his youngest brother, Laxman"
+        },
+        {
+          "field": "hint",
+          "claim": "R. K. Laxman was a renowned cartoonist",
+          "url": "https://en.wikipedia.org/wiki/Malgudi_Days_(TV_series)",
+          "rev": 1386693462,
+          "quote": "Renowned cartoonist R. K. Laxman"
+        },
+        {
+          "field": "hint",
+          "claim": "Laxman was Narayan's younger brother",
+          "url": "https://en.wikipedia.org/wiki/Malgudi_Days_(TV_series)",
+          "rev": 1386693462,
+          "quote": "Narayan’s younger brother, contributed as the sketch artist."
+        },
+        {
+          "field": "note",
+          "claim": "Swami and Friends was Narayan's novel",
+          "url": "https://en.wikipedia.org/wiki/R._K._Narayan",
+          "rev": 1388059196,
+          "quote": "Narayan wrote his first novel, Swami and Friends"
+        },
+        {
+          "field": "note",
+          "claim": "Shankar Nag directed the Malgudi Days TV series",
+          "url": "https://en.wikipedia.org/wiki/Malgudi_Days_(TV_series)",
+          "rev": 1386693462,
+          "quote": "Directed by Kannada actor and director Shankar Nag"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "cee7357d553a636c"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "lit-0002",
+      "cat": "literature-books",
+      "tier": 2,
+      "format": "qa",
+      "q": "Who wrote The Blue Umbrella, in which Binya, a girl from Garhwal, trades her leopard-claw pendant for an umbrella?",
+      "a": "Ruskin Bond",
+      "alt": [
+        "Bond"
+      ],
+      "options": [],
+      "hint": "His Rusty stories became the Doordarshan series Ek Tha Rusty.",
+      "note": "Vishal Bhardwaj turned it into a film starring Pankaj Kapur.",
+      "subjects": [
+        "wd:Q1380092",
+        "wd:Q7718854"
+      ],
+      "angle": "author of a children's novel",
+      "time": {
+        "kind": "stable",
+        "why": "The author of a published novel cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "The Blue Umbrella is a novel by Ruskin Bond",
+          "url": "https://en.wikipedia.org/wiki/The_Blue_Umbrella",
+          "rev": 1388079367,
+          "quote": "is a 1980 Indian novel written by Ruskin Bond"
+        },
+        {
+          "field": "q",
+          "claim": "Binya lives in Garhwal",
+          "url": "https://en.wikipedia.org/wiki/The_Blue_Umbrella",
+          "rev": 1388079367,
+          "quote": "In the village of Garhwal, a girl named Binya used to live there."
+        },
+        {
+          "field": "q",
+          "claim": "Binya trades her leopard-claw pendant for the blue umbrella",
+          "url": "https://en.wikipedia.org/wiki/The_Blue_Umbrella",
+          "rev": 1388079367,
+          "quote": "Binya receives a beautiful blue umbrella from some foreigners in exchange for her leopard claw pendant"
+        },
+        {
+          "field": "hint",
+          "claim": "Bond's Rusty stories became the Doordarshan series Ek Tha Rusty",
+          "url": "https://en.wikipedia.org/wiki/Ruskin_Bond",
+          "rev": 1388060537,
+          "quote": "The Rusty stories have been adapted into a Doordarshan TV series Ek Tha Rusty"
+        },
+        {
+          "field": "note",
+          "claim": "A film was based on the novel",
+          "url": "https://en.wikipedia.org/wiki/The_Blue_Umbrella_(2005_film)",
+          "rev": 1357553977,
+          "quote": "drama film based on the novel The Blue Umbrella (1980) by Ruskin Bond"
+        },
+        {
+          "field": "note",
+          "claim": "Vishal Bhardwaj directed the film and Pankaj Kapur starred",
+          "url": "https://en.wikipedia.org/wiki/The_Blue_Umbrella_(2005_film)",
+          "rev": 1357553977,
+          "quote": "It was directed by Vishal Bhardwaj and starred Shreya Sharma and Pankaj Kapur in lead roles."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "6ea1e3ef460a767b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "lit-0003",
+      "cat": "literature-books",
+      "tier": 3,
+      "format": "qa",
+      "q": "In Premchand's story Idgah, what does young Hamid buy at the Eid fair for his grandmother?",
+      "a": "A pair of tongs",
+      "alt": [
+        "Tongs",
+        "Chimta",
+        "Iron tongs",
+        "Chimta (tongs)"
+      ],
+      "options": [],
+      "hint": "She kept burning her fingers while cooking rotis.",
+      "note": "His friends spend their money on rides, sweets and clay toys, but soon envy his practical gift.",
+      "subjects": [
+        "wd:Q5988555",
+        "wd:Q174152"
+      ],
+      "angle": "plot detail",
+      "time": {
+        "kind": "stable",
+        "why": "The plot of a published story cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Idgah is a story by Premchand",
+          "url": "https://en.wikipedia.org/wiki/Idgah_(short_story)",
+          "rev": 1383424493,
+          "quote": "story written by the Indian author Premchand"
+        },
+        {
+          "field": "q",
+          "claim": "Hamid is a young boy who lives with his grandmother",
+          "url": "https://en.wikipedia.org/wiki/Idgah_(short_story)",
+          "rev": 1383424493,
+          "quote": "tells the story of a four-year-old orphan, named Hamid who lives with his grandmother Amina"
+        },
+        {
+          "field": "q",
+          "claim": "The story is set on Eid as Hamid goes to the Eidgah",
+          "url": "https://en.wikipedia.org/wiki/Idgah_(short_story)",
+          "rev": 1383424493,
+          "quote": "The story begins on Eid morning, as Hamid sets out for the Eidgah with other boys from the village."
+        },
+        {
+          "field": "q",
+          "claim": "Hamid buys it at the fair",
+          "url": "https://en.wikipedia.org/wiki/Idgah_(short_story)",
+          "rev": 1383424493,
+          "quote": "rather than buying something to eat or drink at the fair"
+        },
+        {
+          "field": "a",
+          "claim": "Hamid buys a pair of tongs",
+          "url": "https://en.wikipedia.org/wiki/Idgah_(short_story)",
+          "rev": 1383424493,
+          "quote": "goes to a hardware shop to buy a pair of tongs, remembering how his grandmother burns her fingers while cooking rotis"
+        },
+        {
+          "field": "a",
+          "claim": "He gives the tongs to his grandmother",
+          "url": "https://en.wikipedia.org/wiki/Idgah_(short_story)",
+          "rev": 1383424493,
+          "quote": "The story ends on a touching note when Hamid gifts the tongs to his grandmother."
+        },
+        {
+          "field": "hint",
+          "claim": "His grandmother burns her fingers while cooking rotis",
+          "url": "https://en.wikipedia.org/wiki/Idgah_(short_story)",
+          "rev": 1383424493,
+          "quote": "goes to a hardware shop to buy a pair of tongs, remembering how his grandmother burns her fingers while cooking rotis"
+        },
+        {
+          "field": "note",
+          "claim": "The other boys spend on rides, sweets and clay toys",
+          "url": "https://en.wikipedia.org/wiki/Idgah_(short_story)",
+          "rev": 1383424493,
+          "quote": "The other boys spend their pocket money on rides, candies, and beautiful clay toys"
+        },
+        {
+          "field": "note",
+          "claim": "His friends come to envy the tongs",
+          "url": "https://en.wikipedia.org/wiki/Idgah_(short_story)",
+          "rev": 1383424493,
+          "quote": "before long his friends become more enamoured with the tongs than their own playthings"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "ba4caf7c41e44ba4"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "lit-0004",
+      "cat": "literature-books",
+      "tier": 2,
+      "format": "qa",
+      "q": "The Arabic animal-fable book Kalila wa Dimna grew out of which ancient Sanskrit collection of stories?",
+      "a": "Panchatantra",
+      "alt": [
+        "Panchtantra",
+        "Pancatantra",
+        "Panchatantra tales"
+      ],
+      "options": [],
+      "hint": "Some versions credit it to Vishnu Sharma.",
+      "note": "Its title means 'Five Treatises', and a Syriac version was called Kalilag and Damnag.",
+      "subjects": [
+        "wd:Q233780",
+        "wd:Q12064127"
+      ],
+      "angle": "source of a translated work",
+      "time": {
+        "kind": "stable",
+        "why": "The origin of an ancient text cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Kalila wa Dimna is a collection of animal fables",
+          "url": "https://en.wikipedia.org/wiki/Kal%C4%ABla_wa-Dimna",
+          "rev": 1384332887,
+          "quote": "is a collection of interconnected animal fables that combine moral instruction and political lessons with entertainment"
+        },
+        {
+          "field": "q",
+          "claim": "Kalila wa Dimna is known in an Arabic version",
+          "url": "https://en.wikipedia.org/wiki/Kal%C4%ABla_wa-Dimna",
+          "rev": 1384332887,
+          "quote": "The popular known version was translated into Arabic by the Persian Ibn al-Muqaffa in 750 CE."
+        },
+        {
+          "field": "a",
+          "claim": "Kalila wa Dimna derives from the Panchatantra",
+          "url": "https://en.wikipedia.org/wiki/Kal%C4%ABla_wa-Dimna",
+          "rev": 1384332887,
+          "quote": "The work derives from the ancient Indian Panchatantra"
+        },
+        {
+          "field": "a",
+          "claim": "The Panchatantra is an ancient Indian collection of animal fables in Sanskrit",
+          "url": "https://en.wikipedia.org/wiki/Panchatantra",
+          "rev": 1389010424,
+          "quote": "is an ancient Indian collection of interrelated animal fables in Sanskrit verse and prose"
+        },
+        {
+          "field": "hint",
+          "claim": "Some versions attribute it to Vishnu Sharma",
+          "url": "https://en.wikipedia.org/wiki/Panchatantra",
+          "rev": 1389010424,
+          "quote": "it has been attributed to Vishnu Sharma in some recensions and Vasubhaga in others"
+        },
+        {
+          "field": "note",
+          "claim": "Panchatantra means Five Treatises",
+          "url": "https://en.wikipedia.org/wiki/Panchatantra",
+          "rev": 1389010424,
+          "quote": "lit. 'Five Treatises'"
+        },
+        {
+          "field": "note",
+          "claim": "A Syriac translation was called Kalilag and Damnag",
+          "url": "https://en.wikipedia.org/wiki/Panchatantra",
+          "rev": 1389010424,
+          "quote": "This became the basis for a Syriac translation as Kalilag and Damnag"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "3347ab0547489261"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "lit-0005",
+      "cat": "literature-books",
+      "tier": 3,
+      "format": "qa",
+      "q": "Shardha Ram Phillauri, author of the early Hindi novel Bhagyawati, wrote which famous aarti?",
+      "a": "Om Jai Jagdish Hare",
+      "alt": [
+        "Om Jai Jagadish Hare",
+        "Jai Jagdish Hare",
+        "Om Jai Jagdish"
+      ],
+      "options": [],
+      "hint": "It is dedicated to the deity Vishnu.",
+      "note": "Its use in the film Purab Aur Paschim made it hugely popular, and it entered temple pujas.",
+      "subjects": [
+        "wd:Q1188999",
+        "wd:Q1190887"
+      ],
+      "angle": "writer's best-known composition",
+      "time": {
+        "kind": "stable",
+        "why": "The author of a 19th-century hymn cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Phillauri wrote Bhagyawati, one of the first Hindi novels",
+          "url": "https://en.wikipedia.org/wiki/Shardha_Ram_Phillauri",
+          "rev": 1375359134,
+          "quote": "He is best known for his Hindu arti (religious hymn) Om Jai Jagdish Hare and Bhagyawati, one of the first novels in Hindi."
+        },
+        {
+          "field": "q",
+          "claim": "Bhagyawati was his novel",
+          "url": "https://en.wikipedia.org/wiki/Shardha_Ram_Phillauri",
+          "rev": 1375359134,
+          "quote": "His novel Bhagyawati, believed to have been written mainly in Amritsar"
+        },
+        {
+          "field": "a",
+          "claim": "Phillauri wrote the arti Om Jai Jagdish Hare",
+          "url": "https://en.wikipedia.org/wiki/Shardha_Ram_Phillauri",
+          "rev": 1375359134,
+          "quote": "He is best known for his Hindu arti (religious hymn) Om Jai Jagdish Hare"
+        },
+        {
+          "field": "a",
+          "claim": "Phillauri composed the world-famous hymn Om Jai Jagdish Hare",
+          "url": "https://www.tribuneindia.com/news/jalandhar/tributes-pour-in-for-pt-phillauri-on-his-188th-birth-anniv/",
+          "quote": "Phillauri is celebrated as the composer of the world famous “Om Jai Jagdish Hare, Swami Jai Jagdish Hare” religious hymn."
+        },
+        {
+          "field": "a",
+          "claim": "Om Jai Jagdish Hare was written by Shardha Ram Phillauri",
+          "url": "https://en.wikipedia.org/wiki/Om_Jai_Jagdish_Hare",
+          "rev": 1379705891,
+          "quote": "is a Hindu religious song written by Shardha Ram Phillauri"
+        },
+        {
+          "field": "hint",
+          "claim": "The song is dedicated to Vishnu",
+          "url": "https://en.wikipedia.org/wiki/Om_Jai_Jagdish_Hare",
+          "rev": 1379705891,
+          "quote": "composition dedicated to the deity Vishnu"
+        },
+        {
+          "field": "note",
+          "claim": "Its use in Purab Aur Paschim made it hugely popular and it entered temple pujas",
+          "url": "https://en.wikipedia.org/wiki/Om_Jai_Jagdish_Hare",
+          "rev": 1379705891,
+          "quote": "due to its inclusion in the film Purab Aur Paschim (1970), after which it became immensely popular such that it entered temple pujas"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "9bbd1aaaa964b534"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "lit-0006",
+      "cat": "literature-books",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Marathi author wrote Kosala, the 1963 novel about college student Pandurang Sangvikar?",
+      "a": "Bhalchandra Nemade",
+      "alt": [
+        "Nemade",
+        "Bhalchandra Vanaji Nemade"
+      ],
+      "options": [],
+      "hint": "He won the Jnanpith Award for 2014.",
+      "note": "Kosala, meaning 'cocoon', was his debut novel; its style has been compared to The Catcher in the Rye.",
+      "subjects": [
+        "wd:Q3630368",
+        "wd:Q6432970"
+      ],
+      "angle": "author of a novel",
+      "time": {
+        "kind": "stable",
+        "why": "The author of a 1963 novel cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Nemade wrote the 1963 novel Kosala (Cocoon)",
+          "url": "https://www.thehindu.com/books/books-authors/marathi-novelist-bhalchandra-nemade-chosen-for-jnanpith-award/article6865738.ece",
+          "quote": "Eminent Marathi litterateur Bhalchandra Nemade, whose 1963 novel Kosala (Cocoon) changed the dimensions of Marathi novel"
+        },
+        {
+          "field": "a",
+          "claim": "Kosala (1963) was Nemade's first novel",
+          "url": "https://indianexpress.com/article/cities/mumbai/marathi-poet-novelist-bhalchandra-nemade-wins-jnanpith-for-2014/",
+          "quote": "ushered in a new voice in Marathi literature with his first novel Kosala (1963)"
+        },
+        {
+          "field": "q",
+          "claim": "Kosala follows Pandurang Sangvikar through his college years",
+          "url": "https://en.wikipedia.org/wiki/Kosala_(novel)",
+          "rev": 1387707357,
+          "quote": "the novel uses the autobiographical form to narrate the journey of a young man, Pandurang Sangvikar, and his friends through his college years"
+        },
+        {
+          "field": "hint",
+          "claim": "Nemade was selected for the 2014 Jnanpith Award",
+          "url": "https://www.thehindu.com/books/books-authors/marathi-novelist-bhalchandra-nemade-chosen-for-jnanpith-award/article6865738.ece",
+          "quote": "was on Friday selected for 2014 Jnanpith Award, the highest literary honour in India"
+        },
+        {
+          "field": "hint",
+          "claim": "Nemade won the Jnanpith for 2014",
+          "url": "https://indianexpress.com/article/cities/mumbai/marathi-poet-novelist-bhalchandra-nemade-wins-jnanpith-for-2014/",
+          "quote": "Bhalchandra Nemade wins Jnanpith for 2014"
+        },
+        {
+          "field": "hint",
+          "claim": "Nemade won the Jnanpith Award (announced February 2015)",
+          "url": "https://en.wikipedia.org/wiki/Bhalchandra_Nemade",
+          "rev": 1387669471,
+          "quote": "Nemade won the prestigious Jnanpith Award in February 2015."
+        },
+        {
+          "field": "note",
+          "claim": "Kosala was Nemade's debut novel",
+          "url": "https://en.wikipedia.org/wiki/Kosala_(novel)",
+          "rev": 1387707357,
+          "quote": "Bhalchandra Nemade's debut novel, was conceived and written during his Mumbai phase"
+        },
+        {
+          "field": "note",
+          "claim": "Its style has been compared to The Catcher in the Rye",
+          "url": "https://indianexpress.com/article/cities/mumbai/marathi-poet-novelist-bhalchandra-nemade-wins-jnanpith-for-2014/",
+          "quote": "has been compared to that of JD Salinger’s The Catcher In the Rye"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "3279f9dff9eb5154"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "lit-0007",
+      "cat": "literature-books",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Kannada writer won the 2025 International Booker Prize for Heart Lamp, a collection of her short stories?",
+      "a": "Banu Mushtaq",
+      "alt": [
+        "Mushtaq"
+      ],
+      "options": [],
+      "hint": "She has worked as a journalist and a lawyer.",
+      "note": "Deepa Bhasthi translated its 12 stories, originally written in Kannada between 1990 and 2023.",
+      "subjects": [
+        "wd:Q15719655",
+        "wd:Q134547019"
+      ],
+      "angle": "literary award winner",
+      "time": {
+        "kind": "stable",
+        "why": "The winner of the 2025 prize cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Heart Lamp is a collection of short stories by Banu Mushtaq",
+          "url": "https://en.wikipedia.org/wiki/Heart_Lamp:_Selected_Stories",
+          "rev": 1387690895,
+          "quote": "is a collection of short stories by Indian writer Banu Mushtaq"
+        },
+        {
+          "field": "a",
+          "claim": "Heart Lamp won the International Booker Prize in 2025",
+          "url": "https://en.wikipedia.org/wiki/Heart_Lamp:_Selected_Stories",
+          "rev": 1387690895,
+          "quote": "The book won the International Booker Prize in 2025"
+        },
+        {
+          "field": "a",
+          "claim": "Heart Lamp won the International Booker Prize 2025",
+          "url": "https://thebookerprizes.com/the-booker-library/books/heart-lamp",
+          "quote": "Heart Lamp is the winner of the International Booker Prize 2025."
+        },
+        {
+          "field": "a",
+          "claim": "Heart Lamp's 12 stories are by Banu Mushtaq",
+          "url": "https://thebookerprizes.com/the-booker-library/books/heart-lamp",
+          "quote": "In 12 stories, Banu Mushtaq exquisitely captures the everyday lives of women and girls"
+        },
+        {
+          "field": "q",
+          "claim": "The book's original language is Kannada",
+          "url": "https://thebookerprizes.com/the-booker-library/books/heart-lamp",
+          "quote": "Original language: Kannada"
+        },
+        {
+          "field": "q",
+          "claim": "The stories were written in Kannada and translated by Deepa Bhasthi",
+          "url": "https://en.wikipedia.org/wiki/Heart_Lamp:_Selected_Stories",
+          "rev": 1387690895,
+          "quote": "originally written in Kannada between 1990 and 2023 and translated into English by Deepa Bhasthi"
+        },
+        {
+          "field": "hint",
+          "claim": "Mushtaq worked as a journalist and lawyer",
+          "url": "https://thebookerprizes.com/the-booker-library/books/heart-lamp",
+          "quote": "testify to Mushtaq’s years as a journalist and lawyer"
+        },
+        {
+          "field": "hint",
+          "claim": "Mushtaq's life as a journalist and lawyer",
+          "url": "https://en.wikipedia.org/wiki/Banu_Mushtaq",
+          "rev": 1389924096,
+          "quote": "The stories in the collection reflect Mushtaq's life as a journalist and lawyer"
+        },
+        {
+          "field": "note",
+          "claim": "The collection has 12 stories",
+          "url": "https://en.wikipedia.org/wiki/Heart_Lamp:_Selected_Stories",
+          "rev": 1387690895,
+          "quote": "the collection comprises 12 stories"
+        },
+        {
+          "field": "note",
+          "claim": "The stories were published in Kannada between 1990 and 2023",
+          "url": "https://thebookerprizes.com/the-booker-library/books/heart-lamp",
+          "quote": "Published originally in the Kannada language between 1990 and 2023"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "deebde39eb9432b2"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "lit-0008",
+      "cat": "literature-books",
+      "tier": 2,
+      "format": "qa",
+      "q": "Mirza Ghalib is celebrated for which form of Urdu poetry, built from rhyming couplets that share a refrain?",
+      "a": "Ghazal",
+      "alt": [
+        "Ghazals",
+        "Gazal"
+      ],
+      "options": [],
+      "hint": "Each of its couplets is called a sher.",
+      "note": "The pen name Ghalib means 'all conquering'. A ghazal's last couplet, the maqta, often carries the poet's pen name.",
+      "subjects": [
+        "wd:Q281111",
+        "wd:Q107000"
+      ],
+      "angle": "poetic form",
+      "time": {
+        "kind": "stable",
+        "why": "The form Ghalib wrote in cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Ghalib's fame rests on his Urdu writing",
+          "url": "https://en.wikipedia.org/wiki/Mirza_Ghalib",
+          "rev": 1387285621,
+          "quote": "Although Ghalib valued Persian over Urdu, his fame rests on his writings in Urdu."
+        },
+        {
+          "field": "q",
+          "claim": "A ghazal is a poem of rhyming couplets",
+          "url": "https://en.wikipedia.org/wiki/Ghazal",
+          "rev": 1383237261,
+          "quote": "The ghazal is a short poem consisting of rhyming couplets"
+        },
+        {
+          "field": "q",
+          "claim": "The ghazal has rhyme and refrain rules",
+          "url": "https://en.wikipedia.org/wiki/Ghazal",
+          "rev": 1383237261,
+          "quote": "The ghazal's uniqueness arises from its rhyme and refrain rules, referred to as the qafiya and radif respectively."
+        },
+        {
+          "field": "a",
+          "claim": "Ghalib's ghazal collections are widely studied",
+          "url": "https://en.wikipedia.org/wiki/Mirza_Ghalib",
+          "rev": 1387285621,
+          "quote": "Numerous commentaries on Ghalib's ghazal compilations have been written by Urdu scholars."
+        },
+        {
+          "field": "hint",
+          "claim": "A ghazal couplet is called a sher",
+          "url": "https://en.wikipedia.org/wiki/Ghazal",
+          "rev": 1383237261,
+          "quote": "consisting of rhyming couplets, called bayt or sher"
+        },
+        {
+          "field": "note",
+          "claim": "Ghalib was a pen name he adopted, meaning all conquering",
+          "url": "https://en.wikipedia.org/wiki/Mirza_Ghalib",
+          "rev": 1387285621,
+          "quote": "he also decided to adopt the pen-name of Ghalib (meaning all conquering, superior, most excellent"
+        },
+        {
+          "field": "note",
+          "claim": "The last couplet of a ghazal is called the maqta",
+          "url": "https://en.wikipedia.org/wiki/Ghazal",
+          "rev": 1383237261,
+          "quote": "The last couplet of the ghazal is called the maqta"
+        },
+        {
+          "field": "note",
+          "claim": "The poet's pen name commonly appears in the maqta of a ghazal",
+          "url": "https://en.wikipedia.org/wiki/Ghazal",
+          "rev": 1383237261,
+          "quote": "It is common in ghazals for the poet's nom de plume , known as takhallus to be featured in the maqta"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "32e090f250ef3252"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "lit-0009",
+      "cat": "literature-books",
+      "tier": 4,
+      "format": "qa",
+      "q": "Prathapa Mudaliar Charithram, published in 1879, is regarded as the first novel in which Indian language?",
+      "a": "Tamil",
+      "alt": [],
+      "options": [],
+      "hint": "Its author was a munsif in Mayuram, today's Mayiladuthurai.",
+      "note": "Its author, Samuel Vedanayagam Pillai, was also an advocate of women's education.",
+      "subjects": [
+        "wd:Q7238649",
+        "wd:Q5885"
+      ],
+      "angle": "first novel in a language",
+      "time": {
+        "kind": "stable",
+        "why": "A first in the past stays true."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Prathapa Mudaliar Charithram, published in 1879, was the first Tamil novel",
+          "url": "https://en.wikipedia.org/wiki/Prathapa_Mudaliar_Charithram",
+          "rev": 1384257337,
+          "quote": "written in 1857 and published in 1879, was the first novel in the Tamil language"
+        },
+        {
+          "field": "a",
+          "claim": "Prathaba Mudaliar Charithiram is the first Tamil novel",
+          "url": "https://www.thehindu.com/books/Linking-languages/article16856490.ece",
+          "quote": "have brought back to life the first ever Tamil novel by authoring the English translation of Mayuram Vedanayagam Pillay’s, Prathaba Mudaliar Charithiram"
+        },
+        {
+          "field": "q",
+          "claim": "The novel was published in 1879",
+          "url": "https://www.thehindu.com/books/Linking-languages/article16856490.ece",
+          "quote": "The original work was published in 1879"
+        },
+        {
+          "field": "hint",
+          "claim": "The author was the munsif of Mayuram, present-day Mayiladuthurai",
+          "url": "https://en.wikipedia.org/wiki/Prathapa_Mudaliar_Charithram",
+          "rev": 1384257337,
+          "quote": "The author was the munsif (a 'Village President' with some judicial powers) of Mayuram (present day Mayiladuthurai near Thanjavur"
+        },
+        {
+          "field": "hint",
+          "claim": "Vedanayagam Pillai became District Munsiff of Mayuram, now Mayiladuthurai",
+          "url": "https://en.wikipedia.org/wiki/Samuel_Vedanayagam_Pillai",
+          "rev": 1387751007,
+          "quote": "He became the District Munsiff of Mayuram (now Mayiladuthurai"
+        },
+        {
+          "field": "hint",
+          "claim": "Vedanayagam Pillai was appointed a munsif in Mayavaram",
+          "url": "https://www.thehindu.com/news/cities/chennai/confusingvedanayagams/article21831136.ece",
+          "quote": "While working, he studied Law, passed the necessary exams and was appointed a Munsif in Mayavaram."
+        },
+        {
+          "field": "hint",
+          "claim": "Mayavaram and Mayuram are former names of Mayiladuthurai",
+          "url": "https://en.wikipedia.org/wiki/Mayiladuthurai",
+          "rev": 1388142623,
+          "quote": "Mayiladuthurai (formerly known as Mayavaram or Mayuram"
+        },
+        {
+          "field": "hint",
+          "claim": "The author served as district munsif",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/the-author-of-first-tamil-novel-and-advocate-of-womens-education/article67559348.ece",
+          "quote": "He had served as district munsif, a post in which he discharged his duties with great ability."
+        },
+        {
+          "field": "hint",
+          "claim": "Mayuram is today's Mayiladuthurai",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/the-author-of-first-tamil-novel-and-advocate-of-womens-education/article67559348.ece",
+          "quote": "Mayiladuthurai (once Mayuram)"
+        },
+        {
+          "field": "note",
+          "claim": "The novel was written by Samuel Vedanayagam Pillai",
+          "url": "https://en.wikipedia.org/wiki/Prathapa_Mudaliar_Charithram",
+          "rev": 1384257337,
+          "quote": "Penned by Samuel Vedanayagam Pillai (1826-1889)"
+        },
+        {
+          "field": "note",
+          "claim": "The author advocated women's education",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/the-author-of-first-tamil-novel-and-advocate-of-womens-education/article67559348.ece",
+          "quote": "The author of first Tamil novel and advocate of women’s education"
+        },
+        {
+          "field": "note",
+          "claim": "His first publication was on female education",
+          "url": "https://en.wikipedia.org/wiki/Prathapa_Mudaliar_Charithram",
+          "rev": 1384257337,
+          "quote": "His first publication was Pen Kalvi (\"Female Education\"), which he addressed to his daughters."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave4",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "d74561898a0c3dce"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave4"
+    }
+  ]
+}

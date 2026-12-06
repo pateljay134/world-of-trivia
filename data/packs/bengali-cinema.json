@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "cat": "bengali-cinema",
+  "count": 9,
+  "questions": [
+    {
+      "id": "ben-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Satyajit Ray film, his first as a director, introduced the boy Apu and his elder sister Durga?",
+      "a": "Pather Panchali",
+      "alt": [
+        "Song of the Little Road"
+      ],
+      "hint": "It is based on a novel by Bibhutibhushan Bandyopadhyay.",
+      "note": "Released in 1955, it won a special 'Best Human Document' prize at the 1956 Cannes Film Festival.",
+      "subjects": [
+        "wd:Q622380",
+        "wd:Q622284"
+      ],
+      "added": "2026-12-06",
+      "src": "https://satyajitray.org/pather-panchali/"
+    },
+    {
+      "id": "ben-0002",
+      "tier": 2,
+      "format": "qa",
+      "q": "Bengali cinema called Suchitra Sen 'Mahanayika'. Which actor, her frequent co-star, was hailed as 'Mahanayak'?",
+      "a": "Uttam Kumar",
+      "alt": [
+        "Uttam"
+      ],
+      "hint": "A Kolkata Metro station is named after him.",
+      "note": "Born Arun Kumar Chattopadhyay, he won the National Award for Best Actor for Antony Firingee and Chiriyakhana.",
+      "subjects": [
+        "wd:Q1476759",
+        "wd:Q467343"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Uttam_Kumar"
+    },
+    {
+      "id": "ben-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Bollywood star played the young widow Binodini in Rituparno Ghosh's Bengali film Chokher Bali?",
+      "a": "Aishwarya Rai",
+      "alt": [
+        "Aishwarya Rai Bachchan",
+        "Aishwarya"
+      ],
+      "hint": "She played Paro in Sanjay Leela Bhansali's Devdas.",
+      "note": "The film adapts Rabindranath Tagore's novel, and her voice in it was dubbed by Sreela Majumdar.",
+      "subjects": [
+        "wd:Q47059",
+        "wd:Q1637583"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Chokher_Bali_(2003_film)"
+    },
+    {
+      "id": "ben-0004",
+      "tier": 3,
+      "format": "plot",
+      "q": "A bad singer and a bad drummer, each exiled from his village, delight a band of ghosts. The ghost king rewards them with food and clothes at a clap, magic slippers that take them anywhere, and music that freezes listeners. They use these gifts to stop a king attacking his twin brother's kingdom. Name this Satyajit Ray film.",
+      "a": "Goopy Gyne Bagha Byne",
+      "alt": [
+        "Goopy Gayen Bagha Bayen",
+        "Goopi Gyne Bagha Byne"
+      ],
+      "hint": "Its story comes from the director's grandfather, Upendrakishore Ray Chowdhury.",
+      "note": "Ray also composed the music and wrote the lyrics, and the sequel Hirak Rajar Deshe followed.",
+      "subjects": [
+        "wd:Q639416"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Goopy_Gyne_Bagha_Byne"
+    },
+    {
+      "id": "ben-0005",
+      "tier": 4,
+      "format": "qa",
+      "q": "After watching which Vittorio De Sica film in London did Satyajit Ray decide to become a filmmaker?",
+      "a": "Bicycle Thieves",
+      "alt": [
+        "Ladri di biciclette",
+        "The Bicycle Thief"
+      ],
+      "hint": "It follows a poor father and his young son in post-war Rome.",
+      "note": "It reconfirmed Ray's belief that realistic cinema could be made with an almost entirely amateur cast and real locations.",
+      "subjects": [
+        "wd:Q8873",
+        "wd:Q172837"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Satyajit_Ray"
+    },
+    {
+      "id": "ben-0006",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which Bangladeshi actress reprises her role as Meghna in Kaushik Ganguly's sequel Aajo Ardhangini?",
+      "a": "Jaya Ahsan",
+      "alt": [],
+      "hint": "She also starred in Kaushik Ganguly's earlier film Bishorjan.",
+      "note": "Churni Ganguly and Kaushik Sen also return, and the title means 'Better Half Even Today'.",
+      "subjects": [
+        "wd:Q6297352",
+        "wd:Q140781948"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Aajo_Ardhangini"
+    },
+    {
+      "id": "ben-0007",
+      "tier": 3,
+      "format": "qa",
+      "q": "In Vijaynagar'er Hirey, Prosenjit Chatterjee hunts a lost diamond in Hampi as which Sunil Gangopadhyay adventurer?",
+      "a": "Kakababu",
+      "alt": [
+        "Raja Roy Chowdhury",
+        "Raja Roychowdhury",
+        "Kaka Babu"
+      ],
+      "hint": "He is a former director of the Archaeological Survey of India.",
+      "note": "Chandrasish Ray took over as director for this instalment, which adapts Sunil Gangopadhyay's novel of the same name.",
+      "subjects": [
+        "wd:Q136825829",
+        "wd:Q6349117"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Vijaynagar'er_Hirey"
+    },
+    {
+      "id": "ben-0008",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which actor played the nervous thriller writer Jatayu in Satyajit Ray's Feluda films Sonar Kella and Joi Baba Felunath?",
+      "a": "Santosh Dutta",
+      "alt": [
+        "Santosh Datta"
+      ],
+      "hint": "In Ray's Goopy Gyne Bagha Byne, he played both the King of Shundi and the King of Halla.",
+      "note": "After Sonar Kella, Ray began drawing Jatayu in the Feluda books to look like him.",
+      "subjects": [
+        "wd:Q3348752",
+        "wd:Q6164519"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Santosh_Dutta"
+    },
+    {
+      "id": "ben-0009",
+      "tier": 4,
+      "format": "qa",
+      "q": "Srijit Mukherji's film Emperor vs Sarat Chandra centres on which Sarat Chandra Chattopadhyay novel, banned by the British?",
+      "a": "Pather Dabi",
+      "alt": [
+        "Pather Dabee"
+      ],
+      "hint": "Uttam Kumar starred in an earlier film version of it, titled Sabyasachi.",
+      "note": "Tota Roy Chowdhury plays the novelist, and Abir Chatterjee plays the revolutionary Sabyasachi.",
+      "subjects": [
+        "wd:Q138307614",
+        "wd:Q13058459"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Emperor_vs_Sarat_Chandra"
+    }
+  ]
+}
