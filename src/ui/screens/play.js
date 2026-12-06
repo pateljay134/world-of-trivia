@@ -559,7 +559,8 @@ function finalView(s) {
           h('span', { class: 'mark-name', text: t('play.wagered', { name: teamName(team), n: f.wagers[team.id] || 0 }) }),
           btn(t('play.right'), () => dispatch({ t: 'final.mark', team: team.id, ok: true }), { cls: 'right' + (f.marks[team.id] === true ? ' on' : '') }),
           btn(t('play.wrong'), () => dispatch({ t: 'final.mark', team: team.id, ok: false }), { cls: 'wrong' + (f.marks[team.id] === false ? ' on' : '') }))),
-      h('div', { class: 'row-actions' }, btn(t('play.finish'), () => dispatch({ t: 'final.apply' }), { primary: true, big: true })))
+      h('div', { class: 'row-actions' }, btn(t('play.finish'), () => dispatch({ t: 'final.apply' }), { primary: true, big: true, disabled: !allowed(game.save, s).has('final.apply') })),
+      allowed(game.save, s).has('final.apply') ? null : h('p', { class: 'muted', text: t('play.finishMissing') }))
     : h('div', { class: 'row-actions' }, btn(t('play.reveal'), () => dispatch({ t: 'final.reveal' }), { primary: true, big: true }));
   return h('section', { class: 'final' }, h('div', { class: 'clue-top' }, head, f.stage === 'question' && timer ? timer.el : null), ...clueNodes(q), answer, judging);
 }

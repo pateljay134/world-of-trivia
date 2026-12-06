@@ -249,6 +249,13 @@ const GATES = {
 
 const noTeam = (ctx, team) => ctx.teamIds.indexOf(team) === -1;
 
+// Teams in the final (every team with points to wager; the others sit out) that have no right or wrong mark yet.
+function unmarkedFinalists(ctx, st) {
+  const f = st.final;
+  if (!f) return [];
+  return ctx.teamIds.filter((id) => maxWager(st.scores[id], ctx.floor) >= MIN_WAGER && !has(f.marks, id));
+}
+
 // Each handler checks the event's fields before it changes anything, then updates `st` in place. A returned string
 // is the reason the event was refused.
 const HANDLERS = {
@@ -441,6 +448,8 @@ export function apply(save, event) {
     questions[ev.q] = snapshot(extra, cat);
     ctx.questions = questions;
   }
+  // Checked here rather than in GATES, so games saved before this rule still replay to the same end.
+  if (ev.t === 'final.apply' && unmarkedFinalists(ctx, st).length) return { error: 'mark every team in the final right or wrong first' };
   const error = step(ctx, st, ev);
   if (error) return { error };
   const next = Object.assign({}, save, {
@@ -467,7 +476,9 @@ export function allowed(save, state) {
   const ctx = context(save);
   const st = state || derive(save);
   if (st.paused) return new Set(['resume']);
-  return new Set(Object.keys(GATES).filter((type) => GATES[type](ctx, st)));
+  const ok = new Set(Object.keys(GATES).filter((type) => GATES[type](ctx, st)));
+  if (ok.has('final.apply') && unmarkedFinalists(ctx, st).length) ok.delete('final.apply');
+  return ok;
 }
 
 // Highest score first; teams on the same score share a rank (1, 1, 3) and keep their setup order.

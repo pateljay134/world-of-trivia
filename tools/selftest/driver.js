@@ -311,6 +311,7 @@
       expect('two sit-out rows', all('.final .mark-row.sitout').length === 2);
     });
     await step('a wrong answer takes the bet away: 100 - 60 = 40', async function () {
+      expect('Finish waits for every mark', !button('Finish the game') && one('.final').textContent.indexOf('Mark every team') !== -1);
       all('.final .mark-row button.wrong')[0].click();
       await sleep(100);
       button('Finish the game').click();

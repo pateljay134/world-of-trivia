@@ -100,7 +100,7 @@ Personal details (local file paths) are removed from quotes.
 - Words: "keep the main page you create for browser open, so i can constantly see it and provide feedbacks
   continuosuly"
 - Status: built (the live link is open in Jay's Chrome and updates about a minute after each push; the local preview
-  at http://127.0.0.1:8787 reloads on every change and has a Note box that writes to `inbox.md`)
+  at http://127.0.0.1:8787 reloads on every change; its Note box was removed on 2026-12-06, feedback #19)
 
 ## 17. Track every request and piece of feedback in files
 - Asked: 2026-12-05

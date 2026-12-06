@@ -172,3 +172,23 @@ Feedback on what has been built, numbered, with the date, the words, what change
 - Change: the note is gone, and so is the custom setup's line about topics still waiting for verified questions. The
   cards keep their counts and "Coming soon".
 - Status: fixed
+
+## 18. The final can finish with no team marked
+- Given: 2026-12-06, on the final question page, with a screenshot
+- Words: "On final question page, if we do not select any team as Right/Wrong, it still allows to Finish the game and
+  move forward and show winner. Can we make sure we atleast have answers selected on this page before we can click
+  finish the game?"
+- Change: "Finish the game" stays disabled, with a line saying why, until every team in the final is marked Right or
+  Wrong (teams with no points sit out and need no mark). The game engine refuses a finish with a mark missing; games
+  saved before the change still open as they ended.
+- Status: in progress
+
+## 19. What is the Note button?
+- Given: 2026-12-06, on the local preview, with a screenshot (first asked earlier that day: "what does this note
+  button do? Why users see it? Do we not have link already for users as `Report a problem` at the bottom of the
+  page? Is it not enough?")
+- Words: "you still did not answer that what does this Note button is for at the bottom left corner of the page. Can
+  you give me answer or remove it?"
+- Change: it was a box on the local preview only (never on the live page) that saved typed notes to
+  `tracking/inbox.md` for the next session. Players never saw it, and feedback comes in the chat, so it is removed.
+- Status: in progress

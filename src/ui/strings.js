@@ -131,6 +131,7 @@ const EN = {
   'play.showFinal': 'Show the question',
   'play.wagered': '{name} wagered {n}',
   'play.finish': 'Finish the game',
+  'play.finishMissing': 'Mark every team Right or Wrong to finish the game.',
   'play.winner': '{name} win!',
   'play.tie': "It's a tie at the top!",
   'play.again': 'Play again with the same teams',

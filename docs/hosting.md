@@ -14,4 +14,4 @@
 - **After each deploy:** `node tools/pages-check.mjs` compares the live files with the commit byte for byte and loads
   the page in headless Chrome.
 - **Locally:** `npm run dev` serves the repo the same way at http://127.0.0.1:8787, rebuilds on every change and
-  reloads the page. Its Note box saves feedback to `tracking/inbox.md`.
+  reloads the page.

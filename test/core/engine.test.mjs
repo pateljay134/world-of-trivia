@@ -240,8 +240,10 @@ test('with the older top floor, a wager runs from 1 to the larger of score and f
     { t: 'final.mark', team: 't2', ok: false }
   ));
   assert.deepEqual(state.final.marks, { t1: true, t2: false });
-  ({ save, state } = play(save, { t: 'final.apply' }));
-  assert.deepEqual(state.scores, { t1: 2000, t2: -600, t3: -200 });
+  assert.match(apply(save, { at: T0 + (save.events.length + 1) * 1000, t: 'final.apply' }).error, /right or wrong/, 'the final waits for every mark');
+  assert.ok(!allowed(save, state).has('final.apply'));
+  ({ save, state } = play(save, { t: 'final.mark', team: 't3', ok: false }, { t: 'final.apply' }));
+  assert.deepEqual(state.scores, { t1: 2000, t2: -600, t3: -800 });
   assert.equal(state.phase, 'results');
   assert.equal(save.status, 'finished');
   assert.ok(state.shown.includes('qfinal'));
@@ -298,6 +300,7 @@ test('undo removes the last event of every kind, and replaying the log gives the
     { t: 'final.ask' },
     { t: 'final.reveal' },
     { t: 'final.mark', team: 't3', ok: true },
+    { t: 'final.mark', team: 't2', ok: false },
     { t: 'final.apply' },
   ];
   let save = makeGame({ players: true });
@@ -451,4 +454,25 @@ test('currentQuestion gives the open tile, then the final question, else null', 
   assert.deepEqual(currentQuestion(opened.save, opened.state), Object.assign({ id: 'q021' }, save.questions.q021));
   const final = play(save, NEXT, NEXT);
   assert.equal(currentQuestion(final.save, final.state).id, 'qfinal');
+});
+
+test('a game saved before the final needed every mark still replays to its end', () => {
+  // Stored logs skip the mark check that apply() makes for new events, so an old finish stays finished.
+  let { save } = play(
+    makeGame(),
+    { t: 'adjust', team: 't1', delta: 500 },
+    { t: 'adjust', team: 't2', delta: 300 },
+    NEXT,
+    NEXT,
+    { t: 'final.wager', team: 't1', amount: 200 },
+    { t: 'final.wager', team: 't2', amount: 100 },
+    { t: 'final.ask' },
+    { t: 'final.reveal' },
+    { t: 'final.mark', team: 't1', ok: true }
+  );
+  assert.match(apply(save, { at: T0 + (save.events.length + 1) * 1000, t: 'final.apply' }).error, /right or wrong/);
+  const old = Object.assign({}, save, { events: save.events.concat([{ at: T0 + (save.events.length + 1) * 1000, t: 'final.apply' }]) });
+  const st = derive(old);
+  assert.equal(st.phase, 'results');
+  assert.deepEqual([st.scores.t1, st.scores.t2], [700, 300]);
 });
