@@ -39,7 +39,7 @@ function ensureDraft() {
       rounds: [newRound(0, first), newRound(1, startingCats(first))],
       final: { on: true, cat: 'auto' },
       teams: defaultTeams(3),
-      rules: { timer: 45, hint: 'half', swaps: 1, steal: 0.5, negative: false, turns: 'rotate' },
+      rules: { timer: 45, hint: 'half', swaps: 1, steal: 0, negative: false, turns: 'rotate' },
     };
   }
   return draft;
@@ -224,9 +224,7 @@ export function custom() {
     rules.appendChild(segmented(t('custom.timer'), [0, 30, 45, 60].map((v) => ({ value: v, label: v ? t('custom.seconds', { n: v }) : t('custom.off') })), r.timer, set('timer')));
     rules.appendChild(segmented(t('custom.hints'), [{ value: 'half', label: t('custom.hintHalf') }, { value: 'free', label: t('custom.hintFree') }], r.hint, set('hint')));
     rules.appendChild(segmented(t('custom.swaps'), [0, 1, 2].map((v) => ({ value: v, label: String(v) })), r.swaps, set('swaps')));
-    rules.appendChild(segmented(t('custom.steals'), [{ value: 0, label: t('custom.off') }, { value: 0.5, label: t('custom.half') }, { value: 1, label: t('custom.fullValue') }], r.steal, set('steal')));
     rules.appendChild(segmented(t('custom.wrong'), [{ value: false, label: t('custom.noPenalty') }, { value: true, label: t('custom.losePoints') }], r.negative, set('negative')));
-    rules.appendChild(segmented(t('custom.turns'), [{ value: 'rotate', label: t('custom.rotate') }, { value: 'winner', label: t('custom.winnerPicks') }], r.turns, set('turns')));
   }
 
   drawRounds(false);

@@ -401,7 +401,10 @@ function questionOverlay(s) {
       rows.push(h('p', { class: 'mark-help', text: t('play.stealHelp') }));
       game.save.teams.filter((tm) => cur.marks[tm.id] === undefined).forEach((tm) => rows.push(markRow(tm, teamName(tm), false)));
     }
-    rows.push(h('div', { class: 'mark-row' }, btn(cur.marks[s.turn] === false && rules.steal === 0 ? t('play.next') : t('play.nobody'), () => dispatch({ t: 'nobody' }), { keys: '0', primary: cur.marks[s.turn] === false && rules.steal === 0 })));
+    // With steals off and no penalty, "Nobody got it" would do the same as Wrong, so it is shown only when it differs.
+    if (rules.steal > 0 || rules.negative) {
+      rows.push(h('div', { class: 'mark-row' }, btn(cur.marks[s.turn] === false && rules.steal === 0 ? t('play.next') : t('play.nobody'), () => dispatch({ t: 'nobody' }), { keys: '0', primary: cur.marks[s.turn] === false && rules.steal === 0 })));
+    }
     actions = h('div', { class: 'marks' }, rows);
   }
 

@@ -3,11 +3,13 @@
 
 import { hashSeed } from './rng.js';
 
+// Steals are off by default: on one shared screen the answer is already showing when a steal would start (Jay,
+// feedback #8). Saved games keep the rules they were made with.
 export const DEFAULT_RULES = Object.freeze({
   timer: Object.freeze({ open: 30, swap: 30, hint: 15 }),
   hintFactor: 0.5,
   swapsPerTile: 1,
-  steal: 0.5,
+  steal: 0,
   stealOnce: true,
   stealPenalty: false,
   negative: false,

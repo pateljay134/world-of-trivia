@@ -69,37 +69,30 @@
         expect('first team has 100', s[0].pts === '100', JSON.stringify(s));
         return JSON.stringify(s);
       });
-      await step('300 tile with a hint, picking team wrong, third team steals', async function () {
+      await step('300 tile with a hint, picking team wrong: the tile ends, no steal', async function () {
         all('.game .board-col')[1].querySelectorAll('.tile')[2].click();
         await wait('the question card', function () { return one('.clue-card'); });
         button('Hint').click();
         await wait('the hint', function () { return one('.hint-box'); });
         button('Reveal answer').click();
         await wait('the answer', function () { return one('.answer'); });
+        expect('only the picking team can be marked', all('.mark-row button.right').length === 1);
+        expect('no Nobody button (it would equal Wrong)', !button('Nobody got it'));
         button('Wrong', '.mark-row').click();
-        await wait('the steal picker', function () { return one('.steal-pick'); });
-        var chips = all('.steal-pick .steal-team');
-        expect('the two other teams to choose from', chips.length === 2, String(chips.length));
-        expect('no answer buttons before a team is chosen', !one('.mark-row button.right'));
-        chips[1].click();
-        await wait('one steal row', function () { return one('.mark-row button.right'); });
-        var rows = all('.mark-row').filter(function (r) { return r.querySelector('button.right'); });
-        expect('a steal row for the third team only', rows.length === 1 && rows[0].textContent.indexOf(scores()[2].name) === 0, rows.length ? rows[0].textContent : 'none');
-        expect('worth 100 (300, halved by the hint, halved again, rounded to 50)', rows[0].textContent.indexOf('100 points') !== -1, rows[0].textContent);
-        rows[0].querySelector('button.right').click();
         await wait('back to the board', function () { return !one('.game-overlay'); });
+        expect('no steal picker', !one('.steal-pick'));
         var s = scores();
-        expect('third team scored a steal', Number(s[2].pts) > 0 && s[1].pts === '0', JSON.stringify(s));
+        expect('scores unchanged', s[0].pts === '100' && s[1].pts === '0' && s[2].pts === '0', JSON.stringify(s));
         return JSON.stringify(s);
       });
-      await step('undo the steal', async function () {
+      await step('undo the wrong mark, then mark it right instead', async function () {
         button('Undo', '.game-bar').click();
-        await wait('the question card again', function () { return one('.clue-card'); });
-        var s = scores();
-        expect('steal removed', s[2].pts === '0', JSON.stringify(s));
-        button('Nobody got it').click();
+        await wait('the question card again', function () { return one('.clue-card') && one('.mark-row button.right'); });
+        button('Right', '.mark-row').click();
         await wait('back to the board', function () { return !one('.game-overlay'); });
-        return JSON.stringify(scores());
+        var s = scores();
+        expect('Peacocks got 150 (300 halved by the hint)', s[1].pts === '150', JSON.stringify(s));
+        return JSON.stringify(s);
       });
       await step('pause and resume', async function () {
         button('Pause', '.game-bar').click();
@@ -116,7 +109,7 @@
         button('Continue', '.save-card').click();
         await wait('the board', function () { return one('.game .board'); });
         var s = scores();
-        expect('scores kept', s[0].pts === '100', JSON.stringify(s));
+        expect('scores kept', s[0].pts === '100' && s[1].pts === '150', JSON.stringify(s));
         return JSON.stringify(s);
       });
     },
@@ -152,8 +145,6 @@
     await wait('the hint', function () { return one('.hint-box'); });
     button('Reveal answer').click();
     await wait('the answer', function () { return one('.answer'); });
-    button('Wrong', '.mark-row').click();
-    await wait('steal rows', function () { return one('.mark-help'); });
   };
   scenarios['pose-final'] = async function () {
     window.confirm = function () { return true; };
@@ -181,24 +172,6 @@
     await sleep(100);
     button('Finish the game').click();
     await wait('the results', function () { return one('.results .podium'); });
-  };
-  scenarios['steal-once'] = async function () {
-    await step('start India Mix', async function () { await startIndiaMix(); });
-    await step('picking team wrong, Peacocks answer first and are wrong: the tile ends', async function () {
-      await openTile(0, 0);
-      button('Reveal answer').click();
-      await wait('the answer', function () { return one('.answer'); });
-      button('Wrong', '.mark-row').click();
-      await wait('the steal picker', function () { return one('.steal-pick'); });
-      all('.steal-pick .steal-team')[0].click();
-      await wait('one steal row', function () { return one('.mark-row button.wrong'); });
-      all('.mark-row button.wrong')[0].click();
-      await wait('back to the board', function () { return !one('.game-overlay'); });
-      var s = scores();
-      expect('nobody scored', s.every(function (x) { return x.pts === '0'; }), JSON.stringify(s));
-      expect('the tile is used', !!one('.game .board-col .tile.used'));
-      return JSON.stringify(s);
-    });
   };
   scenarios['pose-wager-error'] = async function () {
     await scenarios['pose-final']();
@@ -277,7 +250,7 @@
     await step('the rules match the India Mix defaults', async function () {
       var text = all('.rules-list li').map(function (li) { return li.textContent; }).join(' | ');
       ['Right or Wrong', 'Round 1: tiles are worth 100 to 500 points.', 'Round 2: tiles are worth 200 to 1000 points.',
-        'A wrong answer costs nothing.', 'the first other team to answer gets one try: right earns half the points', 'A wrong steal costs nothing.',
+        'A wrong answer costs nothing.', 'No steals: only the team whose turn it is can answer.',
         'halves the tile', '30 seconds', 'Teams take turns', 'Final question', 'Undo'].forEach(function (want) {
         expect('rules mention "' + want + '"', text.indexOf(want) !== -1, text);
       });

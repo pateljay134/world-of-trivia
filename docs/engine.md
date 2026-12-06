@@ -30,7 +30,7 @@ Config = {
     timer: { open: 0|30|45|60, swap: 30, hint: 15 },   // open: 0 turns the timer off
     hintFactor: 0.5,          // a hint multiplies the tile value (also for steals)
     swapsPerTile: 1,          // 0..3
-    steal: 0.5,               // 0 = no steals, 0.5 = half, 1 = full value
+    steal: 0,                 // 0 = no steals (default since feedback #8), 0.5 = half, 1 = full value
     stealOnce: true,          // only the team that answered first may steal, once; false (saves before format 2): every team may try
     stealPenalty: false,      // a wrong steal costs the steal value
     negative: false,          // a wrong answer by the picking team costs the tile value

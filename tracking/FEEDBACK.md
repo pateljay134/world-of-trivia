@@ -72,3 +72,16 @@ Feedback on what has been built, numbered, with the date, the words, what change
   enforces it (rule `stealOnce`, on by default). Games saved before this change keep their old rule (save format 2).
   The Rules panel and How to play say the same. Browser tests: `play-basic`, `steal-once`.
 - Status: fixed
+
+## 8. Remove steals: the answer is already revealed
+- Given: 2026-12-05, playing on the live page
+- Words: "we see other team got it right or wrong is after reveal answer. Should we just remove secondary team answer
+  for half point because we already revealed. So probably we should remove that. Because it's hard to figure out
+  who answered first between the other teams who can steal as they would only end up fighting to decide who
+  answered first because how will we lock their answer after answer is revealed?"
+- Change: new games have no steals. After Reveal answer, the host marks only the team whose turn it is, Right or
+  Wrong, and the tile ends. The "Nobody got it" button shows only when it would differ from Wrong (with wrong-answer
+  penalties on). Custom setup no longer offers steals, or "last right answer picks" turns (without steals a team that
+  missed would keep the board). Games saved earlier keep the rules they were made with. Replaces the one-try steal
+  from #7.
+- Status: fixed

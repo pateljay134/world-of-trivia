@@ -24,7 +24,7 @@ test('normalizeConfig fills every default', () => {
       timer: { open: 30, swap: 30, hint: 15 },
       hintFactor: 0.5,
       swapsPerTile: 1,
-      steal: 0.5,
+      steal: 0,
       stealOnce: true,
       stealPenalty: false,
       negative: false,
@@ -143,7 +143,7 @@ test('stealValue is the tile value times steal, rounded to 50', () => {
   assert.equal(stealValue(150, { steal: 0.5 }), 100);
   assert.equal(stealValue(300, { steal: 1 }), 300);
   assert.equal(stealValue(300, { steal: 0 }), 0);
-  assert.equal(stealValue(100, DEFAULT_RULES), 50);
+  assert.equal(stealValue(100, DEFAULT_RULES), 0);
 });
 
 test('finalFloor is the top tile of the last round with the top floor, else 0 (the default)', () => {

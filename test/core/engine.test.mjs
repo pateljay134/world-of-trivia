@@ -63,6 +63,16 @@ test('the picking team gains the tile value when right and loses it when wrong o
   }
 });
 
+test('by default there are no steals: a wrong answer ends the tile and no other team can answer', () => {
+  const save = makeGame({ rules: { steal: 0 } });
+  const missed = play(save, open(0, 0), REVEAL, mark('t1', false));
+  assert.deepEqual(missed.state.tiles['0:0:0'], { done: true, qid: 'q000', winner: null });
+  assert.equal(missed.state.phase, 'board');
+  assert.equal(missed.state.turn, 't2');
+  const at = T0 + (missed.save.events.length + 1) * 1000;
+  assert.ok(apply(missed.save, { at, t: 'mark', team: 't2', ok: true }).error);
+});
+
 test('steals pay round50(value x steal) and cost it only with stealPenalty on', () => {
   const cases = [
     { steal: 0.5, stealPenalty: false, right: 150, wrong: 0 },
@@ -139,7 +149,7 @@ test('a tile is done on the first right mark, on nobody, or when every team is w
   assert.equal(play(save, open(0, 0), REVEAL, mark('t1', false), mark('t2', true)).state.tiles['0:0:0'].winner, 't2');
 });
 
-test('by default only one team may steal: its try ends the tile, right or wrong', () => {
+test('with steals on, only one team may steal: its try ends the tile, right or wrong', () => {
   const save = makeGame();
   const missed = play(save, open(0, 0), REVEAL, mark('t1', false), mark('t3', false));
   assert.deepEqual(missed.state.tiles['0:0:0'], { done: true, qid: 'q000', winner: null });

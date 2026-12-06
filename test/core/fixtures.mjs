@@ -89,7 +89,9 @@ export function makeGame({
   doubles = [[1, 2]],
   players = false,
 } = {}) {
-  const config = { seed: 7, rounds: [], final, rules };
+  // Steals are off by default since feedback #8, but games saved earlier still use them, so the engine tests play
+  // with half-value steals unless a test says otherwise.
+  const config = { seed: 7, rounds: [], final, rules: Object.assign({ steal: 0.5 }, rules) };
   const boards = [];
   const questions = {};
   for (let r = 0; r < rounds; r++) {

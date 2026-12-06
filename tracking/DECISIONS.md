@@ -34,8 +34,8 @@ These are defaults or engine rules picked during the build. Any of them can chan
 | Rule | Current choice |
 |---|---|
 | Question timer | 30 seconds for quick starts unless a quick start says otherwise; custom games offer off, 30, 45 or 60 seconds (45 preselected) |
-| Who answers first | The team whose turn it is must be marked first; only then can other teams steal |
-| Steals | Changed by Jay (feedback #7): only the team that answered first gets one try, for half the tile's value after the hint penalty; right or wrong, the tile then ends; a wrong steal costs nothing |
+| Who answers | Only the team whose turn it is (Jay, feedback #8) |
+| Steals | Off (Jay, feedback #8): on one shared screen the answer is already showing when a steal would start, so another team could just read it. Games saved earlier keep their steal rules. Custom setup no longer offers steals or "last right answer picks" turns, which only made sense with steals |
 | Double tiles | Hidden, never in the top row, at most one per column |
 | Final question topic | "Pick for me" draws from the game's own topics, preferring questions this device has not seen |
 | Final wagers | Changed by Jay (feedback #5): a whole number from 1 up to the team's score; right adds it, wrong takes it away; a team on 0 or less sits the final out |
