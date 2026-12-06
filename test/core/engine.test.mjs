@@ -191,7 +191,7 @@ test('the last tile ends the round, and round.next with the final off goes to re
   assert.equal(play(makeGame({ final: { on: false } }), NEXT, NEXT).state.phase, 'results');
 });
 
-test('final wagers are clamped to maxWager with the top floor, then applied right, wrong and unmarked', () => {
+test('with the older top floor, a wager runs from 1 to the larger of score and floor; right adds, wrong takes away', () => {
   // The last round has 3 rows at mult 2, so its top tile is worth 600.
   let { save, state } = play(
     makeGame({ rules: { finalFloor: 'top' } }),
@@ -199,12 +199,15 @@ test('final wagers are clamped to maxWager with the top floor, then applied righ
     { t: 'adjust', team: 't3', delta: -200, note: 'Sample fine' },
     NEXT,
     NEXT,
-    { t: 'final.wager', team: 't1', amount: 5000 },
-    { t: 'final.wager', team: 't2', amount: 5000 },
-    { t: 'final.wager', team: 't3', amount: 5000 }
+    { t: 'final.wager', team: 't1', amount: 1000 },
+    { t: 'final.wager', team: 't2', amount: 600 },
+    { t: 'final.wager', team: 't3', amount: 600 }
   );
   assert.deepEqual(state.final.wagers, { t1: 1000, t2: 600, t3: 600 });
-  assert.equal(play(save, { t: 'final.wager', team: 't1', amount: -50 }).state.final.wagers.t1, 0);
+  const at = T0 + (save.events.length + 1) * 1000;
+  assert.match(apply(save, { at, t: 'final.wager', team: 't1', amount: 5000 }).error, /from 1 to 1000/);
+  assert.match(apply(save, { at, t: 'final.wager', team: 't1', amount: 0 }).error, /from 1 to 1000/);
+  assert.match(apply(save, { at, t: 'final.wager', team: 't1', amount: -50 }).error, /from 1 to 1000/);
   ({ save, state } = play(
     save,
     { t: 'final.ask' },
@@ -220,18 +223,33 @@ test('final wagers are clamped to maxWager with the top floor, then applied righ
   assert.ok(state.shown.includes('qfinal'));
 });
 
-test('with the zero floor a team at 0 or below cannot wager', () => {
-  const { state } = play(
-    makeGame({ rules: { finalFloor: 'zero' } }),
-    { t: 'adjust', team: 't1', delta: 1000 },
+test('by default a team bets from 1 to its own score, and a team on 0 or less sits the final out', () => {
+  let { save, state } = play(
+    makeGame(),
+    { t: 'adjust', team: 't1', delta: 1700 },
+    { t: 'adjust', team: 't2', delta: 1700 },
     { t: 'adjust', team: 't3', delta: -200 },
     NEXT,
     NEXT,
-    { t: 'final.wager', team: 't1', amount: 5000 },
-    { t: 'final.wager', team: 't2', amount: 5000 },
-    { t: 'final.wager', team: 't3', amount: 5000 }
+    { t: 'final.wager', team: 't1', amount: 300 },
+    { t: 'final.wager', team: 't2', amount: 300 }
   );
-  assert.deepEqual(state.final.wagers, { t1: 1000, t2: 0, t3: 0 });
+  assert.deepEqual(state.final.wagers, { t1: 300, t2: 300, t3: 0 });
+  const at = T0 + (save.events.length + 1) * 1000;
+  assert.match(apply(save, { at, t: 'final.wager', team: 't1', amount: 1701 }).error, /from 1 to 1700/);
+  assert.match(apply(save, { at, t: 'final.wager', team: 't1', amount: 0 }).error, /from 1 to 1700/);
+  assert.equal(apply(save, { at, t: 'final.wager', team: 't1', amount: 1 }).state.final.wagers.t1, 1);
+  assert.equal(apply(save, { at, t: 'final.wager', team: 't1', amount: 1700 }).state.final.wagers.t1, 1700);
+  assert.match(apply(save, { at, t: 'final.wager', team: 't3', amount: 100 }).error, /needs points/);
+  ({ state } = play(
+    save,
+    { t: 'final.ask' },
+    { t: 'final.reveal' },
+    { t: 'final.mark', team: 't1', ok: true },
+    { t: 'final.mark', team: 't2', ok: false },
+    { t: 'final.apply' }
+  ));
+  assert.deepEqual(state.scores, { t1: 2000, t2: 1400, t3: -200 });
 });
 
 test('undo removes the last event of every kind, and replaying the log gives the same state', () => {
@@ -252,10 +270,10 @@ test('undo removes the last event of every kind, and replaying the log gives the
     NOBODY,
     NEXT,
     NEXT,
-    { t: 'final.wager', team: 't1', amount: 100 },
+    { t: 'final.wager', team: 't3', amount: 100 },
     { t: 'final.ask' },
     { t: 'final.reveal' },
-    { t: 'final.mark', team: 't1', ok: true },
+    { t: 'final.mark', team: 't3', ok: true },
     { t: 'final.apply' },
   ];
   let save = makeGame({ players: true });
@@ -272,7 +290,7 @@ test('undo removes the last event of every kind, and replaying the log gives the
     kinds.add(ev.t);
     save = res.save;
   }
-  assert.deepEqual(derive(save).scores, { t1: 100, t2: 50, t3: 250 });
+  assert.deepEqual(derive(save).scores, { t1: 0, t2: 50, t3: 350 });
 
   const mid = play(makeGame(), open(0, 0), REVEAL);
   const ended = play(mid.save, { t: 'end' });

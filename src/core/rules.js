@@ -12,7 +12,7 @@ export const DEFAULT_RULES = Object.freeze({
   negative: false,
   turns: 'rotate',
   doubleMode: 'x2',
-  finalFloor: 'top',
+  finalFloor: 'zero',
 });
 
 const isObject = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
@@ -144,13 +144,17 @@ export function stealValue(value, rules) {
   return round50(value * (rules || DEFAULT_RULES).steal);
 }
 
-// With finalFloor 'top', a team at 0 or below may still wager up to the face value of the last round's top tile.
+// A wager is a whole number from MIN_WAGER up to maxWager(score, floor). With finalFloor 'zero' (the default) the
+// limit is the team's score, so a team on 0 or less sits the final out. Games saved before 2026-12-06 may use 'top',
+// where a team at 0 or below may still wager up to the face value of the last round's top tile.
 export function finalFloor(config) {
   const cfg = normalizeConfig(config);
   if (cfg.rules.finalFloor !== 'top' || !cfg.rounds.length) return 0;
   const last = cfg.rounds[cfg.rounds.length - 1];
   return tileValue({ round: last, row: last.rows - 1, double: false, hinted: false, rules: cfg.rules });
 }
+
+export const MIN_WAGER = 1;
 
 export function maxWager(score, floor) {
   return Math.max(Number(score) || 0, Number(floor) || 0, 0);

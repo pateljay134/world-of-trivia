@@ -32,7 +32,7 @@ Facts that change, such as records, carry an "as of" date and are checked again 
 
 ## Topics
 
-India first, other countries next. 49 topics in eight groups:
+49 topics so far, in eight groups, with more added over time:
 
 - **Films:** Bollywood across the decades, famous film lines, emoji movies, film titles in English, and Telugu, Tamil,
   Malayalam, Kannada, Bengali and Marathi cinema.

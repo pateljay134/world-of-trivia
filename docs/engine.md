@@ -35,7 +35,7 @@ Config = {
     negative: false,          // a wrong answer by the picking team costs the tile value
     turns: 'rotate' | 'winner',
     doubleMode: 'x2',
-    finalFloor: 'top' | 'zero' // top: a team at 0 or below may still wager up to the highest tile value of the last round
+    finalFloor: 'zero' | 'top' // zero (default): wager up to the team's score; top (older saves): a team at 0 or below may still wager up to the highest tile value of the last round
   }
 }
 ```
@@ -81,7 +81,7 @@ carry `at` (epoch ms), set by the caller.
 | `{t:'adjust', team, delta, note}` | any time | score changed by `delta` |
 | `{t:'team.rename', team, name}` | any time | |
 | `{t:'round.next'}` | phase `board` or `roundEnd` | next round, or the final, or results |
-| `{t:'final.wager', team, amount}` | final stage `wagers` | wager clamped to `0..maxWager` |
+| `{t:'final.wager', team, amount}` | final stage `wagers` | wager set; refused unless a whole number from 1 to `maxWager` |
 | `{t:'final.ask'}` | final stage `wagers` | stage `question` |
 | `{t:'final.reveal'}` | final stage `question` | stage `revealed` |
 | `{t:'final.mark', team, ok}` | final stage `revealed` | |
@@ -135,9 +135,11 @@ State = {
 - A tile is done on the first right mark, on `nobody`, or when every team has been marked wrong.
 - Turn after a done tile: `rotate` passes to the next team in order; `winner` gives the turn to the team that got it
   right (unchanged if nobody did).
-- Final: each wager is `0..maxWager(score, floor)`, where `maxWager = max(score, floor, 0)` and `floor` is the
-  highest tile value of the last round when `finalFloor` is `top`, else 0. Right `+wager`, wrong `-wager`,
-  unmarked `0`.
+- Final: each team with something to wager bets a whole number from 1 to `maxWager(score, floor)`, where
+  `maxWager = max(score, floor, 0)` and `floor` is the highest tile value of the last round when `finalFloor` is
+  `top`, else 0. With the default `zero` floor a team on 0 or less cannot wager and sits the final out. Right
+  `+wager`, wrong `-wager`, unmarked `0`. Example: 1,700 points and a bet of 300 ends on 2,000 if right, 1,400 if
+  wrong.
 - Ranks: ties share a rank.
 
 ## Selection (`select.js`)

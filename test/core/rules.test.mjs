@@ -29,7 +29,7 @@ test('normalizeConfig fills every default', () => {
       negative: false,
       turns: 'rotate',
       doubleMode: 'x2',
-      finalFloor: 'top',
+      finalFloor: 'zero',
     },
   });
   assert.deepEqual(normalizeConfig({}).rules, DEFAULT_RULES);
@@ -80,7 +80,7 @@ test('normalizeConfig clamps every range in the contract', () => {
     negative: false,
     turns: 'rotate',
     doubleMode: 'x2',
-    finalFloor: 'top',
+    finalFloor: 'zero',
   });
   assert.deepEqual(normalizeConfig(cfg), cfg);
   const low = normalizeConfig({ rules: { swapsPerTile: -2, steal: -1, hintFactor: -1 } }).rules;
@@ -144,13 +144,13 @@ test('stealValue is the tile value times steal, rounded to 50', () => {
   assert.equal(stealValue(100, DEFAULT_RULES), 50);
 });
 
-test('finalFloor is the top tile of the last round with the top floor, else 0', () => {
+test('finalFloor is the top tile of the last round with the top floor, else 0 (the default)', () => {
   const rounds = [
     { cats: ['a', 'b', 'c'], rows: 3, mult: 1 },
     { cats: ['a', 'b', 'c'], rows: 4, mult: 3 },
   ];
   assert.equal(finalFloor({ rounds, rules: { finalFloor: 'top' } }), 1200);
-  assert.equal(finalFloor({ rounds }), 1200);
+  assert.equal(finalFloor({ rounds }), 0);
   assert.equal(finalFloor({ rounds, rules: { finalFloor: 'zero' } }), 0);
   assert.equal(finalFloor({ rounds: [], rules: { finalFloor: 'top' } }), 0);
 });

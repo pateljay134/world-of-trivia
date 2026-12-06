@@ -9,7 +9,7 @@ import { logoMark, loadingView } from '../components/chrome.js';
 import { icon } from '../art.js';
 import { game, openGame, dispatch, undo, swapQuestion, subscribe, startGame } from '../game/session.js';
 import { allowed, standings, currentQuestion } from '../../core/engine.js';
-import { rowPoints, finalFloor, maxWager } from '../../core/rules.js';
+import { rowPoints, finalFloor, maxWager, MIN_WAGER } from '../../core/rules.js';
 import { isSample } from '../../core/samples.js';
 import { createTimer } from '../components/timer.js';
 import { createSfx } from '../../sound/sfx.js';
@@ -232,7 +232,7 @@ function openRules() {
   lines.push(r.turns === 'winner' ? t('rules.turnsWinner') : t('rules.turnsRotate'));
   if (cfg.final && cfg.final.on && game.save.finalQ) {
     const floor = finalFloor(cfg);
-    lines.push(floor > 0 ? t('rules.final', { n: floor }) : t('rules.finalZero'));
+    lines.push(floor > 0 ? t('rules.finalTop', { n: floor }) : t('rules.final'));
   }
   lines.push(t('rules.undo'));
   openModal(h('div', { class: 'rules-card' }, h('h2', { text: t('rules.title') }), h('ul', { class: 'rules-list' }, lines.map((line) => h('li', { text: line }))),
@@ -446,27 +446,72 @@ function finalView(s) {
   const floor = finalFloor(game.save.config);
   const head = h('div', { class: 'final-head' }, cat ? h('span', { class: 'bubble', style: { '--c': cat.color } }, icon(cat.art, theme().art, { size: 48 })) : null, h('div', null, h('h1', { text: t('play.final') }), cat ? h('p', { class: 'muted', text: t('play.finalTopic', { cat: cat.name }) }) : null));
   if (f.stage === 'wagers') {
+    // A team with points bets a whole number from MIN_WAGER up to its limit; a team on 0 or less sits the final out.
+    // The question stays hidden until every team that can bet has a valid bet typed in.
+    const bettors = [];
+    const missing = h('p', { class: 'muted wager-missing' });
+    const ask = btn(t('play.showFinal'), () => {
+      if (!bettors.every((b) => b.read().ok)) return;
+      // A bet typed but not yet saved (its box still has focus) is saved first.
+      bettors.forEach((b) => {
+        const v = b.read();
+        if (v.n !== (game.state.final.wagers[b.team.id] || 0)) dispatch({ t: 'final.wager', team: b.team.id, amount: v.n });
+      });
+      dispatch({ t: 'final.ask' });
+    }, { primary: true, big: true });
+    const refreshAsk = () => {
+      ask.disabled = !bettors.every((b) => b.read().ok);
+      missing.textContent = ask.disabled ? t('play.wagerMissing') : '';
+    };
+    const cards = game.save.teams.map((team) => {
+      const max = maxWager(s.scores[team.id] || 0, floor);
+      if (max < MIN_WAGER) {
+        return h('div', { class: 'wager sitout', style: { '--team': team.color } }, h('span', { class: 'wager-name', text: teamName(team) }), h('small', { class: 'muted', text: t('play.wagerSitOut') }));
+      }
+      const saved = f.wagers[team.id] || 0;
+      const input = h('input', { class: 'input', type: 'number', inputmode: 'numeric', min: String(MIN_WAGER), max: String(max), step: '1', value: saved ? String(saved) : '', placeholder: t('play.wagerRange', { min: MIN_WAGER, max }), 'aria-label': t('play.wagerFor', { name: teamName(team) }) });
+      const error = h('small', { class: 'wager-error', role: 'alert' });
+      const read = () => {
+        const text = input.value.trim();
+        const n = Number(text);
+        return { ok: text !== '' && Number.isInteger(n) && n >= MIN_WAGER && n <= max, n, empty: text === '' };
+      };
+      const show = () => {
+        const v = read();
+        const bad = !v.ok && !v.empty;
+        error.textContent = bad ? t('play.wagerError', { min: MIN_WAGER, max }) : '';
+        input.setAttribute('aria-invalid', String(bad));
+        refreshAsk();
+        return v;
+      };
+      input.addEventListener('input', show);
+      input.addEventListener('change', () => {
+        const v = show();
+        if (v.ok && v.n !== (game.state.final.wagers[team.id] || 0)) dispatch({ t: 'final.wager', team: team.id, amount: v.n });
+      });
+      bettors.push({ team, read });
+      return h('label', { class: 'wager', style: { '--team': team.color } }, h('span', { class: 'wager-name', text: teamName(team) }), input, h('small', { class: 'muted', text: t('play.wagerMax', { min: MIN_WAGER, n: max }) }), error);
+    });
+    refreshAsk();
     return h(
       'section',
       { class: 'final' },
       head,
       h('p', { text: t('play.wagerHelp') }),
-      h('div', { class: 'wagers' }, game.save.teams.map((team) => {
-        const max = maxWager(s.scores[team.id] || 0, floor);
-        const input = h('input', { class: 'input', type: 'number', min: '0', max: String(max), step: '50', value: String(f.wagers[team.id] || 0), 'aria-label': t('play.wagerFor', { name: teamName(team) }) });
-        input.addEventListener('change', () => dispatch({ t: 'final.wager', team: team.id, amount: Math.max(0, Math.min(max, Math.round(Number(input.value) || 0))) }));
-        return h('label', { class: 'wager', style: { '--team': team.color } }, h('span', { class: 'wager-name', text: teamName(team) }), input, h('small', { class: 'muted', text: t('play.wagerMax', { n: max }) }));
-      })),
-      h('div', { class: 'row-actions' }, btn(t('play.showFinal'), () => dispatch({ t: 'final.ask' }), { primary: true, big: true }))
+      h('div', { class: 'wagers' }, cards),
+      h('div', { class: 'row-actions' }, ask),
+      missing
     );
   }
   const answer = f.stage === 'revealed' ? h('div', { class: 'answer' }, h('span', { class: 'answer-text', text: q.a }), q.note ? h('p', { class: 'answer-note', text: q.note }) : null) : null;
   const judging = f.stage === 'revealed'
     ? h('div', { class: 'marks' },
-      game.save.teams.map((team) => h('div', { class: 'mark-row', style: { '--team': team.color } },
-        h('span', { class: 'mark-name', text: t('play.wagered', { name: teamName(team), n: f.wagers[team.id] || 0 }) }),
-        btn(t('play.right'), () => dispatch({ t: 'final.mark', team: team.id, ok: true }), { cls: 'right' + (f.marks[team.id] === true ? ' on' : '') }),
-        btn(t('play.wrong'), () => dispatch({ t: 'final.mark', team: team.id, ok: false }), { cls: 'wrong' + (f.marks[team.id] === false ? ' on' : '') }))),
+      game.save.teams.map((team) => maxWager(s.scores[team.id] || 0, floor) < MIN_WAGER
+        ? h('div', { class: 'mark-row sitout', style: { '--team': team.color } }, h('span', { class: 'mark-name', text: t('play.sitsOut', { name: teamName(team) }) }))
+        : h('div', { class: 'mark-row', style: { '--team': team.color } },
+          h('span', { class: 'mark-name', text: t('play.wagered', { name: teamName(team), n: f.wagers[team.id] || 0 }) }),
+          btn(t('play.right'), () => dispatch({ t: 'final.mark', team: team.id, ok: true }), { cls: 'right' + (f.marks[team.id] === true ? ' on' : '') }),
+          btn(t('play.wrong'), () => dispatch({ t: 'final.mark', team: team.id, ok: false }), { cls: 'wrong' + (f.marks[team.id] === false ? ' on' : '') }))),
       h('div', { class: 'row-actions' }, btn(t('play.finish'), () => dispatch({ t: 'final.apply' }), { primary: true, big: true })))
     : h('div', { class: 'row-actions' }, btn(t('play.reveal'), () => dispatch({ t: 'final.reveal' }), { primary: true, big: true }));
   return h('section', { class: 'final' }, h('div', { class: 'clue-top' }, head, f.stage === 'question' && timer ? timer.el : null), h('p', { class: 'clue', text: q ? q.q : '' }), answer, judging);

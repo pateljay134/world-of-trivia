@@ -38,7 +38,7 @@ These are defaults or engine rules picked during the build. Any of them can chan
 | Steals | Half the tile's value, after the hint penalty; a wrong steal costs nothing |
 | Double tiles | Hidden, never in the top row, at most one per column |
 | Final question topic | "Pick for me" draws from the game's own topics, preferring questions this device has not seen |
-| Final wagers | Up to the team's score, or up to the last round's top tile value when the score is 0 or below, so every team can play |
+| Final wagers | Changed by Jay (feedback #5): a whole number from 1 up to the team's score; right adds it, wrong takes it away; a team on 0 or less sits the final out |
 | Newer questions | Within unseen questions, the newest batch is twice as likely to be picked |
 
 ## Topics, targets and difficulty, 2026-12-05

@@ -36,3 +36,27 @@ Feedback on what has been built, numbered, with the date, the words, what change
 - Change: upload and deploy are separate jobs in `.github/workflows/pages.yml`, as in GitHub's own Pages template.
   Every push is followed by `tools/pages-check.mjs`, and a push is reported live only after that check passes.
 - Status: fixed
+
+## 5. Final bets: from 1 up to what the team has, and no bigger numbers accepted
+- Given: 2026-12-05, playing the final on the live page
+- Words: "It shows up to 1000, but I can enter 1500 and no error. Also, The fun would be they can use maximum of what
+  they have collected in previous rounds so they can only invest max from what they have so far. Also, wager
+  usually should be like whatever they invest, if they answer wrong, that amount would be deducted from their
+  current total so far so they have fear of losing. And so they should never be allowed to enter 0 because they
+  won't lose anything if they lose. And if they answer right, they get whatever they put in wager on top of their
+  total till last round. So example. Total after 2 round is 1700. Now I put, 300 in wager. If I answer right, I get
+  300 points and make it total 2000. But if answer wrong, it makes it 1400. And I am never allowed to enter 0. So I
+  at least have to enter 1."
+- Change: a bet is a whole number from 1 up to the team's score. Anything else shows "Enter a whole number from 1 to
+  N" and the question stays hidden until every team with points has a valid bet; the engine also refuses bad bets.
+  Right adds the bet, wrong takes it away (1,700 and a bet of 300: 2,000 or 1,400). A team on 0 or less has nothing
+  to bet and sits the final out. Games saved earlier keep their old limit. Browser test: `final-wager`.
+- Status: fixed
+
+## 6. Topics list: no "India first", just every topic and its status
+- Given: 2026-12-05, on the home page
+- Words: "on main website, we should not write like India first, and rest countries later ... We should have all
+  topics we could list or over time we will keep on adding and it should just show topic and it's status so far."
+- Change: the line under Topics now reads "Every topic and how many verified questions it has so far. "Coming soon"
+  topics are still being checked." Each topic card already shows its count or "Coming soon".
+- Status: fixed

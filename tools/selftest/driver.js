@@ -164,14 +164,72 @@
   };
   scenarios['pose-results'] = async function () {
     await scenarios['pose-final']();
+    var box = one('.final .wager input');
+    box.value = '50';
+    box.dispatchEvent(new Event('input', { bubbles: true }));
     button('Show the question').click();
     await wait('the final question', function () { return one('.final .clue'); });
     button('Reveal answer').click();
     await wait('the final answer', function () { return one('.final .answer'); });
-    all('.final .mark-row').forEach(function (row, i) { row.querySelector(i === 0 ? 'button.right' : 'button.wrong').click(); });
+    all('.final .mark-row button.right').slice(0, 1).forEach(function (b) { b.click(); });
     await sleep(100);
     button('Finish the game').click();
     await wait('the results', function () { return one('.results .podium'); });
+  };
+  scenarios['pose-wager-error'] = async function () {
+    await scenarios['pose-final']();
+    var box = one('.final .wager input');
+    box.value = '1500';
+    box.dispatchEvent(new Event('input', { bubbles: true }));
+  };
+  scenarios['final-wager'] = async function () {
+    await step('reach the final with Tigers on 100 and the others on 0', async function () {
+      await scenarios['pose-final']();
+      return JSON.stringify(scores());
+    });
+    var box;
+    function type(value) {
+      box.value = value;
+      box.dispatchEvent(new Event('input', { bubbles: true }));
+    }
+    function askDisabled() { return button('Show the question') === undefined; }
+    await step('teams on 0 sit out; Tigers bet from 1 to 100', async function () {
+      var cards = all('.final .wager');
+      expect('three cards', cards.length === 3, String(cards.length));
+      expect('two sit out', all('.final .wager.sitout').length === 2);
+      box = one('.final .wager input');
+      expect('limit shown', box.getAttribute('placeholder') === '1 to 100', box.getAttribute('placeholder'));
+      expect('question locked until a bet', askDisabled());
+      expect('says why', one('.wager-missing').textContent.indexOf('needs a bet') !== -1);
+    });
+    await step('1500 and 0 are refused with a message', async function () {
+      type('1500');
+      expect('error for 1500', one('.wager-error').textContent.indexOf('from 1 to 100') !== -1, one('.wager-error').textContent);
+      expect('locked at 1500', askDisabled());
+      type('0');
+      expect('error for 0', one('.wager-error').textContent.indexOf('from 1 to 100') !== -1);
+      expect('locked at 0', askDisabled());
+    });
+    await step('a bet of 60 unlocks the question', async function () {
+      type('60');
+      expect('no error', one('.wager-error').textContent === '');
+      expect('unlocked', !askDisabled());
+      button('Show the question').click();
+      await wait('the final question', function () { return one('.final .clue'); });
+      button('Reveal answer').click();
+      await wait('the final answer', function () { return one('.final .answer'); });
+      expect('only Tigers can be marked', all('.final .mark-row button.right').length === 1);
+      expect('two sit-out rows', all('.final .mark-row.sitout').length === 2);
+    });
+    await step('a wrong answer takes the bet away: 100 - 60 = 40', async function () {
+      all('.final .mark-row button.wrong')[0].click();
+      await sleep(100);
+      button('Finish the game').click();
+      await wait('the results', function () { return one('.results .podium'); });
+      var text = one('.results').textContent;
+      expect('Tigers on 40', /Tigers\s*40/.test(text.replace(/\s+/g, ' ')), text.slice(0, 200));
+      return text.replace(/\s+/g, ' ').slice(0, 120);
+    });
   };
   scenarios['pose-setup'] = async function () {
     location.hash = '#/setup';

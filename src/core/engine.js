@@ -1,7 +1,7 @@
 // The game engine. A save holds the setup and a log of events; the state is rebuilt by replaying the log, so undo
 // drops the last event and a saved game picks up exactly where it stopped. Rules and shapes: docs/engine.md.
 
-import { normalizeConfig, tileValue, stealValue, finalFloor, maxWager } from './rules.js';
+import { normalizeConfig, tileValue, stealValue, finalFloor, maxWager, MIN_WAGER } from './rules.js';
 import { CURRENT_SCHEMA } from './migrate.js';
 
 const KIND = 'world-of-trivia-save';
@@ -353,7 +353,10 @@ const HANDLERS = {
     if (noTeam(ctx, ev.team)) return 'there is no such team';
     if (typeof ev.amount !== 'number' || !Number.isFinite(ev.amount)) return 'a wager needs a number';
     const top = maxWager(st.scores[ev.team], ctx.floor);
-    st.final.wagers[ev.team] = Math.min(top, Math.max(0, Math.round(ev.amount)));
+    if (top < MIN_WAGER) return 'a team needs points to wager';
+    const amount = Math.round(ev.amount);
+    if (amount < MIN_WAGER || amount > top) return `a wager must be from ${MIN_WAGER} to ${top}`;
+    st.final.wagers[ev.team] = amount;
   },
   'final.ask'(ctx, st) {
     st.final.stage = 'question';

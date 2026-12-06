@@ -292,6 +292,27 @@
   font-weight: 700;
 }
 
+.wager-error {
+  min-height: 1.2em;
+  color: var(--bad);
+  font-weight: 700;
+}
+
+.wager .input[aria-invalid='true'] {
+  border-color: var(--bad);
+  box-shadow: 0 0 0 2px var(--bad);
+}
+
+.wager.sitout,
+.mark-row.sitout {
+  opacity: 0.7;
+}
+
+.wager-missing {
+  margin: 0;
+  text-align: center;
+}
+
 .results-title {
   font-size: clamp(2rem, 6vw, 3.6rem);
   text-align: center;
