@@ -14,8 +14,10 @@ rejected questions are reviewed by hand before the full runs start.
 | `pipeline/canaries.json` | Planted wrong questions used to test the checkers; never merged |
 | `tools/lib/runs.mjs` | `plan`, `ingest` and `merge` for `tools/bank.mjs` |
 | `tools/quotes.mjs` | Re-fetches every cited page and confirms each quote |
+| `tools/snip.mjs` | How agents read pages: prints only section headings, passages around given words, or whether an exact quote is on a given revision |
+| `tools/lib/pages.mjs` | Fetching, caching (`.cache/pages/`) and text clean-up shared by `snip.mjs` and `quotes.mjs` |
 | `runs/<run>/` | Public plan and report for each run (counts and reasons only) |
-| `.runs-raw/<run>/` | Local only: run arguments, accepted text, rejected text, quote results |
+| `.runs-raw/<run>/` | Local only: run arguments, accepted text, rejected text, quote results, and `seed-outcomes.json` (which seeds the run used or skipped, and why) |
 
 ## Steps
 
@@ -23,7 +25,11 @@ rejected questions are reviewed by hand before the full runs start.
    needs, a list of subjects and angles already covered (so nothing repeats), and fresh material to draw from:
    recent film lists, completed tournaments, the month's most-read Wikipedia pages, and the least-covered subtopics.
 2. **Write** (Claude Code workflow `grow-bank`): agents write about 10 candidates each. Every statement in the
-   question, answer, hint and note cites a page they fetched, with a quote of 200 characters or fewer.
+   question, answer, hint and note cites a page they read with `tools/snip.mjs`, with a quote of 200 characters or
+   fewer that `snip.mjs --check` has confirmed. Agents never load whole pages: in the calibration run, reading whole
+   articles made fact checking 43% of all tokens.
+   Seeds (ideas from other quizzes, rewritten from scratch) go to one task each. A seed already used, or turned down
+   by a topic, is not offered again; see `seed-outcomes.json` above.
 3. **Precheck** (plain code): required fields, the answer not leaking into the question or hint, duplicates against
    the bank, dated words ("still", "latest", "record") anchored to a year, rewritten wording for seeded questions.
 4. **Blind solve**: a separate agent sees only the question and hint and answers it. A confident different answer
