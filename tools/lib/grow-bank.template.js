@@ -24,11 +24,13 @@ const POOL = Math.max(1, Math.min(5, RUN.concurrency || 3));
 // Items per fact checker. With snip.mjs a check reads a few passages, not whole pages, so six fit one agent well.
 const FACT_ITEMS = 6;
 
-// Our own limit on agents running at once, whatever pipeline() would otherwise allow (the Mac's process cap).
+// Our own limit on agents running at once, whatever pipeline() would otherwise allow (the Mac's process cap). Checks
+// go ahead of writers in the queue, so a finished batch is checked before another writer starts and accepted
+// questions come out steadily instead of all at the end.
 let active = 0;
 const waiting = [];
-async function slot(fn) {
-  while (active >= POOL) await new Promise((resolve) => waiting.push(resolve));
+async function slot(fn, first) {
+  while (active >= POOL) await new Promise((resolve) => (first ? waiting.unshift(resolve) : waiting.push(resolve)));
   active += 1;
   try {
     return await fn();
@@ -38,7 +40,7 @@ async function slot(fn) {
     if (next) next();
   }
 }
-const run = (prompt, opts) => slot(() => agent(prompt, opts));
+const run = (prompt, opts) => slot(() => agent(prompt, opts), !opts || opts.phase !== 'Write');
 
 // The page reader, by absolute path so it works from any working directory.
 const SNIP = RUN.root ? `node ${RUN.root}/tools/snip.mjs` : 'node tools/snip.mjs';
