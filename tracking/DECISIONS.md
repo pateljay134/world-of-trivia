@@ -63,3 +63,7 @@ From Jay's asks #22 to #25 in `FEATURE_REQUESTS.md`.
 - **Other quiz material** (KBC, TV and college quizzes, quiz sites) is used like the friend's questions: for ideas
   only. Each idea is rewritten, re-sourced and verified like a new question, near copies are rejected, and the
   collected material stays out of the public repo. Sites are fetched only where robots.txt and their terms allow.
+- **Merging runs.** After the calibration run, which Jay reviewed first, a run merges once every automated gate passes
+  (canaries caught, quotes found again on their cited pages, `validate --strict`) and Claude has read its accepted
+  questions. Each run keeps a review page (`npm run dev`, then `/__review/<run>`) and a public report in `runs/`;
+  Jay spot-checks any of them, and a reported question is retired.
