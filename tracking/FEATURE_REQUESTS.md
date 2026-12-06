@@ -151,7 +151,7 @@ Personal details (local file paths) are removed from quotes.
 - Asked: 2026-12-05, after the calibration run
 - Words: "Make sure we at least have 150+ questions per category like at least 100-500 questions for cricket, or
   tennis, bollywood, the more the merrier"
-- Status: in progress (525 verified questions live after 7 runs, 7 to 18 per topic; bulk runs for 50 to 400 per
+- Status: in progress (530 verified questions live after 8 runs, 7 to 18 per topic; bulk runs for 50 to 400 per
   topic are being built under #27; targets in `tracking/DECISIONS.md`)
 
 ## 24. Every question marked easy, medium or hard, so games can be easy, medium or hard
@@ -226,8 +226,8 @@ Personal details (local file paths) are removed from quotes.
 - Asked: 2026-12-06
 - Words: "To note, it has Telugu cinema, tamil, kannada, then why it does not have Gujarati movies upscale which is big
   screen now and getting famous?"
-- Status: in progress: the topic is live with its first 13 verified questions (2026-12-06), more are coming from the
-  bulk pilot, and its icon shows dandiya sticks (feedback #15).
+- Status: in progress: the topic is live with 18 verified questions from the two bulk probes (2026-12-06), more are
+  coming from the bulk pilot, and its icon shows dandiya sticks (feedback #15).
 
 ## 29. A fun, animated World of Trivia logo
 - Asked: 2026-12-06

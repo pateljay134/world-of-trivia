@@ -333,6 +333,153 @@
         "fact-unsupported",
         "hint"
       ]
+    },
+    {
+      "fp": "1dfc81be09c762",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk1",
+      "codes": [
+        "other"
+      ]
+    },
+    {
+      "fp": "05f4abab7e8286",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk1",
+      "codes": [
+        "tier"
+      ]
+    },
+    {
+      "fp": "187fd68bebb339",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk1",
+      "codes": [
+        "other"
+      ]
+    },
+    {
+      "fp": "0fe5a2449e978f",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk1",
+      "codes": [
+        "fact-unsupported",
+        "hint"
+      ]
+    },
+    {
+      "fp": "1c188404ef5ca2",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk1",
+      "codes": [
+        "fact-unsupported"
+      ]
+    },
+    {
+      "fp": "0ee413a05cff26",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk1",
+      "codes": [
+        "tier"
+      ]
+    },
+    {
+      "fp": "17933a8b80a9e7",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk1",
+      "codes": [
+        "hint"
+      ]
+    },
+    {
+      "fp": "1dbafdf54c0c2a",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk1",
+      "codes": [
+        "hint"
+      ]
+    },
+    {
+      "fp": "04bfcdb4376fd0",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk1",
+      "codes": [
+        "tier"
+      ]
+    },
+    {
+      "fp": "1d7bbbc194d1e3",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk1",
+      "codes": [
+        "fact-unsupported"
+      ]
+    },
+    {
+      "fp": "171d4e9b54883f",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk1",
+      "codes": [
+        "other"
+      ]
+    },
+    {
+      "fp": "183ae97daeac61",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk1",
+      "codes": [
+        "tier"
+      ]
+    },
+    {
+      "fp": "066e161d4d640e",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk1",
+      "codes": [
+        "ambiguous-or-wrong",
+        "other"
+      ]
+    },
+    {
+      "fp": "1a82015e0c1a17",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk1",
+      "codes": [
+        "fact-unsupported",
+        "tier"
+      ]
+    },
+    {
+      "fp": "11e0a3962409b2",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk1",
+      "codes": [
+        "tier"
+      ]
+    },
+    {
+      "fp": "0b9228113a6b1e",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk1",
+      "codes": [
+        "tier"
+      ]
+    },
+    {
+      "fp": "1e03120cf84168",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk1",
+      "codes": [
+        "other"
+      ]
+    },
+    {
+      "fp": "102b756456a5c2",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk1",
+      "codes": [
+        "tier"
+      ]
     }
   ]
 }

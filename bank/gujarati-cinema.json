@@ -1,6 +1,6 @@
 {
   "category": "gujarati-cinema",
-  "next": 14,
+  "next": 19,
   "questions": [
     {
       "id": "guj-0001",
@@ -1066,6 +1066,381 @@
       },
       "added": "2026-12-06",
       "batch": "2026-12-06-bulk2"
+    },
+    {
+      "id": "guj-0014",
+      "cat": "gujarati-cinema",
+      "tier": 1,
+      "format": "qa",
+      "q": "The 2023 Gujarati film Vash was remade in Hindi with Ajay Devgn, R. Madhavan and Jyothika. What is the Hindi remake called?",
+      "a": "Shaitaan",
+      "alt": [
+        "Shaitan"
+      ],
+      "options": [],
+      "hint": "Vikas Bahl directed the remake.",
+      "note": "The Hindi remake opened to positive reviews and was a commercial success.",
+      "subjects": [
+        "wd:Q116257433"
+      ],
+      "angle": "Hindi remake title",
+      "industry": "gu",
+      "time": {
+        "kind": "stable",
+        "why": "A film's remake history does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Vash is a 2023 Gujarati-language film",
+          "url": "https://en.wikipedia.org/wiki/Vash_(film)",
+          "rev": 1389127267,
+          "quote": "Vash is a 2023 Indian Gujarati-language supernatural psychological horror film"
+        },
+        {
+          "field": "q",
+          "claim": "Vash (film) on Wikidata: publication date: 10 February 2023",
+          "url": "https://www.wikidata.org/wiki/Q116257433",
+          "quote": "+2023-02-10T00:00:00Z"
+        },
+        {
+          "field": "q",
+          "claim": "Vash (film) on Wikidata: original language: Gujarati",
+          "url": "https://www.wikidata.org/wiki/Q116257433",
+          "quote": "Q5137"
+        },
+        {
+          "field": "a",
+          "claim": "Vash was remade in Hindi as Shaitaan starring Ajay Devgn, R. Madhavan and Jyothika",
+          "url": "https://en.wikipedia.org/wiki/Vash_(film)",
+          "rev": 1389127267,
+          "quote": "The film was remade in Hindi as Shaitaan (2024) directed by Vikas Bahl and starring Ajay Devgn, R. Madhavan, and Jyothika."
+        },
+        {
+          "field": "hint",
+          "claim": "Vikas Bahl directed the remake",
+          "url": "https://en.wikipedia.org/wiki/Vash_(film)",
+          "rev": 1389127267,
+          "quote": "directed by Vikas Bahl"
+        },
+        {
+          "field": "note",
+          "claim": "The remake got positive reviews and was commercially successful",
+          "url": "https://en.wikipedia.org/wiki/Vash_(film)",
+          "rev": 1389127267,
+          "quote": "to positive reviews and became commercially successful"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk1",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "50c41e6367a2926b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk1"
+    },
+    {
+      "id": "guj-0015",
+      "cat": "gujarati-cinema",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Gujarati film about village women in the Rann of Kutch won the National Film Award for Best Feature Film?",
+      "a": "Hellaro",
+      "alt": [
+        "Hellaro (film)"
+      ],
+      "options": [],
+      "hint": "Its title translates to 'The Outburst'.",
+      "note": "Hellaro was the opening film of the Indian Panorama section at the International Film Festival of India.",
+      "subjects": [
+        "wd:Q66385047"
+      ],
+      "angle": "award",
+      "industry": "gu",
+      "time": {
+        "kind": "stable",
+        "why": "A past award win cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The film is about a group of women living in the Rann of Kutch",
+          "url": "https://en.wikipedia.org/wiki/Hellaro",
+          "rev": 1388127850,
+          "quote": "The film revolves around a group of women living in the Rann of Kutch"
+        },
+        {
+          "field": "q",
+          "claim": "Hellaro on Wikidata: original language: Gujarati",
+          "url": "https://www.wikidata.org/wiki/Q66385047",
+          "quote": "Q5137"
+        },
+        {
+          "field": "a",
+          "claim": "Hellaro won the National Film Award for Best Feature Film",
+          "url": "https://en.wikipedia.org/wiki/Hellaro",
+          "rev": 1388127850,
+          "quote": "Hellaro won the National Film Award for Best Feature Film"
+        },
+        {
+          "field": "a",
+          "claim": "Hellaro on Wikidata: award received: National Film Award for Best Feature Film",
+          "url": "https://www.wikidata.org/wiki/Q66385047",
+          "quote": "Q1435633"
+        },
+        {
+          "field": "hint",
+          "claim": "Hellaro translates as The Outburst",
+          "url": "https://en.wikipedia.org/wiki/Hellaro",
+          "rev": 1388127850,
+          "quote": "Hellaro (transl. The Outburst)"
+        },
+        {
+          "field": "note",
+          "claim": "It opened the Indian Panorama at IFFI",
+          "url": "https://en.wikipedia.org/wiki/Hellaro",
+          "rev": 1388127850,
+          "quote": "It was officially selected as the opening film at Indian Panorama, at 50th International Film Festival of India (IFFI)."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk1",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "edbe001fbd07b187"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk1"
+    },
+    {
+      "id": "guj-0016",
+      "cat": "gujarati-cinema",
+      "tier": 1,
+      "format": "qa",
+      "q": "What does the title of the Gujarati comedy-drama Mitrata mean in English?",
+      "a": "Friendship",
+      "alt": [],
+      "options": [],
+      "hint": "The film follows a group whose bond lasts as their lives change.",
+      "note": "Oneel Karnik directed it from a script by Bhavik Pandya.",
+      "subjects": [
+        "wd:Q141534478"
+      ],
+      "angle": "title meaning",
+      "industry": "gu",
+      "time": {
+        "kind": "stable",
+        "why": "A title's meaning does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Mitrata translates as Friendship and is a Gujarati-language comedy-drama",
+          "url": "https://en.wikipedia.org/wiki/Mitrata_(film)",
+          "rev": 1378675890,
+          "quote": "Mitrata (transl. Friendship) is a 2026 Gujarati-language comedy-drama film"
+        },
+        {
+          "field": "hint",
+          "claim": "The film follows friends as their lives change and they keep their bond",
+          "url": "https://en.wikipedia.org/wiki/Mitrata_(film)",
+          "rev": 1378675890,
+          "quote": "The film follows three friends as they navigate changes in their lives and maintain their friendship over time."
+        },
+        {
+          "field": "note",
+          "claim": "Directed by Oneel Karnik, written by Bhavik Pandya",
+          "url": "https://en.wikipedia.org/wiki/Mitrata_(film)",
+          "rev": 1378675890,
+          "quote": "directed by Oneel Karnik and written by Bhavik Pandya"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk1",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "09b897f4870f94ac"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk1"
+    },
+    {
+      "id": "guj-0017",
+      "cat": "gujarati-cinema",
+      "tier": 2,
+      "format": "qa",
+      "q": "The 2018 Gujarati film Natsamrat is a remake of a film in which language?",
+      "a": "Marathi",
+      "alt": [
+        "Marathi cinema"
+      ],
+      "options": [],
+      "hint": "The original film starred Nana Patekar.",
+      "note": "The Gujarati version released in theatres on 30 August 2018.",
+      "subjects": [
+        "wd:Q65043243"
+      ],
+      "angle": "remake source",
+      "industry": "gu",
+      "time": {
+        "kind": "stable",
+        "why": "A film's source does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Natsamrat is a 2018 Gujarati-language film",
+          "url": "https://en.wikipedia.org/wiki/Natsamrat_(2018_film)",
+          "rev": 1362992038,
+          "quote": "Natsamrat (transl. The King of Theater or The Emperor of Actors) is a 2018 Indian Gujarati-language drama film"
+        },
+        {
+          "field": "q",
+          "claim": "Natsamrat (2018 film) on Wikidata: publication date: 30 August 2018",
+          "url": "https://www.wikidata.org/wiki/Q65043243",
+          "quote": "+2018-08-30T00:00:00Z"
+        },
+        {
+          "field": "a",
+          "claim": "It is a remake of the Marathi film of the same name",
+          "url": "https://en.wikipedia.org/wiki/Natsamrat_(2018_film)",
+          "rev": 1362992038,
+          "quote": "The film is the remake of Marathi film of the same name starring Nana Patekar"
+        },
+        {
+          "field": "hint",
+          "claim": "The Marathi original starred Nana Patekar",
+          "url": "https://en.wikipedia.org/wiki/Natsamrat_(2018_film)",
+          "rev": 1362992038,
+          "quote": "Marathi film of the same name starring Nana Patekar"
+        },
+        {
+          "field": "note",
+          "claim": "Released in theatres on 30 August 2018",
+          "url": "https://en.wikipedia.org/wiki/Natsamrat_(2018_film)",
+          "rev": 1362992038,
+          "quote": "This film was released in theatres on 30 August 2018."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk1",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "79fdaec5f54116dd"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk1"
+    },
+    {
+      "id": "guj-0018",
+      "cat": "gujarati-cinema",
+      "tier": 5,
+      "format": "qa",
+      "q": "Who composed the music for the Gujarati film Hellaro?",
+      "a": "Mehul Surti",
+      "alt": [
+        "Surti"
+      ],
+      "options": [],
+      "hint": "The film's lyrics were written by playwright Saumya Joshi.",
+      "note": "A village set of traditional Bhunga houses was built in the Rann of Kutch for the shoot.",
+      "subjects": [
+        "wd:Q66385047"
+      ],
+      "angle": "music composer",
+      "industry": "gu",
+      "time": {
+        "kind": "stable",
+        "why": "A film's composer does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Hellaro on Wikidata: original language: Gujarati",
+          "url": "https://www.wikidata.org/wiki/Q66385047",
+          "quote": "Q5137"
+        },
+        {
+          "field": "a",
+          "claim": "Mehul Surti composed the music",
+          "url": "https://en.wikipedia.org/wiki/Hellaro",
+          "rev": 1388127850,
+          "quote": "Mehul Surti composed the music."
+        },
+        {
+          "field": "hint",
+          "claim": "Saumya Joshi wrote the lyrics",
+          "url": "https://en.wikipedia.org/wiki/Hellaro",
+          "rev": 1388127850,
+          "quote": "Playwright and poet Saumya Joshi wrote lyrics, additional screenplay, and dialogues."
+        },
+        {
+          "field": "note",
+          "claim": "A village set with Bhunga houses was built in the Rann of Kutch",
+          "url": "https://en.wikipedia.org/wiki/Hellaro",
+          "rev": 1388127850,
+          "quote": "A set of village with fifteen Bhunga (traditional houses), a town square and a temple was created in Rann of Kutch near Kuran village where the film was shot."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk1",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "d5ab7e3350c2a0ea"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk1"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cat": "gujarati-cinema",
-  "count": 13,
+  "count": 18,
   "questions": [
     {
       "id": "guj-0001",
@@ -228,6 +228,89 @@
       ],
       "added": "2026-12-06",
       "src": "https://en.wikipedia.org/wiki/Jhamkudi"
+    },
+    {
+      "id": "guj-0014",
+      "tier": 1,
+      "format": "qa",
+      "q": "The 2023 Gujarati film Vash was remade in Hindi with Ajay Devgn, R. Madhavan and Jyothika. What is the Hindi remake called?",
+      "a": "Shaitaan",
+      "alt": [
+        "Shaitan"
+      ],
+      "hint": "Vikas Bahl directed the remake.",
+      "note": "The Hindi remake opened to positive reviews and was a commercial success.",
+      "subjects": [
+        "wd:Q116257433"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Vash_(film)"
+    },
+    {
+      "id": "guj-0015",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Gujarati film about village women in the Rann of Kutch won the National Film Award for Best Feature Film?",
+      "a": "Hellaro",
+      "alt": [
+        "Hellaro (film)"
+      ],
+      "hint": "Its title translates to 'The Outburst'.",
+      "note": "Hellaro was the opening film of the Indian Panorama section at the International Film Festival of India.",
+      "subjects": [
+        "wd:Q66385047"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Hellaro"
+    },
+    {
+      "id": "guj-0016",
+      "tier": 1,
+      "format": "qa",
+      "q": "What does the title of the Gujarati comedy-drama Mitrata mean in English?",
+      "a": "Friendship",
+      "alt": [],
+      "hint": "The film follows a group whose bond lasts as their lives change.",
+      "note": "Oneel Karnik directed it from a script by Bhavik Pandya.",
+      "subjects": [
+        "wd:Q141534478"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Mitrata_(film)"
+    },
+    {
+      "id": "guj-0017",
+      "tier": 2,
+      "format": "qa",
+      "q": "The 2018 Gujarati film Natsamrat is a remake of a film in which language?",
+      "a": "Marathi",
+      "alt": [
+        "Marathi cinema"
+      ],
+      "hint": "The original film starred Nana Patekar.",
+      "note": "The Gujarati version released in theatres on 30 August 2018.",
+      "subjects": [
+        "wd:Q65043243"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Natsamrat_(2018_film)"
+    },
+    {
+      "id": "guj-0018",
+      "tier": 5,
+      "format": "qa",
+      "q": "Who composed the music for the Gujarati film Hellaro?",
+      "a": "Mehul Surti",
+      "alt": [
+        "Surti"
+      ],
+      "hint": "The film's lyrics were written by playwright Saumya Joshi.",
+      "note": "A village set of traditional Bhunga houses was built in the Rann of Kutch for the shoot.",
+      "subjects": [
+        "wd:Q66385047"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Hellaro"
     }
   ]
 }
