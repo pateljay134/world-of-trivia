@@ -6,6 +6,7 @@ import path from 'node:path';
 import { precheck, judge, checksum, leaks, answersMatch, hostOf, normText } from '../tools/lib/checks.mjs';
 import { readJournal, ingestRun, spreadTiers } from '../tools/lib/runs.mjs';
 import { quoteIn, htmlToText } from '../tools/quotes.mjs';
+import { passages, outline } from '../tools/snip.mjs';
 import { ROOT } from '../tools/bank.mjs';
 
 // Test fixtures use made-up topics and answers; they are not trivia content.
@@ -150,4 +151,24 @@ test('ingest copies accepted items from the journal, checks checksums and refuse
   assert.equal(saved.records[0].a, 'Alpha Fair');
   assert.equal(saved.records[0].verify.status, 'checked');
   await writeFile(path.join(root, 'done'), '');
+});
+
+test('snip prints only the passages around a match, merged and capped', () => {
+  const text = 'Alpha opens the test page. ' + 'filler words here. '.repeat(40) + 'The \u2018Green Lake\u2019 fair is held in spring. ' + 'more filler. '.repeat(40) + 'Green Lake again.';
+  const one = passages(text, "'green lake'", 20, 3);
+  assert.equal(one.total, 1);
+  assert.match(one.list[0], /^….*Green Lake.*…$/);
+  assert.ok(one.list[0].length < 80);
+  const two = passages(text, 'green lake', 20, 1);
+  assert.equal(two.total, 2);
+  assert.equal(two.list.length, 1);
+  assert.equal(passages(text, 'not on this page', 20, 3).total, 0);
+  const near = passages('aa green lake bb green lake cc', 'green lake', 10, 3);
+  assert.equal(near.total, 1);
+});
+
+test('snip outline lists section headings and the opening', () => {
+  const o = outline('Opening line of the test page.\n\n== History ==\nOld days.\n=== Early years ===\nMore.\n');
+  assert.deepEqual(o.heads, ['== History ==', '=== Early years ===']);
+  assert.match(o.opening, /^Opening line/);
 });

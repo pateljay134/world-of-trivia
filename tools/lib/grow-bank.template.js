@@ -21,6 +21,8 @@ const GUIDE = /*@GUIDE@*/ '';
 const RUN = args;
 const UA = RUN.ua;
 const POOL = Math.max(1, Math.min(5, RUN.concurrency || 3));
+// Items per fact checker. With snip.mjs a check reads a few passages, not whole pages, so six fit one agent well.
+const FACT_ITEMS = 6;
 
 // Our own limit on agents running at once, whatever pipeline() would otherwise allow (the Mac's process cap).
 let active = 0;
@@ -39,15 +41,20 @@ async function slot(fn) {
 const run = (prompt, opts) => slot(() => agent(prompt, opts));
 
 const RESEARCH = `How to research (strict):
-- Use only the Bash tool with curl, textutil, grep, sed, head and node -e for reading text. Never open a browser, never use
-  WebFetch, never start Chrome, never write or edit files. At most 5 tool calls per turn; put several fetches in one Bash call.
-- Always send this User-Agent and never any email address: ${UA}
-- Wikipedia plain text and revision id:
-  curl -sL -m 30 -A "${UA}" "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Crevisions&rvprop=ids&explaintext=1&redirects=1&format=json&titles=<Title_with_underscores>"
-- Wikidata entity: curl -sL -m 30 -A "${UA}" "https://www.wikidata.org/wiki/Special:EntityData/<Q-id>.json"
-- Other pages: curl -sL -m 30 -A "${UA}" "<url>" | textutil -stdin -format html -noload -convert txt -stdout
-  If a site blocks curl or the text is empty, try curl -sL -m 40 "https://r.jina.ai/<url>". Give up on a source after two tries.
-- Quotes are copied exactly from fetched text, 200 characters or fewer. Never write a quote from memory.`;
+- Use only the Bash tool. Never open a browser, never use WebFetch, never start Chrome, never write or edit files. At most
+  5 tool calls per turn; put several commands in one Bash call.
+- Read pages with node tools/snip.mjs. It prints only the passages you ask for; never print whole pages, they fill your
+  context and slow the run. For Wikipedia use https://en.wikipedia.org/wiki/<Title_with_underscores>; the first line of
+  the output gives the revision id to cite as rev.
+  node tools/snip.mjs "<https url>" --outline                        section headings and the opening of the page
+  node tools/snip.mjs "<https url>" --find "words" --find "more"     passages around each match (--max 5 --around 500 for more)
+  node tools/snip.mjs "<https url>" --rev <id> --check "exact quote" confirms a quote exactly as the final check will
+- curl only for these, always with this User-Agent and never any email address: ${UA}
+  Wikipedia search: curl -sL -m 30 -A "${UA}" "https://en.wikipedia.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=<words>"
+  Wikidata entity: curl -sL -m 30 -A "${UA}" "https://www.wikidata.org/wiki/Special:EntityData/<Q-id>.json" | head -c 4000
+- If snip.mjs cannot fetch a site, give up on that source after two tries and find another.
+- Quotes are copied exactly from text snip.mjs printed, 200 characters or fewer, and confirmed with --check before you
+  return them. Never write a quote from memory.`;
 
 const ITEM_PROPS = {
   key: { type: 'string' },
@@ -209,7 +216,7 @@ Rules for each item:
 - key: "${task.id}-1", "${task.id}-2", ... in order.
 - tier 1-5 with tierWhy; format from the allowed list; q, a, alt (other accepted spellings), hint, note.
 - subjects: Wikidata ids written as "wd:Q123" when you have them, else short slugs like "film:dangal-2016"; angle: what the question asks about (director, year, song, record ...).
-- industry: for films, the original language code (hi, te, ta, ml, kn).
+- industry: for films, the original language code (hi, te, ta, ml, kn, bn, mr).
 - time: {"kind":"stable","why":"..."} for facts that cannot change, or {"kind":"asOf","asOf":"YYYY-MM","recheckBy":"YYYY-MM-DD"} for facts that can. Today is ${RUN.today}.
 - facts: one entry per claim, covering the question premise, the answer, the hint and the note (field q, a, hint or note), each with url, rev (Wikipedia revision id from the API response) and an exact quote.
 - Prefer variety: different subjects, decades and angles; no two items about the same film, person or event.
@@ -235,7 +242,7 @@ function factPrompt(entries, blindByKey) {
   return `Goal: find every factual error in these trivia questions before they are published. Questions that slip through get read out at family parties, so default to "fixable" or "fail" whenever a claim cannot be confirmed.
 Done means: one verdict per key.
 For each item:
-1. Fetch every cited URL and check the quote is really on the page (quoteFound) and supports its claim (ok).
+1. Check every quote with node tools/snip.mjs "<url>" --rev <rev> --check "<quote>" (several --check flags per page in one call), then use --find to read around it and decide whether it supports its claim (quoteFound, ok).
 2. Confirm the answer independently and that it is the only correct answer. Look for counterexamples: remakes, films or people with the same name, another answer that also fits. blindAnswer is what a separate solver answered without seeing the answer. If it differs, decide whether it is also correct (then answerUnique is false) or wrong (blindRefuted true, and say why in issues).
 3. Confirm the hint and the note are true and supported by their sources.
 4. Numbers, dates, records, firsts, superlatives and awards need two independent sources, one outside Wikipedia and Wikidata.
@@ -280,7 +287,7 @@ function repairPrompt(task, entries) {
   const items = entries.map((e) => Object.assign({}, e.item, { key: e.key, problems: e.reasons }));
   return `Goal: fix these trivia questions using the checkers' notes, so they pass a fresh check.
 Done means: each item returned with the same key and every listed problem fixed, or listed in "skipped" with the reason it cannot be fixed.
-Change only what the problems require; keep the subject; re-fetch sources for every fact you change and copy quotes exactly.
+Change only what the problems require; keep the subject; read the sources again with snip.mjs for every fact you change and copy quotes exactly.
 
 ${topicBlock(task.cat)}
 
@@ -341,7 +348,7 @@ async function checkBatch(task, items, round) {
   }
   const blindByKey = byKey(blind.answers, 'key');
 
-  const factRun = (attempt) => Promise.all(chunk(batch, 5).map((part, i) =>
+  const factRun = (attempt) => Promise.all(chunk(batch, FACT_ITEMS).map((part, i) =>
     run(factPrompt(part, blindByKey), { schema: FACT, phase: 'Check facts', label: `fact ${label} ${i + 1}${attempt}` })));
   const qualityRun = (attempt) => run(qualityPrompt(batch, task, blindByKey), { schema: QUALITY, phase: 'Check quality', label: `quality ${label}${attempt}` });
 
