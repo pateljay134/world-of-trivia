@@ -95,3 +95,13 @@ Feedback on what has been built, numbered, with the date, the words, what change
   The first-ranked team stands in the middle with the rest alternating left and right, so a winner stays centred
   when the teams behind it are tied. Browser tests: `podium-ties`, `podium-winner`.
 - Status: fixed
+
+## 10. Keep the repo to what the hosted trivia needs
+- Given: 2026-12-05, looking at the repo
+- Words: "why do we have things like this committed? runs/2026-12-05-calibration We should only have the things
+  that only serves the purpose of actual hosted trivia."
+- Change: question-run plans and reports, and the run log, are kept in the private local `.runs-raw/` folder and
+  are no longer committed (`runs/` and `tracking/QUESTION_RUNS.md` removed). The Pages site now holds only
+  `index.html` and `data/`: before, the deploy published the whole repo, so tools, tests, the question bank's
+  sources and these tracking files were reachable on the live site too.
+- Status: fixed

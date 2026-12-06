@@ -2,6 +2,8 @@ node_modules/
 .build/
 .cache/
 .runs-raw/
+runs/
+_site/
 .claude/settings.local.json
 .claude/worktrees/
 .DS_Store

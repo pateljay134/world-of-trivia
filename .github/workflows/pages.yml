@@ -38,9 +38,12 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: actions/configure-pages@v6
+      # The site is the game only: the page and the data it loads. Code, tools, tests, the question bank with its
+      # sources, and the tracking files stay in the repo but are not served.
+      - run: mkdir _site && cp -R index.html data .nojekyll _site/
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: .
+          path: _site
 
   deploy:
     needs: upload

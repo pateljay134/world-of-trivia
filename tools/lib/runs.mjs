@@ -1,8 +1,9 @@
 // Question pipeline runs: plan a run, ingest what the grow-bank workflow accepted, and merge verified questions into the
-// bank. Raw agent text (which can include rejected, wrong statements and reference seeds) stays in .runs-raw/, which is
-// never committed; only counts, reasons and verified questions reach the public repo.
+// bank. Everything about a run (its plan, the agents' raw text, which can include rejected, wrong statements and
+// reference seeds, and its report) stays in .runs-raw/, which is never committed: the repo holds only what the game
+// serves, the verified questions in bank/ and data/.
 
-import { readFile, writeFile, mkdir, appendFile, readdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { checksum, normText, cyrb53 } from './checks.mjs';
 import { verifyHash, isLive, TIERS } from './question.mjs';
@@ -24,9 +25,6 @@ export function rawDir(root, runId) {
   return path.join(root, '.runs-raw', runId);
 }
 
-export function publicDir(root, runId) {
-  return path.join(root, 'runs', runId);
-}
 
 async function loadCategories(root) {
   return (await readJSON(path.join(root, 'data/categories.json'))).categories;
@@ -123,7 +121,6 @@ export async function planRun({ root, runId, taskSpecs, concurrency = 3, today, 
   }
   const args = { runId, today, ua: UA, root, concurrency, tasks, canaries };
   await mkdir(rawDir(root, runId), { recursive: true });
-  await mkdir(publicDir(root, runId), { recursive: true });
   await writeFile(path.join(rawDir(root, runId), 'workflow-args.json'), stableJSON(args));
   // A copy of the workflow with this run's arguments built in, so it can be launched by path (scriptPath) without
   // pasting the arguments.
@@ -136,7 +133,7 @@ export async function planRun({ root, runId, taskSpecs, concurrency = 3, today, 
     planned: today,
     tasks: tasks.map((t) => ({ id: t.id, category: t.cat.id, mode: t.mode, questions: t.n, tiers: t.want, seeds: t.seeds.length, alreadyInBank: t.avoidAnswers.length })),
   };
-  await writeFile(path.join(publicDir(root, runId), 'plan.json'), stableJSON(summary));
+  await writeFile(path.join(rawDir(root, runId), 'plan.json'), stableJSON(summary));
   return { args, summary };
 }
 
@@ -334,11 +331,14 @@ export async function mergeRun({ root, runId, today }) {
   lines.push('', '## Added', '');
   for (const q of added) lines.push(`- \`${q.id}\` (tier ${q.tier}) ${q.q} **${q.a}**`);
   if (!added.length) lines.push('- none');
-  await mkdir(publicDir(root, runId), { recursive: true });
-  await writeFile(path.join(publicDir(root, runId), 'report.md'), lines.join('\n') + '\n');
+  await writeFile(path.join(dir, 'report.md'), lines.join('\n') + '\n');
   const topics = Array.from(new Set(outcome.tasks.map((t) => t.cat))).join(', ');
-  await appendFile(path.join(root, 'tracking/QUESTION_RUNS.md'),
-    `| ${runId} | ${today} | ${topics} | ${totals.written} | ${totals.accepted} | ${totals.repaired} | ${totals.rejected} | ${totals.caught} of ${totals.planted} | [report](../runs/${runId}/report.md) |\n`);
+  const log = path.join(root, '.runs-raw', 'QUESTION_RUNS.md');
+  const header = '# Question runs\n\nOne row per run. The full report for each run is in `<run-id>/report.md` next to this file.\n\n' +
+    '| Run | Date | Categories | Candidates | Accepted | Repaired | Rejected | Planted errors caught | Report |\n|---|---|---|---|---|---|---|---|---|\n';
+  const existing = await readFile(log, 'utf8').catch(() => '');
+  await writeFile(log, (existing || header) +
+    `| ${runId} | ${today} | ${topics} | ${totals.written} | ${totals.accepted} | ${totals.repaired} | ${totals.rejected} | ${totals.caught} of ${totals.planted} | [report](${runId}/report.md) |\n`);
   return { added: added.length, quoteFailures: quoteFailures.length, totals };
 }
 

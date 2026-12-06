@@ -1,7 +1,7 @@
 export const meta = {
   name: 'grow-bank',
   description: 'Write, check and repair new World of Trivia questions for one planned run',
-  whenToUse: 'After `node tools/bank.mjs plan --run <id>`. Pass the JSON in runs/<id>/workflow-args.json as args.',
+  whenToUse: 'After `node tools/bank.mjs plan --run <id>`. Launch the copy in .runs-raw/<id>/grow-bank.run.js by path.',
   phases: [
     { title: 'Write', detail: 'about 10 sourced candidates per task' },
     { title: 'Blind solve', detail: 'a separate agent answers without seeing the answer' },

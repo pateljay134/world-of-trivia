@@ -4,6 +4,8 @@
   `.github/workflows/pages.yml`. The workflow runs the tests, data validation and the page-freshness check first, so
   a broken push never reaches the live site. GitHub's soft limit of 10 Pages builds an hour does not apply to sites
   published by a workflow.
+- **What the site holds:** only `index.html` and `data/`. The deploy copies those two into the site, so code, tools,
+  tests, the question bank with its sources, and the tracking files stay in the repo and are never served.
 - **What players load:** `index.html` (the whole game, about 40 KB), then `data/catalog.json`,
   `data/categories.json`, `data/editions.json`, `data/art.json`, and one pack per topic in the game. All paths are
   relative, so the site only ever talks to itself, and a fork's site reads the fork's data.

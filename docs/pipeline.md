@@ -16,8 +16,7 @@ rejected questions are reviewed by hand before the full runs start.
 | `tools/quotes.mjs` | Re-fetches every cited page and confirms each quote |
 | `tools/snip.mjs` | How agents read pages: prints only section headings, passages around given words, or whether an exact quote is on a given revision |
 | `tools/lib/pages.mjs` | Fetching, caching (`.cache/pages/`) and text clean-up shared by `snip.mjs` and `quotes.mjs` |
-| `runs/<run>/` | Public plan and report for each run (counts and reasons only) |
-| `.runs-raw/<run>/` | Local only: run arguments, accepted text, rejected text, quote results, and `seed-outcomes.json` (which seeds the run used or skipped, and why) |
+| `.runs-raw/<run>/` | Local only, never committed: the run's plan, arguments, accepted and rejected text, quote results, `seed-outcomes.json` (which seeds it used or skipped, and why) and its report; `.runs-raw/QUESTION_RUNS.md` has one row per run |
 
 ## Steps
 
@@ -46,7 +45,8 @@ rejected questions are reviewed by hand before the full runs start.
    the agents' recorded outputs, never retyped, and every cited page is fetched again to confirm each quote is on
    it.
 10. **Merge and pack**: questions get ids, `data/packs/` and `data/catalog.json` are rebuilt, `validate --strict`
-    passes, and the run's report goes to `runs/<id>/report.md` with a row in `tracking/QUESTION_RUNS.md`.
+    passes, and the run's report goes to `.runs-raw/<id>/report.md` with a row in `.runs-raw/QUESTION_RUNS.md`. The
+    repo gets only the verified questions.
 
 ## Sources
 

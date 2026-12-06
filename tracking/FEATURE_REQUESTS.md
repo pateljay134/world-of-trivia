@@ -107,7 +107,7 @@ Personal details (local file paths) are removed from quotes.
 - Words: "you maintain all feature request and feedbacks in separate files to track each and everything so we do
   not miss a single thing and we can extend it over time and still implenent or make fixes based on
   feedbacks/feature requests I provide."
-- Status: built (this file, `FEEDBACK.md`, `DECISIONS.md`, `QUESTION_RUNS.md`, `inbox.md`)
+- Status: built (this file, `FEEDBACK.md`, `DECISIONS.md`, `inbox.md`; the log of question runs is kept locally)
 
 ## 18. Only verified questions, in the right category and points tier
 - Asked: 2026-12-05
