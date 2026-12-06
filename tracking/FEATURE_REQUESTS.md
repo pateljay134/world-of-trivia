@@ -167,5 +167,11 @@ Personal details (local file paths) are removed from quotes.
   such college/university/tv events etc which have India or specifc topic related trivia or question answer or
   other details as you need to collect first while you are still investigating deeper by your own with multiple
   agents."
-- Status: in progress (two research agents are surveying sources; ideas are used the way the friend's questions
-  were: facts only, rewritten, re-sourced and verified, never copied, kept out of the public repo)
+- Later the same evening: "Not about only KBC questions ... any sites which allows to read/skim and use it for games
+  and scan questions from a few pages if not all"
+- Status: in progress. Ideas are used the way the friend's questions were: facts only, rewritten, re-sourced and
+  verified, never copied, kept out of the public repo. Done so far: 1,691 ideas from India's Wikipedia "Did you know"
+  facts (`tools/harvest.mjs dyk`). Running: a workflow that checks quiz sites' robots.txt and terms and scans a few
+  pages from each one that allows it. Ruled out by their own terms or robots.txt: Jagran Josh, IndiaBIX, Sporcle,
+  Sportstar and The Hindu, GKToday's question pages, The Trivia API, Fandom wikis. KBC's questions are not published
+  anywhere readable.
