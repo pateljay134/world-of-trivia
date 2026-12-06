@@ -171,7 +171,11 @@ Personal details (local file paths) are removed from quotes.
   and scan questions from a few pages if not all"
 - Status: in progress. Ideas are used the way the friend's questions were: facts only, rewritten, re-sourced and
   verified, never copied, kept out of the public repo. Done so far: 1,691 ideas from India's Wikipedia "Did you know"
-  facts (`tools/harvest.mjs dyk`). Running: a workflow that checks quiz sites' robots.txt and terms and scans a few
-  pages from each one that allows it. Ruled out by their own terms or robots.txt: Jagran Josh, IndiaBIX, Sporcle,
-  Sportstar and The Hindu, GKToday's question pages, The Trivia API, Fandom wikis. KBC's questions are not published
-  anywhere readable.
+  facts (`tools/harvest.mjs dyk`). A workflow then checked 28 quiz sites' robots.txt and terms and scanned a few
+  pages from each one that allows use: 372 ideas so far from Wikipedia's WikiProject India quiz archive, Wikiquote's
+  Indian film pages and Open Trivia DB (all CC BY-SA), and QB Reader and OpenTriviaQA (ideas only); three Indian
+  quiz blogs that allow reading are being scanned next (The Cricket Quiz, Jaldi Quizzing, Shovon Chakraborty's
+  quizzes). Ruled out by their own terms or robots.txt: FunTrivia (no bots, no copying), J! Archive (no scraping),
+  Free Pub Quiz (live events only, no republishing), QuizBreaker, KwizzBit, Jagran Josh, IndiaBIX, Sporcle,
+  Sportstar and The Hindu, GKToday's question pages, The Trivia API, Fandom wikis. Most quiz-club blogs hold only
+  event notices, or questions inside slide decks and images. KBC's questions are not published anywhere readable.
