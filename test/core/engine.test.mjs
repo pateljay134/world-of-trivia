@@ -14,7 +14,7 @@ const LATER = T0 + 600000;
 test('a new game starts on the first board with the first team picking', () => {
   const save = makeGame();
   assert.equal(save.kind, 'world-of-trivia-save');
-  assert.equal(save.schema, 1);
+  assert.equal(save.schema, 2);
   assert.equal(save.status, 'active');
   assert.equal(save.created, new Date(T0).toISOString());
   assert.equal(save.updated, save.created);
@@ -117,7 +117,8 @@ test('a double tile is worth twice its row points before the hint and steal math
 });
 
 test('a tile is done on the first right mark, on nobody, or when every team is wrong', () => {
-  const save = makeGame();
+  // Every team may try to steal here (stealOnce off, as in games saved before format 2).
+  const save = makeGame({ rules: { stealOnce: false } });
   const right = play(save, open(0, 0), REVEAL, mark('t1', true)).state;
   assert.deepEqual(right.tiles['0:0:0'], { done: true, qid: 'q000', winner: 't1' });
   assert.equal(right.phase, 'board');
@@ -136,6 +137,19 @@ test('a tile is done on the first right mark, on nobody, or when every team is w
   assert.equal(allWrong.phase, 'board');
 
   assert.equal(play(save, open(0, 0), REVEAL, mark('t1', false), mark('t2', true)).state.tiles['0:0:0'].winner, 't2');
+});
+
+test('by default only one team may steal: its try ends the tile, right or wrong', () => {
+  const save = makeGame();
+  const missed = play(save, open(0, 0), REVEAL, mark('t1', false), mark('t3', false));
+  assert.deepEqual(missed.state.tiles['0:0:0'], { done: true, qid: 'q000', winner: null });
+  assert.equal(missed.state.phase, 'board');
+  assert.deepEqual(missed.state.scores, { t1: 0, t2: 0, t3: 0 });
+  const stolen = play(save, open(0, 0), REVEAL, mark('t1', false), mark('t3', true));
+  assert.equal(stolen.state.tiles['0:0:0'].winner, 't3');
+  assert.deepEqual(stolen.state.scores, { t1: 0, t2: 0, t3: 50 });
+  const late = apply(missed.save, { at: T0 + (missed.save.events.length + 1) * 1000, t: 'mark', team: 't2', ok: true });
+  assert.ok(late.error, 'a second team cannot answer after the one steal try');
 });
 
 test('with rotate turns the next team in order picks, whoever won the tile', () => {

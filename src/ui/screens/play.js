@@ -9,7 +9,7 @@ import { logoMark, loadingView } from '../components/chrome.js';
 import { icon } from '../art.js';
 import { game, openGame, dispatch, undo, swapQuestion, subscribe, startGame } from '../game/session.js';
 import { allowed, standings, currentQuestion } from '../../core/engine.js';
-import { rowPoints, finalFloor, maxWager, MIN_WAGER } from '../../core/rules.js';
+import { rowPoints, finalFloor, maxWager, MIN_WAGER, stealValue } from '../../core/rules.js';
 import { isSample } from '../../core/samples.js';
 import { createTimer } from '../components/timer.js';
 import { createSfx } from '../../sound/sfx.js';
@@ -25,6 +25,8 @@ const celebrate = createCelebrate();
 let timer = null;
 let lastTick = null;
 let openError = null;
+// Which team the host says answered first after a miss, for the open tile only: { tile, team }.
+let stealPick = null;
 let wired = false;
 
 function ensureTimer() {
@@ -223,7 +225,8 @@ function openRules() {
   lines.push(t('rules.right'));
   lines.push(r.negative ? t('rules.wrongCosts') : t('rules.wrongFree'));
   if (r.steal > 0) {
-    lines.push(r.steal >= 1 ? t('rules.stealFull') : t('rules.stealHalf'));
+    const once = r.stealOnce ? 'Once' : '';
+    lines.push(r.steal >= 1 ? t('rules.stealFull' + once) : t('rules.stealHalf' + once));
     lines.push(r.stealPenalty ? t('rules.stealWrongCosts') : t('rules.stealWrongFree'));
   } else lines.push(t('rules.noSteal'));
   lines.push(r.hintFactor < 1 ? t('rules.hintHalf') : t('rules.hintFree'));
@@ -381,6 +384,19 @@ function questionOverlay(s) {
     const rows = [];
     if (cur.marks[s.turn] === undefined) {
       rows.push(markRow(picking, t('play.pickingAnswered', { name: teamName(picking) }), true));
+    } else if (cur.marks[s.turn] === false && rules.steal > 0 && rules.stealOnce) {
+      // One steal try: the host picks the team that answered first, and only that team is marked.
+      const tile = `${s.round}:${cur.c}:${cur.row}`;
+      const chosen = stealPick && stealPick.tile === tile ? game.save.teams.find((tm) => tm.id === stealPick.team) : null;
+      rows.push(h('p', { class: 'mark-help', text: t('play.stealWho') }));
+      rows.push(h('div', { class: 'steal-pick' }, game.save.teams.filter((tm) => tm.id !== s.turn).map((tm) => h('button', {
+        class: 'chip steal-team',
+        type: 'button',
+        style: { '--team': tm.color },
+        'aria-pressed': String(!!chosen && chosen.id === tm.id),
+        onClick: () => { stealPick = { tile, team: tm.id }; rerender(); },
+      }, teamName(tm)))));
+      if (chosen) rows.push(markRow(chosen, t('play.stealAnswer', { name: teamName(chosen), n: stealValue(cur.value, rules) }), true));
     } else if (cur.marks[s.turn] === false && rules.steal > 0) {
       rows.push(h('p', { class: 'mark-help', text: t('play.stealHelp') }));
       game.save.teams.filter((tm) => cur.marks[tm.id] === undefined).forEach((tm) => rows.push(markRow(tm, teamName(tm), false)));

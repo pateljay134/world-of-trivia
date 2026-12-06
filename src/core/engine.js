@@ -307,8 +307,11 @@ const HANDLERS = {
     if (ev.ok) st.scores[ev.team] += points;
     else if (penalty) st.scores[ev.team] -= points;
     cur.marks[ev.team] = ev.ok;
-    // Done on the first right answer, or once no team is left to mark (with steals off, that is the picking team).
+    // Done on the first right answer; after the one steal try when stealOnce is on (only the team that answered first
+    // may steal, so nobody can copy a rival's answer); or once no team is left to mark (with steals off, that is the
+    // picking team).
     if (ev.ok) finish(ctx, st, ev.team);
+    else if (!first && ctx.rules.stealOnce) finish(ctx, st, null);
     else if (!markable(ctx, st).length) finish(ctx, st, null);
   },
   nobody(ctx, st) {

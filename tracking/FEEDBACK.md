@@ -60,3 +60,15 @@ Feedback on what has been built, numbered, with the date, the words, what change
 - Change: the line under Topics now reads "Every topic and how many verified questions it has so far. "Coming soon"
   topics are still being checked." Each topic card already shows its count or "Coming soon".
 - Status: fixed
+
+## 7. Only one other team may steal: the one that answered first
+- Given: 2026-12-05, playing a 3-team game on the live page
+- Words: "now if there are 3 teams. 1st team answers wrong. It has buttons for both the next 2nd and 3rd teams to have
+  answer right or wrong. But we should only have a pick on which other team would respond first to get half point
+  because we should not allow both the teams to answer after that because they can copy after 1 second to say right
+  answer. So only one team other should be allowed to answer to get half point."
+- Change: after the picking team misses, the card asks "which team answered first?" and shows only the other teams.
+  The host picks one, and only that team gets Right and Wrong. Its one try ends the tile, right or wrong. The engine
+  enforces it (rule `stealOnce`, on by default). Games saved before this change keep their old rule (save format 2).
+  The Rules panel and How to play say the same. Browser tests: `play-basic`, `steal-once`.
+- Status: fixed

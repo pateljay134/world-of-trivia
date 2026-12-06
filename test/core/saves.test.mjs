@@ -70,7 +70,7 @@ test('fromFile explains in plain words why a file cannot be used', () => {
     ['{ not json', /not valid JSON/],
     ['[1, 2]', /not a World of Trivia saved game/],
     [JSON.stringify({ kind: 'something-else' }), /not a World of Trivia saved game/],
-    [variant((o) => { o.schema = 2; }), /newer version of World of Trivia/],
+    [variant((o) => { o.schema = 3; }), /newer version of World of Trivia/],
     [variant((o) => { delete o.schema; }), /no format version/],
     [variant((o) => { o.id = 'save 1'; }), /its id is missing or has the wrong form/],
     [variant((o) => { o.teams = o.teams.slice(0, 1); }), /2 to 8 teams/],
@@ -104,11 +104,21 @@ test('validateSave lists the problems it finds', () => {
   assert.ok(problems.includes('its list of moves is missing'));
 });
 
-test('migrate returns current saves as they are and refuses newer ones', () => {
-  assert.equal(CURRENT_SCHEMA, 1);
+test('migrate returns current saves as they are, upgrades older ones and refuses newer ones', () => {
+  assert.equal(CURRENT_SCHEMA, 2);
   const save = makeGame();
   assert.equal(migrate(save), save);
-  assert.throws(() => migrate(Object.assign({}, save, { schema: 2 })), /newer version/);
+  // Format 1 games keep every team's steal try; nothing else changes.
+  const rules = Object.assign({}, save.config.rules);
+  delete rules.stealOnce;
+  const old = Object.assign({}, save, { schema: 1, config: Object.assign({}, save.config, { rules }) });
+  const up = migrate(old);
+  assert.equal(up.schema, 2);
+  assert.equal(up.config.rules.stealOnce, false);
+  assert.deepEqual(Object.assign({}, up.config.rules, { stealOnce: true }), save.config.rules);
+  assert.deepEqual(up.events, save.events);
+  assert.equal(old.schema, 1, 'the old object is not changed');
+  assert.throws(() => migrate(Object.assign({}, save, { schema: 3 })), /newer version/);
   assert.throws(() => migrate(null), /not a game/);
   assert.throws(() => migrate({ schema: '1' }), /no format version/);
 });

@@ -171,6 +171,16 @@
   font-weight: 600;
 }
 
+.steal-pick {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.steal-team {
+  border-left: 6px solid var(--team);
+}
+
 .mark-row {
   --team: var(--line);
   display: flex;
