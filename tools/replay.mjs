@@ -5,6 +5,8 @@
 //
 //   node tools/replay.mjs --run <id> --journal <journal.jsonl> [--expect <result.json>] [--out <result.json>] [--verbose]
 //
+// The run's script is .runs-raw/<id>/grow-bank.run.js, or bulk.run.js for a bulk run.
+//
 // A check batch (labels "<role> <task> <round> ...") with any agent that never returned replays as if none of its
 // agents returned. The script then rejects the batch's items without counting its planted errors, and this tool moves
 // those items to `replay.notRechecked`, so merge does not file them as rejected for a reason that never happened.
@@ -16,8 +18,9 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;
 const CHECK_ROLES = new Set(['blind', 'fact', 'quality']);
-// What the grow-bank script says when a batch's blind solver returns nothing twice (grow-bank.template.js:364).
-const NOTHING_TWICE = 'the blind solver returned nothing twice';
+// What the scripts say when a batch's agents return nothing twice: grow-bank's blind solver
+// (grow-bank.template.js:364), and bulk's blind solver or checker (bulk.template.js).
+const NOTHING_TWICE = ['the blind solver returned nothing twice', 'the checker returned nothing twice'];
 
 // Results by label, labels in the order their results arrived, and labels of agents that started but never returned.
 export function parseJournal(text) {
@@ -42,10 +45,13 @@ export function parseJournal(text) {
   return { results, order, missing };
 }
 
-// "fact fes-8 b 1 retry" -> "fes-8 b"; writer and repair labels belong to no batch.
+// "fact fes-8 b 1 retry" -> "fes-8 b" (grow-bank); "check guj 2 retry" -> "check guj 2" (bulk); writer and repair
+// labels belong to no batch.
 export function batchOf(label) {
   const words = String(label || '').split(' ');
-  return CHECK_ROLES.has(words[0]) && words.length >= 3 && /^[a-z]$/.test(words[2]) ? `${words[1]} ${words[2]}` : null;
+  if (CHECK_ROLES.has(words[0]) && words.length >= 3 && /^[a-z]$/.test(words[2])) return `${words[1]} ${words[2]}`;
+  if ((words[0] === 'check' || words[0] === 'blind') && /^\d+$/.test(words[2] || '')) return `${words[0]} ${words[1]} ${words[2]}`;
+  return null;
 }
 
 // The workflow body without its `export const meta = {...}` block, which ends at the first line that is just "}".
@@ -136,17 +142,29 @@ export async function replay({ scriptText, journalText, verbose = false }) {
   const output = await outcome;
 
   const notRechecked = [];
+  const stopped = (r) => (r.reasons || []).some((reason) => NOTHING_TWICE.includes(reason));
   for (const task of (output && output.tasks) || []) {
     for (const batch of setAside) {
-      const [taskId, round] = batch.split(' ');
-      if (taskId !== task.id) continue;
-      const stage = round === 'a' ? 'check' : 'recheck';
-      const reason = `the run stopped before this ${stage} finished`;
-      task.rejected = task.rejected.filter((r) => {
-        if (r.stage !== stage || !(r.reasons || []).includes(NOTHING_TWICE)) return true;
-        notRechecked.push({ task: task.id, key: r.key, reason });
-        return false;
-      });
+      const words = batch.split(' ');
+      if (words.length === 2) {
+        // grow-bank: "<task> <round>"
+        const [taskId, round] = words;
+        if (taskId !== task.id) continue;
+        const stage = round === 'a' ? 'check' : 'recheck';
+        const reason = `the run stopped before this ${stage} finished`;
+        task.rejected = task.rejected.filter((r) => {
+          if (r.stage !== stage || !stopped(r)) return true;
+          notRechecked.push({ task: task.id, key: r.key, reason });
+          return false;
+        });
+      } else if (task.id.startsWith(`${words[1]}-`)) {
+        // bulk: "<check|blind> <topic code> <n>"; its items were rejected as returned-nothing in that topic's tasks
+        task.rejected = task.rejected.filter((r) => {
+          if (!stopped(r)) return true;
+          notRechecked.push({ task: task.id, key: r.key, reason: 'the run stopped before this check finished' });
+          return false;
+        });
+      }
     }
   }
   if (journal.missing.length || notRechecked.length) {
@@ -178,7 +196,8 @@ async function main() {
     console.error('Usage: node tools/replay.mjs --run <id> --journal <journal.jsonl> [--expect <result.json>] [--out <result.json>] [--verbose]');
     process.exit(2);
   }
-  const scriptText = await readFile(path.join(ROOT, '.runs-raw', runId, 'grow-bank.run.js'), 'utf8');
+  const dir = path.join(ROOT, '.runs-raw', runId);
+  const scriptText = await readFile(path.join(dir, 'grow-bank.run.js'), 'utf8').catch(() => readFile(path.join(dir, 'bulk.run.js'), 'utf8'));
   const journalText = await readFile(journalPath, 'utf8');
   const { output, logs, unused, nothing } = await replay({ scriptText, journalText, verbose: process.argv.includes('--verbose') });
 

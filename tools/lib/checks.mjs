@@ -1,6 +1,6 @@
-// Deterministic question checks shared by the grow-bank workflow and the bank tools. The workflow script cannot import
-// files, so tools/gen-workflows.mjs copies this file into it (with `export` removed): keep it self-contained, plain
-// JavaScript with no imports and no Node or browser APIs.
+// Deterministic question checks shared by the question workflows (grow-bank and bulk) and the bank tools. A workflow
+// script cannot import files, so tools/gen-workflows.mjs copies this file into it (with `export` removed): keep it
+// self-contained, plain JavaScript with no imports and no Node or browser APIs.
 
 export const BANNED_HOSTS = [
   'imdb.com', 'espncricinfo.com', 'cricbuzz.com', 'howstat.com', 'olympics.com', 'britannica.com', 'fandom.com',
@@ -12,7 +12,9 @@ export const DATED_WORDS = /\b(still|current|currently|latest|now|recent|recentl
 // Years and numbers anywhere are claims that need two sources. Record and award words count only in the question and
 // answer, where they carry the claim; in a hint or note they are usually ordinary English ("exists only in Kerala").
 export const NUMBERS = /\b(1[89]\d\d|20\d\d|\d{2,})\b/;
-export const CLAIM_WORDS = /\b(record|records|highest|lowest|most|first|only|never|youngest|oldest|longest|biggest|largest|fastest|award|awards|won|wins|oscar|oscars|filmfare|medal|medals|champion|champions)\b/i;
+export const RECORD_WORDS = /\b(record|records|highest|lowest|most|first|only|never|youngest|oldest|longest|biggest|largest|fastest)\b/i;
+export const AWARD_WORDS = /\b(award|awards|won|wins|oscar|oscars|filmfare|medal|medals|champion|champions)\b/i;
+export const CLAIM_WORDS = new RegExp(`${RECORD_WORDS.source}|${AWARD_WORDS.source}`, 'i');
 export const FIELDS = ['q', 'a', 'hint', 'note'];
 
 export function normText(text) {
@@ -77,6 +79,31 @@ function hostIn(host, list) {
   return list.some((h) => host === h || host.endsWith('.' + h));
 }
 
+// How a quote is matched against page text, here and in tools/quotes.mjs (the last quote check): case, footnote marks,
+// curly quotes, dashes and spacing are ignored; 'loose' keeps only letters and digits.
+export function normQuote(text) {
+  return String(text)
+    .normalize('NFKC')
+    .toLowerCase()
+    .replace(/\[\s*(\d+|[a-z]|citation needed|note \d+|nb \d+)\s*\]/g, ' ')
+    .replace(/[‘’‚‛′`]/g, "'")
+    .replace(/[“”„″]/g, '"')
+    .replace(/[‐-―−]/g, '-')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function looseQuote(text) {
+  return normQuote(text).replace(/[^a-z0-9ऀ-ॿ]+/g, ' ').trim();
+}
+
+export function quoteIn(quote, pageText) {
+  const page = normQuote(pageText);
+  if (page.includes(normQuote(quote))) return 'exact';
+  if (looseQuote(pageText).includes(looseQuote(quote))) return 'loose';
+  return null;
+}
+
 // A small stable hash (cyrb53) and a canonical form of the fields a verifier signs off on.
 export function cyrb53(text) {
   let h1 = 0xdeadbeef;
@@ -112,7 +139,10 @@ export function checksum(item) {
 }
 
 // Plain-code checks run before any agent spends time on a candidate. Returns a list of problems (empty means pass).
-// ctx: { formats: [...], avoidAnswers: Set, avoidSubjects: Set, seenAnswers: Set, seed: { q } | null }
+// ctx: { formats: [...], avoidAnswers: Set, avoidSubjects: Set, seenAnswers: Set, seed: { q } | null, sources }
+// sources: 'outside' (default) needs a source outside Wikipedia and Wikidata for numbers, dates, records and awards;
+// 'wiki-pair' is for bulk runs, whose code has already matched every year and award to Wikipedia and Wikidata
+// (bulkChecks in tools/lib/bulk.mjs) and left out other numbers and records.
 export function precheck(item, ctx) {
   const problems = [];
   const say = (code, text) => problems.push({ code, text });
@@ -150,7 +180,7 @@ export function precheck(item, ctx) {
   }
 
   const text = [item.q, item.a, item.hint, item.note].join(' ');
-  if (NUMBERS.test(text) || CLAIM_WORDS.test(item.q + ' ' + item.a)) {
+  if (ctx.sources !== 'wiki-pair' && (NUMBERS.test(text) || CLAIM_WORDS.test(item.q + ' ' + item.a))) {
     const hosts = Array.from(new Set(facts.map((f) => hostOf(f.url)).filter(Boolean)));
     const outside = hosts.filter((h) => !hostIn(h, WIKI_HOSTS));
     if (hosts.length < 2 || !outside.length) say('two-sources', 'numbers, dates, records and awards need two sources, one outside Wikipedia and Wikidata');

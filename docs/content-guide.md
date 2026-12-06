@@ -48,18 +48,26 @@ Every fact in it is sourced.
 
 ## Sources
 
-- Every factual statement in the question, answer, hint and note cites a page that was fetched, with a verbatim quote
-  of 200 characters or fewer that supports it. Wikipedia quotes record the revision id they were copied from.
-- Numbers, dates (including film years), records, firsts, superlatives, "only" or "never" claims, and awards need two
-  independent sources, at least one outside Wikipedia and Wikidata.
+- Every factual statement in the question, answer, hint and note cites its source with a verbatim quote of 200
+  characters or fewer that supports it. Wikipedia quotes record the revision id they were copied from.
+- Questions come from two kinds of run, and the rule for numbers, dates and awards depends on which:
+  - Research runs, where agents fetch pages: numbers, dates (including film years), records, firsts, superlatives,
+    "only" or "never" claims, and awards need two independent sources, at least one outside Wikipedia and Wikidata.
+  - Bulk runs, where agents get packs of Wikipedia sentences and Wikidata claims and cite only those: a year or a date
+    counts as checked twice when a cited Wikipedia sentence gives it and it equals the question's main subject's own
+    Wikidata date (release, birth, founding or event; never an award's date); an award, medal or win counts when a
+    cited sentence names it and Wikidata lists it (award received, winner or victory). Code compares them and drops
+    the question on any mismatch. Bulk runs leave out every other number (decades and ordinals too), and records,
+    firsts, superlatives, "only" and "never" claims.
 - Good second sources: The Hindu, The Indian Express, Hindustan Times, The Times of India, Filmfare,
   Bollywood Hungama, Box Office India and Sacnilk (rankings only), oscars.org, icc-cricket.com, bcci.tv, Olympedia,
   worldathletics.org, UNESCO World Heritage Centre, Incredible India, ISRO, NASA, nobelprize.org, company history
   pages, Netflix Tudum, the official Geographical Indications registry.
 - Never cited: IMDb, ESPNcricinfo, Cricbuzz, Howstat, olympics.com, Britannica (they refuse automated fetches, so the
   quote cannot be re-checked), fan wikis, social media, listicles, recipe blogs for origin claims, AI-written pages.
-- Wikidata may confirm structured facts (original language P364, director P57, publication date P577) but only when it
-  agrees with Wikipedia. It has known errors (it dates *777 Charlie* 2021-01-01; the film released in 2022).
+- Wikidata confirms a structured fact (a date, an award, a director, the cast, the original language and the like)
+  only when it agrees with Wikipedia. It has known errors (it dates *777 Charlie* 2021-01-01; the film released in
+  2022).
 
 ## Film rules
 

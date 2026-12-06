@@ -6,6 +6,10 @@ import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { UA } from './runs.mjs';
+import { normQuote, quoteIn } from './checks.mjs';
+
+// The quote matcher lives in checks.mjs so the question workflows use it too; re-exported for the page tools.
+export { normQuote, quoteIn };
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const CACHE = path.join(ROOT, '.cache/pages');
@@ -26,29 +30,6 @@ export function htmlToText(html) {
     .replace(/&#(\d+);/g, (m, n) => String.fromCodePoint(Number(n)))
     .replace(/&#x([0-9a-f]+);/gi, (m, n) => String.fromCodePoint(parseInt(n, 16)))
     .replace(/&amp;/g, '&');
-}
-
-export function normQuote(text) {
-  return String(text)
-    .normalize('NFKC')
-    .toLowerCase()
-    .replace(/\[\s*(\d+|[a-z]|citation needed|note \d+|nb \d+)\s*\]/g, ' ')
-    .replace(/[‘’‚‛′`]/g, "'")
-    .replace(/[“”„″]/g, '"')
-    .replace(/[‐-―−]/g, '-')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
-
-function loose(text) {
-  return normQuote(text).replace(/[^a-z0-9ऀ-ॿ]+/g, ' ').trim();
-}
-
-export function quoteIn(quote, pageText) {
-  const page = normQuote(pageText);
-  if (page.includes(normQuote(quote))) return 'exact';
-  if (loose(pageText).includes(loose(quote))) return 'loose';
-  return null;
 }
 
 // A cached text, loaded once. maxAgeMs refreshes copies of pages that change (current Wikipedia text); entries for a

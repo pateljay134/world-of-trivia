@@ -6,6 +6,7 @@
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { checksum, normText, cyrb53 } from './checks.mjs';
+import { toItem, keyed, bulkChecks } from './bulk.mjs';
 import { verifyHash, isLive, TIERS } from './question.mjs';
 import { freshFor } from './fresh.mjs';
 
@@ -187,7 +188,9 @@ function findItem(byLabel, label, key) {
   return out && Array.isArray(out.items) ? out.items.find((x) => x.key === key) : undefined;
 }
 
-function toRecord(item, { cat, tier, runId, today, stage }) {
+// A bank record from a checked item. pipeline: 'grow-bank' (agents that research) or 'bulk' (one-step agents working
+// from code-built packs), so each record says which pipeline checked it.
+export function toRecord(item, { cat, tier, runId, today, stage, pipeline = 'grow-bank' }) {
   return {
     cat,
     tier,
@@ -208,6 +211,7 @@ function toRecord(item, { cat, tier, runId, today, stage }) {
       status: 'checked',
       run: runId,
       date: today,
+      pipeline,
       checks: { pre: 'pass', blind: 'pass', fact: 'pass', quality: 'pass', quotes: 'pending' },
       stage,
       checksum: checksum(item),
@@ -215,9 +219,27 @@ function toRecord(item, { cat, tier, runId, today, stage }) {
   };
 }
 
-// result: the grow-bank workflow's return value. journalText: the run's journal.jsonl.
+// result: the workflow's return value. journalText: the run's journal.jsonl. A bulk run's writers cite their packs
+// (.runs-raw/<run>/packs.json, by task id), so their items are converted with the workflow's own toItem first, and the
+// current code checks run again on each one: an item that fails them (a run made before a check was tightened) is
+// filed as rejected, never ingested.
 export async function ingestRun({ root, runId, result, journalText, today }) {
   const byLabel = readJournal(journalText);
+  const packs = await readJSON(path.join(rawDir(root, runId), 'packs.json'), null);
+  const codeProblems = new Map();
+  if (packs) {
+    for (const [label, out] of Object.entries(byLabel)) {
+      const taskId = label.startsWith('write ') ? label.slice(6) : null;
+      if (!taskId || !packs[taskId] || !out || !Array.isArray(out.items)) continue;
+      const items = keyed(out.items, taskId);
+      for (const raw of items) {
+        const found = bulkChecks(raw, packs[taskId]);
+        if (found.length) codeProblems.set(`${label}|${raw.key}`, found.map((p) => `${p.code}: ${p.text}`));
+      }
+      out.items = items.map((raw) => toItem(raw, packs[taskId]));
+    }
+  }
+  const pipeline = packs ? 'bulk' : 'grow-bank';
   const canaries = (await readJSON(path.join(root, 'pipeline/canaries.json'))).canaries;
   const canaryQuestions = new Set(canaries.map((c) => normText(c.item.q)));
   const accepted = [];
@@ -240,7 +262,13 @@ export async function ingestRun({ root, runId, result, journalText, today }) {
         problems.push(`${a.key}: matches a planted error and is never ingested`);
         continue;
       }
-      const record = toRecord(item, { cat: task.cat, tier: a.tier, runId, today, stage: a.stage });
+      const failed = codeProblems.get(`${a.label}|${a.key}`);
+      if (failed) {
+        problems.push(`${a.key}: fails the current bulk code checks (${failed.join('; ')})`);
+        taskOut.rejected.push({ key: a.key, reasons: failed, q: item.q, a: item.a });
+        continue;
+      }
+      const record = toRecord(item, { cat: task.cat, tier: a.tier, runId, today, stage: a.stage, pipeline });
       accepted.push(record);
       if (item.seedId) seedOutcomes.used.push(item.seedId);
       taskOut.accepted.push({ key: a.key, q: item.q, a: item.a });

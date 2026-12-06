@@ -1,0 +1,39 @@
+{
+  "about": "Where bulk question runs find subjects, per topic: Wikipedia categories (depth = how many levels of subcategories to include) and/or a Wikidata pattern that binds ?item. skip: titles to leave out (regular expression). leadMatch: a pattern the article's first sentences must match. props: Wikidata properties added to every pack's claims for this topic. Built into a ranked list by tools/subjects.mjs.",
+  "topics": {
+    "gujarati-cinema": {
+      "categories": [{ "name": "Gujarati-language films", "depth": 2 }],
+      "sparql": "?item wdt:P31 wd:Q11424; wdt:P364 wd:Q5137.",
+      "leadMatch": "\\bGujarati\\b",
+      "props": []
+    },
+    "film-titles-english": {
+      "sparql": "?item wdt:P31 wd:Q11424; wdt:P364 wd:Q1568.",
+      "sparqlLimit": 6000,
+      "leadMatch": "^(?=.*Hindi-language)(?=.*(\\btransl\\.|\\blit\\.|literally|\\bmeaning\\b|translat))",
+      "props": []
+    },
+    "hockey": {
+      "categories": [{ "name": "Field hockey in India", "depth": 2 }],
+      "sparql": "?item wdt:P106 wd:Q10843263; wdt:P27 wd:Q668.",
+      "skip": "ice hockey|roller hockey|\\(ice hockey\\)",
+      "leadMatch": "^(?!.*\\bfilm\\b).*\\bhockey\\b",
+      "props": ["P54", "P641", "P1532", "P1344", "P413", "P286", "P118"]
+    },
+    "festivals-india": {
+      "categories": [
+        { "name": "Hindu festivals", "depth": 1 },
+        { "name": "Religious festivals in India", "depth": 1 },
+        { "name": "Festivals in India", "depth": 1 }
+      ],
+      "skip": "film festival|music festival|literature festival|literary festival|lit fest|jazz|comic con|marathon|^Wedding of|\\(film\\)|\\(album\\)|\\(song\\)|\\(TV series\\)",
+      "leadMatch": "festival|celebrat|observ|ritual|worship",
+      "props": ["P17", "P140", "P2348", "P31", "P279"]
+    },
+    "world-geography": {
+      "sparql": "{ ?item wdt:P31 wd:Q3624078. } UNION { ?country wdt:P31 wd:Q3624078; wdt:P36 ?item. }",
+      "skip": "^(Taiwan|Kosovo|State of Palestine|Palestine|Western Sahara|Sahrawi Arab Democratic Republic|Israel|Jerusalem|East Jerusalem|Northern Cyprus|Abkhazia|South Ossetia|Transnistria|Somaliland)$",
+      "props": ["P36", "P30", "P38", "P37", "P1376", "P17", "P47", "P206", "P610"]
+    }
+  }
+}

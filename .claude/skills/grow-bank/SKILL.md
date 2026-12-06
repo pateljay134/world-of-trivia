@@ -5,11 +5,30 @@ description: Add new verified questions to the World of Trivia bank, or recheck 
 
 # Grow the question bank
 
-The pipeline writes candidates with sources, checks them with separate blind, fact and quality agents (with planted
-errors to test the checkers), repairs fixable ones once, re-fetches every quote, and only then merges questions into
-`bank/`. Rules for content: `docs/content-guide.md`. Steps in detail: `docs/pipeline.md`.
+Two pipelines, both ending in the same quote re-check, fame check, read-through and merge (`docs/pipeline.md`; rules
+for content: `docs/content-guide.md`):
+- **Bulk runs**, the default for new questions (request #27): code builds packs of Wikipedia sentences and Wikidata
+  claims, one-step agents write, blind-solve and check, and code checks spans, years, awards and numbers. No repair.
+- **Research runs** (`grow-bank` workflow): agents research with the page reader. Use them to rework seed ideas and
+  for facts bulk runs leave out (records, firsts, other numbers).
 
-## Steps
+## Bulk run
+
+1. Log the ask in `tracking/FEATURE_REQUESTS.md` if it is new.
+2. The topic needs an entry in `pipeline/subjects.json` (categories with depth, a Wikidata pattern binding `?item`, a
+   first-sentence test such as `\bGujarati\b`, extra Wikidata properties). Build and read its list:
+   `node tools/subjects.mjs --topic <id>`; check the top entries really belong to the topic.
+3. Plan, one run file under 500 KB (about 200 questions):
+   ```sh
+   node tools/bulk.mjs plan --run 2026-12-07-bulk3 --topic gujarati-cinema:40 --topic hockey:40 [--agent-type Explore]
+   ```
+4. Launch it by path: `Workflow({ scriptPath: "<repo>/.runs-raw/<run>/bulk.run.js" })`. On this Mac keep all agents
+   running at once, across workflows, at 5 or fewer.
+5. Save the returned JSON to `.runs-raw/<run>/result.json` and measure it:
+   `node tools/run-cost.mjs --dir <transcript dir> --result .runs-raw/<run>/result.json`.
+6. Then steps 6 to 10 below; ingest finds the run's `packs.json` by itself.
+
+## Research run
 
 1. Log the ask in `tracking/FEATURE_REQUESTS.md` if it is new.
 2. See what each topic needs: `node tools/bank.mjs stats`.
@@ -25,18 +44,21 @@ errors to test the checkers), repairs fixable ones once, re-fetches every quote,
 4. Launch the run by path, so the arguments are not pasted:
    `Workflow({ scriptPath: "<repo>/.runs-raw/<run>/grow-bank.run.js" })`. On this Mac keep the total number of agents
    running at once (all workflows together) at 5 or fewer.
-5. When it finishes, save the workflow's returned JSON to `.runs-raw/<run>/result.json`.
+5. When it finishes, save the workflow's returned JSON to `.runs-raw/<run>/result.json`. If the run was stopped
+   partway, rebuild its result from the journal instead (no agent runs again):
+   `node tools/replay.mjs --run <run> --journal <transcript dir>/journal.jsonl --out .runs-raw/<run>/result.json`
 6. Ingest from the run's journal (the transcript directory is printed when the workflow starts):
    `node tools/bank.mjs ingest --run <run> --journal <transcript dir>/journal.jsonl --result .runs-raw/<run>/result.json`
 7. Re-fetch every quote: `node tools/quotes.mjs --run <run>`. Then `node tools/fame.mjs --run <run>` and look at every
    question it flags as rated easier than its answer's fame allows.
-8. Read the review page with `npm run dev` running: http://127.0.0.1:8787/__review/<run>
-9. Merge and rebuild:
+8. Read every accepted question (the review page, with `npm run dev` running: http://127.0.0.1:8787/__review/<run>).
+9. Merge once (merge appends to `bank/rejected-index.json` and the run log every time it runs) and rebuild:
    ```sh
    node tools/bank.mjs merge --run <run>
    npm run pack && npm run build && npm test && npm run validate && npm run check
    ```
-10. Commit (the message ends with the Copilot trailer) and push with `tools/push.sh`.
+10. Commit (the message ends with the Copilot trailer) and push with `tools/push.sh`; wait for the deploy and run
+    `node tools/pages-check.mjs`.
 
 ## Never
 
