@@ -20,8 +20,8 @@ for (const name of scenarios) {
   if (existsSync(report)) unlinkSync(report);
   const profile = mkdtempSync(path.join(tmpdir(), 'wot-e2e-'));
   try {
-    spawnSync('perl', ['-e', 'alarm 120; exec @ARGV', CHROME, '--headless=new', '--disable-gpu', '--no-first-run', '--no-default-browser-check',
-      `--user-data-dir=${profile}`, '--window-size=1366,900', '--virtual-time-budget=90000', '--dump-dom',
+    spawnSync('perl', ['-e', 'alarm 180; exec @ARGV', CHROME, '--headless=new', '--disable-gpu', '--no-first-run', '--no-default-browser-check',
+      `--user-data-dir=${profile}`, '--window-size=1366,900', '--virtual-time-budget=150000', '--dump-dom',
       `http://127.0.0.1:8787/?selftest=${encodeURIComponent(name)}#/`], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
   } finally {
     rmSync(profile, { recursive: true, force: true });

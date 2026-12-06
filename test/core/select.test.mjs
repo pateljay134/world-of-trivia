@@ -249,6 +249,21 @@ test('the final comes from the chosen topic, or with auto from the one with most
   assert.ok(!off.warnings.some((w) => w.code === 'no-final'));
 });
 
+test('when the best topic for the final has nothing that fits, the next topic gives the final', () => {
+  const packs = fakePacks(ALL);
+  // Every delta question shares one subject, so once one is on a board no other delta question can be used, even
+  // though delta has the most unseen tier 4-5 questions.
+  const more = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => fakeQuestion('delta', 5, 10 + n));
+  const clash = Object.assign({}, packs, { delta: packs.delta.concat(more).map((q) => Object.assign({}, q, { subjects: ['test:same'] })) });
+  const auto = build(TWO_ROUNDS, clash);
+  assert.ok(auto.finalQ, 'a final is still chosen');
+  assert.notEqual(auto.questions[auto.finalQ].cat, 'delta');
+  assert.ok(!auto.warnings.some((w) => w.code === 'no-final'));
+  const fixed = build(Object.assign({}, TWO_ROUNDS, { final: { on: true, cat: 'delta' } }), clash);
+  assert.ok(fixed.finalQ, 'a chosen topic with nothing left still gets a final from another topic');
+  assert.ok(fixed.warnings.some((w) => w.code === 'final-moved' && w.from === 'delta'));
+});
+
 test('pickSwap never returns a question already shown or already in the game', () => {
   const packs = fakePacks(['alpha', 'beta', 'gamma'], 6);
   const config = Object.assign({}, ONE_ROUND, { rules: { swapsPerTile: 3 } });

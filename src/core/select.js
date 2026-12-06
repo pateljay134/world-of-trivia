@@ -195,26 +195,17 @@ function gameCats(cfg) {
 
 // 'auto' takes the game's category with the most never-shown tier 4-5 questions that are not on a board. Ties go to
 // the category that comes first in the rounds. Other packs are tried only when no game category has a question.
-function autoFinalCat(cfg, pool, tr) {
+// Topics for the final, best first: the game's own topics by unused hard questions, then every other topic.
+function finalCats(cfg, pool, tr) {
   const score = (cat) => {
     const all = TIERS.reduce((list, t) => list.concat(pool[cat][t]), []).filter((e) => !tr.ids.has(e.id));
     const hard = all.filter((e) => e.tier >= 4);
     return [hard.filter((e) => e.cls <= 2).length, hard.length, all.length];
   };
-  const ahead = (a, b) => (a[0] - b[0] || a[1] - b[1] || a[2] - b[2]) > 0;
-  let best = null;
-  let bestScore = [0, 0, 0];
-  const consider = (cat) => {
-    if (!has(pool, cat)) return;
-    const s = score(cat);
-    if (ahead(s, bestScore)) {
-      best = cat;
-      bestScore = s;
-    }
-  };
-  gameCats(cfg).forEach(consider);
-  if (!best) Object.keys(pool).forEach(consider);
-  return best;
+  const order = (a, b) => b.s[0] - a.s[0] || b.s[1] - a.s[1] || b.s[2] - a.s[2];
+  const rank = (cats) => cats.filter((cat) => has(pool, cat)).map((cat) => ({ cat, s: score(cat) })).filter((x) => x.s[2] > 0).sort(order).map((x) => x.cat);
+  const own = rank(gameCats(cfg));
+  return own.concat(rank(Object.keys(pool).filter((cat) => own.indexOf(cat) === -1)));
 }
 
 // The final asks a tier 4-5 question when one fits, else the hardest tier that has one.
@@ -325,8 +316,21 @@ export function buildBoards({ config, packs, history, today } = {}) {
 
   let finalQ = null;
   if (cfg.final.on) {
-    const cat = cfg.final.cat === 'auto' ? autoFinalCat(cfg, pool, tr) : cfg.final.cat;
-    const got = cat ? chooseFinal(pool, cat, tr, rnd) : null;
+    // The chosen topic (or the best stocked one) first, then the next, until one has a question that clashes with
+    // nothing on the boards: with few questions left in a topic, every one of them can share a subject or answer with
+    // a tile, and a game should never lose its final for that.
+    const ranked = finalCats(cfg, pool, tr);
+    const order = cfg.final.cat === 'auto' ? ranked : [cfg.final.cat].concat(ranked.filter((c) => c !== cfg.final.cat));
+    let got = null;
+    let cat = order[0] || null;
+    for (const c of order) {
+      got = chooseFinal(pool, c, tr, rnd);
+      if (got) {
+        if (cfg.final.cat !== 'auto' && c !== cfg.final.cat) warnings.push({ code: 'final-moved', from: cfg.final.cat, cat: c });
+        cat = c;
+        break;
+      }
+    }
     if (got) {
       take(tr, got);
       chosen.push(got);
