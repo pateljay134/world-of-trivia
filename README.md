@@ -32,10 +32,10 @@ Facts that change, such as records, carry an "as of" date and are checked again 
 
 ## Topics
 
-49 topics so far, in eight groups, with more added over time:
+50 topics so far, in eight groups, with more added over time:
 
 - **Films:** Bollywood across the decades, famous film lines, emoji movies, film titles in English, and Telugu, Tamil,
-  Malayalam, Kannada, Bengali and Marathi cinema.
+  Malayalam, Kannada, Bengali, Marathi and Gujarati cinema.
 - **TV and streaming:** Indian web series, Netflix originals, Indian TV shows, cartoons and comics.
 - **Music:** film songs, classical music and dance, indie, pop and folk.
 - **Sport:** cricket, tennis, badminton, chess, table tennis, hockey, football, kabaddi and kho kho, athletics,

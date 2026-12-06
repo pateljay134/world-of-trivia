@@ -63,9 +63,10 @@ Every fact in it is sourced.
 
 ## Film rules
 
-- A film's industry is its original language: Hindi films are Bollywood; Telugu, Tamil, Malayalam and Kannada films
-  belong to their own topics. Hindi remakes count as Bollywood; Hindi-dubbed releases of other-language films never
-  do. A film shot in several languages at the same time counts for each language it was shot in.
+- A film's industry is its original language: Hindi films are Bollywood; Telugu, Tamil, Malayalam, Kannada, Bengali,
+  Marathi and Gujarati films belong to their own topics. Hindi remakes count as Bollywood; Hindi-dubbed releases of
+  other-language films never do. A film shot in several languages at the same time counts for each language it was
+  shot in.
 - A film's year appears only when Wikipedia's year and the first theatrical release year in India agree. If they differ
   (a festival premiere one year, the cinema release the next), leave the year out.
 - Streaming shows name the platform where they first premiered, and any later move (*Little Things* started on Dice

@@ -573,6 +573,19 @@
       "hash": "27890aa7c69b",
       "newest": "2026-12-06"
     },
+    "gujarati-cinema": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
     "indian-tv": {
       "count": 10,
       "tiers": {
@@ -740,9 +753,9 @@
     }
   },
   "shared": {
-    "categories": "7caaef66906e",
+    "categories": "be9aac35e47f",
     "editions": "d5158e2310c0",
-    "art": "2839e3df61b2",
+    "art": "e891e7b57a00",
     "themes": "9ee95b5c8de2"
   }
 }

@@ -214,3 +214,19 @@ Personal details (local file paths) are removed from quotes.
   would be the best, but see if you can use some other model to perform better at this." Then: "If opus is best for
   such thing, sure we can keep opus". Kept on Opus 5.5, with less effort for the easier stages (see `DECISIONS.md`).
 - Status: in progress
+
+## 28. Add Gujarati cinema
+- Asked: 2026-12-06
+- Words: "To note, it has Telugu cinema, tamil, kannada, then why it does not have Gujarati movies upscale which is big
+  screen now and getting famous?"
+- Status: in progress (topic added 2026-12-06 with its own icon, Rani ki Vav in a film frame; it shows "Coming soon"
+  until the first bulk run fills it; it joins the Indian Cinema section in #26)
+
+## 29. A fun, animated World of Trivia logo
+- Asked: 2026-12-06
+- Words: "Also, can we have better trivia logo instead of this plain question mark ```<circle class="disc" cx="32"
+  cy="32" r="29"></circle>``` for trivia logo? Can we have some fun, live animated kind of better logo for world of
+  trivia?"
+- Status: built (2026-12-06): a globe whose meridians turn, a question mark that wobbles every few seconds, and a
+  spark in orbit; on the home page also an orbit track and two twinkling stars. Colours follow the theme, and it holds
+  still when the device asks for reduced motion.

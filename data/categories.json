@@ -454,6 +454,18 @@
       ]
     },
     {
+      "id": "gujarati-cinema", "code": "guj", "wave": 5,
+      "name": "Gujarati Cinema", "subtitle": "Films in Gujarati",
+      "blurb": "From the classics to Hellaro and Chhello Show.",
+      "domain": "film", "regions": ["IN"], "industry": "gu",
+      "formats": ["qa", "plot"], "art": "cinema-gujarati", "color": "#1f4fbf", "ink": "#ffffff",
+      "rules": [
+        "Films whose original language is Gujarati and that were made in India.",
+        "Remakes count in their own language. Dubbed versions never count.",
+        "Give a film's year only when Wikipedia's year and its first theatrical release year agree; otherwise leave the year out."
+      ]
+    },
+    {
       "id": "indian-tv", "code": "itv", "wave": 5,
       "name": "Indian TV Shows", "subtitle": "Serials, reality shows and Doordarshan classics",
       "blurb": "From Hum Log and Ramayan to KBC, Taarak Mehta and Indian Idol.",
