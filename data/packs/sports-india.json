@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "cat": "sports-india",
+  "count": 9,
+  "questions": [
+    {
+      "id": "spo-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which shooter won the 10-metre air rifle at Beijing 2008, giving India its first individual Olympic gold?",
+      "a": "Abhinav Bindra",
+      "alt": [
+        "Bindra"
+      ],
+      "hint": "He was born in Dehradun.",
+      "note": "He had already won the 10 m air rifle world title in 2006.",
+      "subjects": [
+        "wd:Q320610"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Abhinav_Bindra"
+    },
+    {
+      "id": "spo-0002",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which city hosted the 2010 Commonwealth Games?",
+      "a": "Delhi",
+      "alt": [
+        "New Delhi"
+      ],
+      "hint": "The athletes' village was built along the east bank of the Yamuna.",
+      "note": "The Games mascot was Shera, a tiger character.",
+      "subjects": [
+        "wd:Q695233"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/2010_Commonwealth_Games"
+    },
+    {
+      "id": "spo-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "At the Sydney 2000 Olympics, which weightlifter became India's first female Olympic medallist?",
+      "a": "Karnam Malleswari",
+      "alt": [
+        "Malleswari",
+        "Karnam Malleshwari",
+        "Malleshwari"
+      ],
+      "hint": "She comes from Voosavanipeta, a village in Andhra Pradesh.",
+      "note": "Her bronze was India's only medal at the Sydney Games.",
+      "subjects": [
+        "wd:Q467327"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Karnam_Malleswari"
+    },
+    {
+      "id": "spo-0004",
+      "tier": 3,
+      "format": "qa",
+      "q": "At the 1952 Helsinki Games, which bantamweight wrestler won India's first individual Olympic medal after Independence?",
+      "a": "K. D. Jadhav",
+      "alt": [
+        "Khashaba Dadasaheb Jadhav",
+        "Khashaba Jadhav",
+        "KD Jadhav"
+      ],
+      "hint": "Nicknamed the 'Pocket Dynamo', he came from Maharashtra's Satara district.",
+      "note": "Four years earlier, at the 1948 London Olympics, he had finished sixth in the flyweight class.",
+      "subjects": [
+        "wd:Q3177430"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/K._D._Jadhav"
+    },
+    {
+      "id": "spo-0005",
+      "tier": 3,
+      "format": "qa",
+      "q": "In 2005, which driver became the first Indian to race in Formula One, with the Jordan team?",
+      "a": "Narain Karthikeyan",
+      "alt": [
+        "Karthikeyan"
+      ],
+      "hint": "He was born in Coimbatore.",
+      "note": "He later raced for the Spanish team HRT in 2011 and 2012.",
+      "subjects": [
+        "wd:Q82936"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Narain_Karthikeyan"
+    },
+    {
+      "id": "spo-0006",
+      "tier": 4,
+      "format": "qa",
+      "q": "Before he wrestled in WWE as Veer Mahaan, Rinku Singh played which sport professionally in the United States?",
+      "a": "Baseball",
+      "alt": [],
+      "hint": "Disney's film Million Dollar Arm is based on his story and Dinesh Patel's.",
+      "note": "He was signed by the Pittsburgh Pirates after winning a pitching contest on a TV reality show.",
+      "subjects": [
+        "wd:Q7335063",
+        "sport:baseball"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Rinku_Singh_(baseball)"
+    },
+    {
+      "id": "spo-0007",
+      "tier": 4,
+      "format": "qa",
+      "q": "At Glasgow 2014, who partnered Dipika Pallikal to win India's first Commonwealth Games squash medal, a doubles gold?",
+      "a": "Joshna Chinappa",
+      "alt": [
+        "Joshana Chinappa",
+        "Joshna Chinnappa"
+      ],
+      "hint": "Like her partner, she is from Chennai.",
+      "note": "In the final they beat England's top seeds, Jenny Duncalf and Laura Massaro.",
+      "subjects": [
+        "wd:Q6289572"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.thehindu.com/sport/other-sports/Joshana-Chinappa-Dipika-Pallikal-win-squash-gold-at-CWG/article60344449.ece"
+    },
+    {
+      "id": "spo-0008",
+      "tier": 5,
+      "format": "qa",
+      "q": "Who led the 1965 Indian expedition that put nine climbers on the summit of Mount Everest?",
+      "a": "Mohan Singh Kohli",
+      "alt": [
+        "M. S. Kohli",
+        "Captain M. S. Kohli",
+        "Commander Kohli"
+      ],
+      "hint": "At the time he was a lieutenant commander in the Indian Navy.",
+      "note": "A. S. Cheema and Nawang Gombu were the team's first pair on top, on 20 May 1965.",
+      "subjects": [
+        "wd:Q6893596",
+        "wd:Q66306770"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Mohan_Singh_Kohli"
+    },
+    {
+      "id": "spo-0009",
+      "tier": 5,
+      "format": "qa",
+      "q": "At Paris 2024, which archer partnered Dhiraj Bommadevara in India's first Olympic archery medal match?",
+      "a": "Ankita Bhakat",
+      "alt": [
+        "Ankita Bhagat"
+      ],
+      "hint": "She is from Kolkata.",
+      "note": "They lost the mixed team bronze-medal match to the USA's Casey Kaufhold and Brady Ellison and finished fourth.",
+      "subjects": [
+        "wd:Q56651204"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Ankita_Bhakat"
+    }
+  ]
+}

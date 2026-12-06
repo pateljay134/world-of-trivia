@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "cat": "athletics",
+  "count": 10,
+  "questions": [
+    {
+      "id": "ath-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which javelin thrower won India's first Olympic gold medal in athletics, at the Tokyo 2020 Games?",
+      "a": "Neeraj Chopra",
+      "alt": [
+        "Neeraj"
+      ],
+      "hint": "He is from a village in Panipat district, Haryana.",
+      "note": "His winning throw was 87.58 m, and he took silver at the 2024 Olympics.",
+      "subjects": [
+        "wd:Q24955843",
+        "event:tokyo-2020-olympics"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.olympedia.org/athletes/143754"
+    },
+    {
+      "id": "ath-0002",
+      "tier": 1,
+      "format": "qa",
+      "q": "Who ran 100 metres in a world-record 9.58 seconds at the 2009 World Championships in Berlin?",
+      "a": "Usain Bolt",
+      "alt": [
+        "Bolt"
+      ],
+      "hint": "He represented Jamaica.",
+      "note": "His 9.58 is still the world record, and he also set a 200 m world record of 19.19 seconds at those championships.",
+      "subjects": [
+        "wd:Q1189",
+        "event:2009-world-athletics-championships"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-06-06",
+      "src": "https://www.olympedia.org/athletes/105512"
+    },
+    {
+      "id": "ath-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Indian hurdler lost out on an Olympic bronze by just 0.01 seconds at Los Angeles in 1984?",
+      "a": "P. T. Usha",
+      "alt": [
+        "PT Usha",
+        "P.T. Usha",
+        "Usha"
+      ],
+      "hint": "Fans called her the 'Payyoli Express'.",
+      "note": "The bronze was decided by a photo finish, and she is said to have forgotten to dip at the line.",
+      "subjects": [
+        "wd:Q3284484",
+        "event:1984-los-angeles-olympics"
+      ],
+      "added": "2026-12-06",
+      "src": "https://indianathletics.in/payyoli-express-pt-usha/"
+    },
+    {
+      "id": "ath-0004",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Indian sprinter was popularly known as 'The Flying Sikh'?",
+      "a": "Milkha Singh",
+      "alt": [
+        "Milkha"
+      ],
+      "hint": "Farhan Akhtar played him in a biopic.",
+      "note": "He won the 440 yards at the 1958 British Empire and Commonwealth Games.",
+      "subjects": [
+        "wd:Q269014"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.olympedia.org/athletes/71424"
+    },
+    {
+      "id": "ath-0005",
+      "tier": 3,
+      "format": "qa",
+      "q": "In 2003, which long jumper became the first Indian to win a medal at the World Championships in Athletics?",
+      "a": "Anju Bobby George",
+      "alt": [
+        "Anju George",
+        "Anju"
+      ],
+      "hint": "She was born near Changanassery in Kerala.",
+      "note": "Her bronze-winning jump in Paris measured 6.70 m, and she finished fifth at the 2004 Athens Olympics.",
+      "subjects": [
+        "wd:Q465054",
+        "event:2003-world-athletics-championships"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.olympedia.org/athletes/106534"
+    },
+    {
+      "id": "ath-0006",
+      "tier": 4,
+      "format": "qa",
+      "q": "Adidas's 2004 'Impossible is Nothing' campaign featured David Beckham, Muhammad Ali and which marathon runner from Punjab?",
+      "a": "Fauja Singh",
+      "alt": [
+        "Fauja"
+      ],
+      "hint": "He ran his first marathon, in London in 2000, at a claimed age of 89.",
+      "note": "In 2011 he reportedly became the first person over 100 to finish a marathon, in Toronto.",
+      "subjects": [
+        "wd:Q888234",
+        "brand:adidas-impossible-is-nothing"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Fauja_Singh"
+    },
+    {
+      "id": "ath-0007",
+      "tier": 4,
+      "format": "qa",
+      "q": "In 1954, who became the first person to run a mile in under four minutes?",
+      "a": "Roger Bannister",
+      "alt": [
+        "Sir Roger Bannister",
+        "Bannister"
+      ],
+      "hint": "He was an English medical student who later became a neurologist.",
+      "note": "He ran 3 minutes 59.4 seconds at Iffley Road, Oxford, on 6 May 1954, and the record lasted just 46 days.",
+      "subjects": [
+        "wd:Q319351"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.bbc.co.uk/sport/athletics/43273249"
+    },
+    {
+      "id": "ath-0008",
+      "tier": 4,
+      "format": "qa",
+      "q": "Who won the marathon at the 1960 Rome Olympics while running barefoot?",
+      "a": "Abebe Bikila",
+      "alt": [
+        "Bikila",
+        "Abebe"
+      ],
+      "hint": "He was Ethiopian and won the Olympic marathon again in 1964.",
+      "note": "New shoes he bought in Rome gave him blisters, so he raced without them.",
+      "subjects": [
+        "wd:Q52596",
+        "event:1960-rome-olympics"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.olympedia.org/athletes/67392"
+    },
+    {
+      "id": "ath-0009",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Odisha sprinter ran 10.26 seconds at the 2016 Federation Cup to set a new Indian 100 m record?",
+      "a": "Amiya Kumar Mallick",
+      "alt": [
+        "Amiya Mallick",
+        "Amiya Kumar Mallik"
+      ],
+      "hint": "In 2014 he trained in Jamaica under Glen Mills, the coach of Usain Bolt.",
+      "note": "He beat the old national record of 10.30 seconds in the semi-finals.",
+      "subjects": [
+        "wd:Q24951621"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-06-06",
+      "src": "https://www.news18.com/news/india/orissa-sprinter-amiya-mallick-to-train-under-usain-bolts-coach-660287.html"
+    },
+    {
+      "id": "ath-0010",
+      "tier": 5,
+      "format": "qa",
+      "q": "In 1965, which Kolar-born sprinter received the Arjuna Award?",
+      "a": "Kenneth Powell",
+      "alt": [
+        "Ken Powell",
+        "Kenny Powell",
+        "Kenneth Lawrence Powell"
+      ],
+      "hint": "He was known as 'The Gentleman Sprinter'.",
+      "note": "He ran the 100 m and 200 m for India at the 1964 Tokyo Olympics.",
+      "subjects": [
+        "wd:Q16105455",
+        "award:arjuna-award"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.olympedia.org/athletes/71403"
+    }
+  ]
+}

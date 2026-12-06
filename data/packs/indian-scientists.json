@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "cat": "indian-scientists",
+  "count": 9,
+  "questions": [
+    {
+      "id": "isc-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Indian physicist won the 1930 Nobel Prize in Physics for his work on the scattering of light?",
+      "a": "C. V. Raman",
+      "alt": [
+        "C V Raman",
+        "CV Raman",
+        "Chandrasekhara Venkata Raman",
+        "Sir C. V. Raman",
+        "Raman"
+      ],
+      "hint": "India's National Science Day, 28 February, marks his discovery.",
+      "note": "He made the discovery with his student K. S. Krishnan; the phenomenon is now called the Raman effect.",
+      "subjects": [
+        "wd:Q60429",
+        "wd:Q466824"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.nobelprize.org/prizes/physics/1930/summary/"
+    },
+    {
+      "id": "isc-0002",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which aerospace engineer was popularly known as the 'Missile Man of India'?",
+      "a": "A. P. J. Abdul Kalam",
+      "alt": [
+        "APJ Abdul Kalam",
+        "A P J Abdul Kalam",
+        "Abdul Kalam",
+        "Avul Pakir Jainulabdeen Abdul Kalam",
+        "Kalam"
+      ],
+      "hint": "He was born and raised in Rameswaram, Tamil Nadu.",
+      "note": "He worked mainly at DRDO and ISRO, where he helped lay the foundation of India's rocket launch systems.",
+      "subjects": [
+        "wd:Q9513"
+      ],
+      "added": "2026-12-06",
+      "src": "https://indianexpress.com/article/india/india-others/former-president-abdul-kalam-passed-away-following-sudden-illness/"
+    },
+    {
+      "id": "isc-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Indian mathematician is the number 1729 popularly named after?",
+      "a": "Srinivasa Ramanujan",
+      "alt": [
+        "Ramanujan",
+        "S. Ramanujan"
+      ],
+      "hint": "India's National Mathematics Day, 22 December, falls on his birthday.",
+      "note": "G. H. Hardy called his taxi's number, 1729, a dull one; Ramanujan replied that it is the smallest number expressible as the sum of two cubes in two different ways.",
+      "subjects": [
+        "wd:Q83163",
+        "wd:Q825176"
+      ],
+      "added": "2026-12-06",
+      "src": "https://indianexpress.com/article/lifestyle/life-style/a-passage-to-infinity-the-untold-story-of-srinivasa-ramanujan/"
+    },
+    {
+      "id": "isc-0004",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which ancient Indian astronomer wrote that the Earth rotates on its axis, making the stars appear to move?",
+      "a": "Aryabhata",
+      "alt": [
+        "Aryabhatta",
+        "Aryabhata I",
+        "Āryabhaṭa"
+      ],
+      "hint": "India's first satellite, launched in 1975, was named after him.",
+      "note": "Later commentators found the idea so hard to accept that many changed his text.",
+      "subjects": [
+        "wd:Q11359",
+        "wd:Q19706"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Aryabhata"
+    },
+    {
+      "id": "isc-0005",
+      "tier": 3,
+      "format": "qa",
+      "q": "The subatomic particles called bosons are named after which Indian physicist?",
+      "a": "Satyendra Nath Bose",
+      "alt": [
+        "S. N. Bose",
+        "SN Bose",
+        "Satyendranath Bose",
+        "Satyendra Bose"
+      ],
+      "hint": "Albert Einstein translated his paper into German and submitted it to a journal for him.",
+      "note": "The word 'boson' was coined by the physicist Paul Dirac.",
+      "subjects": [
+        "wd:Q45789",
+        "wd:Q43101"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.bbc.co.uk/news/magazine-18708741"
+    },
+    {
+      "id": "isc-0006",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which DRDO scientist was the project director of India's Agni-IV missile?",
+      "a": "Tessy Thomas",
+      "alt": [],
+      "hint": "She comes from Alappuzha in Kerala.",
+      "note": "The media nicknamed her India's 'Missile Woman' and 'Agniputri'.",
+      "subjects": [
+        "wd:Q3521524",
+        "wd:Q3523231"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Tessy_Thomas"
+    },
+    {
+      "id": "isc-0007",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which 7th-century Indian mathematician's treatise set out rules for arithmetic with zero and negative numbers?",
+      "a": "Brahmagupta",
+      "alt": [],
+      "hint": "He wrote his main treatise at Bhillamala, today's Bhinmal in Rajasthan.",
+      "note": "That treatise, the Brahmasphutasiddhanta, dates from 628 CE; it even said zero divided by zero is zero, a rule now known to be wrong.",
+      "subjects": [
+        "wd:Q202943",
+        "wd:Q1290001"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Brahmagupta"
+    },
+    {
+      "id": "isc-0008",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which physicist founded Chennai's Institute of Mathematical Sciences, inaugurated in 1962?",
+      "a": "Alladi Ramakrishnan",
+      "alt": [
+        "A. Ramakrishnan"
+      ],
+      "hint": "His father was a lawyer who helped draft the Constitution of India.",
+      "note": "The institute, also called Matscience, was inaugurated by Subrahmanyan Chandrasekhar of the University of Chicago.",
+      "subjects": [
+        "wd:Q4730272",
+        "wd:Q3530296"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Alladi_Ramakrishnan"
+    },
+    {
+      "id": "isc-0009",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which Indian-American computer architect, a co-inventor of USB, did an Intel TV advert portray as a 'rock star'?",
+      "a": "Ajay Bhatt",
+      "alt": [
+        "Ajay V. Bhatt"
+      ],
+      "hint": "He studied electrical engineering at the Maharaja Sayajirao University of Baroda.",
+      "note": "Actor Sunil Narkar played him in the advert. He says an Intel boss once told him to stop working on USB because it would never take off.",
+      "subjects": [
+        "wd:Q2671553",
+        "wd:Q42378"
+      ],
+      "added": "2026-12-06",
+      "src": "https://edition.cnn.com/2010/TECH/02/04/ajay.bhatt.usb.inventor/index.html"
+    }
+  ]
+}

@@ -1,0 +1,1049 @@
+{
+  "category": "badminton",
+  "next": 11,
+  "questions": [
+    {
+      "id": "bad-0001",
+      "cat": "badminton",
+      "tier": 1,
+      "format": "qa",
+      "q": "At the 2016 Rio Olympics, which badminton player became India's first female Olympic silver medallist?",
+      "a": "P. V. Sindhu",
+      "alt": [
+        "PV Sindhu",
+        "P.V. Sindhu",
+        "Sindhu",
+        "Pusarla Venkata Sindhu"
+      ],
+      "options": [],
+      "hint": "She was born in Hyderabad in 1995.",
+      "note": "Spain's Carolina Marín beat her in the final; she won bronze at Tokyo 2020 as well.",
+      "subjects": [
+        "wd:Q448360",
+        "wd:Q25301483"
+      ],
+      "angle": "Olympic first: silver medal",
+      "time": {
+        "kind": "stable",
+        "why": "A first set at the 2016 Olympics; it cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Sindhu became the first Indian woman to win an Olympic silver medal",
+          "url": "https://en.wikipedia.org/wiki/P._V._Sindhu",
+          "rev": 1389562058,
+          "quote": "she clinched the silver medal, creating history as India's youngest individual Olympic medallist and the first Indian woman to bag an Olympic silver medal"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: first Indian woman to win Olympic silver",
+          "url": "https://indianexpress.com/sports/rio-2016-olympics/pv-sindhu-silver-medal-india-final-father-ramana-parents-result-highlights-2985915/",
+          "quote": "became the first Indian woman player to clinch a Silver in the Olympics"
+        },
+        {
+          "field": "q",
+          "claim": "The medal came at the 2016 Rio Olympics",
+          "url": "https://en.wikipedia.org/wiki/P._V._Sindhu",
+          "rev": 1389562058,
+          "quote": "She represented India at the 2016 Rio Olympics"
+        },
+        {
+          "field": "a",
+          "claim": "Sindhu won women's singles silver at the 2016 Olympics",
+          "url": "https://www.olympedia.org/athletes/130550",
+          "quote": "2016 Summer Olympics Badminton IND P. V. Sindhu Singles, Women (Olympic) 2 Silver"
+        },
+        {
+          "field": "hint",
+          "claim": "Sindhu was born in Hyderabad in 1995",
+          "url": "https://www.olympedia.org/athletes/130550",
+          "quote": "Born 5 July 1995 in Hyderabad, Telangana"
+        },
+        {
+          "field": "hint",
+          "claim": "Second source for her 1995 birth",
+          "url": "https://en.wikipedia.org/wiki/P._V._Sindhu",
+          "rev": 1389562058,
+          "quote": "Pusarla Venkata Sindhu was born on 5 July 1995"
+        },
+        {
+          "field": "note",
+          "claim": "Spain's Carolina Marín beat her in the final",
+          "url": "https://en.wikipedia.org/wiki/P._V._Sindhu",
+          "rev": 1389562058,
+          "quote": "She won the silver medal after losing out to Spain's Carolina Marín"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: Marín won the Rio final",
+          "url": "https://www.thehindu.com/sport/other-sports/sindhu-settles-for-silver-at-rio-olympics/article14580441.ece",
+          "quote": "P.V. Sindhu’s bold shot at the Olympic gold was competently handled by two-time World Champion Carolina Marin, as the Spaniard prevailed 19-21, 21-12, 21-15"
+        },
+        {
+          "field": "note",
+          "claim": "Sindhu won bronze at Tokyo 2020",
+          "url": "https://en.wikipedia.org/wiki/P._V._Sindhu",
+          "rev": 1389562058,
+          "quote": "She made her second consecutive Olympic appearance at the 2020 Tokyo Olympics and won a bronze medal"
+        },
+        {
+          "field": "note",
+          "claim": "Second source for the 2020 bronze",
+          "url": "https://www.olympedia.org/athletes/130550",
+          "quote": "2020 Summer Olympics Badminton IND P. V. Sindhu Singles, Women (Olympic) 3 Bronze"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "1fa9bdebb95420cc"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "bad-0002",
+      "cat": "badminton",
+      "tier": 2,
+      "format": "qa",
+      "q": "In 2022, India's men beat Indonesia 3–0 in Bangkok to win which badminton team trophy for the first time?",
+      "a": "Thomas Cup",
+      "alt": [
+        "The Thomas Cup"
+      ],
+      "options": [],
+      "hint": "Its women's counterpart is the Uber Cup.",
+      "note": "Indonesia, the defending champions, had won the trophy 14 times before that 2022 final.",
+      "subjects": [
+        "wd:Q1194788",
+        "wd:Q110369475"
+      ],
+      "angle": "team trophy: India's first title",
+      "time": {
+        "kind": "stable",
+        "why": "India's first title came in 2022; that cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "India beat Indonesia 3-0 in the 2022 final for their first title",
+          "url": "https://en.wikipedia.org/wiki/2022_Thomas_%26_Uber_Cup",
+          "rev": 1285720209,
+          "quote": "The men's event finals was between Indonesia and India. India won 3–0 for their first title."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: final in Bangkok on 15 May 2022, won 3-0",
+          "url": "https://www.thehindu.com/sport/other-sports/thomas-cup-2022-finals-india-beat-indonesia-win-first-thomas-cup/article65416427.ece",
+          "quote": "India took on 14-time winners Indonesia in the final of the Thomas Cup in Bangkok on May 15, 2022 and lifted the title defeating the defending champions by 3-0."
+        },
+        {
+          "field": "a",
+          "claim": "The trophy was the Thomas Cup, won for the first time",
+          "url": "https://www.thehindu.com/sport/other-sports/thomas-cup-2022-finals-india-beat-indonesia-win-first-thomas-cup/article65416427.ece",
+          "quote": "India’s men’s badminton team wins Thomas Cup title for first time ever with stunning 3-0 win over powerhouse Indonesia in final"
+        },
+        {
+          "field": "a",
+          "claim": "Second source: maiden Thomas Cup title",
+          "url": "https://sportstar.thehindu.com/badminton/india-wins-first-thomas-cup-title-beats-indonesia-3-0/article38492127.ece",
+          "quote": "India won its maiden Thomas Cup title on Sunday, beating 14-time champion Indonesia 3-0 in the final in Bangkok."
+        },
+        {
+          "field": "hint",
+          "claim": "The Uber Cup is the women's world team championship",
+          "url": "https://en.wikipedia.org/wiki/Thomas_Cup",
+          "rev": 1388450408,
+          "quote": "the women's world team championship, the Uber Cup"
+        },
+        {
+          "field": "hint",
+          "claim": "The Uber Cup runs alongside the Thomas Cup",
+          "url": "https://en.wikipedia.org/wiki/Thomas_Cup",
+          "rev": 1388450408,
+          "quote": "is played concurrently with the final phase of the world women's team championships, the Uber Cup"
+        },
+        {
+          "field": "note",
+          "claim": "Indonesia were 14-time winners and defending champions",
+          "url": "https://www.thehindu.com/sport/other-sports/thomas-cup-2022-finals-india-beat-indonesia-win-first-thomas-cup/article65416427.ece",
+          "quote": "India took on 14-time winners Indonesia in the final of the Thomas Cup in Bangkok on May 15, 2022 and lifted the title defeating the defending champions by 3-0."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: 14-time champion Indonesia",
+          "url": "https://sportstar.thehindu.com/badminton/india-wins-first-thomas-cup-title-beats-indonesia-3-0/article38492127.ece",
+          "quote": "India won its maiden Thomas Cup title on Sunday, beating 14-time champion Indonesia 3-0 in the final in Bangkok."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "3990ce6cdb6d53c2"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "bad-0003",
+      "cat": "badminton",
+      "tier": 3,
+      "format": "qa",
+      "q": "In 1980, which player became the first Indian to win the men's singles title at the All England Championships?",
+      "a": "Prakash Padukone",
+      "alt": [
+        "Padukone"
+      ],
+      "options": [],
+      "hint": "He was born in Bangalore.",
+      "note": "He beat Indonesia's Liem Swie King in the final. He later co-founded Olympic Gold Quest with Geet Sethi.",
+      "subjects": [
+        "wd:Q1391342",
+        "wd:Q2647718"
+      ],
+      "angle": "All England first",
+      "time": {
+        "kind": "stable",
+        "why": "A first set in 1980; it cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "In 1980 Padukone became the first Indian to win the All England",
+          "url": "https://en.wikipedia.org/wiki/Prakash_Padukone",
+          "rev": 1385069673,
+          "quote": "He was ranked World No. 1 in 1980 and the same year he became the first Indian to win the All England Open"
+        },
+        {
+          "field": "a",
+          "claim": "The title was the men's singles",
+          "url": "https://en.wikipedia.org/wiki/Prakash_Padukone",
+          "rev": 1385069673,
+          "quote": "became the first Indian to win the men's singles title at the All England Championship"
+        },
+        {
+          "field": "a",
+          "claim": "Second source: first Indian All England champion in 1980",
+          "url": "https://sportstar.thehindu.com/aces-awards/sportstar-aces-awards-prakash-padukone-lifetime-achievement-award/article26272297.ece",
+          "quote": "became the first Indian to win the All England Championships in 1980."
+        },
+        {
+          "field": "a",
+          "claim": "The Sportstar article is about Prakash Padukone",
+          "url": "https://sportstar.thehindu.com/aces-awards/sportstar-aces-awards-prakash-padukone-lifetime-achievement-award/article26272297.ece",
+          "quote": "Sportstar Aces Awards: Badminton legend Prakash Padukone wins Lifetime Achievement Award"
+        },
+        {
+          "field": "hint",
+          "claim": "Padukone was born in Bangalore",
+          "url": "https://en.wikipedia.org/wiki/Prakash_Padukone",
+          "rev": 1385069673,
+          "quote": "Padukone was born on 10 June 1955 in Bangalore in Karnataka"
+        },
+        {
+          "field": "note",
+          "claim": "He beat Liem Swie King of Indonesia in the final",
+          "url": "https://en.wikipedia.org/wiki/Prakash_Padukone",
+          "rev": 1385069673,
+          "quote": "with a victory over Indonesia's Liem Swie King"
+        },
+        {
+          "field": "note",
+          "claim": "He co-founded Olympic Gold Quest with Geet Sethi",
+          "url": "https://sportstar.thehindu.com/aces-awards/sportstar-aces-awards-prakash-padukone-lifetime-achievement-award/article26272297.ece",
+          "quote": "As co-founder, with Geet Sethi, of the Olympic Gold Quest, Padukone supports more than 150 Indian athletes."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: co-founder of Olympic Gold Quest",
+          "url": "https://en.wikipedia.org/wiki/Prakash_Padukone",
+          "rev": 1385069673,
+          "quote": "He is one of the co-founders of Olympic Gold Quest"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "ae29b1e4e79fef56"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "bad-0004",
+      "cat": "badminton",
+      "tier": 4,
+      "format": "qa",
+      "q": "At the Asian Games held in Hangzhou in 2023, which men's doubles pair won India's first-ever badminton gold at the Games?",
+      "a": "Satwiksairaj Rankireddy and Chirag Shetty",
+      "alt": [
+        "Satwik and Chirag",
+        "Satwik-Chirag",
+        "Satwiksairaj Rankireddy & Chirag Shetty",
+        "Chirag Shetty and Satwiksairaj Rankireddy",
+        "Rankireddy and Shetty"
+      ],
+      "options": [],
+      "hint": "That same month they became the first Indian pair ranked world No. 1.",
+      "note": "They beat South Korea's Choi Solgyu and Kim Wonho 21–18, 21–16 in the final.",
+      "subjects": [
+        "wd:Q27907566",
+        "wd:Q27783191",
+        "wd:Q79742516"
+      ],
+      "angle": "Asian Games first gold",
+      "time": {
+        "kind": "stable",
+        "why": "A first set in 2023; it cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Satwik and Chirag won India's first-ever Asian Games badminton gold",
+          "url": "https://www.thehindu.com/sport/other-sports/asian-games-badminton-satwik-and-chirag-achieve-crowing-glory-with-doubles-gold/article67392313.ece",
+          "quote": "Star men's doubles pair of Satwiksairaj Rankireddy and Chirag Shetty earned India's first-ever badminton gold medal at the Asian Games"
+        },
+        {
+          "field": "q",
+          "claim": "It happened in Hangzhou in October 2023",
+          "url": "https://www.thehindu.com/sport/other-sports/asian-games-badminton-satwik-and-chirag-achieve-crowing-glory-with-doubles-gold/article67392313.ece",
+          "quote": "Updated - October 07, 2023 06:12 pm IST - Hangzhou"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: first-ever Asian Games badminton gold",
+          "url": "https://sportstar.thehindu.com/asian-games/satwiksairaj-rankireddy-chirag-shetty-win-gold-medal-asian-games-2023-men-doubles-final-hangzhou-2022-details-updates/article67392070.ece",
+          "quote": "How Satwik-Chirag helped India to its first-ever badminton gold at Asian Games"
+        },
+        {
+          "field": "q",
+          "claim": "Second source for Hangzhou, 2023",
+          "url": "https://sportstar.thehindu.com/asian-games/satwiksairaj-rankireddy-chirag-shetty-win-gold-medal-asian-games-2023-men-doubles-final-hangzhou-2022-details-updates/article67392070.ece",
+          "quote": "Updated : Oct 07, 2023 23:21 IST , Hangzhou, China"
+        },
+        {
+          "field": "a",
+          "claim": "They are the first Indians to win Asian Games badminton gold",
+          "url": "https://en.wikipedia.org/wiki/Satwiksairaj_Rankireddy",
+          "rev": 1387752518,
+          "quote": "They are also the first Indians to win a gold medal at the Asian Games in badminton"
+        },
+        {
+          "field": "hint",
+          "claim": "They became the first Indian pair ranked world No. 1",
+          "url": "https://www.hindustantimes.com/sports/badminton/satwiksairaj-rankireddy-and-chirag-shetty-become-world-no-1-101696936561100.html",
+          "quote": "Satwiksairaj Rankireddy and Chirag Shetty became the first Indian pair, across all three doubles categories, to be ranked No.1 in the world"
+        },
+        {
+          "field": "hint",
+          "claim": "The ranking came in October 2023, the same month",
+          "url": "https://www.hindustantimes.com/sports/badminton/satwiksairaj-rankireddy-and-chirag-shetty-become-world-no-1-101696936561100.html",
+          "quote": "Updated on: Oct 10, 2023"
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: only Indian doubles pair to reach No. 1",
+          "url": "https://en.wikipedia.org/wiki/Satwiksairaj_Rankireddy",
+          "rev": 1387752518,
+          "quote": "Rankireddy and Shetty are the only Indian doubles pair to reach number 1 in the world ranking"
+        },
+        {
+          "field": "note",
+          "claim": "They beat South Korea's Choi Solgyu and Kim Wonho in the final",
+          "url": "https://www.thehindu.com/sport/other-sports/asian-games-badminton-satwik-and-chirag-achieve-crowing-glory-with-doubles-gold/article67392313.ece",
+          "quote": "with a straight-game win over South Korea's Choi Solgyu and Kim Wonho here on Sunday"
+        },
+        {
+          "field": "note",
+          "claim": "The final score was 21-18, 21-16",
+          "url": "https://sportstar.thehindu.com/asian-games/satwiksairaj-rankireddy-chirag-shetty-win-gold-medal-asian-games-2023-men-doubles-final-hangzhou-2022-details-updates/article67392070.ece",
+          "quote": "defeated Republic of Korea’s Choi Solgyu and Kim Wonho 21-18, 21-16 in 57 minutes in the men’s doubles final"
+        },
+        {
+          "field": "note",
+          "claim": "Second source for the score",
+          "url": "https://www.thehindu.com/sport/other-sports/asian-games-badminton-satwik-and-chirag-achieve-crowing-glory-with-doubles-gold/article67392313.ece",
+          "quote": "extended their sensational run with a 21-18 21-16 win over Choi and Kim"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "d6186a2c2741f337"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "bad-0005",
+      "cat": "badminton",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which player held India's national men's singles badminton crown for eight consecutive years, from 1980 through 1987?",
+      "a": "Syed Modi",
+      "alt": [],
+      "options": [],
+      "hint": "An annual international tournament in Lucknow is named after him.",
+      "note": "He also won the men's singles gold at the 1982 Commonwealth Games.",
+      "subjects": [
+        "wd:Q1293263"
+      ],
+      "angle": "national title streak",
+      "time": {
+        "kind": "stable",
+        "why": "A completed run of titles from 1980 to 1987."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Syed Modi won the national championship every year from 1980 to 1987, eight in a row",
+          "url": "https://en.wikipedia.org/wiki/Syed_Modi",
+          "rev": 1385109327,
+          "quote": "Syed Modi went on to win the national badminton championship every single year between 1980 and 1987 (eight times in a row)"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: eight national titles from 1980 to 1987",
+          "url": "https://sports.ndtv.com/badminton/shot-dead-at-25-the-unsolved-mystery-of-indias-sporting-icon-syed-modis-death-11893684",
+          "quote": "Modi, whose real surname 'Mehdi' was incorrectly written as 'Modi' during early school enrolment, went on to win eight National Badminton Championship titles from 1980 to 1987."
+        },
+        {
+          "field": "a",
+          "claim": "Third source: eight national titles",
+          "url": "https://timesofindia.indiatimes.com/city/lucknow/syed-modi-international-a-spirit-waiting-to-rise-again/articleshow/125541084.cms",
+          "quote": "Syed Modi's eight national titles and his Commonwealth Games gold made him a household name."
+        },
+        {
+          "field": "a",
+          "claim": "He was a national champion for 1980 to 1987",
+          "url": "https://en.wikipedia.org/wiki/Syed_Modi",
+          "rev": 1385109327,
+          "quote": "eight-time National Badminton champion (1980–1987)"
+        },
+        {
+          "field": "hint",
+          "claim": "A tournament named after him is held every year in Lucknow",
+          "url": "https://timesofindia.indiatimes.com/city/lucknow/syed-modi-international-a-spirit-waiting-to-rise-again/articleshow/125541084.cms",
+          "quote": "The Syed Modi International Badminton Championships, held every year in Lucknow"
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: annual tournament in Lucknow",
+          "url": "https://en.wikipedia.org/wiki/Syed_Modi",
+          "rev": 1385109327,
+          "quote": "The All India Syed Modi badminton championship was hosted each year in Lucknow"
+        },
+        {
+          "field": "note",
+          "claim": "He won men's singles gold at the 1982 Commonwealth Games",
+          "url": "https://en.wikipedia.org/wiki/Syed_Modi",
+          "rev": 1385109327,
+          "quote": "to take home the Men's singles Gold at the 1982 Commonwealth Games"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: 1982 Commonwealth Games gold",
+          "url": "https://sports.ndtv.com/badminton/shot-dead-at-25-the-unsolved-mystery-of-indias-sporting-icon-syed-modis-death-11893684",
+          "quote": "He also clinched a gold medal at the 1982 Commonwealth Games"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "294ef3e461b0ea4c"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "bad-0006",
+      "cat": "badminton",
+      "tier": 4,
+      "format": "qa",
+      "q": "In its early years in British India, badminton was also known by the old name of which Indian city?",
+      "a": "Pune",
+      "alt": [
+        "Poona",
+        "Poonah"
+      ],
+      "options": [],
+      "hint": "The city is in Maharashtra.",
+      "note": "The modern name comes from Badminton House, the Duke of Beaufort's country estate in Gloucestershire.",
+      "subjects": [
+        "wd:Q7291",
+        "wd:Q1538"
+      ],
+      "angle": "history: the game's old name",
+      "time": {
+        "kind": "stable",
+        "why": "A fact about the sport's 19th-century history."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Badminton developed among British officers in India",
+          "url": "https://en.wikipedia.org/wiki/Badminton",
+          "rev": 1387994215,
+          "quote": "the modern game of badminton developed in the mid-19th century among the expatriate officers of British India"
+        },
+        {
+          "field": "q",
+          "claim": "The game was also known as Poona, after the town of Poona (Pune)",
+          "url": "https://en.wikipedia.org/wiki/Badminton",
+          "rev": 1387994215,
+          "quote": "Early on, the game was also known as Poona or Poonah after the garrison town of Poona (Pune), where it was particularly popular"
+        },
+        {
+          "field": "a",
+          "claim": "Second source: the game was called Poona",
+          "url": "https://www.olympedia.org/sports/BDM",
+          "quote": "The game was originally called “Poona”."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: English soldiers took up the game in India",
+          "url": "https://www.olympedia.org/sports/BDM",
+          "quote": "It was adopted by English soldiers there in the 19th century, who brought the game to Great Britain and eventually to many other countries."
+        },
+        {
+          "field": "a",
+          "claim": "Poona is the old English spelling of Pune",
+          "url": "https://en.wikipedia.org/wiki/Pune",
+          "rev": 1389220589,
+          "quote": "previously spelled in English as Poona"
+        },
+        {
+          "field": "hint",
+          "claim": "Pune is in Maharashtra",
+          "url": "https://en.wikipedia.org/wiki/Pune",
+          "rev": 1389220589,
+          "quote": "Pune is the largest city in Maharashtra by area"
+        },
+        {
+          "field": "note",
+          "claim": "The name comes from the Duke of Beaufort's Badminton House",
+          "url": "https://en.wikipedia.org/wiki/Badminton",
+          "rev": 1387994215,
+          "quote": "The name is derived from the Duke of Beaufort"
+        },
+        {
+          "field": "note",
+          "claim": "Badminton House is in Gloucestershire",
+          "url": "https://en.wikipedia.org/wiki/Badminton",
+          "rev": 1387994215,
+          "quote": "Badminton House in Gloucestershire"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: the Duke of Beaufort's Badminton estate in Gloucestershire",
+          "url": "https://www.olympedia.org/sports/BDM",
+          "quote": "at a party given by the Duke of Beaufort at his country estate, “Badminton”, in Gloucestershire"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "b2feb742b130e051"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "bad-0007",
+      "cat": "badminton",
+      "tier": 1,
+      "format": "qa",
+      "q": "What is the cone-shaped, feathered projectile used in badminton called?",
+      "a": "Shuttlecock",
+      "alt": [
+        "Shuttle",
+        "Birdie"
+      ],
+      "options": [],
+      "hint": "The first part of its name comes from how it moves back and forth during a game.",
+      "note": "The 'shuttle' in its name comes from its back-and-forth motion, and the 'cock' from feathers that resemble a rooster's. The feathers usually come from geese or ducks.",
+      "subjects": [
+        "wd:Q874669",
+        "wd:Q7291"
+      ],
+      "angle": "equipment term",
+      "time": {
+        "kind": "stable",
+        "why": "The name of the equipment does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The shuttlecock is used most notably in badminton",
+          "url": "https://en.wikipedia.org/wiki/Shuttlecock",
+          "rev": 1383468532,
+          "quote": "used in multiple sports, most notably badminton"
+        },
+        {
+          "field": "a",
+          "claim": "A shuttlecock is cone-shaped and formed by feathers",
+          "url": "https://en.wikipedia.org/wiki/Shuttlecock",
+          "rev": 1383468532,
+          "quote": "It has an open conical shape formed by feathers or a synthetic material, such as plastic, embedded into a rounded cork (or rubber) base."
+        },
+        {
+          "field": "a",
+          "claim": "Feathers are used to make badminton shuttles",
+          "url": "https://indianexpress.com/article/sports/badminton/shuttlecock-scarcity-china-food-preference-india-production-scale-10180490/",
+          "quote": "While national coach Pullela Gopichand spoke of the dependency on goose feathers needing a long-term solution"
+        },
+        {
+          "field": "hint",
+          "claim": "The first part of the name, 'shuttle', comes from its back-and-forth motion during the game",
+          "url": "https://en.wikipedia.org/wiki/Shuttlecock",
+          "rev": 1383468532,
+          "quote": "The \"shuttle\" part of the name is derived from its back-and-forth motion during the game"
+        },
+        {
+          "field": "note",
+          "claim": "'Shuttle' comes from its back-and-forth motion",
+          "url": "https://en.wikipedia.org/wiki/Shuttlecock",
+          "rev": 1383468532,
+          "quote": "The \"shuttle\" part of the name is derived from its back-and-forth motion during the game"
+        },
+        {
+          "field": "note",
+          "claim": "'Cock' comes from feathers resembling a rooster's",
+          "url": "https://en.wikipedia.org/wiki/Shuttlecock",
+          "rev": 1383468532,
+          "quote": "the \"cock\" part of the name is derived from the resemblance of the feathers to those on a rooster"
+        },
+        {
+          "field": "note",
+          "claim": "The feathers usually come from geese or ducks",
+          "url": "https://en.wikipedia.org/wiki/Shuttlecock",
+          "rev": 1383468532,
+          "quote": "A shuttlecock is formed from 16 or so overlapping feathers, usually goose or duck, embedded into a rounded cork base."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: duck and goose feathers",
+          "url": "https://indianexpress.com/article/sports/badminton/shuttlecock-scarcity-china-food-preference-india-production-scale-10180490/",
+          "quote": "Duck feathers are cheaper than geese but are more prominent because the stem is stronger."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "1fc848a0efc87f12"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "bad-0008",
+      "cat": "badminton",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which player opened India's Olympic badminton medal tally with a bronze at the 2012 London Games?",
+      "a": "Saina Nehwal",
+      "alt": [
+        "Saina"
+      ],
+      "options": [],
+      "hint": "She was born in Hisar, Haryana.",
+      "note": "In 2015 she became the first Indian woman to be ranked world No. 1 in badminton.",
+      "subjects": [
+        "wd:Q464311",
+        "wd:Q1345726"
+      ],
+      "angle": "Olympic first: India's first badminton medal",
+      "time": {
+        "kind": "stable",
+        "why": "A first set at the 2012 Olympics; it cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Saina became the first Indian to win an Olympic medal in badminton",
+          "url": "https://www.hindustantimes.com/chandigarh/haryana-again-luck-gifts-saina-an-olympics-bronze/story-W8MXNdnQx7QXytTAFUcM8L.html",
+          "quote": "With the win, Nehwal also became the first Indian to win an Olympics medal in badminton."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: first Indian badminton Olympic medallist",
+          "url": "https://en.wikipedia.org/wiki/Saina_Nehwal",
+          "rev": 1389004714,
+          "quote": "She is the first Indian badminton player to have won an Olympic medal"
+        },
+        {
+          "field": "q",
+          "claim": "The medal was a bronze at London 2012",
+          "url": "https://en.wikipedia.org/wiki/Saina_Nehwal",
+          "rev": 1389004714,
+          "quote": "winning a bronze medal in her second appearance at London 2012"
+        },
+        {
+          "field": "q",
+          "claim": "Second source for the 2012 date",
+          "url": "https://www.hindustantimes.com/chandigarh/haryana-again-luck-gifts-saina-an-olympics-bronze/story-W8MXNdnQx7QXytTAFUcM8L.html",
+          "quote": "Updated on: Aug 5, 2012"
+        },
+        {
+          "field": "a",
+          "claim": "Saina Nehwal won women's singles bronze at the 2012 Olympics",
+          "url": "https://www.olympedia.org/athletes/112486",
+          "quote": "2012 Summer Olympics Badminton IND Saina Nehwal Singles, Women (Olympic) 3 Bronze"
+        },
+        {
+          "field": "hint",
+          "claim": "Saina was born in Hisar, Haryana",
+          "url": "https://www.olympedia.org/athletes/112486",
+          "quote": "Born 17 March 1990 in Hisar, Haryana"
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: Hisar-born",
+          "url": "https://www.hindustantimes.com/chandigarh/haryana-again-luck-gifts-saina-an-olympics-bronze/story-W8MXNdnQx7QXytTAFUcM8L.html",
+          "quote": "Hisar-born ace shuttler Saina Nehwal on Saturday earned India its third medal at the London Games"
+        },
+        {
+          "field": "note",
+          "claim": "She became the first Indian woman badminton player (shuttler) to be ranked world No. 1",
+          "url": "https://timesofindia.indiatimes.com/sports/badminton/Its-official-Saina-Nehwal-is-World-No-1-badminton-player/articleshow/46782867.cms",
+          "quote": "In becoming the first Indian woman shuttler to attain the number one spot in world rankings, Saina took over the reins from China's Li Xuerui"
+        },
+        {
+          "field": "note",
+          "claim": "This happened in 2015",
+          "url": "https://timesofindia.indiatimes.com/sports/badminton/Its-official-Saina-Nehwal-is-World-No-1-badminton-player/articleshow/46782867.cms",
+          "quote": "This story is from April 02, 2015"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: in 2015 she became the only female badminton player from India to reach world No. 1",
+          "url": "https://en.wikipedia.org/wiki/Saina_Nehwal",
+          "rev": 1389004714,
+          "quote": "it was only in 2015 that she was able to attain the world no. 1 ranking, thereby becoming the only female player from India"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "ee1ec696ac948c8e"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "bad-0009",
+      "cat": "badminton",
+      "tier": 3,
+      "format": "qa",
+      "q": "At the Paris 2024 Games, which player became the first Indian man to reach an Olympic badminton singles semi-final?",
+      "a": "Lakshya Sen",
+      "alt": [
+        "Lakshya"
+      ],
+      "options": [],
+      "hint": "He was born in the Almora district of Uttarakhand.",
+      "note": "Viktor Axelsen beat him in the semi-final, and he finished fourth after losing the bronze-medal match to Lee Zii Jia.",
+      "subjects": [
+        "wd:Q27780754",
+        "wd:Q116496075"
+      ],
+      "angle": "Olympic first: men's semi-final",
+      "time": {
+        "kind": "stable",
+        "why": "A first set at the 2024 Olympics; it cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Lakshya Sen became the first Indian male shuttler in an Olympic semi-final",
+          "url": "https://www.thehindu.com/sport/olympics/paris-olympics-lakshya-sen-storms-into-the-semifinals/article68479211.ece",
+          "quote": "the 22-year-old becomes the first Indian male shuttler to enter the last four"
+        },
+        {
+          "field": "q",
+          "claim": "Independent second source (Hindustan Times): he was the first Indian to reach the Olympic men's singles semi-finals",
+          "url": "https://www.hindustantimes.com/sports/olympics/lakshya-sen-scripts-history-becomes-first-indian-to-reach-badminton-mens-singles-semi-finals-at-olympics-101722613705564.html",
+          "quote": "Lakshya Sen made history on Friday when he became the first Indian to reach the men's singles semi-finals at the Olympics."
+        },
+        {
+          "field": "q",
+          "claim": "It happened at Paris in 2024",
+          "url": "https://www.thehindu.com/sport/olympics/paris-olympics-lakshya-sen-storms-into-the-semifinals/article68479211.ece",
+          "quote": "Updated - August 03, 2024 11:08 am IST - Paris"
+        },
+        {
+          "field": "q",
+          "claim": "Second source for the 2024 date",
+          "url": "https://www.hindustantimes.com/sports/olympics/lakshya-sen-scripts-history-becomes-first-indian-to-reach-badminton-mens-singles-semi-finals-at-olympics-101722613705564.html",
+          "quote": "Updated on: Aug 3, 2024, 04:29:50 IST"
+        },
+        {
+          "field": "q",
+          "claim": "Third source for the 2024 Olympics",
+          "url": "https://www.olympedia.org/athletes/2503208",
+          "quote": "2024 Summer Olympics Badminton IND Lakshya Sen Singles, Men (Olympic) 4"
+        },
+        {
+          "field": "a",
+          "claim": "The player was Lakshya Sen",
+          "url": "https://www.thehindu.com/sport/olympics/paris-olympics-lakshya-sen-storms-into-the-semifinals/article68479211.ece",
+          "quote": "Paris Olympics: Lakshya Sen storms into the semifinals"
+        },
+        {
+          "field": "a",
+          "claim": "Second source naming the player as Lakshya Sen",
+          "url": "https://www.hindustantimes.com/sports/olympics/lakshya-sen-scripts-history-becomes-first-indian-to-reach-badminton-mens-singles-semi-finals-at-olympics-101722613705564.html",
+          "quote": "Lakshya Sen became the first Indian to reach badminton men's singles semi-finals at the Olympics."
+        },
+        {
+          "field": "hint",
+          "claim": "He was born in the Almora district of Uttarakhand",
+          "url": "https://en.wikipedia.org/wiki/Lakshya_Sen",
+          "rev": 1389543907,
+          "quote": "in the Almora district of Uttarakhand"
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: Almora-born",
+          "url": "https://sportstar.thehindu.com/badminton/india-wins-first-thomas-cup-title-beats-indonesia-3-0/article38492127.ece",
+          "quote": "Almora-born shuttler Lakshya"
+        },
+        {
+          "field": "note",
+          "claim": "Viktor Axelsen beat him in the semi-final",
+          "url": "https://en.wikipedia.org/wiki/Lakshya_Sen",
+          "rev": 1389543907,
+          "quote": "However he was stopped by the second seeded Viktor Axelsen in the semifinal stage"
+        },
+        {
+          "field": "note",
+          "claim": "He lost the bronze match to Lee Zii Jia and finished fourth",
+          "url": "https://en.wikipedia.org/wiki/Lakshya_Sen",
+          "rev": 1389543907,
+          "quote": "He finished fourth after losing the bronze medal match to Lee Zii Jia"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: fourth place",
+          "url": "https://www.olympedia.org/athletes/2503208",
+          "quote": "2024 Summer Olympics Badminton IND Lakshya Sen Singles, Men (Olympic) 4"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "b424b798cae804e8"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "bad-0010",
+      "cat": "badminton",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which Chinese player won Olympic men's singles badminton gold in both 2008 and 2012?",
+      "a": "Lin Dan",
+      "alt": [],
+      "options": [],
+      "hint": "He beat Malaysia's Lee Chong Wei in both of those finals.",
+      "note": "Fans and the media call him 'Super Dan'.",
+      "subjects": [
+        "wd:Q1390341"
+      ],
+      "angle": "two-time Olympic champion",
+      "time": {
+        "kind": "stable",
+        "why": "Results of the 2008 and 2012 Olympics cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Lin Dan won men's singles gold in 2008 and 2012",
+          "url": "https://www.olympedia.org/athletes/105835",
+          "quote": "2008 Summer Olympics Badminton CHN Lin Dan Singles, Men (Olympic) 1 Gold 2012 Summer Olympics Badminton CHN Lin Dan Singles, Men (Olympic) 1 Gold"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: won in 2008 and defended in 2012",
+          "url": "https://en.wikipedia.org/wiki/Lin_Dan",
+          "rev": 1389451719,
+          "quote": "He also became the first men's singles player to retain the Olympic gold medal by winning in 2008 and successfully defending his title in 2012"
+        },
+        {
+          "field": "a",
+          "claim": "Lin Dan represented China",
+          "url": "https://www.olympedia.org/athletes/105835",
+          "quote": "NOC People's Republic of China CHN"
+        },
+        {
+          "field": "a",
+          "claim": "Third source: two Olympic golds, 2008 and 2012",
+          "url": "https://www.olympedia.org/athletes/105835",
+          "quote": "a record-tying two Olympic gold medals (2008, 2012)"
+        },
+        {
+          "field": "hint",
+          "claim": "Lin beat Lee Chong Wei in both Olympic finals",
+          "url": "https://www.olympedia.org/athletes/105835",
+          "quote": "They faced each other 41 times, with Lin winning 29 of those encounters, including both Olympic finals and both World Championship finals they contested."
+        },
+        {
+          "field": "hint",
+          "claim": "'They' are Lin Dan and Lee Chong Wei",
+          "url": "https://www.olympedia.org/athletes/105835",
+          "quote": "Lin Dan and Lee Chong Wei are widely regarded as the greatest rivalry in badminton history."
+        },
+        {
+          "field": "hint",
+          "claim": "Lee Chong Wei is Malaysian",
+          "url": "https://en.wikipedia.org/wiki/Lee_Chong_Wei",
+          "rev": 1388876689,
+          "quote": "is a Malaysian former professional badminton player"
+        },
+        {
+          "field": "hint",
+          "claim": "Lee won Olympic silver in 2008",
+          "url": "https://en.wikipedia.org/wiki/Lee_Chong_Wei",
+          "rev": 1388876689,
+          "quote": "He won his first silver medal in 2008"
+        },
+        {
+          "field": "hint",
+          "claim": "Lee won silver again in 2012",
+          "url": "https://en.wikipedia.org/wiki/Lee_Chong_Wei",
+          "rev": 1388876689,
+          "quote": "He repeated the achievement twice more in 2012 and 2016"
+        },
+        {
+          "field": "hint",
+          "claim": "Lin beat Lee in the 2008 final",
+          "url": "https://en.wikipedia.org/wiki/Lin_Dan",
+          "rev": 1389451719,
+          "quote": "However, the final was a one-sided match as Lin beat Lee 21–12, 21–8"
+        },
+        {
+          "field": "note",
+          "claim": "Fans and the media widely use the nickname 'Super Dan' for him",
+          "url": "https://en.wikipedia.org/wiki/Lin_Dan",
+          "rev": 1389451719,
+          "quote": "Lin was dubbed \"Super Dan\" by opponent Peter Gade after winning the 2004 All England Open final, and the nickname has since been widely used by his fans as well as the media"
+        },
+        {
+          "field": "note",
+          "claim": "Second source (outside Wikipedia): his nickname is Super Dan",
+          "url": "https://www.olympedia.org/athletes/105835",
+          "quote": "Nick/petnames Super Dan"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "85e06e4763bed86e"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    }
+  ]
+}

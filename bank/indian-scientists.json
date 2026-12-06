@@ -1,0 +1,817 @@
+{
+  "category": "indian-scientists",
+  "next": 10,
+  "questions": [
+    {
+      "id": "isc-0001",
+      "cat": "indian-scientists",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Indian physicist won the 1930 Nobel Prize in Physics for his work on the scattering of light?",
+      "a": "C. V. Raman",
+      "alt": [
+        "C V Raman",
+        "CV Raman",
+        "Chandrasekhara Venkata Raman",
+        "Sir C. V. Raman",
+        "Raman"
+      ],
+      "options": [],
+      "hint": "India's National Science Day, 28 February, marks his discovery.",
+      "note": "He made the discovery with his student K. S. Krishnan; the phenomenon is now called the Raman effect.",
+      "subjects": [
+        "wd:Q60429",
+        "wd:Q466824"
+      ],
+      "angle": "award: 1930 Nobel Prize in Physics",
+      "time": {
+        "kind": "stable",
+        "why": "A 1930 award and a fixed national day; neither can change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Raman received the 1930 Nobel Prize in Physics for his work on the scattering of light.",
+          "url": "https://en.wikipedia.org/wiki/C._V._Raman",
+          "rev": 1388121478,
+          "quote": "In 1930, Raman received the Nobel Prize in Physics \"for his work on the scattering of light and for the discovery of the effect named after him\""
+        },
+        {
+          "field": "a",
+          "claim": "The 1930 Nobel Prize in Physics went to Sir Chandrasekhara Venkata Raman for work on light scattering.",
+          "url": "https://www.nobelprize.org/prizes/physics/1930/summary/",
+          "quote": "The Nobel Prize in Physics 1930 was awarded to Sir Chandrasekhara Venkata Raman \"for his work on the scattering of light and for the discovery of the effect named after him\""
+        },
+        {
+          "field": "q",
+          "claim": "Raman received the Nobel Prize for this discovery in 1930.",
+          "url": "https://www.thehindu.com/news/national/telangana/national-science-day-to-be-held-on-february-28/article33904580.ece",
+          "quote": "He went on to receive a Nobel Prize for this discovery in the year 1930."
+        },
+        {
+          "field": "hint",
+          "claim": "National Science Day on 28 February commemorates the discovery of the Raman effect.",
+          "url": "https://en.wikipedia.org/wiki/C._V._Raman",
+          "rev": 1388121478,
+          "quote": "India celebrates National Science Day on 28 February of every year to commemorate the discovery of the Raman effect in 1928."
+        },
+        {
+          "field": "hint",
+          "claim": "National Science Day falls on 28 February and marks Raman's discovery.",
+          "url": "https://www.thehindu.com/news/national/telangana/national-science-day-to-be-held-on-february-28/article33904580.ece",
+          "quote": "National Science Day (NSD) will be conducted on February 28 to commemorate the discovery of Raman Effect by Sir Chandrasekhara Venkata Raman."
+        },
+        {
+          "field": "note",
+          "claim": "He made the discovery with his student K. S. Krishnan.",
+          "url": "https://en.wikipedia.org/wiki/C._V._Raman",
+          "rev": 1388121478,
+          "quote": "he and his student K. S. Krishnan discovered that when light traverses a transparent material, the deflected light changes its wavelength"
+        },
+        {
+          "field": "note",
+          "claim": "The phenomenon is called the Raman effect.",
+          "url": "https://en.wikipedia.org/wiki/C._V._Raman",
+          "rev": 1388121478,
+          "quote": "was subsequently termed the Raman effect or Raman scattering."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "b53be6f6c0a41742"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "isc-0002",
+      "cat": "indian-scientists",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which aerospace engineer was popularly known as the 'Missile Man of India'?",
+      "a": "A. P. J. Abdul Kalam",
+      "alt": [
+        "APJ Abdul Kalam",
+        "A P J Abdul Kalam",
+        "Abdul Kalam",
+        "Avul Pakir Jainulabdeen Abdul Kalam",
+        "Kalam"
+      ],
+      "options": [],
+      "hint": "He was born and raised in Rameswaram, Tamil Nadu.",
+      "note": "He worked mainly at DRDO and ISRO, where he helped lay the foundation of India's rocket launch systems.",
+      "subjects": [
+        "wd:Q9513"
+      ],
+      "angle": "nickname",
+      "time": {
+        "kind": "stable",
+        "why": "A nickname earned over a completed career."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Kalam is popularly known as the 'Missile Man of India'.",
+          "url": "https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam",
+          "rev": 1387662874,
+          "quote": "He is popularly known as the \"Missile Man of India\" for his work on the development of ballistic missile and launch vehicle technology."
+        },
+        {
+          "field": "q",
+          "claim": "Kalam was an aerospace engineer.",
+          "url": "https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam",
+          "rev": 1387662874,
+          "quote": "was an Indian aerospace engineer and science administrator"
+        },
+        {
+          "field": "a",
+          "claim": "A P J Abdul Kalam was known as the 'missile man'.",
+          "url": "https://indianexpress.com/article/india/india-others/former-president-abdul-kalam-passed-away-following-sudden-illness/",
+          "quote": "Former President A P J Abdul Kalam, the ‘missile man’ who became popular as ‘People’s President’"
+        },
+        {
+          "field": "hint",
+          "claim": "He was born and raised in Rameswaram, Tamil Nadu.",
+          "url": "https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam",
+          "rev": 1387662874,
+          "quote": "Born and raised in a Muslim family in Rameswaram, Tamil Nadu, Kalam studied physics and aerospace engineering."
+        },
+        {
+          "field": "note",
+          "claim": "He worked mainly at DRDO and ISRO.",
+          "url": "https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam",
+          "rev": 1387662874,
+          "quote": "He spent the next four decades as a scientist and science administrator, mainly at the Defence Research and Development Organisation (DRDO) and Indian Space Research Organisation (ISRO)"
+        },
+        {
+          "field": "note",
+          "claim": "He helped lay the foundation of ISRO's rocket launch systems.",
+          "url": "https://indianexpress.com/article/india/india-others/former-president-abdul-kalam-passed-away-following-sudden-illness/",
+          "quote": "Kalam was also instrumental in laying the foundation of the rocket launch systems at the Indian Space Research Organisation ( ISRO )"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "ff71591765a58bd8"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "isc-0003",
+      "cat": "indian-scientists",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Indian mathematician is the number 1729 popularly named after?",
+      "a": "Srinivasa Ramanujan",
+      "alt": [
+        "Ramanujan",
+        "S. Ramanujan"
+      ],
+      "options": [],
+      "hint": "India's National Mathematics Day, 22 December, falls on his birthday.",
+      "note": "G. H. Hardy called his taxi's number, 1729, a dull one; Ramanujan replied that it is the smallest number expressible as the sum of two cubes in two different ways.",
+      "subjects": [
+        "wd:Q83163",
+        "wd:Q825176"
+      ],
+      "angle": "number named after him",
+      "time": {
+        "kind": "stable",
+        "why": "A historical naming and anecdote."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "1729 is known as the Ramanujan number or Hardy-Ramanujan number.",
+          "url": "https://en.wikipedia.org/wiki/1729_(number)",
+          "rev": 1387404373,
+          "quote": "It is known as the Ramanujan number or Hardy–Ramanujan number after G. H. Hardy and Srinivasa Ramanujan"
+        },
+        {
+          "field": "a",
+          "claim": "1,729 is called the Hardy-Ramanujan number.",
+          "url": "https://indianexpress.com/article/lifestyle/life-style/a-passage-to-infinity-the-untold-story-of-srinivasa-ramanujan/",
+          "quote": "1,729 is called the Hardy-Ramanujan number, after a famous encounter between the British mathematician and Ramanujan in 1918."
+        },
+        {
+          "field": "hint",
+          "claim": "22 December, his birthday, is National Mathematics Day.",
+          "url": "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
+          "rev": 1388072940,
+          "quote": "In 2011, on the 125th anniversary of his birth, the Indian government declared that 22 December will be celebrated every year as National Mathematics Day"
+        },
+        {
+          "field": "hint",
+          "claim": "Ramanujan was born on 22 December.",
+          "url": "https://indianexpress.com/article/lifestyle/life-style/a-passage-to-infinity-the-untold-story-of-srinivasa-ramanujan/",
+          "quote": "was where Ramanujan grew up after his birth in Erode on December 22, 1887"
+        },
+        {
+          "field": "note",
+          "claim": "Hardy called the taxi number 1729 dull.",
+          "url": "https://en.wikipedia.org/wiki/1729_(number)",
+          "rev": 1387404373,
+          "quote": "Hardy stated that the number 1729 from a taxicab he rode was a \"dull\" number"
+        },
+        {
+          "field": "note",
+          "claim": "Hardy rode in taxi number 1729 and thought it a dull number.",
+          "url": "https://indianexpress.com/article/lifestyle/life-style/a-passage-to-infinity-the-untold-story-of-srinivasa-ramanujan/",
+          "quote": "I had ridden in taxi cab number 1729 and remarked that the number seemed to me rather a dull one."
+        },
+        {
+          "field": "note",
+          "claim": "Ramanujan replied that it is the smallest number expressible as the sum of two cubes in two ways.",
+          "url": "https://en.wikipedia.org/wiki/1729_(number)",
+          "rev": 1387404373,
+          "quote": "but Ramanujan remarked that \"it is a very interesting number; it is the smallest number expressible as the sum of two cubes in two different ways\""
+        },
+        {
+          "field": "note",
+          "claim": "Ramanujan's reply about the sum of two cubes.",
+          "url": "https://indianexpress.com/article/lifestyle/life-style/a-passage-to-infinity-the-untold-story-of-srinivasa-ramanujan/",
+          "quote": "Ramanujan replied. ‘It is the smallest number expressible as the sum of two cubes in two different ways’"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "90cfc5e8e1ec3a68"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "isc-0004",
+      "cat": "indian-scientists",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which ancient Indian astronomer wrote that the Earth rotates on its axis, making the stars appear to move?",
+      "a": "Aryabhata",
+      "alt": [
+        "Aryabhatta",
+        "Aryabhata I",
+        "Āryabhaṭa"
+      ],
+      "options": [],
+      "hint": "India's first satellite, launched in 1975, was named after him.",
+      "note": "Later commentators found the idea so hard to accept that many changed his text.",
+      "subjects": [
+        "wd:Q11359",
+        "wd:Q19706"
+      ],
+      "angle": "idea described in his text (Earth's rotation)",
+      "time": {
+        "kind": "stable",
+        "why": "What an ancient text says, and a 1975 launch; neither can change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Aryabhata stated in his text that the Earth rotates about its axis daily.",
+          "url": "https://en.wikipedia.org/wiki/Aryabhata",
+          "rev": 1387227150,
+          "quote": "Aryabhata correctly stated in Aryabhatiyam that the Earth is round and it rotates about its axis daily"
+        },
+        {
+          "field": "q",
+          "claim": "He held that the apparent rotation of the heavens comes from the Earth's rotation.",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/",
+          "quote": "He believed that the apparent rotation of the heavens was due to the axial rotation of the Earth."
+        },
+        {
+          "field": "q",
+          "claim": "Aryabhata was an ancient Indian astronomer.",
+          "url": "https://timesofindia.indiatimes.com/science/50-years-of-aryabhata-satellite-that-launched-indias-space-journey/articleshow/120423314.cms",
+          "quote": "The options: Aryabhata (after the ancient Indian astronomer)"
+        },
+        {
+          "field": "hint",
+          "claim": "India's first satellite, launched in 1975, was named after the astronomer.",
+          "url": "https://en.wikipedia.org/wiki/Aryabhata_(satellite)",
+          "rev": 1358218454,
+          "quote": "Aryabhata was India's first satellite, named after the astronomer of the same name. It was launched on 19 April 1975"
+        },
+        {
+          "field": "hint",
+          "claim": "India launched its first satellite, Aryabhata, in 1975.",
+          "url": "https://timesofindia.indiatimes.com/science/50-years-of-aryabhata-satellite-that-launched-indias-space-journey/articleshow/120423314.cms",
+          "quote": "It was Saturday, April 19, 1975. At 1:28:55pm IST, India launched its first satellite, Aryabhata, from a remote Soviet cosmodrome."
+        },
+        {
+          "field": "note",
+          "claim": "Later commentators could not accept the idea and most changed his text.",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/",
+          "quote": "later commentators could not bring themselves to follow and most changed the text to save Aryabhata from what they thought were stupid errors"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "9be98913859b4555"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "isc-0005",
+      "cat": "indian-scientists",
+      "tier": 3,
+      "format": "qa",
+      "q": "The subatomic particles called bosons are named after which Indian physicist?",
+      "a": "Satyendra Nath Bose",
+      "alt": [
+        "S. N. Bose",
+        "SN Bose",
+        "Satyendranath Bose",
+        "Satyendra Bose"
+      ],
+      "options": [],
+      "hint": "Albert Einstein translated his paper into German and submitted it to a journal for him.",
+      "note": "The word 'boson' was coined by the physicist Paul Dirac.",
+      "subjects": [
+        "wd:Q45789",
+        "wd:Q43101"
+      ],
+      "angle": "particles named after him",
+      "time": {
+        "kind": "stable",
+        "why": "The origin of a scientific name cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Bosons obey Bose-Einstein statistics, pioneered by Indian physicist Satyendra Nath Bose.",
+          "url": "https://en.wikipedia.org/wiki/Boson",
+          "rev": 1382987908,
+          "quote": "particles that obey Bose–Einstein statistics, a quantum framework pioneered by the Indian physicist Satyendra Nath Bose"
+        },
+        {
+          "field": "a",
+          "claim": "The boson is named after Satyendra Nath Bose.",
+          "url": "https://www.bbc.co.uk/news/magazine-18708741",
+          "quote": "This, in fact, is also named after a physicist, Einstein's Indian contemporary, Satyendra Nath Bose."
+        },
+        {
+          "field": "hint",
+          "claim": "Einstein translated Bose's paper into German and submitted it for him.",
+          "url": "https://en.wikipedia.org/wiki/Satyendra_Nath_Bose",
+          "rev": 1387863063,
+          "quote": "Einstein, recognising the importance of the paper, translated it into German himself and submitted it on Bose's behalf to the Zeitschrift für Physik"
+        },
+        {
+          "field": "note",
+          "claim": "Paul Dirac coined the term boson.",
+          "url": "https://en.wikipedia.org/wiki/Boson",
+          "rev": 1382987908,
+          "quote": "The terms boson and fermion were coined by Paul Dirac"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "802c5f595eb4801d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "isc-0006",
+      "cat": "indian-scientists",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which DRDO scientist was the project director of India's Agni-IV missile?",
+      "a": "Tessy Thomas",
+      "alt": [],
+      "options": [],
+      "hint": "She comes from Alappuzha in Kerala.",
+      "note": "The media nicknamed her India's 'Missile Woman' and 'Agniputri'.",
+      "subjects": [
+        "wd:Q3521524",
+        "wd:Q3523231"
+      ],
+      "angle": "role: Agni-IV project director",
+      "time": {
+        "kind": "stable",
+        "why": "A past appointment, asked in the past tense."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "She became the project director of the Agni-IV missile.",
+          "url": "https://en.wikipedia.org/wiki/Tessy_Thomas",
+          "rev": 1383019436,
+          "quote": "In 2009, she became the project director of the Agni-IV ballistic missile."
+        },
+        {
+          "field": "q",
+          "claim": "She joined DRDO.",
+          "url": "https://en.wikipedia.org/wiki/Tessy_Thomas",
+          "rev": 1383019436,
+          "quote": "She joined the Defence Research and Development Organisation in 1985."
+        },
+        {
+          "field": "a",
+          "claim": "She was at the helm of the Agni missile programme.",
+          "url": "https://timesofindia.indiatimes.com/city/delhi/how-a-girl-who-watched-the-moon-became-indias-missile-woman-tessy-thomas-honoured-with-dr-paulos-mar-gregorios-award/articleshow/125683990.cms",
+          "quote": "Eventually, she was at the helm of Agni missile program"
+        },
+        {
+          "field": "hint",
+          "claim": "She is from Alleppey (Alappuzha), Kerala.",
+          "url": "https://en.wikipedia.org/wiki/Tessy_Thomas",
+          "rev": 1383019436,
+          "quote": "Tessy is from Alleppy, Kerala."
+        },
+        {
+          "field": "hint",
+          "claim": "She grew up in Alappuzha, Kerala.",
+          "url": "https://timesofindia.indiatimes.com/city/delhi/how-a-girl-who-watched-the-moon-became-indias-missile-woman-tessy-thomas-honoured-with-dr-paulos-mar-gregorios-award/articleshow/125683990.cms",
+          "quote": "a young girl in Kerala's Alappuzha used to gaze at the sky with a quiet fascination."
+        },
+        {
+          "field": "note",
+          "claim": "The media called her 'Missile Woman' and 'Agniputri'.",
+          "url": "https://en.wikipedia.org/wiki/Tessy_Thomas",
+          "rev": 1383019436,
+          "quote": "She has been called India's \"Missile Woman\" and \"Agniputri\" in the media."
+        },
+        {
+          "field": "note",
+          "claim": "She is celebrated as India's 'Missile Woman'.",
+          "url": "https://timesofindia.indiatimes.com/city/delhi/how-a-girl-who-watched-the-moon-became-indias-missile-woman-tessy-thomas-honoured-with-dr-paulos-mar-gregorios-award/articleshow/125683990.cms",
+          "quote": "Tessy Thomas, celebrated as India's 'Missile Woman', was honored with the Dr Paulos Mar Gregorios Award 2025."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "302933713d7f000a"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "isc-0007",
+      "cat": "indian-scientists",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which 7th-century Indian mathematician's treatise set out rules for arithmetic with zero and negative numbers?",
+      "a": "Brahmagupta",
+      "alt": [],
+      "options": [],
+      "hint": "He wrote his main treatise at Bhillamala, today's Bhinmal in Rajasthan.",
+      "note": "That treatise, the Brahmasphutasiddhanta, dates from 628 CE; it even said zero divided by zero is zero, a rule now known to be wrong.",
+      "subjects": [
+        "wd:Q202943",
+        "wd:Q1290001"
+      ],
+      "angle": "rules for zero in his treatise",
+      "time": {
+        "kind": "stable",
+        "why": "What an ancient text says cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "His Brahmasphutasiddhanta gives rules for arithmetic with zero and negative numbers.",
+          "url": "https://en.wikipedia.org/wiki/Brahmagupta",
+          "rev": 1382087908,
+          "quote": "Brahmagupta's Brahmasphuṭasiddhānta is the first book that provides rules for arithmetic manipulations that apply to zero and to negative numbers"
+        },
+        {
+          "field": "q",
+          "claim": "He gave arithmetic rules for positive and negative numbers and zero.",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/",
+          "quote": "He also gives arithmetical rules in terms of fortunes ( positive numbers ) and debts ( negative numbers )"
+        },
+        {
+          "field": "a",
+          "claim": "Brahmagupta lived c. 598 to c. 668 CE (7th century).",
+          "url": "https://en.wikipedia.org/wiki/Brahmagupta",
+          "rev": 1382087908,
+          "quote": "Brahmagupta (c. 598 – c. 668 CE) was an Indian mathematician and astronomer"
+        },
+        {
+          "field": "a",
+          "claim": "Brahmagupta lived 598 to 670.",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/",
+          "quote": "Brahmagupta (598 - 670) - Biography - MacTutor History of Mathematics"
+        },
+        {
+          "field": "hint",
+          "claim": "He wrote the treatise at Bhillamala, now Bhinmal.",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/",
+          "quote": "Brahmagupta tells us in the text that he wrote it at Bhillamala which today is the city of Bhinmal."
+        },
+        {
+          "field": "hint",
+          "claim": "Bhillamala is modern Bhinmal in Rajasthan.",
+          "url": "https://en.wikipedia.org/wiki/Brahmagupta",
+          "rev": 1382087908,
+          "quote": "Born in Bhillamāla in Gurjaradesa (modern Bhinmal in Rajasthan, India)"
+        },
+        {
+          "field": "note",
+          "claim": "The Brahmasphutasiddhanta is dated 628.",
+          "url": "https://en.wikipedia.org/wiki/Brahmagupta",
+          "rev": 1382087908,
+          "quote": "the Brāhmasphuṭasiddhānta (BSS, \"correctly established doctrine of Brahma\", dated 628)"
+        },
+        {
+          "field": "note",
+          "claim": "The treatise was written in 628.",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/",
+          "quote": "( Correctly Established Doctrine of Brahma ) , in 628 ."
+        },
+        {
+          "field": "note",
+          "claim": "He wrongly claimed zero divided by zero is zero.",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/",
+          "quote": "He is certainly wrong when he then claims that zero divided by zero is zero."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "6ba8d83f3c12cb59"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "isc-0008",
+      "cat": "indian-scientists",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which physicist founded Chennai's Institute of Mathematical Sciences, inaugurated in 1962?",
+      "a": "Alladi Ramakrishnan",
+      "alt": [
+        "A. Ramakrishnan"
+      ],
+      "options": [],
+      "hint": "His father was a lawyer who helped draft the Constitution of India.",
+      "note": "The institute, also called Matscience, was inaugurated by Subrahmanyan Chandrasekhar of the University of Chicago.",
+      "subjects": [
+        "wd:Q4730272",
+        "wd:Q3530296"
+      ],
+      "angle": "founder of an institute",
+      "time": {
+        "kind": "stable",
+        "why": "A 1962 founding cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Alladi Ramakrishnan was an Indian physicist and founder of the Institute of Mathematical Sciences in Chennai.",
+          "url": "https://en.wikipedia.org/wiki/Alladi_Ramakrishnan",
+          "rev": 1372574290,
+          "quote": "Alladi Ramakrishnan (9 August 1923 – 7 June 2008) was an Indian physicist and the founder of the Institute of Mathematical Sciences (IMSc) in Chennai"
+        },
+        {
+          "field": "a",
+          "claim": "The physicist Alladi Ramakrishnan founded the Institute of Mathematical Sciences in Chennai.",
+          "url": "https://www.thehindu.com/news/cities/chennai/alladi-ramakrishnan-centenary-conference-in-december/article67250968.ece",
+          "quote": "The eminent physicist founded the Institute of Mathematical Sciences in Chennai"
+        },
+        {
+          "field": "q",
+          "claim": "The institute was created in 1962.",
+          "url": "https://en.wikipedia.org/wiki/Alladi_Ramakrishnan",
+          "rev": 1372574290,
+          "quote": "Institute of Mathematical Sciences (Matscience) was thus created in 1962 with Ramakrishnan as the director"
+        },
+        {
+          "field": "q",
+          "claim": "The institute was founded and inaugurated in 1962.",
+          "url": "https://www.thehindu.com/news/cities/chennai/alladi-ramakrishnan-centenary-conference-in-december/article67250968.ece",
+          "quote": "the Institute of Mathematical Sciences was founded and inaugurated in 1962."
+        },
+        {
+          "field": "hint",
+          "claim": "Ramakrishnan's father was a lawyer who, as a member of the Constituent Assembly, helped draft the Constitution of India.",
+          "url": "https://en.wikipedia.org/wiki/Alladi_Ramakrishnan",
+          "rev": 1372574290,
+          "quote": "His father was the lawyer Sir Alladi Krishnaswami Iyer, who, as a member of the Constituent Assembly, was instrumental in drafting the Constitution of India"
+        },
+        {
+          "field": "note",
+          "claim": "Subrahmanyan Chandrasekhar of the University of Chicago inaugurated the institute.",
+          "url": "https://en.wikipedia.org/wiki/Alladi_Ramakrishnan",
+          "rev": 1372574290,
+          "quote": "Subrahmanyan Chandrasekhar, nobel laureate and professor at University of Chicago inaugurated the Institute at the Presidency College in the then Madras."
+        },
+        {
+          "field": "note",
+          "claim": "The institute was also called Matscience.",
+          "url": "https://en.wikipedia.org/wiki/Alladi_Ramakrishnan",
+          "rev": 1372574290,
+          "quote": "Institute of Mathematical Sciences (Matscience) was thus created in 1962 with Ramakrishnan as the director"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "9f8f600c9c803138"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "isc-0009",
+      "cat": "indian-scientists",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which Indian-American computer architect, a co-inventor of USB, did an Intel TV advert portray as a 'rock star'?",
+      "a": "Ajay Bhatt",
+      "alt": [
+        "Ajay V. Bhatt"
+      ],
+      "options": [],
+      "hint": "He studied electrical engineering at the Maharaja Sayajirao University of Baroda.",
+      "note": "Actor Sunil Narkar played him in the advert. He says an Intel boss once told him to stop working on USB because it would never take off.",
+      "subjects": [
+        "wd:Q2671553",
+        "wd:Q42378"
+      ],
+      "angle": "invention: USB",
+      "time": {
+        "kind": "stable",
+        "why": "Co-inventing USB and the Intel advert are completed historical facts."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Ajay Bhatt is an Indian-American computer architect whose work includes USB.",
+          "url": "https://en.wikipedia.org/wiki/Ajay_Bhatt",
+          "rev": 1385286435,
+          "quote": "Ajay V. Bhatt is an Indian-American computer architect who produced several widely used technologies, including USB (Universal Serial Bus)"
+        },
+        {
+          "field": "a",
+          "claim": "Ajay Bhatt is a co-inventor of USB.",
+          "url": "https://edition.cnn.com/2010/TECH/02/04/ajay.bhatt.usb.inventor/index.html",
+          "quote": "Ajay Bhatt is the co-inventor of USB, the technology that connects gadgets to computers"
+        },
+        {
+          "field": "q",
+          "claim": "An Intel advert singled Bhatt out as a 'rock star'.",
+          "url": "https://edition.cnn.com/2010/TECH/02/04/ajay.bhatt.usb.inventor/index.html",
+          "quote": "Bhatt was singled out as a \"rock star\" in an Intel ad"
+        },
+        {
+          "field": "q",
+          "claim": "The Intel ads portrayed Bhatt as a rock star.",
+          "url": "https://edition.cnn.com/2010/TECH/02/04/ajay.bhatt.usb.inventor/index.html",
+          "quote": "If you believe the ads, Ajay Bhatt is tech's version of an arrogant rock star."
+        },
+        {
+          "field": "q",
+          "claim": "The advert that portrayed Bhatt was an Intel television advertisement.",
+          "url": "https://en.wikipedia.org/wiki/Ajay_Bhatt",
+          "rev": 1385286435,
+          "quote": "Bhatt was brought greater attention by a 2009 Intel television advertisement in which he was portrayed by actor Sunil Narkar."
+        },
+        {
+          "field": "q",
+          "claim": "The advert singled out Bhatt from the wider USB team, so he is the only co-inventor it portrayed.",
+          "url": "https://edition.cnn.com/2010/TECH/02/04/ajay.bhatt.usb.inventor/index.html",
+          "quote": "The goal of the Intel ad was to highlight that group's efforts, even if it singled out Bhatt, said company spokesman David Dickstein."
+        },
+        {
+          "field": "hint",
+          "claim": "He studied electrical engineering at the Maharaja Sayajirao University of Baroda.",
+          "url": "https://en.wikipedia.org/wiki/Ajay_Bhatt",
+          "rev": 1385286435,
+          "quote": "Bhatt completed his Bachelor of Engineering (Electrical) in 1980 from the Maharaja Sayajirao University of Baroda"
+        },
+        {
+          "field": "hint",
+          "claim": "He is a graduate of the Maharaja Sayajirao University of Baroda.",
+          "url": "https://www.indiatoday.in/education-today/gk-current-affairs/story/co-inventor-usb-ajay-bhatt-952941-2017-01-03",
+          "quote": "Ajay Bhatt is a graduate from the Maharaja Sayajirao University of Baroda, India."
+        },
+        {
+          "field": "note",
+          "claim": "Actor Sunil Narkar played Bhatt in the Intel advert.",
+          "url": "https://edition.cnn.com/2010/TECH/02/04/ajay.bhatt.usb.inventor/index.html",
+          "quote": "In the Intel ad, Bhatt is played by actor Sunil Narkar."
+        },
+        {
+          "field": "note",
+          "claim": "Actor Sunil Narkar portrayed Bhatt in the Intel television advert.",
+          "url": "https://en.wikipedia.org/wiki/Ajay_Bhatt",
+          "rev": 1385286435,
+          "quote": "Bhatt was brought greater attention by a 2009 Intel television advertisement in which he was portrayed by actor Sunil Narkar."
+        },
+        {
+          "field": "note",
+          "claim": "Bhatt says a boss at Intel once told him to stop working on the USB project because it would never take off.",
+          "url": "https://edition.cnn.com/2010/TECH/02/04/ajay.bhatt.usb.inventor/index.html",
+          "quote": "A boss at Intel once told Bhatt to stop working on the USB project because it would never take off, he said."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "7372d00dbb9db4e4"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    }
+  ]
+}

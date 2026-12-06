@@ -1,0 +1,860 @@
+{
+  "category": "hockey",
+  "next": 9,
+  "questions": [
+    {
+      "id": "hoc-0001",
+      "cat": "hockey",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which star played Kabir Khan, coach of India's women's hockey team, in the 2007 film Chak De! India?",
+      "a": "Shah Rukh Khan",
+      "alt": [
+        "SRK",
+        "Shahrukh Khan",
+        "Shah Rukh"
+      ],
+      "options": [],
+      "hint": "The media call him the 'Baadshah of Bollywood'.",
+      "note": "His character is a disgraced former India captain, and the title song 'Chak De! India' became a sports anthem in India.",
+      "subjects": [
+        "wd:Q1029548",
+        "wd:Q9535"
+      ],
+      "angle": "actor",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The cast and the 2007 release of a film do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Chak De! India is a 2007 sports film",
+          "url": "https://en.wikipedia.org/wiki/Chak_De!_India",
+          "rev": 1388483807,
+          "quote": "is a 2007 Indian sports film directed by Shimit Amin"
+        },
+        {
+          "field": "q",
+          "claim": "Chak De! India was released in India in August 2007 (second source for the year)",
+          "url": "https://timesofindia.indiatimes.com/entertainment/movie-reviews/hindi/Chakde-India/movie-review/2273242.cms",
+          "quote": "Chakde! India Released: 10 Aug, 2007"
+        },
+        {
+          "field": "q",
+          "claim": "Kabir Khan becomes coach of India's women's hockey team",
+          "url": "https://en.wikipedia.org/wiki/Chak_De!_India",
+          "rev": 1388483807,
+          "quote": "he becomes the coach of the India women's national field hockey team"
+        },
+        {
+          "field": "a",
+          "claim": "Shah Rukh Khan plays Kabir Khan",
+          "url": "https://en.wikipedia.org/wiki/Chak_De!_India",
+          "rev": 1388483807,
+          "quote": "The film stars Shah Rukh Khan as Kabir Khan, the former captain of the India men"
+        },
+        {
+          "field": "a",
+          "claim": "Shah Rukh Khan plays Kabir Khan (second source)",
+          "url": "https://timesofindia.indiatimes.com/entertainment/movie-reviews/hindi/Chakde-India/movie-review/2273242.cms",
+          "quote": "Chakde's Kabir Khan remains one of Shah Rukh's finest performances"
+        },
+        {
+          "field": "hint",
+          "claim": "The media call Shah Rukh Khan the Baadshah of Bollywood",
+          "url": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
+          "rev": 1389733464,
+          "quote": "Referred to in the media as the \"Baadshah of Bollywood\" and \"King Khan\""
+        },
+        {
+          "field": "note",
+          "claim": "Kabir Khan is a former India captain",
+          "url": "https://en.wikipedia.org/wiki/Chak_De!_India",
+          "rev": 1388483807,
+          "quote": "The film stars Shah Rukh Khan as Kabir Khan, the former captain of the India men"
+        },
+        {
+          "field": "note",
+          "claim": "Kabir Khan is a disgraced hockey champion who coaches the women's team",
+          "url": "https://www.bbc.co.uk/films/2007/08/06/chak_de_india_2007_review.shtml",
+          "quote": "he takes on the role of Kabir Khan, a disgraced Indian hockey champion given the chance to redeem his name by coaching the national women's team"
+        },
+        {
+          "field": "note",
+          "claim": "The title track became a sports anthem in India",
+          "url": "https://en.wikipedia.org/wiki/Chak_De!_India",
+          "rev": 1388483807,
+          "quote": "now doubles as a sports anthem in India"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "4dd9b2126618e308"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "hoc-0002",
+      "cat": "hockey",
+      "tier": 2,
+      "format": "qa",
+      "q": "In hockey, which set piece is awarded when a defender accidentally fouls in the circle without preventing a probable goal?",
+      "a": "Penalty corner",
+      "alt": [
+        "Short corner",
+        "PC"
+      ],
+      "options": [],
+      "hint": "India's drag-flicker Harmanpreet Singh is known for scoring from it.",
+      "note": "If the foul prevents a probable goal, a penalty stroke is given instead.",
+      "subjects": [
+        "wd:Q2352808"
+      ],
+      "angle": "rules",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "The FIH can revise the rules of hockey."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "A penalty corner is awarded for a defender's offence in the circle that does not prevent a probable goal",
+          "url": "https://en.wikipedia.org/wiki/Field_hockey",
+          "rev": 1389861519,
+          "quote": "The short or penalty corner is awarded: for an offence by a defender in the circle which does not prevent the probable scoring of a goal"
+        },
+        {
+          "field": "a",
+          "claim": "The set piece is the penalty corner, also called the short corner",
+          "url": "https://en.wikipedia.org/wiki/Field_hockey",
+          "rev": 1389861519,
+          "quote": "The short or penalty corner is awarded: for an offence by a defender in the circle which does not prevent the probable scoring of a goal"
+        },
+        {
+          "field": "hint",
+          "claim": "Harmanpreet is a drag-flicker",
+          "url": "https://www.thehindu.com/sport/hockey/defender-drag-flicker-leader-harmanpreet-inhabits-the-best-of-all-worlds/article66979539.ece",
+          "quote": "Defender, drag-flicker, leader: Harmanpreet inhabits the best of all worlds"
+        },
+        {
+          "field": "hint",
+          "claim": "India's Harmanpreet scores from penalty corners",
+          "url": "https://www.thehindu.com/sport/hockey/defender-drag-flicker-leader-harmanpreet-inhabits-the-best-of-all-worlds/article66979539.ece",
+          "quote": "The Indian hockey captain has grown into a talismanic figure. He marshals the last line, scores from penalty-corners"
+        },
+        {
+          "field": "note",
+          "claim": "A foul in the circle that prevents a probable goal, accidental or not, gives a penalty stroke",
+          "url": "https://en.wikipedia.org/wiki/Field_hockey",
+          "rev": 1389861519,
+          "quote": "A penalty stroke is awarded when a defender commits a foul in the circle (accidental or otherwise) that prevents a probable goal"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "25ba918033fe5ad2"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "hoc-0003",
+      "cat": "hockey",
+      "tier": 3,
+      "format": "qa",
+      "q": "India's men beat Spain 4–3 in Moscow to win their eighth Olympic hockey gold. In which year?",
+      "a": "1980",
+      "alt": [],
+      "options": [],
+      "hint": "Their previous Olympic gold had come 16 years earlier, in Tokyo.",
+      "note": "Vasudevan Baskaran captained the side, and women's hockey made its Olympic debut at the same Games.",
+      "subjects": [
+        "wd:Q1005388",
+        "wd:Q931527"
+      ],
+      "angle": "year",
+      "time": {
+        "kind": "stable",
+        "why": "Which gold was India's eighth, and when, cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "India won gold for the eighth time, beating Spain 4–3 in the final",
+          "url": "https://en.wikipedia.org/wiki/Field_hockey_at_the_1980_Summer_Olympics_–_Men's_tournament",
+          "rev": 1384646971,
+          "quote": "India won the gold medal for the eighth time, defeating Spain 4–3 in the gold-medal match."
+        },
+        {
+          "field": "q",
+          "claim": "India won the eighth gold by beating Spain 4–3 (second Wikipedia page)",
+          "url": "https://en.wikipedia.org/wiki/India_men's_national_field_hockey_team",
+          "rev": 1387793825,
+          "quote": "India later won the gold medal for a record eighth time by defeating Spain in the final by the score of 4–3."
+        },
+        {
+          "field": "q",
+          "claim": "The final ended 4–3 to India (second source)",
+          "url": "https://www.thehindu.com/sport/hockey/1980-olympics-india-sinks-spain-for-gold/article3649630.ece",
+          "quote": "Goals by Surinder Singh Sodhi (2), Mohd Shahid and M.K. Kaushik set up a 4-3 win for India."
+        },
+        {
+          "field": "q",
+          "claim": "India has eight Olympic hockey golds (second source for the count)",
+          "url": "https://www.olympedia.org/sports/HOC",
+          "quote": "followed by India, with 13 medals and also eight golds"
+        },
+        {
+          "field": "a",
+          "claim": "The tournament ended on 29 July 1980 in Moscow",
+          "url": "https://en.wikipedia.org/wiki/Field_hockey_at_the_1980_Summer_Olympics_–_Men's_tournament",
+          "rev": 1384646971,
+          "quote": "culminating on 29 July 1980. Games were played across two venues in Moscow"
+        },
+        {
+          "field": "a",
+          "claim": "India beat Spain for gold at the 1980 Olympics (second source)",
+          "url": "https://www.thehindu.com/sport/hockey/1980-olympics-india-sinks-spain-for-gold/article3649630.ece",
+          "quote": "1980 Olympics: India sinks Spain for gold"
+        },
+        {
+          "field": "hint",
+          "claim": "The 1980 gold came after a gap of 16 years",
+          "url": "https://www.thehindu.com/sport/hockey/1980-olympics-india-sinks-spain-for-gold/article3649630.ece",
+          "quote": "Despite India winning the gold after a lapse of 16 years"
+        },
+        {
+          "field": "hint",
+          "claim": "India's golds before and at Moscow were in 1964 and 1980",
+          "url": "https://en.wikipedia.org/wiki/India_men's_national_field_hockey_team",
+          "rev": 1387793825,
+          "quote": "India again won the gold medal at the 1964 and 1980 Olympics."
+        },
+        {
+          "field": "hint",
+          "claim": "The 1964 Games were in Tokyo",
+          "url": "https://en.wikipedia.org/wiki/India_men's_national_field_hockey_team",
+          "rev": 1387793825,
+          "quote": "India returned strongly at the 1964 Tokyo Olympics"
+        },
+        {
+          "field": "note",
+          "claim": "Vasudevan Baskaran was the captain in Moscow",
+          "url": "https://www.thehindu.com/sport/hockey/1980-olympics-india-sinks-spain-for-gold/article3649630.ece",
+          "quote": "India fielded a relatively young but talented side for the Moscow Games, where barring skipper Vasudevan Baskaran"
+        },
+        {
+          "field": "note",
+          "claim": "Women's hockey was first held at the Olympics in 1980 in Moscow",
+          "url": "https://www.olympedia.org/sports/HOC",
+          "quote": "In 1980 , hockey for women was first introduced as an Olympic sport in Moskva."
+        },
+        {
+          "field": "note",
+          "claim": "The first Olympic women's hockey event was at Moscow 1980 (second source)",
+          "url": "https://en.wikipedia.org/wiki/India_women's_national_field_hockey_team",
+          "rev": 1389240423,
+          "quote": "Their best performance in the Olympic Games was at the 1980 Moscow where they ended fourth when a women's event was held for the first time in the Olympic history."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "6f1eda6268ec22ef"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "hoc-0004",
+      "cat": "hockey",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Kerala-born goalkeeper played his last international match at the 2024 Paris Olympics?",
+      "a": "P. R. Sreejesh",
+      "alt": [
+        "PR Sreejesh",
+        "Sreejesh"
+      ],
+      "options": [],
+      "hint": "Fans call him 'the Wall of India'.",
+      "note": "Hockey India retired his jersey number in his honour and made him head coach of the junior men's team.",
+      "subjects": [
+        "wd:Q20580848"
+      ],
+      "angle": "player",
+      "time": {
+        "kind": "stable",
+        "why": "His retirement after Paris 2024 is a past event."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Sreejesh was born near Kochi, Kerala",
+          "url": "https://en.wikipedia.org/wiki/P._R._Sreejesh",
+          "rev": 1388051694,
+          "quote": "Sreejesh was born 8 May 1988, in Kizhakkambalam, a suburb of Kochi in the state of Kerala"
+        },
+        {
+          "field": "q",
+          "claim": "Sreejesh was born in Kerala (second source)",
+          "url": "https://www.bbc.com/news/articles/cje20v4xlzpo",
+          "quote": "Sreejesh was born into a farming family in the southern state of Kerala."
+        },
+        {
+          "field": "q",
+          "claim": "He played his last international match at the Paris Olympics",
+          "url": "https://www.bbc.com/news/articles/cje20v4xlzpo",
+          "quote": "The goalkeeper, who played his last international match on Thursday, leaves an illustrious legacy behind him."
+        },
+        {
+          "field": "q",
+          "claim": "That match was India's bronze-medal win at the Paris Olympics",
+          "url": "https://www.bbc.com/news/articles/cje20v4xlzpo",
+          "quote": "The moment India won a bronze medal in hockey at Paris Olympics, the players burst into wild celebrations."
+        },
+        {
+          "field": "q",
+          "claim": "The BBC report is dated August 2024",
+          "url": "https://www.bbc.com/news/articles/cje20v4xlzpo",
+          "quote": "The hockey legend who stood tall in cricket-mad India 9 August 2024"
+        },
+        {
+          "field": "q",
+          "claim": "He played at the 2024 Paris Olympics and retired after them",
+          "url": "https://en.wikipedia.org/wiki/P._R._Sreejesh",
+          "rev": 1388051694,
+          "quote": "He also played a key role in India's bronze medal-winning journey at the 2024 Summer Olympics in Paris."
+        },
+        {
+          "field": "q",
+          "claim": "He retired from international hockey after the Olympics",
+          "url": "https://en.wikipedia.org/wiki/P._R._Sreejesh",
+          "rev": 1388051694,
+          "quote": "He retired from his international career post the Olympics games."
+        },
+        {
+          "field": "a",
+          "claim": "The goalkeeper who retired after the Paris Olympics is P. R. Sreejesh",
+          "url": "https://timesofindia.indiatimes.com/sports/hockey/top-stories/hockey-india-retires-no-16-jersey-in-honour-of-pr-sreejesh-appoints-him-as-junior-mens-team-coach/articleshow/112515978.cms",
+          "quote": "Hockey India retired the No. 16 jersey to honour PR Sreejesh, who retired after the Paris Olympics, marking the end of his 18-year career."
+        },
+        {
+          "field": "hint",
+          "claim": "He is popularly known as the Wall of India",
+          "url": "https://www.bbc.com/news/articles/cje20v4xlzpo",
+          "quote": "The “Wall of India”, as he is popularly known, played a crucial role in India’s podium finish."
+        },
+        {
+          "field": "note",
+          "claim": "Hockey India retired his jersey number",
+          "url": "https://timesofindia.indiatimes.com/sports/hockey/top-stories/hockey-india-retires-no-16-jersey-in-honour-of-pr-sreejesh-appoints-him-as-junior-mens-team-coach/articleshow/112515978.cms",
+          "quote": "Hockey India retired the No. 16 jersey to honour PR Sreejesh, who retired after the Paris Olympics, marking the end of his 18-year career."
+        },
+        {
+          "field": "note",
+          "claim": "He became coach of the junior men's team",
+          "url": "https://timesofindia.indiatimes.com/sports/hockey/top-stories/hockey-india-retires-no-16-jersey-in-honour-of-pr-sreejesh-appoints-him-as-junior-mens-team-coach/articleshow/112515978.cms",
+          "quote": "Sreejesh is set to become the coach of the junior men's hockey team"
+        },
+        {
+          "field": "note",
+          "claim": "His new role was head coach of the junior team (second source)",
+          "url": "https://www.bbc.com/news/articles/cje20v4xlzpo",
+          "quote": "his new role as the head coach of the Indian junior hockey team"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "2d2a6f36542970a9"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "hoc-0005",
+      "cat": "hockey",
+      "tier": 3,
+      "format": "qa",
+      "q": "In 1948, newly independent India beat Great Britain 4–0 in the Olympic hockey final. At which London stadium?",
+      "a": "Wembley Stadium",
+      "alt": [
+        "Wembley",
+        "Empire Stadium",
+        "Old Wembley"
+      ],
+      "options": [],
+      "hint": "It hosted English football's FA Cup final every year.",
+      "note": "It was India's fourth Olympic hockey gold in a row.",
+      "subjects": [
+        "wd:Q798903",
+        "wd:Q43279"
+      ],
+      "angle": "venue",
+      "time": {
+        "kind": "stable",
+        "why": "A 1948 result and venue."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Britain lost the 1948 Olympic final to India 4–0",
+          "url": "https://en.wikipedia.org/wiki/Field_hockey_at_the_1948_Summer_Olympics",
+          "rev": 1389099351,
+          "quote": "Completely focused on its defense, Britain was unable to keep up with the fast-paced Indians, and lost the final 4–0."
+        },
+        {
+          "field": "q",
+          "claim": "The final was India 4, Britain 0 (second source)",
+          "url": "https://www.thehindu.com/sport/hockey/1948-olympics-record-fourth-gold-medal-for-india/article3620679.ece",
+          "quote": "Final: India beat Britain 4-0 (Balbir Singh 2; Patrick Jansen 1; Tarlochan Singh 1)."
+        },
+        {
+          "field": "q",
+          "claim": "The tournament was part of the 1948 Olympics",
+          "url": "https://en.wikipedia.org/wiki/Field_hockey_at_the_1948_Summer_Olympics",
+          "rev": 1389099351,
+          "quote": "the 1948 Summer Olympics was the sixth edition of the field hockey event at the Summer Olympics"
+        },
+        {
+          "field": "q",
+          "claim": "The gold came at the 1948 Olympics (second source for the year)",
+          "url": "https://www.thehindu.com/sport/hockey/1948-olympics-record-fourth-gold-medal-for-india/article3620679.ece",
+          "quote": "1948 Olympics: Record fourth gold medal for India"
+        },
+        {
+          "field": "q",
+          "claim": "It was won by independent India",
+          "url": "https://www.thehindu.com/sport/hockey/1948-olympics-record-fourth-gold-medal-for-india/article3620679.ece",
+          "quote": "Pat Jensen and Trilochan Singh scored one apiece on resumption as Independent India retained their hockey crown."
+        },
+        {
+          "field": "q",
+          "claim": "It was independent India's first Olympic gold",
+          "url": "https://timesofindia.indiatimes.com/sports/hockey/top-stories/success-that-day-tasted-the-best-72nd-anniversary-of-independent-indias-first-olympic-gold/articleshow/77499844.cms",
+          "quote": "72nd anniversary of independent India's first Olympic gold"
+        },
+        {
+          "field": "q",
+          "claim": "The Games and the final were in London",
+          "url": "https://timesofindia.indiatimes.com/sports/hockey/top-stories/success-that-day-tasted-the-best-72nd-anniversary-of-independent-indias-first-olympic-gold/articleshow/77499844.cms",
+          "quote": "The Olympic Games in London, men's hockey final against the former rulers"
+        },
+        {
+          "field": "a",
+          "claim": "The final was played at Wembley Stadium",
+          "url": "https://timesofindia.indiatimes.com/sports/hockey/top-stories/success-that-day-tasted-the-best-72nd-anniversary-of-independent-indias-first-olympic-gold/articleshow/77499844.cms",
+          "quote": "The final at the Wembley Stadium in London was a special occasion."
+        },
+        {
+          "field": "a",
+          "claim": "Wembley hosted the 1948 Olympic hockey final (second source)",
+          "url": "https://en.wikipedia.org/wiki/Wembley_Stadium_(1923)",
+          "rev": 1389757822,
+          "quote": "The Stadium also hosted the semifinals and finals of the Olympic hockey and football tournaments"
+        },
+        {
+          "field": "a",
+          "claim": "The stadium was originally called the Empire Stadium (alt answer)",
+          "url": "https://en.wikipedia.org/wiki/Wembley_Stadium_(1923)",
+          "rev": 1389757822,
+          "quote": "originally known as the Empire Stadium"
+        },
+        {
+          "field": "hint",
+          "claim": "Wembley hosted the FA Cup final every year",
+          "url": "https://en.wikipedia.org/wiki/Wembley_Stadium_(1923)",
+          "rev": 1389757822,
+          "quote": "Wembley hosted the FA Cup final annually"
+        },
+        {
+          "field": "note",
+          "claim": "It was India's fourth consecutive Olympic gold",
+          "url": "https://www.thehindu.com/sport/hockey/1948-olympics-record-fourth-gold-medal-for-india/article3620679.ece",
+          "quote": "as India won 4-0 for their fourth consecutive Olympic gold medal"
+        },
+        {
+          "field": "note",
+          "claim": "Fourth consecutive gold (second source)",
+          "url": "https://timesofindia.indiatimes.com/sports/hockey/top-stories/success-that-day-tasted-the-best-72nd-anniversary-of-independent-indias-first-olympic-gold/articleshow/77499844.cms",
+          "quote": "This was India's fourth consecutive Olympic gold (1928, 1932, 1936, 1948)."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "c7bc582990d3c1e8"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "hoc-0006",
+      "cat": "hockey",
+      "tier": 5,
+      "format": "qa",
+      "q": "In 1952, Balbir Singh Sr. set an Olympic record for goals by one player in a hockey final. How many?",
+      "a": "5",
+      "alt": [
+        "Five",
+        "Five goals"
+      ],
+      "options": [],
+      "hint": "He scored nine goals at those Games, three of them in the semi-final.",
+      "note": "The final was against the Netherlands, and he also carried India's flag at the opening ceremony.",
+      "subjects": [
+        "wd:Q804684",
+        "wd:Q778190"
+      ],
+      "angle": "record",
+      "time": {
+        "kind": "stable",
+        "why": "The question asks what he scored when he set the record in 1952."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "In the 1952 final he set the Olympic record for goals by one player in a men's hockey final",
+          "url": "https://en.wikipedia.org/wiki/Balbir_Singh_Sr.",
+          "rev": 1389096208,
+          "quote": "He scored five goals in India's 6–1 win against the Netherlands setting a new Olympic record for most goals scored by an individual in an Olympic final in men's field hockey."
+        },
+        {
+          "field": "q",
+          "claim": "His 1952 final tally is the Olympic record for one player in a hockey final (second source)",
+          "url": "https://www.olympedia.org/athletes/19305",
+          "quote": "In 1952 Singh Dosanjh scored five goals in the tournament final, still an Olympic record for most individual goals in a hockey final"
+        },
+        {
+          "field": "a",
+          "claim": "He scored five goals in the final",
+          "url": "https://en.wikipedia.org/wiki/Balbir_Singh_Sr.",
+          "rev": 1389096208,
+          "quote": "He scored five goals in India's 6–1 win against the Netherlands setting a new Olympic record for most goals scored by an individual in an Olympic final in men's field hockey."
+        },
+        {
+          "field": "a",
+          "claim": "Five goals in the final (third source)",
+          "url": "https://timesofindia.indiatimes.com/sports/hockey/top-stories/factbox-balbir-singh-sr-hockey-legend-three-olympic-gold-medals-author/articleshow/75962660.cms",
+          "quote": "He upped his game in the final, scoring five goals"
+        },
+        {
+          "field": "hint",
+          "claim": "He scored nine goals at the 1952 Games, including a semi-final hat-trick",
+          "url": "https://timesofindia.indiatimes.com/sports/hockey/top-stories/factbox-balbir-singh-sr-hockey-legend-three-olympic-gold-medals-author/articleshow/75962660.cms",
+          "quote": "Of India's 13 goals at the Helsinki Olympics, Balbir Singh scored nine, including a hat-trick in the semifinal against Great Britain."
+        },
+        {
+          "field": "hint",
+          "claim": "Nine goals in the 1952 tournament (second source)",
+          "url": "https://www.olympedia.org/athletes/19305",
+          "quote": "led all scorers that year with nine goals for the tournament"
+        },
+        {
+          "field": "hint",
+          "claim": "Hat-trick in the semi-final (second source)",
+          "url": "https://en.wikipedia.org/wiki/Balbir_Singh_Sr.",
+          "rev": 1389096208,
+          "quote": "He scored a hat trick against Britain in semi-final, which India won 3–1."
+        },
+        {
+          "field": "note",
+          "claim": "The 1952 final was against the Netherlands",
+          "url": "https://en.wikipedia.org/wiki/Balbir_Singh_Sr.",
+          "rev": 1389096208,
+          "quote": "He scored five goals in India's 6–1 win against the Netherlands setting a new Olympic record for most goals scored by an individual in an Olympic final in men's field hockey."
+        },
+        {
+          "field": "note",
+          "claim": "He was India's flag-bearer at the 1952 opening ceremony",
+          "url": "https://en.wikipedia.org/wiki/Balbir_Singh_Sr.",
+          "rev": 1389096208,
+          "quote": "Balbir was India's flag bearer in the opening ceremony."
+        },
+        {
+          "field": "note",
+          "claim": "Flag-bearer in 1952 (second source)",
+          "url": "https://www.olympedia.org/athletes/19305",
+          "quote": "In 1952 and 1956 he was selected as the Indian flagbearer at the Opening Ceremonies."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "b41393ce6a48d845"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "hoc-0007",
+      "cat": "hockey",
+      "tier": 5,
+      "format": "qa",
+      "q": "Who captained India to the men's Hockey World Cup title in 1975, when they beat Pakistan 2–1 in the final?",
+      "a": "Ajit Pal Singh",
+      "alt": [
+        "Ajitpal Singh",
+        "Ajit Pal Singh Kular"
+      ],
+      "options": [],
+      "hint": "He played at centre-half and came from Sansarpur in Punjab.",
+      "note": "Ashok Kumar scored the winning goal in the final, played in Kuala Lumpur.",
+      "subjects": [
+        "wd:Q4699794",
+        "wd:Q1255965"
+      ],
+      "angle": "captain",
+      "time": {
+        "kind": "stable",
+        "why": "A 1975 result."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "India beat Pakistan 2–1 in the 1975 World Cup final in Kuala Lumpur",
+          "url": "https://en.wikipedia.org/wiki/1975_Men's_Hockey_World_Cup",
+          "rev": 1384677632,
+          "quote": "It was held in Kuala Lumpur, Malaysia. In the final, India defeated Pakistan 2–1."
+        },
+        {
+          "field": "q",
+          "claim": "India beat Pakistan 2–1 to win the 1975 World Cup (second source)",
+          "url": "https://sportstar.thehindu.com/hockey/on-this-day-indian-hockey-team-wins-1975-world-cup-ajit-pal-singh-ashok-kumar-aslam-sher-khan/article31075856.ece",
+          "quote": "Ashok Kumar scored the winning goal as the Indian men's hockey team beat arch-rival Pakistan 2-1 in the final to lift its only World Cup in 1975."
+        },
+        {
+          "field": "a",
+          "claim": "Ajit Pal Singh captained India at the 1975 World Cup",
+          "url": "https://en.wikipedia.org/wiki/Ajit_Pal_Singh",
+          "rev": 1387972291,
+          "quote": "He was captain of the Indian team at the Hockey World Cup 1975 held in Kuala Lumpur, Malaysia."
+        },
+        {
+          "field": "a",
+          "claim": "Ajit Pal Singh led the team that won the final (second source)",
+          "url": "https://sportstar.thehindu.com/hockey/on-this-day-indian-hockey-team-wins-1975-world-cup-ajit-pal-singh-ashok-kumar-aslam-sher-khan/article31075856.ece",
+          "quote": "the Ajit Pal Singh led Indian team had scripted history, notching up a thrilling 2-1 win over arch-rival Pakistan"
+        },
+        {
+          "field": "hint",
+          "claim": "He played centre-half",
+          "url": "https://en.wikipedia.org/wiki/Ajit_Pal_Singh",
+          "rev": 1387972291,
+          "quote": "He played at centre half position."
+        },
+        {
+          "field": "hint",
+          "claim": "He came from Sansarpur, Punjab",
+          "url": "https://en.wikipedia.org/wiki/Ajit_Pal_Singh",
+          "rev": 1387972291,
+          "quote": "was an Indian professional field hockey player from Sansarpur, Punjab."
+        },
+        {
+          "field": "note",
+          "claim": "Ashok Kumar scored the winning goal in the final",
+          "url": "https://en.wikipedia.org/wiki/1975_Men's_Hockey_World_Cup",
+          "rev": 1384677632,
+          "quote": "Ashok Kumar scored the all-important winning goal to achieve India's lone triumph in the World cup."
+        },
+        {
+          "field": "note",
+          "claim": "Ashok Kumar scored the winner (second source)",
+          "url": "https://sportstar.thehindu.com/hockey/on-this-day-indian-hockey-team-wins-1975-world-cup-ajit-pal-singh-ashok-kumar-aslam-sher-khan/article31075856.ece",
+          "quote": "Ashok Kumar scored the winning goal as the Indian men's hockey team beat arch-rival Pakistan 2-1 in the final to lift its only World Cup in 1975."
+        },
+        {
+          "field": "note",
+          "claim": "The final was played in Kuala Lumpur",
+          "url": "https://sportstar.thehindu.com/hockey/on-this-day-indian-hockey-team-wins-1975-world-cup-ajit-pal-singh-ashok-kumar-aslam-sher-khan/article31075856.ece",
+          "quote": "at the Merdeka Football Stadium in Kuala Lumpur"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "300e4797a6eb1e34"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "hoc-0008",
+      "cat": "hockey",
+      "tier": 1,
+      "format": "qa",
+      "q": "At the Tokyo Olympics in 2021, India's men's hockey team beat Germany 5–4 in a medal match. Which medal did they win?",
+      "a": "Bronze",
+      "alt": [
+        "Bronze medal"
+      ],
+      "options": [],
+      "hint": "They won the same medal again at the Paris Olympics in 2024.",
+      "note": "It ended a 41-year wait for an Olympic hockey medal; Graham Reid was the coach.",
+      "subjects": [
+        "wd:Q32647843",
+        "wd:Q931527"
+      ],
+      "angle": "medal",
+      "time": {
+        "kind": "stable",
+        "why": "A 2021 result."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Tokyo men's hockey tournament was held in 2021",
+          "url": "https://en.wikipedia.org/wiki/Field_hockey_at_the_2020_Summer_Olympics_–_Men's_tournament",
+          "rev": 1388997584,
+          "quote": "It was held from 24 July to 5 August 2021."
+        },
+        {
+          "field": "q",
+          "claim": "India beat Germany 5–4 at Tokyo, in August 2021 (second source for year and score)",
+          "url": "https://www.hindustantimes.com/sports/olympics/olympics-india-win-bronze-medal-in-tokyo-first-olympic-medal-in-hockey-since-1980-101628123640919.html",
+          "quote": "India men's hockey team have won the bronze medal in Tokyo after defeating Germany 5-4. Updated on: Aug 5, 2021"
+        },
+        {
+          "field": "a",
+          "claim": "India won bronze at Tokyo by beating Germany 5–4",
+          "url": "https://en.wikipedia.org/wiki/India_men's_national_field_hockey_team",
+          "rev": 1387793825,
+          "quote": "Indian team won bronze in 2020 Tokyo Olympics after defeating Germany 5–4."
+        },
+        {
+          "field": "a",
+          "claim": "India won the bronze medal in Tokyo (second source)",
+          "url": "https://www.hindustantimes.com/sports/olympics/olympics-india-win-bronze-medal-in-tokyo-first-olympic-medal-in-hockey-since-1980-101628123640919.html",
+          "quote": "India men's hockey team have won the bronze medal in Tokyo after defeating Germany 5-4. Updated on: Aug 5, 2021"
+        },
+        {
+          "field": "hint",
+          "claim": "India's men's team won bronze again, for the second Olympics in a row, at the 2024 Paris Olympics",
+          "url": "https://en.wikipedia.org/wiki/India_men's_national_field_hockey_team",
+          "rev": 1387793825,
+          "quote": "They also won the bronze medal for the second consecutive time at the 2024 Paris Olympics by defeating Spain 2–1."
+        },
+        {
+          "field": "hint",
+          "claim": "India won a second consecutive Olympic hockey bronze in Paris in August 2024 (second source for the repeat medal and the year)",
+          "url": "https://www.thehindu.com/sport/olympics/india-defeats-spain-2-1-to-clinch-second-consecutive-olympic-bronze/article68501701.ece",
+          "quote": "by securing its second consecutive bronze medal in the Olympics at the historic Yves du Manoir Stadium in Paris on Thursday (August 8, 2024)"
+        },
+        {
+          "field": "note",
+          "claim": "The medal came after a gap of 41 years",
+          "url": "https://en.wikipedia.org/wiki/India_men's_national_field_hockey_team",
+          "rev": 1387793825,
+          "quote": "This was a historic win as the Indian Hockey team won a medal in Olympics after a gap of 41 years."
+        },
+        {
+          "field": "note",
+          "claim": "It was India's first Olympic hockey medal since 1980 (second source for the 41-year gap)",
+          "url": "https://www.hindustantimes.com/sports/olympics/olympics-india-win-bronze-medal-in-tokyo-first-olympic-medal-in-hockey-since-1980-101628123640919.html",
+          "quote": "This is India's first Olympic medal in hockey since they won the gold medal in the 1980 Olympics in Moscow."
+        },
+        {
+          "field": "note",
+          "claim": "Graham Reid coached the team",
+          "url": "https://www.hindustantimes.com/sports/olympics/olympics-india-win-bronze-medal-in-tokyo-first-olympic-medal-in-hockey-since-1980-101628123640919.html",
+          "quote": "Coach Graham Reid's side showed great temperament in the dying minutes of the match to script history."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "bf7435c21c622d3d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    }
+  ]
+}

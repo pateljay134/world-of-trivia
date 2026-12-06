@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cat": "cricket",
-  "count": 8,
+  "count": 18,
   "questions": [
     {
       "id": "cri-0001",
@@ -155,6 +155,197 @@
       ],
       "added": "2026-12-05",
       "src": "https://www.thehindu.com/sport/cricket/indias-virender-sehwag-diana-edulji-and-sri-lankas-aravind-dsilva-enter-iccs-hall-of-fame/article67528110.ece"
+    },
+    {
+      "id": "cri-0009",
+      "tier": 1,
+      "format": "qa",
+      "q": "Sachin Tendulkar retired with how many hundreds in international cricket?",
+      "a": "100",
+      "alt": [
+        "One hundred",
+        "A hundred",
+        "100 centuries",
+        "100 hundreds"
+      ],
+      "hint": "49 of them came in one-day internationals.",
+      "note": "He reached the landmark against Bangladesh at the 2012 Asia Cup in Mirpur, the first player to get there.",
+      "subjects": [
+        "wd:Q9488"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+    },
+    {
+      "id": "cri-0010",
+      "tier": 1,
+      "format": "qa",
+      "q": "MS Dhoni captained which IPL franchise to five titles?",
+      "a": "Chennai Super Kings",
+      "alt": [
+        "CSK",
+        "Chennai"
+      ],
+      "hint": "The team's anthem is called 'Whistle Podu'.",
+      "note": "The fifth came in 2023, when they beat Gujarat Titans by five wickets in a rain-hit final in Ahmedabad.",
+      "subjects": [
+        "wd:Q1292535",
+        "wd:Q470774",
+        "wd:Q396412"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Chennai_Super_Kings"
+    },
+    {
+      "id": "cri-0011",
+      "tier": 2,
+      "format": "qa",
+      "q": "Who was India's captain when they won the Women's Cricket World Cup for the first time, in 2025?",
+      "a": "Harmanpreet Kaur",
+      "alt": [
+        "Harmanpreet",
+        "Harmanpreet Kaur Bhullar"
+      ],
+      "hint": "She was born in Moga, Punjab.",
+      "note": "India beat South Africa in the final at the DY Patil Stadium in Navi Mumbai, and she took the catch that dismissed Nadine de Klerk.",
+      "subjects": [
+        "wd:Q3525920",
+        "wd:Q116954206",
+        "wd:Q6019705"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Harmanpreet_Kaur"
+    },
+    {
+      "id": "cri-0012",
+      "tier": 2,
+      "format": "qa",
+      "q": "India lost the 2003 World Cup final to Australia. Who was India's captain in that match?",
+      "a": "Sourav Ganguly",
+      "alt": [
+        "Saurav Ganguly",
+        "Ganguly"
+      ],
+      "hint": "He later became president of the BCCI.",
+      "note": "Ricky Ponting's unbeaten 140 set up Australia's 125-run win.",
+      "subjects": [
+        "wd:Q561487",
+        "wd:Q7683037"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/2003_Cricket_World_Cup_final"
+    },
+    {
+      "id": "cri-0013",
+      "tier": 2,
+      "format": "qa",
+      "q": "When India won the 2011 Cricket World Cup, which of their players was the Player of the Tournament?",
+      "a": "Yuvraj Singh",
+      "alt": [
+        "Yuvraj",
+        "Yuvi"
+      ],
+      "hint": "He hit six sixes in an over at the 2007 T20 World Cup.",
+      "note": "He scored 362 runs, took 15 wickets and won four Player of the Match awards in the tournament.",
+      "subjects": [
+        "wd:Q2723790",
+        "wd:Q911295"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/2011_Cricket_World_Cup"
+    },
+    {
+      "id": "cri-0014",
+      "tier": 3,
+      "format": "qa",
+      "q": "Who became the first Indian to score a Test triple century, against Pakistan at Multan in 2004?",
+      "a": "Virender Sehwag",
+      "alt": [
+        "Sehwag",
+        "Viru"
+      ],
+      "hint": "He was nicknamed the 'Nawab of Najafgarh'.",
+      "note": "He later made a second triple century, 319 against South Africa in Chennai in 2008.",
+      "subjects": [
+        "wd:Q3345479"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Virender_Sehwag"
+    },
+    {
+      "id": "cri-0015",
+      "tier": 3,
+      "format": "qa",
+      "q": "Who hit a six off the final ball to win the 2018 Nidahas Trophy final for India against Bangladesh?",
+      "a": "Dinesh Karthik",
+      "alt": [
+        "DK",
+        "Karthik"
+      ],
+      "hint": "He captained Tamil Nadu in domestic cricket.",
+      "note": "He made 29 not out off eight balls. As a boy he went to school in Kuwait.",
+      "subjects": [
+        "wd:Q3519679",
+        "wd:Q29026985"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Dinesh_Karthik"
+    },
+    {
+      "id": "cri-0016",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which former India captain was the first woman to receive the BCCI's lifetime achievement award?",
+      "a": "Shantha Rangaswamy",
+      "alt": [
+        "Shanta Rangaswamy"
+      ],
+      "hint": "India's first women's Test win, at Patna, came under her captaincy.",
+      "note": "In 2019 she also joined the BCCI's apex council.",
+      "subjects": [
+        "wd:Q3521023",
+        "wd:Q2907539"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Shantha_Rangaswamy"
+    },
+    {
+      "id": "cri-0017",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which team won the Ranji Trophy for the first time in the 2017–18 season, beating Delhi in the final?",
+      "a": "Vidarbha",
+      "alt": [
+        "Vidarbha cricket team"
+      ],
+      "hint": "Its home ground is in Nagpur.",
+      "note": "They beat Delhi by nine wickets in the final at the Holkar Stadium in Indore.",
+      "subjects": [
+        "wd:Q1705906",
+        "wd:Q39056809",
+        "wd:Q3051958"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Ranji_Trophy"
+    },
+    {
+      "id": "cri-0018",
+      "tier": 4,
+      "format": "qa",
+      "q": "Who captained India to Test series wins in both the West Indies and England in 1971?",
+      "a": "Ajit Wadekar",
+      "alt": [
+        "Wadekar"
+      ],
+      "hint": "He later managed the Indian team in the 1990s.",
+      "note": "He also led India in their first one-day international, in England in 1974.",
+      "subjects": [
+        "wd:Q3521097"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Ajit_Wadekar"
     }
   ]
 }

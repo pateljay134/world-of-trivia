@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "preview": false,
-  "total": 116,
+  "total": 220,
   "cats": {
     "bollywood-retro": {
       "count": 10,
@@ -139,19 +139,19 @@
       "newest": "2026-12-06"
     },
     "cricket": {
-      "count": 8,
+      "count": 18,
       "tiers": {
-        "1": 2,
-        "2": 1,
-        "3": 2,
-        "4": 2,
-        "5": 1
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 3,
+        "5": 3
       },
       "files": [
         "packs/cricket.json"
       ],
-      "hash": "8c298fc7e9b3",
-      "newest": "2026-12-05"
+      "hash": "2ad9efd85105",
+      "newest": "2026-12-06"
     },
     "india-gk": {
       "count": 10,
@@ -247,17 +247,19 @@
       "newest": null
     },
     "sports-india": {
-      "count": 0,
+      "count": 9,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 1,
+        "3": 2,
+        "4": 2,
+        "5": 2
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/sports-india.json"
+      ],
+      "hash": "ede2aff71dfe",
+      "newest": "2026-12-06"
     },
     "filmi-music": {
       "count": 0,
@@ -340,136 +342,154 @@
       "newest": "2026-12-06"
     },
     "badminton": {
-      "count": 0,
+      "count": 10,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 3,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/badminton.json"
+      ],
+      "hash": "18d41d2eb1a3",
+      "newest": "2026-12-06"
     },
     "chess": {
-      "count": 0,
+      "count": 3,
       "tiers": {
-        "1": 0,
+        "1": 1,
         "2": 0,
-        "3": 0,
-        "4": 0,
+        "3": 1,
+        "4": 1,
         "5": 0
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/chess.json"
+      ],
+      "hash": "b79414ebf82f",
+      "newest": "2026-12-06"
     },
     "table-tennis": {
-      "count": 0,
+      "count": 10,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/table-tennis.json"
+      ],
+      "hash": "0f67487cff75",
+      "newest": "2026-12-06"
     },
     "hockey": {
-      "count": 0,
+      "count": 8,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
+        "1": 2,
+        "2": 1,
+        "3": 3,
         "4": 0,
-        "5": 0
+        "5": 2
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/hockey.json"
+      ],
+      "hash": "6b71365e8661",
+      "newest": "2026-12-06"
     },
     "football": {
-      "count": 0,
+      "count": 10,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 3,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/football.json"
+      ],
+      "hash": "02fe9eceb6ac",
+      "newest": "2026-12-06"
     },
     "kabaddi-kho-kho": {
-      "count": 0,
+      "count": 9,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
+        "1": 2,
+        "2": 2,
+        "3": 3,
         "4": 0,
-        "5": 0
+        "5": 2
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/kabaddi-kho-kho.json"
+      ],
+      "hash": "e9ab39e876ac",
+      "newest": "2026-12-06"
     },
     "athletics": {
-      "count": 0,
+      "count": 10,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 3,
+        "2": 1,
+        "3": 1,
+        "4": 3,
+        "5": 2
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/athletics.json"
+      ],
+      "hash": "ec3ffa176e11",
+      "newest": "2026-12-06"
     },
     "traditional-games": {
-      "count": 0,
-      "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
-      },
-      "files": [],
-      "hash": null,
-      "newest": null
-    },
-    "famous-indians": {
       "count": 8,
       "tiers": {
         "1": 1,
-        "2": 3,
+        "2": 2,
         "3": 1,
         "4": 2,
-        "5": 1
+        "5": 2
+      },
+      "files": [
+        "packs/traditional-games.json"
+      ],
+      "hash": "f14b2b26a1ac",
+      "newest": "2026-12-06"
+    },
+    "famous-indians": {
+      "count": 16,
+      "tiers": {
+        "1": 3,
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "5": 4
       },
       "files": [
         "packs/famous-indians.json"
       ],
-      "hash": "947aa4a95992",
+      "hash": "24babffb39c0",
       "newest": "2026-12-06"
     },
     "indian-scientists": {
-      "count": 0,
+      "count": 9,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 2,
+        "3": 1,
+        "4": 3,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/indian-scientists.json"
+      ],
+      "hash": "ebb770c604cd",
+      "newest": "2026-12-06"
     },
     "business-india": {
       "count": 0,

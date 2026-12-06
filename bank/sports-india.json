@@ -1,0 +1,883 @@
+{
+  "category": "sports-india",
+  "next": 10,
+  "questions": [
+    {
+      "id": "spo-0001",
+      "cat": "sports-india",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which shooter won the 10-metre air rifle at Beijing 2008, giving India its first individual Olympic gold?",
+      "a": "Abhinav Bindra",
+      "alt": [
+        "Bindra"
+      ],
+      "options": [],
+      "hint": "He was born in Dehradun.",
+      "note": "He had already won the 10 m air rifle world title in 2006.",
+      "subjects": [
+        "wd:Q320610"
+      ],
+      "angle": "first individual Olympic gold",
+      "time": {
+        "kind": "stable",
+        "why": "A 2008 Olympic result and a past first; neither can change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Bindra won the men's 10 m air rifle at the 2008 Beijing Olympics.",
+          "url": "https://en.wikipedia.org/wiki/Abhinav_Bindra",
+          "rev": 1388256157,
+          "quote": "At the 2008 Summer Olympics in Beijing, Bindra won the men's 10-metre air rifle event, shooting a total of 700.5."
+        },
+        {
+          "field": "q",
+          "claim": "Bindra won the men's air rifle gold at the 2008 Olympics.",
+          "url": "https://www.olympedia.org/athletes/93075",
+          "quote": "2008 Summer Olympics Shooting IND Abhinav Bindra Air Rifle, Men (Olympic) 1 Gold"
+        },
+        {
+          "field": "a",
+          "claim": "Bindra was the first Indian to win an individual Olympic gold medal.",
+          "url": "https://en.wikipedia.org/wiki/Abhinav_Bindra",
+          "rev": 1388256157,
+          "quote": "He is an Olympic gold medalist as well as the first and one of only two Indians to win an individual Olympic gold medal."
+        },
+        {
+          "field": "a",
+          "claim": "His 2008 Beijing 10 m air rifle win made him the first Indian to win an individual Olympic gold.",
+          "url": "https://www.issf-sports.org/news/4385",
+          "quote": "Abhinav Bindra made history at the 2008 Beijing Games as his victory in the 10m air rifle men made him the first Indian athlete to win an individual Olympic gold medal."
+        },
+        {
+          "field": "a",
+          "claim": "He became the first Indian individual Olympic gold medallist in the 10 m air rifle at Beijing 2008.",
+          "url": "https://timesofindia.indiatimes.com/sports/more-sports/shooting/abhinav-bindra-becomes-first-indian-to-get-highest-shooting-honour-the-blue-cross/articleshow/66882574.cms",
+          "quote": "He became a household name when he became the first Indian to win an individual Olympic gold medal by winning the top prize in the 10m Air Rifle event at the 2008 Games in Beijing."
+        },
+        {
+          "field": "hint",
+          "claim": "Bindra was born in Dehradun.",
+          "url": "https://en.wikipedia.org/wiki/Abhinav_Bindra",
+          "rev": 1388256157,
+          "quote": "Abhinav Bindra was born in Dehradun in Uttarakhand"
+        },
+        {
+          "field": "hint",
+          "claim": "Bindra was born in Dehradun.",
+          "url": "https://www.olympedia.org/athletes/93075",
+          "quote": "Born 28 September 1982 in Dehradun, Uttar Pradesh IND"
+        },
+        {
+          "field": "note",
+          "claim": "Bindra won the 10 m air rifle world title in 2006.",
+          "url": "https://en.wikipedia.org/wiki/Abhinav_Bindra",
+          "rev": 1388256157,
+          "quote": "Bindra returned to compete and won the title at the 2006 ISSF World Shooting Championships with a score of 699.1, qualifying him for the 2008 Summer Olympics."
+        },
+        {
+          "field": "note",
+          "claim": "Bindra won the 10 m air rifle gold at the 2006 World Championships.",
+          "url": "https://www.olympedia.org/athletes/93075",
+          "quote": "(1–0–0 2006 Zagreb gold: 10 m air rifle)"
+        },
+        {
+          "field": "note",
+          "claim": "Bindra won a World Championship gold in 2006.",
+          "url": "https://timesofindia.indiatimes.com/sports/more-sports/shooting/abhinav-bindra-becomes-first-indian-to-get-highest-shooting-honour-the-blue-cross/articleshow/66882574.cms",
+          "quote": "Bindra won an Olympic gold (2008), a World Championship gold (2006)"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "c9414a9b8034beb2"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "spo-0002",
+      "cat": "sports-india",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which city hosted the 2010 Commonwealth Games?",
+      "a": "Delhi",
+      "alt": [
+        "New Delhi"
+      ],
+      "options": [],
+      "hint": "The athletes' village was built along the east bank of the Yamuna.",
+      "note": "The Games mascot was Shera, a tiger character.",
+      "subjects": [
+        "wd:Q695233"
+      ],
+      "angle": "host city",
+      "time": {
+        "kind": "stable",
+        "why": "The host city of a past Games cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "The 2010 Commonwealth Games are known as Delhi 2010.",
+          "url": "https://en.wikipedia.org/wiki/2010_Commonwealth_Games",
+          "rev": 1388104536,
+          "quote": "officially known as the XIX Commonwealth Games and commonly known as Delhi 2010"
+        },
+        {
+          "field": "a",
+          "claim": "The Commonwealth Games opened in Delhi in October 2010.",
+          "url": "https://timesofindia.indiatimes.com/city/delhi/Biggest-ever-Commonwealth-Games-begins-in-Delhi/articleshow/6678262.cms",
+          "quote": "This story is from October 03, 2010 Biggest ever Commonwealth Games begins in Delhi"
+        },
+        {
+          "field": "hint",
+          "claim": "The Commonwealth Games Village lay along the east bank of the Yamuna.",
+          "url": "https://en.wikipedia.org/wiki/2010_Commonwealth_Games",
+          "rev": 1388104536,
+          "quote": "The Commonwealth Games Village provided accommodation and training for athletes of the Games. It was spread over an area of 63.5 ha (157 acres), along the east bank of the Yamuna River"
+        },
+        {
+          "field": "note",
+          "claim": "The mascot of the 2010 Commonwealth Games was Shera.",
+          "url": "https://en.wikipedia.org/wiki/2010_Commonwealth_Games",
+          "rev": 1388104536,
+          "quote": "The official mascot for the 2010 Commonwealth Games was Shera"
+        },
+        {
+          "field": "note",
+          "claim": "Shera was a tiger character.",
+          "url": "https://en.wikipedia.org/wiki/2010_Commonwealth_Games",
+          "rev": 1388104536,
+          "quote": "an anthropomorphised tiger. The name comes from the Hindi word"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "ea65335651da86e2"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "spo-0003",
+      "cat": "sports-india",
+      "tier": 2,
+      "format": "qa",
+      "q": "At the Sydney 2000 Olympics, which weightlifter became India's first female Olympic medallist?",
+      "a": "Karnam Malleswari",
+      "alt": [
+        "Malleswari",
+        "Karnam Malleshwari",
+        "Malleshwari"
+      ],
+      "options": [],
+      "hint": "She comes from Voosavanipeta, a village in Andhra Pradesh.",
+      "note": "Her bronze was India's only medal at the Sydney Games.",
+      "subjects": [
+        "wd:Q467327"
+      ],
+      "angle": "first Indian woman to win an Olympic medal",
+      "time": {
+        "kind": "stable",
+        "why": "A past first from the 2000 Olympics cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Malleswari won bronze in women's weightlifting at the 2000 Olympics.",
+          "url": "https://www.olympedia.org/athletes/94934",
+          "quote": "2000 Summer Olympics Weightlifting IND Karnam Malleswari Light-Heavyweight, Women (Olympic) 3 Bronze"
+        },
+        {
+          "field": "q",
+          "claim": "Weightlifter Malleswari won a medal at the 2000 Sydney Olympics.",
+          "url": "https://www.thehindu.com/sport/other-sports/Karnam-Malleswari-The-woman-who-lifted-a-nation/article14504833.ece",
+          "quote": "weightlifter Karnam Malleswari being India’s lone medallist in the 2000 Sydney Olympics"
+        },
+        {
+          "field": "a",
+          "claim": "Malleswari was the first Indian woman to win an Olympic medal.",
+          "url": "https://en.wikipedia.org/wiki/Karnam_Malleswari",
+          "rev": 1388016882,
+          "quote": "She won the bronze medal and became the first Indian woman to win an Olympic medal."
+        },
+        {
+          "field": "a",
+          "claim": "Malleswari was the first Indian woman to win an Olympic medal.",
+          "url": "https://www.thehindu.com/sport/other-sports/Karnam-Malleswari-The-woman-who-lifted-a-nation/article14504833.ece",
+          "quote": "which saw her become the first woman from India to win an Olympic medal"
+        },
+        {
+          "field": "hint",
+          "claim": "Malleswari's village is Voosavanipeta in Andhra Pradesh.",
+          "url": "https://www.thehindu.com/sport/other-sports/Karnam-Malleswari-The-woman-who-lifted-a-nation/article14504833.ece",
+          "quote": "Few in her sleepy village of Voosavanipeta in Andhra Pradesh"
+        },
+        {
+          "field": "hint",
+          "claim": "Malleswari was born in Voosavanipeta, Andhra Pradesh.",
+          "url": "https://www.olympedia.org/athletes/94934",
+          "quote": "Born 1 June 1975 in Voosavanipeta, Srirakulam, Andhra Pradesh IND"
+        },
+        {
+          "field": "note",
+          "claim": "Her medal was India's only medal at the 2000 Olympics.",
+          "url": "https://en.wikipedia.org/wiki/Karnam_Malleswari",
+          "rev": 1388016882,
+          "quote": "Her medal was the only medal that India secured in the 2000 Olympics."
+        },
+        {
+          "field": "note",
+          "claim": "She was India's lone medallist at Sydney 2000.",
+          "url": "https://www.thehindu.com/sport/other-sports/Karnam-Malleswari-The-woman-who-lifted-a-nation/article14504833.ece",
+          "quote": "weightlifter Karnam Malleswari being India’s lone medallist in the 2000 Sydney Olympics"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "fc9edcd442a415e5"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "spo-0004",
+      "cat": "sports-india",
+      "tier": 3,
+      "format": "qa",
+      "q": "At the 1952 Helsinki Games, which bantamweight wrestler won India's first individual Olympic medal after Independence?",
+      "a": "K. D. Jadhav",
+      "alt": [
+        "Khashaba Dadasaheb Jadhav",
+        "Khashaba Jadhav",
+        "KD Jadhav"
+      ],
+      "options": [],
+      "hint": "Nicknamed the 'Pocket Dynamo', he came from Maharashtra's Satara district.",
+      "note": "Four years earlier, at the 1948 London Olympics, he had finished sixth in the flyweight class.",
+      "subjects": [
+        "wd:Q3177430"
+      ],
+      "angle": "first individual Olympic medal after Independence",
+      "time": {
+        "kind": "stable",
+        "why": "A 1952 result and a past first cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Jadhav won bronze at the 1952 Helsinki Olympics.",
+          "url": "https://en.wikipedia.org/wiki/K._D._Jadhav",
+          "rev": 1387444346,
+          "quote": "He is best known for winning a bronze medal at the 1952 Summer Olympics in Helsinki"
+        },
+        {
+          "field": "q",
+          "claim": "At Helsinki he wrestled in the bantamweight class.",
+          "url": "https://en.wikipedia.org/wiki/K._D._Jadhav",
+          "rev": 1387444346,
+          "quote": "participated in the bantamweight category (57 kg)"
+        },
+        {
+          "field": "a",
+          "claim": "Jadhav was independent India's first individual Olympic medallist.",
+          "url": "https://en.wikipedia.org/wiki/K._D._Jadhav",
+          "rev": 1387444346,
+          "quote": "He was the first athlete from independent India to win an individual medal in the Olympics"
+        },
+        {
+          "field": "a",
+          "claim": "His bantamweight bronze at Helsinki 1952 was India's first individual medal after Independence.",
+          "url": "https://www.thehindu.com/sport/other-sports/Khashaba-Dadasaheb-Jadhav-A-forgotten-hero/article14504834.ece",
+          "quote": "wrestled his way to the bronze medal in the freestyle (bantamweight, 57kg) category at the 1952 Helsinki Olympics, India rejoiced as it was its first individual medal after Independence"
+        },
+        {
+          "field": "hint",
+          "claim": "Jadhav was nicknamed the Pocket Dynamo.",
+          "url": "https://www.thehindu.com/sport/other-sports/Khashaba-Dadasaheb-Jadhav-A-forgotten-hero/article14504834.ece",
+          "quote": "But the ‘Pocket Dynamo’, as he was called"
+        },
+        {
+          "field": "hint",
+          "claim": "Jadhav was born in Satara district, Maharashtra.",
+          "url": "https://en.wikipedia.org/wiki/K._D._Jadhav",
+          "rev": 1387444346,
+          "quote": "Born in a village called Goleshwar in Karad taluka of District Satara in Maharashtra State"
+        },
+        {
+          "field": "note",
+          "claim": "At the 1948 London Olympics he finished sixth in the flyweight class.",
+          "url": "https://en.wikipedia.org/wiki/K._D._Jadhav",
+          "rev": 1387444346,
+          "quote": "he first came into the limelight at the 1948 London Olympics when he finished 6th in the flyweight"
+        },
+        {
+          "field": "note",
+          "claim": "Jadhav competed at the 1948 London Olympics.",
+          "url": "https://www.thehindu.com/sport/other-sports/Khashaba-Dadasaheb-Jadhav-A-forgotten-hero/article14504834.ece",
+          "quote": "Jadhav’s first feel of the big stage was at the 1948 London Olympics."
+        },
+        {
+          "field": "note",
+          "claim": "In London he finished sixth in the flyweight section.",
+          "url": "https://www.thehindu.com/sport/other-sports/Khashaba-Dadasaheb-Jadhav-A-forgotten-hero/article14504834.ece",
+          "quote": "the champion wrestler from Goleshwar village in Maharashtra finish sixth in the flyweight section"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "68c9fe48f3b7059a"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "spo-0005",
+      "cat": "sports-india",
+      "tier": 3,
+      "format": "qa",
+      "q": "In 2005, which driver became the first Indian to race in Formula One, with the Jordan team?",
+      "a": "Narain Karthikeyan",
+      "alt": [
+        "Karthikeyan"
+      ],
+      "options": [],
+      "hint": "He was born in Coimbatore.",
+      "note": "He later raced for the Spanish team HRT in 2011 and 2012.",
+      "subjects": [
+        "wd:Q82936"
+      ],
+      "angle": "first Indian Formula One driver",
+      "time": {
+        "kind": "stable",
+        "why": "A 2005 debut and a past first cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Karthikeyan signed with the Jordan Formula One team.",
+          "url": "https://en.wikipedia.org/wiki/Narain_Karthikeyan",
+          "rev": 1386842258,
+          "quote": "Karthikeyan announced that he had signed a preliminary deal with the Jordan Formula One team"
+        },
+        {
+          "field": "q",
+          "claim": "He drove for Jordan in the 2005 season.",
+          "url": "https://en.wikipedia.org/wiki/Narain_Karthikeyan",
+          "rev": 1386842258,
+          "quote": "he would be their main driver for the 2005 Formula One season"
+        },
+        {
+          "field": "q",
+          "claim": "Karthikeyan raced with Jordan in 2005.",
+          "url": "https://www.hindustantimes.com/india/next-week-karun-chandhok-will-become-the-second-indian-to-race-in-formula-one/story-kPIg2m6kXGxdtsOx8SsckK.html",
+          "quote": "But the coolest tip for Chandhok comes from his predecessor Karthikeyan, who raced with Jordan in 2005."
+        },
+        {
+          "field": "a",
+          "claim": "Karthikeyan was India's first Formula One racing driver.",
+          "url": "https://en.wikipedia.org/wiki/Narain_Karthikeyan",
+          "rev": 1386842258,
+          "quote": "making him India's first Formula One racing driver"
+        },
+        {
+          "field": "a",
+          "claim": "He was India's only F1 driver until Chandhok in 2010.",
+          "url": "https://en.wikipedia.org/wiki/Narain_Karthikeyan",
+          "rev": 1386842258,
+          "quote": "He was India's only Formula One driver until the 2010 season"
+        },
+        {
+          "field": "a",
+          "claim": "Chandhok was the second Indian to race in F1, after his predecessor Karthikeyan.",
+          "url": "https://www.hindustantimes.com/india/next-week-karun-chandhok-will-become-the-second-indian-to-race-in-formula-one/story-kPIg2m6kXGxdtsOx8SsckK.html",
+          "quote": "Next week, Karun Chandhok will become the second Indian to race in Formula One"
+        },
+        {
+          "field": "hint",
+          "claim": "Karthikeyan was born in Coimbatore.",
+          "url": "https://en.wikipedia.org/wiki/Narain_Karthikeyan",
+          "rev": 1386842258,
+          "quote": "Karthikeyan was born on 14 January 1977 in Coimbatore"
+        },
+        {
+          "field": "note",
+          "claim": "He drove for Hispania (HRT) in 2011.",
+          "url": "https://en.wikipedia.org/wiki/Narain_Karthikeyan",
+          "rev": 1386842258,
+          "quote": "On 6 January 2011, Karthikeyan announced that he would drive for the Hispania team in the 2011 season"
+        },
+        {
+          "field": "note",
+          "claim": "He signed again for HRT for 2012.",
+          "url": "https://en.wikipedia.org/wiki/Narain_Karthikeyan",
+          "rev": 1386842258,
+          "quote": "On 3 February 2012, it was confirmed that Karthikeyan had again signed for the HRT team for the 2012 season"
+        },
+        {
+          "field": "note",
+          "claim": "He raced for HRT in 2012.",
+          "url": "https://www.bbc.co.uk/sport/formula1/16870272",
+          "quote": "Indian driver Narain Karthikeyan has joined Pedro de la Rosa at HRT, completing their line-up for the 2012 Formula 1 season."
+        },
+        {
+          "field": "note",
+          "claim": "HRT is a Spanish team, and 2012 was his second year with it.",
+          "url": "https://www.bbc.co.uk/sport/formula1/16870272",
+          "quote": "The Spanish team announced the appointment on Friday, giving the 35-year-old a second year with the team."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "186ae65d43c31e83"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "spo-0006",
+      "cat": "sports-india",
+      "tier": 4,
+      "format": "qa",
+      "q": "Before he wrestled in WWE as Veer Mahaan, Rinku Singh played which sport professionally in the United States?",
+      "a": "Baseball",
+      "alt": [],
+      "options": [],
+      "hint": "Disney's film Million Dollar Arm is based on his story and Dinesh Patel's.",
+      "note": "He was signed by the Pittsburgh Pirates after winning a pitching contest on a TV reality show.",
+      "subjects": [
+        "wd:Q7335063",
+        "sport:baseball"
+      ],
+      "angle": "sport before WWE career",
+      "time": {
+        "kind": "stable",
+        "why": "Past career facts; they cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Rinku Singh performed in WWE under the ring name Veer Mahaan.",
+          "url": "https://en.wikipedia.org/wiki/Rinku_Singh_(baseball)",
+          "rev": 1388309192,
+          "quote": "he performed under the ring names Rinku (shortened from his complete name) and Veer Mahaan"
+        },
+        {
+          "field": "q",
+          "claim": "Rinku Singh signed a WWE contract after his baseball career.",
+          "url": "https://timesofindia.indiatimes.com/sports/off-the-field/magh-mela-wwe-wrestler-rinku-singh-rajput-takes-holy-dip-in-sangam/articleshow/81094107.cms",
+          "quote": "Professional wrestler and former baseball player, Rinku Singh Rajput, who signed a contract with WWE"
+        },
+        {
+          "field": "a",
+          "claim": "He played professional baseball in the minor leagues.",
+          "url": "https://en.wikipedia.org/wiki/Rinku_Singh_(baseball)",
+          "rev": 1388309192,
+          "quote": "He was the first Indian to play professional baseball and spent several seasons in the minor leagues, reaching the Single-A level."
+        },
+        {
+          "field": "a",
+          "claim": "He played professional baseball in the US.",
+          "url": "https://timesofindia.indiatimes.com/sports/off-the-field/magh-mela-wwe-wrestler-rinku-singh-rajput-takes-holy-dip-in-sangam/articleshow/81094107.cms",
+          "quote": "I played as a professional baseball player in the US for nine years."
+        },
+        {
+          "field": "hint",
+          "claim": "Disney's film Million Dollar Arm is based on Singh and Patel's story.",
+          "url": "https://en.wikipedia.org/wiki/Rinku_Singh_(baseball)",
+          "rev": 1388309192,
+          "quote": "Singh and Patel's story is the basis for the Walt Disney Pictures sports film Million Dollar Arm"
+        },
+        {
+          "field": "note",
+          "claim": "The Pittsburgh Pirates signed him after he won a pitching contest on a reality TV show.",
+          "url": "https://en.wikipedia.org/wiki/Rinku_Singh_(baseball)",
+          "rev": 1388309192,
+          "quote": "Singh was signed by the Pittsburgh Pirates organisation after winning a pitching contest on a 2008 reality television show The Million Dollar Arm"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "7619ebcb95bf856a"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "spo-0007",
+      "cat": "sports-india",
+      "tier": 4,
+      "format": "qa",
+      "q": "At Glasgow 2014, who partnered Dipika Pallikal to win India's first Commonwealth Games squash medal, a doubles gold?",
+      "a": "Joshna Chinappa",
+      "alt": [
+        "Joshana Chinappa",
+        "Joshna Chinnappa"
+      ],
+      "options": [],
+      "hint": "Like her partner, she is from Chennai.",
+      "note": "In the final they beat England's top seeds, Jenny Duncalf and Laura Massaro.",
+      "subjects": [
+        "wd:Q6289572"
+      ],
+      "angle": "Commonwealth Games doubles partner",
+      "time": {
+        "kind": "stable",
+        "why": "A 2014 result and a past first cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Joshna and Dipika played women's doubles at the 2014 Commonwealth Games in Glasgow.",
+          "url": "https://en.wikipedia.org/wiki/Joshna_Chinappa",
+          "rev": 1388158413,
+          "quote": "Joshna and Dipika entered the 2014 Commonwealth Games in Glasgow as the fifth-seeds in women's doubles"
+        },
+        {
+          "field": "q",
+          "claim": "Joshna and Dipika won the gold medal.",
+          "url": "https://en.wikipedia.org/wiki/Joshna_Chinappa",
+          "rev": 1388158413,
+          "quote": "Joshna and Dipika made history by winning the gold medal at the event."
+        },
+        {
+          "field": "q",
+          "claim": "It was India's first Commonwealth Games squash medal.",
+          "url": "https://en.wikipedia.org/wiki/Joshna_Chinappa",
+          "rev": 1388158413,
+          "quote": "This was India's first-ever squash medal in the Commonwealth Games."
+        },
+        {
+          "field": "q",
+          "claim": "The pair won India's first Commonwealth Games medal in squash.",
+          "url": "https://www.thehindu.com/sport/other-sports/Joshana-Chinappa-Dipika-Pallikal-win-squash-gold-at-CWG/article60344449.ece",
+          "quote": "they claimed the country’s first ever Games medal in the sport"
+        },
+        {
+          "field": "q",
+          "claim": "Dipika and Joshna's win came at the 2014 Commonwealth Games.",
+          "url": "https://www.thehindu.com/sport/other-sports/Joshana-Chinappa-Dipika-Pallikal-win-squash-gold-at-CWG/article60344449.ece",
+          "quote": "Commonwealth Games 2014 Dipika and Joshna create history"
+        },
+        {
+          "field": "a",
+          "claim": "Joshna Chinappa and Dipika Pallikal won the women's doubles gold.",
+          "url": "https://www.thehindu.com/sport/other-sports/Joshana-Chinappa-Dipika-Pallikal-win-squash-gold-at-CWG/article60344449.ece",
+          "quote": "win the squash women’s doubles gold medal of the 20th Commonwealth Games"
+        },
+        {
+          "field": "hint",
+          "claim": "Joshna was born in Chennai.",
+          "url": "https://en.wikipedia.org/wiki/Joshna_Chinappa",
+          "rev": 1388158413,
+          "quote": "Joshna Chinnappa was born in Chennai"
+        },
+        {
+          "field": "hint",
+          "claim": "Joshna and Dipika are both from Chennai.",
+          "url": "https://www.thehindu.com/sport/other-sports/Joshana-Chinappa-Dipika-Pallikal-win-squash-gold-at-CWG/article60344449.ece",
+          "quote": "Joshna and Dipika, both from Chennai"
+        },
+        {
+          "field": "note",
+          "claim": "They beat England's top-seeded pair, Jenny Duncalf and Laura Massaro, for the gold.",
+          "url": "https://www.thehindu.com/sport/other-sports/Joshana-Chinappa-Dipika-Pallikal-win-squash-gold-at-CWG/article60344449.ece",
+          "quote": "The Indian pair of Joshna Chinappa and Dipika Pallikal created history when they overcame the odds to upset the top-seeded English pair of Jenny Duncalf and Laura Massaro"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "cbf189890af6fcbb"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "spo-0008",
+      "cat": "sports-india",
+      "tier": 5,
+      "format": "qa",
+      "q": "Who led the 1965 Indian expedition that put nine climbers on the summit of Mount Everest?",
+      "a": "Mohan Singh Kohli",
+      "alt": [
+        "M. S. Kohli",
+        "Captain M. S. Kohli",
+        "Commander Kohli"
+      ],
+      "options": [],
+      "hint": "At the time he was a lieutenant commander in the Indian Navy.",
+      "note": "A. S. Cheema and Nawang Gombu were the team's first pair on top, on 20 May 1965.",
+      "subjects": [
+        "wd:Q6893596",
+        "wd:Q66306770"
+      ],
+      "angle": "expedition leader",
+      "time": {
+        "kind": "stable",
+        "why": "A 1965 expedition and its leader cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Kohli led the 1965 Indian Everest Expedition.",
+          "url": "https://en.wikipedia.org/wiki/Mohan_Singh_Kohli",
+          "rev": 1379859978,
+          "quote": "who led the 1965 Indian Everest Expedition"
+        },
+        {
+          "field": "q",
+          "claim": "The expedition put nine men on the summit of Everest.",
+          "url": "https://en.wikipedia.org/wiki/Mohan_Singh_Kohli",
+          "rev": 1379859978,
+          "quote": "which saw nine men reach the summit of Everest"
+        },
+        {
+          "field": "a",
+          "claim": "Kohli is best known as leader of the 1965 Indian Everest Expedition.",
+          "url": "https://en.wikipedia.org/wiki/1965_Indian_Everest_Expedition",
+          "rev": 1387835847,
+          "quote": "Mohan Singh Kohli is best known as leader of the Indian Everest Expedition 1965."
+        },
+        {
+          "field": "q",
+          "claim": "Nine climbers reached the summit.",
+          "url": "https://en.wikipedia.org/wiki/1965_Indian_Everest_Expedition",
+          "rev": 1387835847,
+          "quote": "Nine climbers reached the summit"
+        },
+        {
+          "field": "q",
+          "claim": "The expedition put nine members on the summit.",
+          "url": "https://timesofindia.indiatimes.com/india/may-20-the-day-india-broke-everest-jinx/articleshow/47336398.cms",
+          "quote": "We set a record by putting nine of our expedition members on the summit in four successive successful attempts"
+        },
+        {
+          "field": "a",
+          "claim": "Mohan Singh Kohli was leader of the 1965 expedition.",
+          "url": "https://www.livemint.com/Leisure/ZDIwIHEyFLl1y3lVvqtQ5J/The-first-Indians-on-Everest.html",
+          "quote": "For Mohan Singh Kohli, a navy captain and leader of the 1965 expedition"
+        },
+        {
+          "field": "q",
+          "claim": "In 1965 nine Indian climbers stood on top of Everest.",
+          "url": "https://www.livemint.com/Leisure/ZDIwIHEyFLl1y3lVvqtQ5J/The-first-Indians-on-Everest.html",
+          "quote": "In 1965, the first Indian climbers stood on top of Everest: nine of them, a record for any expedition till then."
+        },
+        {
+          "field": "hint",
+          "claim": "Kohli was then a Lieutenant Commander in the Indian Navy.",
+          "url": "https://timesofindia.indiatimes.com/india/may-20-the-day-india-broke-everest-jinx/articleshow/47336398.cms",
+          "quote": "Kohli, then a Lieutenant Commander in the Indian Navy, has vivid memories of that day."
+        },
+        {
+          "field": "hint",
+          "claim": "The 1965 leader was Lt-Cdr M. S. Kohli of the Indian Navy.",
+          "url": "https://www.himalayanclub.org/hj/26/2/nine-atop-everest/",
+          "quote": "LT.-CDR. M. S. KOHLI, I.N. Leader, Indian Everest Expedition, 1965"
+        },
+        {
+          "field": "note",
+          "claim": "Cheema and Nawang Gombu reached the summit on 20 May 1965.",
+          "url": "https://en.wikipedia.org/wiki/1965_Indian_Everest_Expedition",
+          "rev": 1387835847,
+          "quote": "On 20 May 1965, Lt Col Avatar. S. Cheema and Nawang Gombu Sherpa reached the summit of Mount Everest"
+        },
+        {
+          "field": "note",
+          "claim": "Cheema and Gombu were the team's first on top, on May 20.",
+          "url": "https://timesofindia.indiatimes.com/india/may-20-the-day-india-broke-everest-jinx/articleshow/47336398.cms",
+          "quote": "Captain Avtar.Singh Cheema and Nawang Gombu were the first to scale the peak on May 20"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "f7300feddfabfc80"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "spo-0009",
+      "cat": "sports-india",
+      "tier": 5,
+      "format": "qa",
+      "q": "At Paris 2024, which archer partnered Dhiraj Bommadevara in India's first Olympic archery medal match?",
+      "a": "Ankita Bhakat",
+      "alt": [
+        "Ankita Bhagat"
+      ],
+      "options": [],
+      "hint": "She is from Kolkata.",
+      "note": "They lost the mixed team bronze-medal match to the USA's Casey Kaufhold and Brady Ellison and finished fourth.",
+      "subjects": [
+        "wd:Q56651204"
+      ],
+      "angle": "Olympic mixed team partner",
+      "time": {
+        "kind": "stable",
+        "why": "A Paris 2024 result and a past first cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Ankita and Dhiraj were the first Indian archers to compete in an Olympic medal match.",
+          "url": "https://www.hindustantimes.com/sports/ankita-bhakat-and-dhiraj-bommadevara-miss-medal-by-a-whisker-but-script-history-for-indian-archery-in-paris-olympics-101722605522066.html",
+          "quote": "Ankita and Dhiraj were the first archers to compete in an Olympic medal match in India's 36-year-old history."
+        },
+        {
+          "field": "a",
+          "claim": "Bhakat and Dhiraj Bommadevara competed in India's first Olympic archery medal match.",
+          "url": "https://en.wikipedia.org/wiki/Ankita_Bhakat",
+          "rev": 1381238258,
+          "quote": "Bhakat made history, with Dhiraj Bommadevara by competing in India's first-ever Olympic medal in archery in the Mixed Team Bronze Medal Match"
+        },
+        {
+          "field": "q",
+          "claim": "Bhakat competed at the 2024 Paris Olympics.",
+          "url": "https://en.wikipedia.org/wiki/Ankita_Bhakat",
+          "rev": 1381238258,
+          "quote": "Bhakat competed at the 2024 Paris Olympics"
+        },
+        {
+          "field": "q",
+          "claim": "Ankita Bhakat and Dhiraj Bommadevara played the medal match at the Paris Olympics.",
+          "url": "https://www.hindustantimes.com/sports/ankita-bhakat-and-dhiraj-bommadevara-miss-medal-by-a-whisker-but-script-history-for-indian-archery-in-paris-olympics-101722605522066.html",
+          "quote": "Ankita Bhakat and Dhiraj Bommadevara miss medal by a whisker but script history for Indian archery in Paris Olympics"
+        },
+        {
+          "field": "hint",
+          "claim": "Bhakat was born in Kolkata.",
+          "url": "https://en.wikipedia.org/wiki/Ankita_Bhakat",
+          "rev": 1381238258,
+          "quote": "Bhakat was born on 17 June 1998 in Kolkata"
+        },
+        {
+          "field": "hint",
+          "claim": "Ankita is from Kolkata.",
+          "url": "https://www.hindustantimes.com/sports/ankita-bhakat-and-dhiraj-bommadevara-miss-medal-by-a-whisker-but-script-history-for-indian-archery-in-paris-olympics-101722605522066.html",
+          "quote": "The 26-year-old Kolkata woman"
+        },
+        {
+          "field": "note",
+          "claim": "They lost the bronze-medal match to the USA's Casey Kaufhold and Brady Ellison.",
+          "url": "https://www.hindustantimes.com/sports/ankita-bhakat-and-dhiraj-bommadevara-miss-medal-by-a-whisker-but-script-history-for-indian-archery-in-paris-olympics-101722605522066.html",
+          "quote": "They lost to Casey Kaufhold and Brady Ellison of the USA in the bronze medal match 2-6 on Friday."
+        },
+        {
+          "field": "note",
+          "claim": "Bhakat finished fourth in the mixed team event.",
+          "url": "https://en.wikipedia.org/wiki/Ankita_Bhakat",
+          "rev": 1381238258,
+          "quote": "where she finished fourth in the recurve mixed team event after losing the bronze medal match"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "4827ba9dc309afb2"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    }
+  ]
+}

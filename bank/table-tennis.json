@@ -1,0 +1,953 @@
+{
+  "category": "table-tennis",
+  "next": 11,
+  "questions": [
+    {
+      "id": "ttn-0001",
+      "cat": "table-tennis",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Indian table tennis player won the women's singles gold at the 2018 Commonwealth Games in Gold Coast?",
+      "a": "Manika Batra",
+      "alt": [
+        "Manika"
+      ],
+      "options": [],
+      "hint": "She hails from Delhi and won four medals at those Games.",
+      "note": "She beat Singapore's Yu Mengyu for the title and also led India to the women's team gold.",
+      "subjects": [
+        "wd:Q25350367",
+        "wd:Q3294383"
+      ],
+      "angle": "Commonwealth Games singles gold",
+      "time": {
+        "kind": "stable",
+        "why": "Result of the 2018 Commonwealth Games."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The 2018 Commonwealth Games were held in Gold Coast, Australia.",
+          "url": "https://en.wikipedia.org/wiki/Manika_Batra",
+          "rev": 1387720070,
+          "quote": "Batra led the Indian women's team to a gold medal win in the final against four-time gold medalists and defending champions Singapore at the 2018 Commonwealth Games in Gold Coast, Australia."
+        },
+        {
+          "field": "q",
+          "claim": "The 2018 Commonwealth Games table tennis events were in Gold Coast.",
+          "url": "https://www.olympedia.org/athletes/130575",
+          "quote": "(2–1–1 2018 Gold Coast TTN gold: singles and team, silver: doubles, bronze: mixed doubles)"
+        },
+        {
+          "field": "a",
+          "claim": "Manika Batra won the individual (singles) gold at the 2018 Commonwealth Games.",
+          "url": "https://en.wikipedia.org/wiki/Manika_Batra",
+          "rev": 1387720070,
+          "quote": "Batra became the first Indian woman to bag a commonwealth table tennis individual gold medal in CWG 2018 by beating Yu Mengyu of Singapore."
+        },
+        {
+          "field": "a",
+          "claim": "Manika Batra won the singles gold at Gold Coast 2018.",
+          "url": "https://www.olympedia.org/athletes/130575",
+          "quote": "(2–1–1 2018 Gold Coast TTN gold: singles and team, silver: doubles, bronze: mixed doubles)"
+        },
+        {
+          "field": "hint",
+          "claim": "She hails from Delhi.",
+          "url": "https://en.wikipedia.org/wiki/Manika_Batra",
+          "rev": 1387720070,
+          "quote": "She hails from Naraina Vihar in Delhi."
+        },
+        {
+          "field": "hint",
+          "claim": "She won four medals at the 2018 Commonwealth Games.",
+          "url": "https://en.wikipedia.org/wiki/Manika_Batra",
+          "rev": 1387720070,
+          "quote": "She won 4 medals in 4 events she was participating out of which 2 are gold, 1 silver and 1 bronze medal."
+        },
+        {
+          "field": "hint",
+          "claim": "She won four medals (2 gold, 1 silver, 1 bronze) at Gold Coast 2018.",
+          "url": "https://www.olympedia.org/athletes/130575",
+          "quote": "(2–1–1 2018 Gold Coast TTN gold: singles and team, silver: doubles, bronze: mixed doubles)"
+        },
+        {
+          "field": "note",
+          "claim": "She won the singles title by beating Singapore's Yu Mengyu.",
+          "url": "https://en.wikipedia.org/wiki/Manika_Batra",
+          "rev": 1387720070,
+          "quote": "Batra became the first Indian woman to bag a commonwealth table tennis individual gold medal in CWG 2018 by beating Yu Mengyu of Singapore."
+        },
+        {
+          "field": "note",
+          "claim": "She led India to the women's team gold at the 2018 Commonwealth Games.",
+          "url": "https://en.wikipedia.org/wiki/Manika_Batra",
+          "rev": 1387720070,
+          "quote": "Batra led the Indian women's team to a gold medal win in the final against four-time gold medalists and defending champions Singapore at the 2018 Commonwealth Games in Gold Coast, Australia."
+        },
+        {
+          "field": "note",
+          "claim": "She won team gold at Gold Coast 2018.",
+          "url": "https://www.olympedia.org/athletes/130575",
+          "quote": "(2–1–1 2018 Gold Coast TTN gold: singles and team, silver: doubles, bronze: mixed doubles)"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "44f020a1e79db74b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "ttn-0002",
+      "cat": "table-tennis",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which country has won the most Olympic gold medals in table tennis?",
+      "a": "China",
+      "alt": [
+        "People's Republic of China",
+        "PRC"
+      ],
+      "options": [],
+      "hint": "Four-time Olympic champion Deng Yaping played for this country.",
+      "note": "As of 2024, its players had won 37 of the 42 Olympic table tennis titles.",
+      "subjects": [
+        "wd:Q148",
+        "wd:Q282770"
+      ],
+      "angle": "Olympic gold medal record by country",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-06-06",
+        "why": "A running medal record that can change at future Olympics."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "China has won 37 of the 42 Olympic table tennis titles, by far the most.",
+          "url": "https://www.olympedia.org/sports/TTE",
+          "quote": "Since the late 1950s, China has been by far the dominant factor in table tennis. As of 2024, the nation has won 66 medals in all, and 37 of the 42 Olympic table tennis titles"
+        },
+        {
+          "field": "a",
+          "claim": "The next best countries have 3 or fewer Olympic titles.",
+          "url": "https://www.olympedia.org/sports/TTE",
+          "quote": "37 of the 42 Olympic table tennis titles, with the remaining ones going to South Korea (3), Japan (1), and Sweden (1)."
+        },
+        {
+          "field": "a",
+          "claim": "Chinese athletes have won 37 of a possible 42 Olympic golds.",
+          "url": "https://en.wikipedia.org/wiki/Table_tennis_at_the_Summer_Olympics",
+          "rev": 1389006347,
+          "quote": "Athletes from China have dominated the sport, winning a total of 66 medals in 42 events, including 37 out of a possible 42 gold medals"
+        },
+        {
+          "field": "hint",
+          "claim": "Deng Yaping, a Chinese player, won four Olympic titles.",
+          "url": "https://www.olympedia.org/sports/TTE",
+          "quote": "Chinese players Wang Nan , Deng Yaping , Zhang Yining , and Chen Meng have all won four Olympic titles."
+        },
+        {
+          "field": "hint",
+          "claim": "Deng Yaping is a Chinese player with four Olympic championships.",
+          "url": "https://en.wikipedia.org/wiki/Deng_Yaping",
+          "rev": 1386378373,
+          "quote": "is a Chinese table tennis player who won eighteen world championships including four Olympic championships between 1989 and 1997."
+        },
+        {
+          "field": "note",
+          "claim": "As of 2024, China had won 37 of the 42 Olympic titles.",
+          "url": "https://www.olympedia.org/sports/TTE",
+          "quote": "Since the late 1950s, China has been by far the dominant factor in table tennis. As of 2024, the nation has won 66 medals in all, and 37 of the 42 Olympic table tennis titles"
+        },
+        {
+          "field": "note",
+          "claim": "China has 37 of a possible 42 Olympic golds.",
+          "url": "https://en.wikipedia.org/wiki/Table_tennis_at_the_Summer_Olympics",
+          "rev": 1389006347,
+          "quote": "Athletes from China have dominated the sport, winning a total of 66 medals in 42 events, including 37 out of a possible 42 gold medals"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "45b39655386771aa"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "ttn-0003",
+      "cat": "table-tennis",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Indian table tennis star was one of India's two flag-bearers at the Paris 2024 Olympics opening ceremony?",
+      "a": "Sharath Kamal",
+      "alt": [
+        "Achanta Sharath Kamal",
+        "A. Sharath Kamal",
+        "Sharath Kamal Achanta",
+        "Sharath"
+      ],
+      "options": [],
+      "hint": "He won the men's singles gold at the Commonwealth Games in both 2006 and 2022.",
+      "note": "He shared the honour with badminton star P. V. Sindhu.",
+      "subjects": [
+        "wd:Q983595",
+        "wd:Q995653"
+      ],
+      "angle": "Olympic flag-bearer",
+      "time": {
+        "kind": "stable",
+        "why": "The Paris 2024 opening ceremony is a past event."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Sharath Kamal and P. V. Sindhu were named India's flag bearers for Paris 2024.",
+          "url": "https://en.wikipedia.org/wiki/Sharath_Kamal",
+          "rev": 1387754330,
+          "quote": "On 8 July 2024, the Indian Olympic Committee designated him and the professional badminton player P.V. Sindhu as the flag bearers to the París 2024 Olympic Games"
+        },
+        {
+          "field": "a",
+          "claim": "Sharath Kamal was India's flagbearer at the 2024 opening ceremony.",
+          "url": "https://www.olympedia.org/athletes/107497",
+          "quote": "2024 Summer Olympics Flagbearer at the Opening Ceremony IND Sharath Kamal Achanta"
+        },
+        {
+          "field": "a",
+          "claim": "Sharath Kamal carried India's flag alongside P. V. Sindhu.",
+          "url": "https://timesofindia.indiatimes.com/sports/paris-olympics-2024/pv-sindhu-sharath-kamal-to-be-indias-flag-bearers-for-paris-olympics-opening-ceremony/articleshow/111584981.cms",
+          "quote": "PV Sindhu, the renowned badminton star, has been chosen to carry India's flag alongside Achanta Sharath Kamal, the celebrated table tennis player"
+        },
+        {
+          "field": "q",
+          "claim": "The flag was carried at the opening ceremony of the Paris Olympics.",
+          "url": "https://timesofindia.indiatimes.com/sports/paris-olympics-2024/pv-sindhu-sharath-kamal-to-be-indias-flag-bearers-for-paris-olympics-opening-ceremony/articleshow/111584981.cms",
+          "quote": "during the opening ceremony of the upcoming Paris Olympics"
+        },
+        {
+          "field": "hint",
+          "claim": "He won men's singles gold at the 2006 Commonwealth Games in Melbourne.",
+          "url": "https://www.thehindu.com/sport/other-sports/sharath-kamal-to-retire-from-table-tennis-with-swansong-in-chennai/article69293390.ece",
+          "quote": "From winning the men’s singles and men’s team gold at the 2006 Games in Melbourne on his debut"
+        },
+        {
+          "field": "hint",
+          "claim": "He won singles gold at Melbourne 2006.",
+          "url": "https://www.olympedia.org/athletes/107497",
+          "quote": "2006 Melbourne TTN gold: singles and team"
+        },
+        {
+          "field": "hint",
+          "claim": "He won men's singles gold at the 2022 Commonwealth Games in Birmingham.",
+          "url": "https://www.thehindu.com/sport/other-sports/sharath-kamal-to-retire-from-table-tennis-with-swansong-in-chennai/article69293390.ece",
+          "quote": "to winning four medals (gold in men’s singles, men’s team and mixed doubles and silver in men’s team events) in the 2022 Birmingham Games"
+        },
+        {
+          "field": "hint",
+          "claim": "He won the men's singles gold in Birmingham.",
+          "url": "https://en.wikipedia.org/wiki/Sharath_Kamal",
+          "rev": 1387754330,
+          "quote": "40-year-old Sharath Kamal won his 4th medal at the Commonwealth Games in Birmingham when he defeated Liam Pitchford of England to win Gold in the Men's Singles table tennis category."
+        },
+        {
+          "field": "note",
+          "claim": "He shared the flag-bearer role with badminton star P. V. Sindhu.",
+          "url": "https://timesofindia.indiatimes.com/sports/paris-olympics-2024/pv-sindhu-sharath-kamal-to-be-indias-flag-bearers-for-paris-olympics-opening-ceremony/articleshow/111584981.cms",
+          "quote": "PV Sindhu, the renowned badminton star, has been chosen to carry India's flag alongside Achanta Sharath Kamal, the celebrated table tennis player"
+        },
+        {
+          "field": "note",
+          "claim": "The co-flag-bearer was badminton player P. V. Sindhu.",
+          "url": "https://en.wikipedia.org/wiki/Sharath_Kamal",
+          "rev": 1387754330,
+          "quote": "On 8 July 2024, the Indian Olympic Committee designated him and the professional badminton player P.V. Sindhu as the flag bearers to the París 2024 Olympic Games"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a520bc86aa33141f"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "ttn-0004",
+      "cat": "table-tennis",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Indian para table tennis player won the country's first medal at the Tokyo 2020 Paralympics, a silver?",
+      "a": "Bhavina Patel",
+      "alt": [
+        "Bhavinaben Patel",
+        "Bhavina Hasmukhbhai Patel",
+        "Bhavinaben Hasmukhbhai Patel"
+      ],
+      "options": [],
+      "hint": "She is from Mehsana in Gujarat.",
+      "note": "She lost the women's singles class 4 final to China's Zhou Ying.",
+      "subjects": [
+        "wd:Q15093215",
+        "wd:Q14856650"
+      ],
+      "angle": "Paralympic medal",
+      "time": {
+        "kind": "stable",
+        "why": "Result of the Tokyo 2020 Paralympics."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Bhavina Patel won India's first medal of the Tokyo 2020 Paralympics, a silver in table tennis.",
+          "url": "https://en.wikipedia.org/wiki/India_at_the_2020_Summer_Paralympics",
+          "rev": 1373820274,
+          "quote": "Bhavina Patel won India's first medal, a silver in Table Tennis"
+        },
+        {
+          "field": "q",
+          "claim": "Her silver was India's first medal at the Tokyo Paralympics.",
+          "url": "https://www.thehindubusinessline.com/news/sports/paddler-bhavinaben-patel-wins-historic-silver-at-tokyo-paralympics/article36161266.ece",
+          "quote": "for winning a historic silver medal, India's first, in the ongoing Paralympic Games in Tokyo on Sunday"
+        },
+        {
+          "field": "a",
+          "claim": "Bhavina Patel won silver in Class 4 table tennis at the 2020 Paralympics in Tokyo.",
+          "url": "https://en.wikipedia.org/wiki/Bhavina_Patel",
+          "rev": 1361426732,
+          "quote": "She won a silver medal in Class 4 Table tennis at the 2020 Summer Paralympics in Tokyo"
+        },
+        {
+          "field": "hint",
+          "claim": "She is from Mehsana, Gujarat.",
+          "url": "https://en.wikipedia.org/wiki/Bhavina_Patel",
+          "rev": 1361426732,
+          "quote": "is an Indian parathlete and table tennis player from Mehsana"
+        },
+        {
+          "field": "hint",
+          "claim": "She hails from a village in Mehsana, Gujarat.",
+          "url": "https://www.thehindubusinessline.com/news/sports/paddler-bhavinaben-patel-wins-historic-silver-at-tokyo-paralympics/article36161266.ece",
+          "quote": "Patel hails from Sundhiya village in Vadnagar, Mehsana in Gujarat"
+        },
+        {
+          "field": "note",
+          "claim": "She lost the final to Zhou Ying.",
+          "url": "https://en.wikipedia.org/wiki/Bhavina_Patel",
+          "rev": 1361426732,
+          "quote": "won the silver medal after being defeated by Zhou Ying"
+        },
+        {
+          "field": "note",
+          "claim": "She lost the women's singles class 4 final to China's Zhou Ying.",
+          "url": "https://www.thehindubusinessline.com/news/sports/paddler-bhavinaben-patel-wins-historic-silver-at-tokyo-paralympics/article36161266.ece",
+          "quote": "following a 0-3 loss to world number one Chinese paddler Ying Zhou in the women's singles table tennis class 4 final"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "fb92dc3fbd205b17"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "ttn-0005",
+      "cat": "table-tennis",
+      "tier": 4,
+      "format": "qa",
+      "q": "In June 2024, who became the first Indian to win a singles title at a WTT Contender event, in Lagos?",
+      "a": "Sreeja Akula",
+      "alt": [
+        "Akula Sreeja",
+        "Sreeja"
+      ],
+      "options": [],
+      "hint": "She is from Hyderabad.",
+      "note": "At Paris 2024 she reached the women's singles round of 16 with a win on her birthday, 31 July.",
+      "subjects": [
+        "wd:Q65929204",
+        "wd:Q126325850"
+      ],
+      "angle": "first Indian WTT Contender singles title",
+      "time": {
+        "kind": "stable",
+        "why": "A 'first' about a past event (June 2024)."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "In June 2024 Sreeja Akula became the first Indian to win a WTT Contender singles title, at Lagos.",
+          "url": "https://en.wikipedia.org/wiki/Sreeja_Akula",
+          "rev": 1377311319,
+          "quote": "In June 2024, she became the first Indian to win a singles title at the WTT Contender level by clinching the top spot at WTT Contender Lagos."
+        },
+        {
+          "field": "a",
+          "claim": "Sreeja Akula was the first Indian to win a Contender-level singles title, in Lagos.",
+          "url": "https://indianexpress.com/article/sports/sport-others/sreeja-akula-singles-doubles-win-wtt-contender-titles-9410607/",
+          "quote": "Sreeja Akula created history at the WTT Contender in Lagos on Sunday by becoming the first Indian to clinch a singles title at a Contender level."
+        },
+        {
+          "field": "q",
+          "claim": "The Lagos title came in June 2024.",
+          "url": "https://indianexpress.com/article/sports/sport-others/sreeja-akula-singles-doubles-win-wtt-contender-titles-9410607/",
+          "quote": "First published on: Jun 23, 2024"
+        },
+        {
+          "field": "hint",
+          "claim": "She hails from Hyderabad.",
+          "url": "https://en.wikipedia.org/wiki/Sreeja_Akula",
+          "rev": 1377311319,
+          "quote": "Sreeja hails from Hyderabad."
+        },
+        {
+          "field": "hint",
+          "claim": "She was born in Hyderabad.",
+          "url": "https://www.olympedia.org/athletes/155138",
+          "quote": "Born 31 July 1998 in Hyderabad, Telangana"
+        },
+        {
+          "field": "note",
+          "claim": "She reached the women's singles pre-quarterfinals (round of 16) at Paris 2024.",
+          "url": "https://en.wikipedia.org/wiki/Sreeja_Akula",
+          "rev": 1377311319,
+          "quote": "She also became the second ever Indian paddler to reach the Pre-Quarterfinals in the Olympics at the Paris Olympics 2024."
+        },
+        {
+          "field": "note",
+          "claim": "She reached the Olympic pre-quarters at Paris 2024.",
+          "url": "https://www.indiatoday.in/sports/olympics/story/paris-olympics-sreeja-akula-vs-jian-zeng-table-tennis-manika-batra-pre-quarters-2574378-2024-07-31",
+          "quote": "The 26-year-old Akula has now become the second Indian ever to reach Table Tennis pre-quarters at an Olympics"
+        },
+        {
+          "field": "note",
+          "claim": "The win came on her birthday, 31 July.",
+          "url": "https://www.indiatoday.in/sports/olympics/story/paris-olympics-sreeja-akula-vs-jian-zeng-table-tennis-manika-batra-pre-quarters-2574378-2024-07-31",
+          "quote": "Akula gifted herself a special birthday gift on July 31, after staging a phenomenal comeback to defeat Singapore's Jian Zeng"
+        },
+        {
+          "field": "note",
+          "claim": "Her birthday is 31 July.",
+          "url": "https://www.olympedia.org/athletes/155138",
+          "quote": "Born 31 July 1998 in Hyderabad, Telangana"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "f661f636d94728f2"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "ttn-0006",
+      "cat": "table-tennis",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Swede, often called 'the Mozart of table tennis', won the men's singles gold at the 1992 Olympics?",
+      "a": "Jan-Ove Waldner",
+      "alt": [
+        "Waldner",
+        "J-O Waldner",
+        "Jan Ove Waldner"
+      ],
+      "options": [],
+      "hint": "In China he is nicknamed 'Evergreen Tree' for his long career.",
+      "note": "As of 2024, he was the only Olympic table tennis champion from outside China, Japan and South Korea.",
+      "subjects": [
+        "wd:Q345360",
+        "wd:Q8488"
+      ],
+      "angle": "1992 Olympic champion",
+      "time": {
+        "kind": "stable",
+        "why": "A 1992 Olympic result; the note's 'only' claim is tied to 2024 in the same sentence."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Waldner is Swedish.",
+          "url": "https://en.wikipedia.org/wiki/Jan-Ove_Waldner",
+          "rev": 1366168448,
+          "quote": "is a Swedish former professional table tennis player"
+        },
+        {
+          "field": "q",
+          "claim": "Waldner is often called the Mozart of table tennis.",
+          "url": "https://en.wikipedia.org/wiki/Jan-Ove_Waldner",
+          "rev": 1366168448,
+          "quote": "He is often referred to as \"the Mozart of table tennis.\""
+        },
+        {
+          "field": "a",
+          "claim": "Waldner won the men's singles gold at the 1992 Olympics.",
+          "url": "https://en.wikipedia.org/wiki/Jan-Ove_Waldner",
+          "rev": 1366168448,
+          "quote": "Waldner won the gold medal in the men's singles at 1992 Summer Olympics"
+        },
+        {
+          "field": "a",
+          "claim": "Waldner (SWE) won men's singles gold in 1992.",
+          "url": "https://www.olympedia.org/athletes/2637",
+          "quote": "1992 Summer Olympics Table Tennis SWE Jan-Ove Waldner Singles, Men (Olympic) 1 Gold"
+        },
+        {
+          "field": "hint",
+          "claim": "In China he is known as 'Evergreen Tree' for his longevity.",
+          "url": "https://en.wikipedia.org/wiki/Jan-Ove_Waldner",
+          "rev": 1366168448,
+          "quote": "he is known in China as 老瓦 Lǎo Wǎ ' Old Wa ' or 常青树 Cháng Qīng Shù ' Evergreen Tree ' , because of his extraordinary longevity and competitiveness"
+        },
+        {
+          "field": "note",
+          "claim": "He is the only player not from China, Japan or South Korea to win an Olympic table tennis title.",
+          "url": "https://en.wikipedia.org/wiki/Jan-Ove_Waldner",
+          "rev": 1366168448,
+          "quote": "becoming the first and to date only player not from China, Japan, or South Korea to win an Olympic table tennis title"
+        },
+        {
+          "field": "note",
+          "claim": "As of 2024, Sweden's single title is the only Olympic title outside China, South Korea and Japan.",
+          "url": "https://www.olympedia.org/sports/TTE",
+          "quote": "37 of the 42 Olympic table tennis titles, with the remaining ones going to South Korea (3), Japan (1), and Sweden (1)."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "8cf0f76817c17d68"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "ttn-0007",
+      "cat": "table-tennis",
+      "tier": 5,
+      "format": "qa",
+      "q": "At the Hangzhou Asian Games, which Indian pair won women's doubles bronze after knocking out China's Chen Meng and Wang Yidi?",
+      "a": "Sutirtha Mukherjee and Ayhika Mukherjee",
+      "alt": [
+        "Ayhika Mukherjee and Sutirtha Mukherjee",
+        "Ayhika and Sutirtha Mukherjee",
+        "Sutirtha and Ayhika Mukherjee"
+      ],
+      "options": [],
+      "hint": "Both players are from Naihati in West Bengal.",
+      "note": "They lost the semifinal to North Korea's Cha Su-yong and Pak Su-gyong.",
+      "subjects": [
+        "wd:Q51442752",
+        "wd:Q55819547",
+        "wd:Q7269643"
+      ],
+      "angle": "Asian Games medal",
+      "time": {
+        "kind": "stable",
+        "why": "Result of the 2022 Asian Games, held in Hangzhou in 2023."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "At the 2022 Asian Games they beat China's Chen Meng and Wang Yidi in the quarterfinals and won bronze.",
+          "url": "https://en.wikipedia.org/wiki/Ayhika_Mukherjee",
+          "rev": 1381360678,
+          "quote": "In the 2022 Asian Games , they defeated the Chinese Champions Chen Meng and Wang Yidi in the quarter finals, won a historical bronze medal for India"
+        },
+        {
+          "field": "q",
+          "claim": "The pair knocked out China's Chen Meng and Wang Yidi.",
+          "url": "https://www.newindianexpress.com/sport/2023/oct/02/unshakeable-bond-behindtable-tennis-duo-ayhika-sutirthas-bronze-2620221.html",
+          "quote": "Fresh from dumping China's Meng Chen and Yidi Wang, World No 2 and one of the favourites for gold, in front of their own crowd"
+        },
+        {
+          "field": "q",
+          "claim": "The Games were held in Hangzhou.",
+          "url": "https://www.newindianexpress.com/sport/2023/oct/02/unshakeable-bond-behindtable-tennis-duo-ayhika-sutirthas-bronze-2620221.html",
+          "quote": "HANGZHOU: No jedi mind trick is happening at the GSP Gymnasium on Monday afternoon."
+        },
+        {
+          "field": "a",
+          "claim": "Sutirtha Mukherjee won women's doubles bronze at the 2022 Asian Games.",
+          "url": "https://en.wikipedia.org/wiki/Sutirtha_Mukherjee",
+          "rev": 1381360685,
+          "quote": "She won the bronze medal for India in women's doubles table tennis in the 2022 Asian Games"
+        },
+        {
+          "field": "a",
+          "claim": "The bronze-winning duo was Ayhika and Sutirtha.",
+          "url": "https://www.newindianexpress.com/sport/2023/oct/02/unshakeable-bond-behindtable-tennis-duo-ayhika-sutirthas-bronze-2620221.html",
+          "quote": "Unshakeable bond behind table tennis duo Ayhika-Sutirtha's bronze"
+        },
+        {
+          "field": "hint",
+          "claim": "The pair come from Naihati.",
+          "url": "https://www.newindianexpress.com/sport/2023/oct/02/unshakeable-bond-behindtable-tennis-duo-ayhika-sutirthas-bronze-2620221.html",
+          "quote": "Naihati pair, who have known each other for 20 years, won hearts before losing in the semifinals of the ongoing Asian Games."
+        },
+        {
+          "field": "hint",
+          "claim": "Ayhika Mukherjee is from West Bengal.",
+          "url": "https://en.wikipedia.org/wiki/Ayhika_Mukherjee",
+          "rev": 1381360678,
+          "quote": "is an Indian table tennis player from West Bengal"
+        },
+        {
+          "field": "hint",
+          "claim": "Sutirtha Mukherjee is from West Bengal.",
+          "url": "https://en.wikipedia.org/wiki/Sutirtha_Mukherjee",
+          "rev": 1381360685,
+          "quote": "is an Indian table tennis player from West Bengal"
+        },
+        {
+          "field": "note",
+          "claim": "They lost to North Korea's Cha Su-yong and Pak Su-gyong.",
+          "url": "https://en.wikipedia.org/wiki/Ayhika_Mukherjee",
+          "rev": 1381360678,
+          "quote": "won a historical bronze medal for India before losing to North Korea's Cha Su-yong and Pak Su-gyong"
+        },
+        {
+          "field": "note",
+          "claim": "Their loss came in the semifinals.",
+          "url": "https://www.newindianexpress.com/sport/2023/oct/02/unshakeable-bond-behindtable-tennis-duo-ayhika-sutirthas-bronze-2620221.html",
+          "quote": "Naihati pair, who have known each other for 20 years, won hearts before losing in the semifinals of the ongoing Asian Games."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "bc202969570b7143"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "ttn-0008",
+      "cat": "table-tennis",
+      "tier": 2,
+      "format": "qa",
+      "q": "In table tennis, a game goes to the first player to reach how many points, with a lead of at least two?",
+      "a": "11",
+      "alt": [
+        "Eleven",
+        "11 points"
+      ],
+      "options": [],
+      "hint": "Games used to be played to 21 points.",
+      "note": "The change from 21-point games was meant to make matches faster and more exciting.",
+      "subjects": [
+        "wd:Q3930",
+        "rule:table-tennis-scoring"
+      ],
+      "angle": "scoring rule",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "Scoring rules can be changed by the ITTF."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "From 10-10, a game is won by the first player to gain a two-point lead.",
+          "url": "https://en.wikipedia.org/wiki/Table_tennis",
+          "rev": 1376323746,
+          "quote": "A game shall be won by the player first scoring 11 points unless both players score 10 points, when the game shall be won by the first player subsequently gaining a lead of 2 points."
+        },
+        {
+          "field": "q",
+          "claim": "If a game is tied at 10-10, a player must win it by two clear points.",
+          "url": "https://www.bbc.co.uk/sport/table-tennis/articles/cv2xepx47pwo",
+          "quote": "The first player to get to 11 points in a game is the winner. If a game is tied at 10-10, a player must win a game by two clear points."
+        },
+        {
+          "field": "a",
+          "claim": "A game is won by the first player to 11 points; from 10-10 a two-point lead is needed.",
+          "url": "https://en.wikipedia.org/wiki/Table_tennis",
+          "rev": 1376323746,
+          "quote": "A game shall be won by the player first scoring 11 points unless both players score 10 points, when the game shall be won by the first player subsequently gaining a lead of 2 points."
+        },
+        {
+          "field": "a",
+          "claim": "Games are played to 11 points.",
+          "url": "https://www.olympedia.org/editions/26/sports/TTE",
+          "quote": "They were no longer best of three or five games played to 21, but all matches were best of seven games played to 11."
+        },
+        {
+          "field": "a",
+          "claim": "The first player to reach 11 points wins the game.",
+          "url": "https://www.bbc.co.uk/sport/table-tennis/articles/cv2xepx47pwo",
+          "quote": "The first player to get to 11 points in a game is the winner. If a game is tied at 10-10, a player must win a game by two clear points."
+        },
+        {
+          "field": "hint",
+          "claim": "Games used to be played to 21 points.",
+          "url": "https://en.wikipedia.org/wiki/Table_tennis",
+          "rev": 1376323746,
+          "quote": "the ITTF changed from a 21-point to an 11-point scoring system"
+        },
+        {
+          "field": "hint",
+          "claim": "Games were formerly played to 21.",
+          "url": "https://www.olympedia.org/editions/26/sports/TTE",
+          "quote": "They were no longer best of three or five games played to 21, but all matches were best of seven games played to 11."
+        },
+        {
+          "field": "note",
+          "claim": "The switch from 21 to 11 points was meant to make games faster and more exciting.",
+          "url": "https://en.wikipedia.org/wiki/Table_tennis",
+          "rev": 1376323746,
+          "quote": "This was intended to make games more fast-paced and exciting."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "e4e10fffa55e41a0"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "ttn-0009",
+      "cat": "table-tennis",
+      "tier": 3,
+      "format": "qa",
+      "q": "In table tennis, what one-word call is made when a serve clips the net but is otherwise good, so no point is scored?",
+      "a": "Let",
+      "alt": [
+        "A let",
+        "Let serve"
+      ],
+      "options": [],
+      "hint": "Tennis uses the same call when an otherwise valid serve touches the net.",
+      "note": "A let is also called if the receiver is not ready when the ball is served.",
+      "subjects": [
+        "wd:Q3930",
+        "term:let"
+      ],
+      "angle": "rules term",
+      "time": {
+        "kind": "stable",
+        "why": "A long-standing term in the laws of the game."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "A let is an unscored rally, called when a serve touches the net but is otherwise correct.",
+          "url": "https://en.wikipedia.org/wiki/Table_tennis",
+          "rev": 1376323746,
+          "quote": "A let is a rally of which the result is not scored, and is called in the following circumstances: The ball touches the net in service, provided the service is otherwise correct"
+        },
+        {
+          "field": "hint",
+          "claim": "In tennis, a let is called when an otherwise valid serve touches the net before hitting the ground.",
+          "url": "https://en.wikipedia.org/wiki/Glossary_of_tennis_terms",
+          "rev": 1389816741,
+          "quote": "Lets typically occur when an otherwise-valid serve makes contact with the net before hitting the ground."
+        },
+        {
+          "field": "note",
+          "claim": "A let is also called when the receiver is not ready and the serve is delivered.",
+          "url": "https://en.wikipedia.org/wiki/Table_tennis",
+          "rev": 1376323746,
+          "quote": "When the player on the receiving side is not ready and the service is delivered."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "6b1b007e0cec1846"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "ttn-0010",
+      "cat": "table-tennis",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which Chinese star has won a record six Olympic gold medals in table tennis?",
+      "a": "Ma Long",
+      "alt": [
+        "Long Ma"
+      ],
+      "options": [],
+      "hint": "He won the men's singles gold at both Rio 2016 and Tokyo 2020.",
+      "note": "His nickname, 'The Dragon', comes from his name, Long.",
+      "subjects": [
+        "wd:Q459114",
+        "wd:Q282770"
+      ],
+      "angle": "Olympic gold medal record",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-06-06",
+        "why": "A running record that could change at future Olympics."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Ma Long is the only table tennis player with six Olympic golds; no one else has more than four.",
+          "url": "https://en.wikipedia.org/wiki/Ma_Long",
+          "rev": 1389760522,
+          "quote": "He is also the only table tennis athlete to win 6 gold medals in the Summer Olympics — no other player has more than 4."
+        },
+        {
+          "field": "a",
+          "claim": "As of 2024, Ma Long has six Olympic medals, all gold.",
+          "url": "https://www.olympedia.org/sports/TTE",
+          "quote": "Chinese Ma Long leads the men’s medal table in this sport as of 2024, with six medals, all gold."
+        },
+        {
+          "field": "a",
+          "claim": "Ma Long tops the all-time table of Olympic table tennis competitors with six golds; the next best has four.",
+          "url": "https://www.olympedia.org/sports/TTE",
+          "quote": "Ma Long CHN 6 0 0 6 Wang Nan CHN 4 1 0 5"
+        },
+        {
+          "field": "hint",
+          "claim": "He won Olympic men's singles gold in 2016 and 2020.",
+          "url": "https://en.wikipedia.org/wiki/Ma_Long",
+          "rev": 1389760522,
+          "quote": "he is the only male player to complete a career double Grand Slam as the Olympic gold medalist in men's singles in 2016 and 2020"
+        },
+        {
+          "field": "hint",
+          "claim": "His singles golds came at Rio de Janeiro 2016 and Tokyo 2020.",
+          "url": "https://www.olympedia.org/athletes/121929",
+          "quote": "Singles, Men: Rio de Janeiro 2016/Tokyo 2020"
+        },
+        {
+          "field": "note",
+          "claim": "His nickname 'The Dragon' is derived from his name, Long.",
+          "url": "https://en.wikipedia.org/wiki/Ma_Long",
+          "rev": 1389760522,
+          "quote": "\"The Dragon \" (derived from his name, Lóng, which represents the zodiac year of his birth)"
+        },
+        {
+          "field": "note",
+          "claim": "Olympedia lists his nickname as The Dragon.",
+          "url": "https://www.olympedia.org/athletes/121929",
+          "quote": "Nick/petnames The Dragon"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "a014149e0a915a8f"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    }
+  ]
+}

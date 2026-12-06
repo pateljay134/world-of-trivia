@@ -1,6 +1,6 @@
 {
   "category": "famous-indians",
-  "next": 9,
+  "next": 17,
   "questions": [
     {
       "id": "fin-0001",
@@ -813,6 +813,819 @@
       },
       "added": "2026-12-06",
       "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fin-0009",
+      "cat": "famous-indians",
+      "tier": 1,
+      "format": "qa",
+      "q": "Before his film career, what job did Rajinikanth hold with the Bangalore Transport Service?",
+      "a": "Bus conductor",
+      "alt": [
+        "Conductor",
+        "Bus ticket conductor"
+      ],
+      "options": [],
+      "hint": "His friend Raj Bahadur joined the same service as a driver.",
+      "note": "In his Dadasaheb Phalke Award speech, he credited Raj Bahadur with spotting his acting talent.",
+      "subjects": [
+        "wd:Q60068",
+        "org:bangalore-transport-service"
+      ],
+      "angle": "job before fame",
+      "time": {
+        "kind": "stable",
+        "why": "His early career is fixed history."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Rajinikanth worked as a bus conductor with the Bangalore Transport Service.",
+          "url": "https://en.wikipedia.org/wiki/Rajinikanth",
+          "rev": 1388963656,
+          "quote": "Rajinikanth held several jobs, including that of a coolie before getting a job in the Bangalore Transport Service as a bus conductor"
+        },
+        {
+          "field": "a",
+          "claim": "Raj Bahadur says Rajinikanth joined the Bangalore Transport Service as a conductor.",
+          "url": "https://www.thehindu.com/entertainment/movies/50-years-of-rajinikanth-coolie-raj-bahadur-unseen-pictures-lokesh-kanagaraj-nagarjuna-aamir-khan/article69923888.ece",
+          "quote": "He joined the Bangalore Transport Service (now Bengaluru Metropolitan Transport Corporation) as a conductor, and I joined as a driver."
+        },
+        {
+          "field": "q",
+          "claim": "The conductor job came before he joined the cinema.",
+          "url": "https://indianexpress.com/article/cities/bangalore/raj-bahadur-bengaluru-bus-driver-rajinikanth-dadasaheb-phalke-award-7592013/",
+          "quote": "“My friend in Karnataka, bus transport driver, my colleague – Raj Bahadur. When I was the bus conductor, he identified the acting talent in me and encouraged me to join the cinemas,”"
+        },
+        {
+          "field": "hint",
+          "claim": "Raj Bahadur was a driver in the same service while Rajinikanth was a conductor.",
+          "url": "https://www.thehindu.com/entertainment/movies/50-years-of-rajinikanth-coolie-raj-bahadur-unseen-pictures-lokesh-kanagaraj-nagarjuna-aamir-khan/article69923888.ece",
+          "quote": "Raj Bahadur was the driver during Rajinikanth’s days as a bus conductor in Bengaluru."
+        },
+        {
+          "field": "hint",
+          "claim": "Bahadur joined the Bangalore Transport Service as a driver.",
+          "url": "https://www.thehindu.com/entertainment/movies/50-years-of-rajinikanth-coolie-raj-bahadur-unseen-pictures-lokesh-kanagaraj-nagarjuna-aamir-khan/article69923888.ece",
+          "quote": "He joined the Bangalore Transport Service (now Bengaluru Metropolitan Transport Corporation) as a conductor, and I joined as a driver."
+        },
+        {
+          "field": "note",
+          "claim": "Rajinikanth said Raj Bahadur identified his acting talent.",
+          "url": "https://indianexpress.com/article/cities/bangalore/raj-bahadur-bengaluru-bus-driver-rajinikanth-dadasaheb-phalke-award-7592013/",
+          "quote": "“My friend in Karnataka, bus transport driver, my colleague – Raj Bahadur. When I was the bus conductor, he identified the acting talent in me and encouraged me to join the cinemas,”"
+        },
+        {
+          "field": "note",
+          "claim": "He said this in his speech after receiving the Dadasaheb Phalke Award.",
+          "url": "https://indianexpress.com/article/cities/bangalore/raj-bahadur-bengaluru-bus-driver-rajinikanth-dadasaheb-phalke-award-7592013/",
+          "quote": "remembered Rajinikanth during his speech after receiving the prestigious Dadasaheb Phalke Award"
+        },
+        {
+          "field": "note",
+          "claim": "Rajinikanth received the Dadasaheb Phalke Award.",
+          "url": "https://en.wikipedia.org/wiki/Rajinikanth",
+          "rev": 1388963656,
+          "quote": "Rajinikanth received the Dadasaheb Phalke Award at the 67th National Film Awards presentation ceremony at Vigyan Bhawan in New Delhi on Monday, 25 October 2021."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "1dbd4fe25c9f7021"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "fin-0010",
+      "cat": "famous-indians",
+      "tier": 2,
+      "format": "qa",
+      "q": "In 1973, which Indian Army chief became the country's first field marshal?",
+      "a": "Sam Manekshaw",
+      "alt": [
+        "Manekshaw",
+        "Sam Bahadur",
+        "Field Marshal Sam Manekshaw",
+        "Sam Hormusji Framji Jamshedji Manekshaw"
+      ],
+      "options": [],
+      "hint": "Vicky Kaushal played him in a biopic.",
+      "note": "He was nicknamed Sam Bahadur, 'Sam the Brave'.",
+      "subjects": [
+        "wd:Q558194"
+      ],
+      "angle": "first field marshal",
+      "time": {
+        "kind": "stable",
+        "why": "A first from 1973 cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Manekshaw was promoted to field marshal in January 1973, the first Indian officer to hold the rank.",
+          "url": "https://en.wikipedia.org/wiki/Sam_Manekshaw",
+          "rev": 1387750748,
+          "quote": "Manekshaw was promoted to the rank of field marshal in January 1973, the first of the only two Indian officers to be ever promoted to the post"
+        },
+        {
+          "field": "q",
+          "claim": "Manekshaw became India's first Field Marshal in 1973.",
+          "url": "https://frontline.thehindu.com/books/soldier-extraordinaire/article64763482.ece",
+          "quote": "Manekshaw, who became India’s first Field Marshal in 1973 and who helped draw the map of the subcontinent"
+        },
+        {
+          "field": "q",
+          "claim": "He was Chief of the Army Staff.",
+          "url": "https://en.wikipedia.org/wiki/Sam_Manekshaw",
+          "rev": 1387750748,
+          "quote": "was an Indian Army general officer who was the Chief of the army staff during the India–Pakistan war of 1971"
+        },
+        {
+          "field": "a",
+          "claim": "He was the first Indian Army officer promoted to field marshal.",
+          "url": "https://en.wikipedia.org/wiki/Sam_Manekshaw",
+          "rev": 1387750748,
+          "quote": "the first Indian army officer to be promoted to the rank of field marshal"
+        },
+        {
+          "field": "hint",
+          "claim": "Vicky Kaushal played Manekshaw in a biopic.",
+          "url": "https://en.wikipedia.org/wiki/Sam_Manekshaw",
+          "rev": 1387750748,
+          "quote": "Vicky Kaushal played the role of Manekshaw in the 2023 biopic"
+        },
+        {
+          "field": "note",
+          "claim": "His nickname was Sam Bahadur, meaning 'the Brave'.",
+          "url": "https://en.wikipedia.org/wiki/Sam_Manekshaw",
+          "rev": 1387750748,
+          "quote": "nicknamed as Sam Bahadur (\"the Brave\")"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a3b868665bc6a645"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "fin-0011",
+      "cat": "famous-indians",
+      "tier": 3,
+      "format": "qa",
+      "q": "The 1995 romance Barsaat earned which newcomer the Filmfare Award for Best Male Debut?",
+      "a": "Bobby Deol",
+      "alt": [
+        "Bobby",
+        "Vijay Singh Deol"
+      ],
+      "options": [],
+      "hint": "He later played the main antagonist opposite Ranbir Kapoor in Animal.",
+      "note": "His co-star Twinkle Khanna, also a debutant, won Best Female Debut for the same film.",
+      "subjects": [
+        "wd:Q48619",
+        "wd:Q4864967",
+        "wd:Q1414555"
+      ],
+      "angle": "debut award",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A 1990s award result is fixed."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Barsaat is a 1995 Hindi romantic film.",
+          "url": "https://en.wikipedia.org/wiki/Barsaat_(1995_film)",
+          "rev": 1389237723,
+          "quote": "is a 1995 Indian Hindi -language romantic action film directed by Rajkumar Santoshi"
+        },
+        {
+          "field": "q",
+          "claim": "Barsaat released in 1995 (30 years before 6 October 2025).",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/bobby-deol-reveals-karisma-kapoor-was-the-first-choice-for-his-debut-film-barsaat-got-insecure-as-film-got-delayed-10290133/",
+          "quote": "Today, October 6, 2025 marks 30 years since Bobby Deol made his debut with Rajkumar Santoshi’s 1995 action romance Barsaat."
+        },
+        {
+          "field": "q",
+          "claim": "Bobby Deol was a debutant in Barsaat.",
+          "url": "https://en.wikipedia.org/wiki/Barsaat_(1995_film)",
+          "rev": 1389237723,
+          "quote": "It starred debutants Bobby Deol and Twinkle Khanna"
+        },
+        {
+          "field": "a",
+          "claim": "Barsaat won Bobby Deol the Filmfare Award for Best Male Debut.",
+          "url": "https://en.wikipedia.org/wiki/Bobby_Deol",
+          "rev": 1387670940,
+          "quote": "Deol had his first lead role in the romance Barsaat (1995), which won him the Filmfare Award for Best Male Debut"
+        },
+        {
+          "field": "a",
+          "claim": "Barsaat earned Bobby Deol a Filmfare Best Debut award.",
+          "url": "https://www.indiatoday.in/movies/celebrities/story/bobby-deol-completes-25-years-in-bollywood-with-barsaat-twinkle-khanna-is-teary-eyed-1728583-2020-10-05",
+          "quote": "Directed by Rajkumar Santoshi, Barsaat got Bobby and Twinkle Filmfare Best Debut Awards."
+        },
+        {
+          "field": "q",
+          "claim": "Bobby Deol debuted in the 1995 film Barsaat.",
+          "url": "https://www.indiatoday.in/movies/celebrities/story/bobby-deol-completes-25-years-in-bollywood-with-barsaat-twinkle-khanna-is-teary-eyed-1728583-2020-10-05",
+          "quote": "Bobby Deol, who made his Bollywood debut with the 1995 film Barsaat alongside Twinkle Khanna, completed 25 years in the industry today."
+        },
+        {
+          "field": "hint",
+          "claim": "He played the main antagonist alongside Ranbir Kapoor in Animal.",
+          "url": "https://en.wikipedia.org/wiki/Bobby_Deol",
+          "rev": 1387670940,
+          "quote": "portraying the main antagonist alongside Ranbir Kapoor and Anil Kapoor in Sandeep Reddy Vanga 's action drama Animal (2023)"
+        },
+        {
+          "field": "note",
+          "claim": "Twinkle Khanna won Filmfare Best Female Debut for Barsaat.",
+          "url": "https://en.wikipedia.org/wiki/Barsaat_(1995_film)",
+          "rev": 1389237723,
+          "quote": "Both Deol and Khanna won the award for Filmfare Award for Best Male Debut and Filmfare Award for Best Female Debut , respectively."
+        },
+        {
+          "field": "note",
+          "claim": "Both Bobby Deol and Twinkle Khanna won Filmfare debut awards for Barsaat.",
+          "url": "https://www.indiatoday.in/movies/celebrities/story/bobby-deol-completes-25-years-in-bollywood-with-barsaat-twinkle-khanna-is-teary-eyed-1728583-2020-10-05",
+          "quote": "Directed by Rajkumar Santoshi, Barsaat got Bobby and Twinkle Filmfare Best Debut Awards."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "427f9c59423b0fbb"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "fin-0012",
+      "cat": "famous-indians",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Indian Army captain received the Param Vir Chakra for his actions with UN forces in the Congo in 1961?",
+      "a": "Gurbachan Singh Salaria",
+      "alt": [
+        "G. S. Salaria",
+        "Captain Salaria",
+        "Gurbachan Salaria",
+        "Captain G. S. Salaria"
+      ],
+      "options": [],
+      "hint": "He served with the 3rd Battalion, 1 Gorkha Rifles.",
+      "note": "No other UN peacekeeper has received the Param Vir Chakra.",
+      "subjects": [
+        "wd:Q5619881",
+        "wd:Q1650629"
+      ],
+      "angle": "gallantry award on a UN mission",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "The note's 'no other UN peacekeeper' would change if another Param Vir Chakra were awarded for a UN mission."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Salaria is the only UN peacekeeper awarded the Param Vir Chakra.",
+          "url": "https://en.wikipedia.org/wiki/Gurbachan_Singh_Salaria",
+          "rev": 1388588834,
+          "quote": "is the only UN Peacekeeper to be awarded a Param Vir Chakra (PVC), India's highest wartime military decoration."
+        },
+        {
+          "field": "a",
+          "claim": "He is the only Param Vir Chakra awardee whose gallantry came on an overseas UN mission.",
+          "url": "https://www.moneycontrol.com/defence/captain-gurbachan-singh-salaria-in-congo-1961-the-un-fight-that-made-an-indian-officer-a-legend-article-13794996.html",
+          "quote": "official Indian government communication has noted him as the only Param Vir Chakra awardee whose gallantry came during an overseas UN mission"
+        },
+        {
+          "field": "q",
+          "claim": "In December 1961 he was deployed to the Congo with the UN operation.",
+          "url": "https://en.wikipedia.org/wiki/Gurbachan_Singh_Salaria",
+          "rev": 1388588834,
+          "quote": "In December 1961, Salaria was among the Indian troops deployed to the Republic of the Congo as part of the United Nations Operation in the Congo"
+        },
+        {
+          "field": "q",
+          "claim": "He was deployed in the Congo with the UN peacekeeping mission in 1961.",
+          "url": "https://www.tribuneindia.com/news/patiala/capt-gurbachan-singh-salaria-remembered-on-martyrdom-anniversary/",
+          "quote": "In 1961, he was deployed in Congo as part of the United Nations peacekeeping mission along with his battalion."
+        },
+        {
+          "field": "q",
+          "claim": "His rank was captain.",
+          "url": "https://en.wikipedia.org/wiki/Gurbachan_Singh_Salaria",
+          "rev": 1388588834,
+          "quote": "Captain Gurbachan Singh Salaria"
+        },
+        {
+          "field": "hint",
+          "claim": "He served with 3/1 Gorkha Rifles on the UN mission.",
+          "url": "https://www.moneycontrol.com/defence/captain-gurbachan-singh-salaria-in-congo-1961-the-un-fight-that-made-an-indian-officer-a-legend-article-13794996.html",
+          "quote": "Captain Gurbachan Singh Salaria was an Indian Army officer serving with 3/1 Gorkha Rifles on the UN mission in Katanga."
+        },
+        {
+          "field": "hint",
+          "claim": "He was transferred to the 3rd battalion, 1 Gorkha Rifles.",
+          "url": "https://en.wikipedia.org/wiki/Gurbachan_Singh_Salaria",
+          "rev": 1388588834,
+          "quote": "but was later transferred to the 3rd battalion, 1 Gorkha Rifles in March 1960"
+        },
+        {
+          "field": "note",
+          "claim": "No other UN peacekeeper has been awarded the Param Vir Chakra.",
+          "url": "https://en.wikipedia.org/wiki/Gurbachan_Singh_Salaria",
+          "rev": 1388588834,
+          "quote": "is the only UN Peacekeeper to be awarded a Param Vir Chakra (PVC), India's highest wartime military decoration."
+        },
+        {
+          "field": "note",
+          "claim": "Official communication names him the only Param Vir Chakra awardee from an overseas UN mission.",
+          "url": "https://www.moneycontrol.com/defence/captain-gurbachan-singh-salaria-in-congo-1961-the-un-fight-that-made-an-indian-officer-a-legend-article-13794996.html",
+          "quote": "official Indian government communication has noted him as the only Param Vir Chakra awardee whose gallantry came during an overseas UN mission"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "79eda22147ce685e"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "fin-0013",
+      "cat": "famous-indians",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which photographer, known by the pseudonym 'Dalda 13', is regarded as India's first woman photojournalist?",
+      "a": "Homai Vyarawalla",
+      "alt": [
+        "Homai Vyarawala",
+        "Homai"
+      ],
+      "options": [],
+      "hint": "She photographed Mountbatten's final salute before he left India.",
+      "note": "In 2011 she received the Padma Vibhushan, India's second-highest civilian honour.",
+      "subjects": [
+        "wd:Q2548564"
+      ],
+      "angle": "pseudonym and pioneering first",
+      "time": {
+        "kind": "stable",
+        "why": "A historical first and a 2011 award are fixed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Homai Vyarawalla, known as Dalda 13, was India's first woman photojournalist.",
+          "url": "https://en.wikipedia.org/wiki/Homai_Vyarawalla",
+          "rev": 1387924619,
+          "quote": "commonly known by her pseudonym Dalda 13 , was India 's first woman photojournalist"
+        },
+        {
+          "field": "a",
+          "claim": "She was the first Indian woman photojournalist and was popularly known as Dalda 13.",
+          "url": "https://www.thehindu.com/children/homai-vyarawalla-the-indian-lady-of-the-lens/article70146783.ece",
+          "quote": "That would be none other than Homai Vyarawalla, the first Indian woman photojournalist. Popularly known as Dalda 13"
+        },
+        {
+          "field": "q",
+          "claim": "She is described as India's first woman photojournalist.",
+          "url": "https://timesofindia.indiatimes.com/city/vadodara/Homai-gets-Padma-Vibhushan/articleshow/7362865.cms",
+          "quote": "India`s first woman photojournalist — Homai Vyarawalla — was awarded the second highest civilian award of the country Padma Vibhushan."
+        },
+        {
+          "field": "hint",
+          "claim": "Mountbatten's final salute before leaving India is among the moments she captured.",
+          "url": "https://www.thehindu.com/children/homai-vyarawalla-the-indian-lady-of-the-lens/article70146783.ece",
+          "quote": "Mountbatten’s final salute before leaving the country, and the country’s very first Republic Day parade to the arrival of the Dalai Lama in India, have you wondered who captured these iconic moments"
+        },
+        {
+          "field": "hint",
+          "claim": "The photographer of those moments was Homai Vyarawalla.",
+          "url": "https://www.thehindu.com/children/homai-vyarawalla-the-indian-lady-of-the-lens/article70146783.ece",
+          "quote": "That would be none other than Homai Vyarawalla, the first Indian woman photojournalist. Popularly known as Dalda 13"
+        },
+        {
+          "field": "note",
+          "claim": "She received the Padma Vibhushan, India's second-highest civilian honour, in 2011.",
+          "url": "https://en.wikipedia.org/wiki/Homai_Vyarawalla",
+          "rev": 1387924619,
+          "quote": "She was awarded Padma Vibhushan , India's second highest civilian honour in 2011."
+        },
+        {
+          "field": "note",
+          "claim": "She was awarded the Padma Vibhushan, the second-highest civilian award.",
+          "url": "https://timesofindia.indiatimes.com/city/vadodara/Homai-gets-Padma-Vibhushan/articleshow/7362865.cms",
+          "quote": "India`s first woman photojournalist — Homai Vyarawalla — was awarded the second highest civilian award of the country Padma Vibhushan."
+        },
+        {
+          "field": "note",
+          "claim": "The award report is dated January 2011.",
+          "url": "https://timesofindia.indiatimes.com/city/vadodara/Homai-gets-Padma-Vibhushan/articleshow/7362865.cms",
+          "quote": "This story is from January 25, 2011"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a98e9b9fd7ec65b5"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "fin-0014",
+      "cat": "famous-indians",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Indian poet won the Nobel Prize in Literature in 1913?",
+      "a": "Rabindranath Tagore",
+      "alt": [
+        "Tagore",
+        "Rabindranath Thakur",
+        "Gurudev Tagore"
+      ],
+      "options": [],
+      "hint": "He also wrote the song that became India's national anthem.",
+      "note": "The prize citation praised his 'profoundly sensitive, fresh and beautiful verse'; Gitanjali: Song Offerings, his own English translations, came out in 1912.",
+      "subjects": [
+        "wd:Q7241",
+        "wd:Q37922"
+      ],
+      "angle": "award and year (Nobel Prize in Literature)",
+      "time": {
+        "kind": "stable",
+        "why": "A 1913 prize is a fixed historical fact."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Tagore was awarded the Nobel Prize in Literature in 1913.",
+          "url": "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+          "rev": 1389654546,
+          "quote": "is Tagore's best-known collection of poetry, for which he was awarded the Nobel Prize in Literature in 1913."
+        },
+        {
+          "field": "q",
+          "claim": "The Nobel Foundation lists Tagore as the 1913 Literature laureate.",
+          "url": "https://www.nobelprize.org/prizes/literature/1913/tagore/facts/",
+          "quote": "Rabindranath Tagore Nobel Prize in Literature 1913"
+        },
+        {
+          "field": "a",
+          "claim": "He was living in India when he won the prize.",
+          "url": "https://www.nobelprize.org/prizes/literature/1913/tagore/facts/",
+          "quote": "Residence at the time of the award: India"
+        },
+        {
+          "field": "hint",
+          "claim": "Tagore composed the song that is India's national anthem, Jana Gana Mana.",
+          "url": "https://en.wikipedia.org/wiki/Jana_Gana_Mana",
+          "rev": 1389526968,
+          "quote": "The National Anthem of India is officially titled \"Jana Gana Mana\". The song was originally composed in Bengali by India's first Nobel laureate Rabindranath Tagore"
+        },
+        {
+          "field": "hint",
+          "claim": "His compositions were chosen as national anthems, including India's.",
+          "url": "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+          "rev": 1389654546,
+          "quote": "His compositions were chosen by two nations as national anthems: India's"
+        },
+        {
+          "field": "note",
+          "claim": "The prize motivation praised his profoundly sensitive, fresh and beautiful verse.",
+          "url": "https://www.nobelprize.org/prizes/literature/1913/tagore/facts/",
+          "quote": "because of his profoundly sensitive, fresh and beautiful verse"
+        },
+        {
+          "field": "note",
+          "claim": "Gitanjali: Song Offerings is made up of Tagore's own English translations.",
+          "url": "https://en.wikipedia.org/wiki/Gitanjali",
+          "rev": 1387143168,
+          "quote": "Overall, Gitanjali: Song Offerings consists of 103 prose poems of Tagore's own English translations."
+        },
+        {
+          "field": "note",
+          "claim": "The Nobel prize motivation says his poetic thought was expressed in his own English words.",
+          "url": "https://www.nobelprize.org/prizes/literature/1913/tagore/facts/",
+          "quote": "he has made his poetic thought, expressed in his own English words, a part of the literature of the West"
+        },
+        {
+          "field": "note",
+          "claim": "The English Gitanjali: Song Offerings was published in November 1912.",
+          "url": "https://en.wikipedia.org/wiki/Gitanjali",
+          "rev": 1387143168,
+          "quote": "The translated version, Gitanjali: Song Offerings , was published in November 1912 by the India Society of London."
+        },
+        {
+          "field": "note",
+          "claim": "The Nobel Foundation's biography dates Gitanjali: Song Offerings, one of his English renderings, to 1912.",
+          "url": "https://www.nobelprize.org/prizes/literature/1913/tagore/biographical/",
+          "quote": "in spite of its title, Gitanjali: Song Offerings (1912), the most acclaimed of them, contains poems from other works besides its namesake."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "be7706b6ce01576d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "fin-0015",
+      "cat": "famous-indians",
+      "tier": 3,
+      "format": "qa",
+      "q": "Who is hailed as the 'Father of the White Revolution' for transforming India's milk production?",
+      "a": "Verghese Kurien",
+      "alt": [
+        "Dr Verghese Kurien",
+        "Kurien",
+        "Dr Kurien"
+      ],
+      "options": [],
+      "hint": "He rose from engineer to general manager of the Anand milk cooperative that became Amul.",
+      "note": "India observes National Milk Day on his birthday, 26 November.",
+      "subjects": [
+        "wd:Q180385",
+        "wd:Q2721482"
+      ],
+      "angle": "nickname",
+      "time": {
+        "kind": "stable",
+        "why": "His nickname and birthday observance are settled."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Kurien is known as the Father of the White Revolution.",
+          "url": "https://en.wikipedia.org/wiki/Verghese_Kurien",
+          "rev": 1387767169,
+          "quote": "Kurien is known as the \"Father of the White Revolution\" in India."
+        },
+        {
+          "field": "a",
+          "claim": "Amul Dairy calls him the Father of White Revolution.",
+          "url": "https://www.amuldairy.com/dr_kurien.php",
+          "quote": "He is also known as “Father of White Revolution” or “Dudhwala of India”."
+        },
+        {
+          "field": "q",
+          "claim": "The White Revolution was the large increase in India's milk production that he led.",
+          "url": "https://en.wikipedia.org/wiki/Verghese_Kurien",
+          "rev": 1387767169,
+          "quote": "He led initiatives that contributed to the extensive increase in milk production in India termed as the White Revolution"
+        },
+        {
+          "field": "hint",
+          "claim": "Tribhuvandas Patel hired Kurien as a dairy engineer, and Kurien later became the cooperative's General Manager.",
+          "url": "https://en.wikipedia.org/wiki/Amul",
+          "rev": 1388912448,
+          "quote": "Tribhuvandas Patel hired Verghese Kurien , initially as a dairy engineer to assist with machinery. Kurien eventually became the General Manager"
+        },
+        {
+          "field": "hint",
+          "claim": "Kurien started at the cooperative as its engineer, looking after the machines.",
+          "url": "https://indianexpress.com/article/explained/explained-history/national-milk-day-verghese-kurien-9691448/",
+          "quote": "At Patel’s insistence, Kurien took charge as an engineer to look after the cooperative’s machines."
+        },
+        {
+          "field": "hint",
+          "claim": "He went on to become the union's general manager.",
+          "url": "https://indianexpress.com/article/explained/explained-history/national-milk-day-verghese-kurien-9691448/",
+          "quote": "With time, he took an active interest in the daily operations of the union and the farmers, eventually becoming its general manager."
+        },
+        {
+          "field": "hint",
+          "claim": "Amul Dairy says he grew from engineer to General Manager.",
+          "url": "https://www.amuldairy.com/dr_kurien.php",
+          "quote": "From the engineer he groomed into a General Manager"
+        },
+        {
+          "field": "hint",
+          "claim": "The cooperative was renamed Anand Milk Union Limited, or Amul.",
+          "url": "https://indianexpress.com/article/explained/explained-history/national-milk-day-verghese-kurien-9691448/",
+          "quote": "The cooperative would be renamed the Anand Milk Union Limited or Amul, and began marketing its products under the Amul brand."
+        },
+        {
+          "field": "hint",
+          "claim": "The Kaira District Cooperative Milk Producers' Union, which Kurien developed, later became Amul.",
+          "url": "https://en.wikipedia.org/wiki/Verghese_Kurien",
+          "rev": 1387767169,
+          "quote": "Kurien developed the Kaira District Cooperative Milk Producers' Union Limited (KDCMPUL) further which later became Amul"
+        },
+        {
+          "field": "note",
+          "claim": "His birthday, 26 November, is celebrated as National Milk Day.",
+          "url": "https://en.wikipedia.org/wiki/Verghese_Kurien",
+          "rev": 1387767169,
+          "quote": "Kurien's birthday, 26 November is celebrated as the \"National Milk Day\" in India."
+        },
+        {
+          "field": "note",
+          "claim": "National Milk Day on November 26 marks Kurien's birth anniversary.",
+          "url": "https://indianexpress.com/article/explained/explained-history/national-milk-day-verghese-kurien-9691448/",
+          "quote": "National Milk Day has been observed annually on November 26 since 2014 to commemorate the birth anniversary of Dr Verghese Kurien."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "72293f680018f32a"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "fin-0016",
+      "cat": "famous-indians",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Indian Air Force pilot trained in the Soviet Union as the reserve for Rakesh Sharma's 1984 spaceflight?",
+      "a": "Ravish Malhotra",
+      "alt": [
+        "Air Commodore Ravish Malhotra",
+        "Malhotra"
+      ],
+      "options": [],
+      "hint": "He was awarded the Kirti Chakra in 1985.",
+      "note": "He trained with Sharma at the Yuri Gagarin Cosmonaut Training Center in Star City.",
+      "subjects": [
+        "wd:Q1246221",
+        "wd:Q685316"
+      ],
+      "angle": "backup cosmonaut",
+      "time": {
+        "kind": "stable",
+        "why": "The 1984 crew line-up is fixed history."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Malhotra was Rakesh Sharma's backup on Soyuz T-11.",
+          "url": "https://en.wikipedia.org/wiki/Ravish_Malhotra",
+          "rev": 1388057167,
+          "quote": "Malhotra served as backup for Rakesh Sharma on the Soyuz T-11 mission"
+        },
+        {
+          "field": "a",
+          "claim": "Malhotra was Sharma's backup and stayed on the ground after the same training.",
+          "url": "https://english.mathrubhumi.com/news/india/story-of-ravish-malhotra-iaf-pilot-who-almost-became-first-indian-in-space-fvkutsi4",
+          "quote": "Malhotra, Sharma’s backup, remained on the ground, despite undergoing the same rigorous training in Russia's Star City."
+        },
+        {
+          "field": "q",
+          "claim": "He was chosen to train for spaceflight in the Soviet Union.",
+          "url": "https://en.wikipedia.org/wiki/Ravish_Malhotra",
+          "rev": 1388057167,
+          "quote": "In 1982, he was chosen to train for spaceflight in the Soviet Union 's Intercosmos program."
+        },
+        {
+          "field": "q",
+          "claim": "He was one of two IAF officers selected for the 1984 Indo-Soviet mission.",
+          "url": "https://english.mathrubhumi.com/news/india/story-of-ravish-malhotra-iaf-pilot-who-almost-became-first-indian-in-space-fvkutsi4",
+          "quote": "Malhotra was one of two Indian Air Force officers selected for the historic Indo-Soviet space mission in 1984."
+        },
+        {
+          "field": "q",
+          "claim": "Rakesh Sharma flew on Soyuz T-11 in April 1984.",
+          "url": "https://en.wikipedia.org/wiki/Rakesh_Sharma",
+          "rev": 1389164442,
+          "quote": "when he flew aboard Soyuz T-11 on 3 April 1984 as part of the Soviet Interkosmos programme"
+        },
+        {
+          "field": "hint",
+          "claim": "Malhotra was awarded the Kirti Chakra in 1985.",
+          "url": "https://en.wikipedia.org/wiki/Ravish_Malhotra",
+          "rev": 1388057167,
+          "quote": "Malhotra was awarded the Soviet Order of Friendship of Peoples in 1984 and the Kirti Chakra in 1985."
+        },
+        {
+          "field": "hint",
+          "claim": "Though he did not fly, he was awarded the Kirti Chakra in 1985.",
+          "url": "https://english.mathrubhumi.com/news/india/story-of-ravish-malhotra-iaf-pilot-who-almost-became-first-indian-in-space-fvkutsi4",
+          "quote": "Despite not flying, he was awarded the Soviet Union’s Order of Friendship of Peoples in 1984 and the Kirti Chakra in 1985."
+        },
+        {
+          "field": "hint",
+          "claim": "Sharma's Indian award was the Ashoka Chakra, so the Kirti Chakra hint does not fit him.",
+          "url": "https://en.wikipedia.org/wiki/Rakesh_Sharma",
+          "rev": 1389164442,
+          "quote": "India also conferred its highest peacetime gallantry award, the Ashoka Chakra , on him and the two Soviet members of his mission, Malyshev and Strekalov."
+        },
+        {
+          "field": "note",
+          "claim": "He trained at the Yuri Gagarin Cosmonaut Training Center in Star City.",
+          "url": "https://en.wikipedia.org/wiki/Ravish_Malhotra",
+          "rev": 1388057167,
+          "quote": "Malhotra trained at the Yuri Gagarin Cosmonaut Training Center in Star City for over two years."
+        },
+        {
+          "field": "note",
+          "claim": "He went through the same training as Sharma at Star City.",
+          "url": "https://english.mathrubhumi.com/news/india/story-of-ravish-malhotra-iaf-pilot-who-almost-became-first-indian-in-space-fvkutsi4",
+          "quote": "Malhotra, Sharma’s backup, remained on the ground, despite undergoing the same rigorous training in Russia's Star City."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "1deb442a21074190"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
     }
   ]
 }

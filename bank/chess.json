@@ -1,0 +1,325 @@
+{
+  "category": "chess",
+  "next": 4,
+  "questions": [
+    {
+      "id": "chs-0001",
+      "cat": "chess",
+      "tier": 1,
+      "format": "qa",
+      "q": "Nicknamed the 'Lightning Kid' for his fast play, who became India's first chess grandmaster?",
+      "a": "Viswanathan Anand",
+      "alt": [
+        "Vishy Anand",
+        "Anand",
+        "V. Anand",
+        "Vishwanathan Anand"
+      ],
+      "options": [],
+      "hint": "He lost his world title to Magnus Carlsen in 2013.",
+      "note": "He won the FIDE world championship in 2000, beating Alexei Shirov in the final.",
+      "subjects": [
+        "wd:Q45747"
+      ],
+      "angle": "nickname and India's first grandmaster",
+      "time": {
+        "kind": "stable",
+        "why": "Being India's first grandmaster is a past first that cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Anand was nicknamed the 'Lightning Kid' in the 1980s.",
+          "url": "https://en.wikipedia.org/wiki/Viswanathan_Anand",
+          "rev": 1388859722,
+          "quote": "Anand earned the sobriquet \"Lightning Kid\" during his early career in the 1980s."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: the nickname came from the speed of his play.",
+          "url": "https://www.hindustantimes.com/india/viswanathan-anand-the-lightning-kid/story-Yz7RlhmPIec7KwAHo3BICO.html",
+          "quote": "he was nicknamed The Lightning Kid for the speed with which he calculated complex chess moves and executed them."
+        },
+        {
+          "field": "a",
+          "claim": "Anand was India's first grandmaster.",
+          "url": "https://en.wikipedia.org/wiki/Viswanathan_Anand",
+          "rev": 1388859722,
+          "quote": "He became the first grandmaster from India in 1988"
+        },
+        {
+          "field": "a",
+          "claim": "Second source: FIDE's museum calls him the first grandmaster from India.",
+          "url": "https://museum.fide.com/champions/viswanathan-anand",
+          "quote": "The first Grandmaster from India (born in 1969)"
+        },
+        {
+          "field": "hint",
+          "claim": "Anand played Carlsen for the world title in November 2013.",
+          "url": "https://en.wikipedia.org/wiki/Viswanathan_Anand",
+          "rev": 1388859722,
+          "quote": "From 9 to 22 November 2013, Anand participated in a World Championship match against Magnus Carlsen."
+        },
+        {
+          "field": "hint",
+          "claim": "Carlsen took the title from Anand in that match.",
+          "url": "https://en.wikipedia.org/wiki/Viswanathan_Anand",
+          "rev": 1388859722,
+          "quote": "On 22 November, Game 10 was drawn, making Carlsen the new world champion."
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: Anand lost the title to Carlsen in November 2013.",
+          "url": "https://museum.fide.com/champions/viswanathan-anand",
+          "quote": "In November 2013, Vishy Anand lost the match for the crown to Magnus Carlsen"
+        },
+        {
+          "field": "note",
+          "claim": "Anand beat Alexei Shirov to win the 2000 FIDE World Championship.",
+          "url": "https://en.wikipedia.org/wiki/Viswanathan_Anand",
+          "rev": 1388859722,
+          "quote": "Anand defeated Alexei Shirov in a six-game match to win the 2000 FIDE World Chess Championship"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: he entered the 2000 FIDE championship as favourite.",
+          "url": "https://museum.fide.com/champions/viswanathan-anand",
+          "quote": "he entered the FIDE World Championship 2000 as the main favorite."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: he beat Shirov in the final and took the title.",
+          "url": "https://museum.fide.com/champions/viswanathan-anand",
+          "quote": "including the final against Alexei Shirov (3½-½), and taking the title."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "8709ca68ed65ffa7"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "chs-0002",
+      "cat": "chess",
+      "tier": 4,
+      "format": "qa",
+      "q": "In September 2024, India won both the open and women's team golds at the Chess Olympiad in which city?",
+      "a": "Budapest",
+      "alt": [],
+      "options": [],
+      "hint": "The host city stands on the River Danube.",
+      "note": "Indian players also won four individual board gold medals at that Olympiad.",
+      "subjects": [
+        "wd:Q113481707",
+        "wd:Q1781"
+      ],
+      "angle": "host city of India's 2024 Olympiad double gold",
+      "time": {
+        "kind": "stable",
+        "why": "Fixed 2024 event result."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "India won gold in both the Open and Women's events at the 45th Olympiad.",
+          "url": "https://en.wikipedia.org/wiki/45th_Chess_Olympiad",
+          "rev": 1388628070,
+          "quote": "India won the gold medal in both the Open and Women's events"
+        },
+        {
+          "field": "q",
+          "claim": "The Olympiad was held in September 2024.",
+          "url": "https://en.wikipedia.org/wiki/45th_Chess_Olympiad",
+          "rev": 1388628070,
+          "quote": "from 10 to 22 September 2024"
+        },
+        {
+          "field": "a",
+          "claim": "Budapest hosted the 45th Chess Olympiad.",
+          "url": "https://en.wikipedia.org/wiki/45th_Chess_Olympiad",
+          "rev": 1388628070,
+          "quote": "Budapest submitted the only bid to host the Chess Olympiad"
+        },
+        {
+          "field": "a",
+          "claim": "Second source: India won both team golds at the Olympiad in Budapest.",
+          "url": "https://www.aljazeera.com/sports/2024/9/23/india-wins-historic-double-team-gold-at-fide-chess-olympiad-2024",
+          "quote": "India’s chess masters have created history by winning team gold medals in both men’s and women’s competitions at the 45th International Chess Federation (FIDE) Chess Olympiad in Budapest."
+        },
+        {
+          "field": "q",
+          "claim": "Second source for the September 2024 date.",
+          "url": "https://www.aljazeera.com/sports/2024/9/23/india-wins-historic-double-team-gold-at-fide-chess-olympiad-2024",
+          "quote": "Budapest, Hungary, September 22, 2024"
+        },
+        {
+          "field": "hint",
+          "claim": "Budapest stands on the Danube.",
+          "url": "https://en.wikipedia.org/wiki/Budapest",
+          "rev": 1389461308,
+          "quote": "Budapest stands on the River Danube"
+        },
+        {
+          "field": "note",
+          "claim": "Indian players won four individual board gold medals.",
+          "url": "https://en.wikipedia.org/wiki/45th_Chess_Olympiad",
+          "rev": 1388628070,
+          "quote": "Indian players won four gold medals on individual boards in both events"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: four individual gold medals for India.",
+          "url": "https://www.aljazeera.com/sports/2024/9/23/india-wins-historic-double-team-gold-at-fide-chess-olympiad-2024",
+          "quote": "India also walked away with four individual gold medals as the tournament wrapped up in the Hungarian capital on Sunday."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a0f277210c3e4d44"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "chs-0003",
+      "cat": "chess",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which American beat the Soviet Union's Boris Spassky in Iceland in 1972 to become world chess champion?",
+      "a": "Bobby Fischer",
+      "alt": [
+        "Fischer",
+        "Robert Fischer",
+        "Robert James Fischer"
+      ],
+      "options": [],
+      "hint": "A chess variant he introduced, also called Chess960, carries his name.",
+      "note": "He refused to defend the title in 1975, and Anatoly Karpov was named champion by default.",
+      "subjects": [
+        "wd:Q41314",
+        "wd:Q596416"
+      ],
+      "angle": "1972 world championship winner",
+      "time": {
+        "kind": "stable",
+        "why": "Fixed 1972 result."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Fischer won the title match against Spassky of the USSR.",
+          "url": "https://en.wikipedia.org/wiki/Bobby_Fischer",
+          "rev": 1389771392,
+          "quote": "Fischer won the title match against Boris Spassky of the USSR"
+        },
+        {
+          "field": "q",
+          "claim": "He won the title in 1972.",
+          "url": "https://en.wikipedia.org/wiki/Bobby_Fischer",
+          "rev": 1389771392,
+          "quote": "He won the title in 1972, but forfeited it three years later."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: the 1972 title match in Iceland was Spassky against the American Fischer.",
+          "url": "https://www.bbc.com/news/magazine-14013115",
+          "quote": "the 1972 world chess title match in Iceland between the Russian champion, Boris Spassky, and the American challenger, Bobby Fischer"
+        },
+        {
+          "field": "a",
+          "claim": "Second source: Fischer won the match.",
+          "url": "https://www.bbc.com/news/magazine-14013115",
+          "quote": "a match that Fischer eventually, and dramatically, won."
+        },
+        {
+          "field": "hint",
+          "claim": "Fischer invented Fischer random chess, a variant that carries his name.",
+          "url": "https://en.wikipedia.org/wiki/Bobby_Fischer",
+          "rev": 1389771392,
+          "quote": "He also invented Fischer random chess"
+        },
+        {
+          "field": "hint",
+          "claim": "Fischer introduced the variant, later also known as Chess960.",
+          "url": "https://en.wikipedia.org/wiki/Bobby_Fischer",
+          "rev": 1389771392,
+          "quote": "Fischer announced and advocated a variant of chess called Fischerandom (later also known as Chess960)"
+        },
+        {
+          "field": "hint",
+          "claim": "Chess960 was introduced by Bobby Fischer.",
+          "url": "https://en.wikipedia.org/wiki/Chess960",
+          "rev": 1388371475,
+          "quote": "It was introduced by former world chess champion Bobby Fischer in 1996"
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: Chess960 is also known as Fischer Random Chess and is the variant Bobby Fischer advocated.",
+          "url": "https://www.chess.com/terms/chess960",
+          "quote": "Chess960, also known as Fischer Random Chess, is a variant of chess strongly advocated by legendary grandmaster and former world champion Bobby Fischer"
+        },
+        {
+          "field": "note",
+          "claim": "In 1975 Fischer refused to defend his title.",
+          "url": "https://en.wikipedia.org/wiki/Bobby_Fischer",
+          "rev": 1389771392,
+          "quote": "In 1975, Fischer refused to defend his title when an agreement could not be reached with FIDE"
+        },
+        {
+          "field": "note",
+          "claim": "Karpov was named champion by default.",
+          "url": "https://en.wikipedia.org/wiki/Bobby_Fischer",
+          "rev": 1389771392,
+          "quote": "Consequently, the Soviet challenger Anatoly Karpov was named World Champion by default."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: Fischer failed to defend against Karpov in 1975.",
+          "url": "https://www.bbc.com/news/magazine-14013115",
+          "quote": "failing to defend his title against the young Soviet, Anatoly Karpov in 1975."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "d1adf8fd453ebb7b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    }
+  ]
+}

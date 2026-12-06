@@ -1,6 +1,6 @@
 {
   "category": "cricket",
-  "next": 9,
+  "next": 19,
   "questions": [
     {
       "id": "cri-0001",
@@ -925,6 +925,995 @@
       },
       "added": "2026-12-05",
       "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "cri-0009",
+      "cat": "cricket",
+      "tier": 1,
+      "format": "qa",
+      "q": "Sachin Tendulkar retired with how many hundreds in international cricket?",
+      "a": "100",
+      "alt": [
+        "One hundred",
+        "A hundred",
+        "100 centuries",
+        "100 hundreds"
+      ],
+      "options": [],
+      "hint": "49 of them came in one-day internationals.",
+      "note": "He reached the landmark against Bangladesh at the 2012 Asia Cup in Mirpur, the first player to get there.",
+      "subjects": [
+        "wd:Q9488"
+      ],
+      "angle": "career record: number of international centuries",
+      "time": {
+        "kind": "stable",
+        "why": "Tendulkar retired from all cricket in November 2013, so his tally cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Tendulkar retired from all forms of cricket in November 2013.",
+          "url": "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+          "rev": 1389586506,
+          "quote": "he retired from all forms of cricket in November 2013 after playing his 200th Test match"
+        },
+        {
+          "field": "a",
+          "claim": "Tendulkar scored 100 international centuries.",
+          "url": "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+          "rev": 1389586506,
+          "quote": "being the only batsman to score 100 international centuries"
+        },
+        {
+          "field": "a",
+          "claim": "Tendulkar became the first player to score 100 international centuries.",
+          "url": "https://www.bbc.com/sport/cricket/15647684",
+          "quote": "India's Sachin Tendulkar has become the first player to score 100 international centuries by compiling a ton in a one-day defeat against Bangladesh in Dhaka."
+        },
+        {
+          "field": "hint",
+          "claim": "His 100th international century was his 49th in ODIs.",
+          "url": "https://www.bbc.com/sport/cricket/15647684",
+          "quote": "The 38-year-old completed his landmark century, his 49th in one-day cricket, with a single clipped to square leg."
+        },
+        {
+          "field": "hint",
+          "claim": "The landmark hundred was his 49th ODI century.",
+          "url": "https://indianexpress.com/article/sports/cricket/on-this-day-when-master-blaster-sachin-tendulkar-hit-his-100th-international-ton-7230297/",
+          "quote": "Tendulkar got to his 49th one-day international century and first against Bangladesh"
+        },
+        {
+          "field": "note",
+          "claim": "The 100th century came at the Asia Cup in Mirpur.",
+          "url": "https://indianexpress.com/article/sports/cricket/on-this-day-when-master-blaster-sachin-tendulkar-hit-his-100th-international-ton-7230297/",
+          "quote": "But Tendulkar relieved himself of the burden in the Asia Cup at Mirpur Sher-e-Bangla National Stadium"
+        },
+        {
+          "field": "note",
+          "claim": "It came against Bangladesh on 16 March 2012, a mark no cricketer had reached before.",
+          "url": "https://indianexpress.com/article/sports/cricket/on-this-day-when-master-blaster-sachin-tendulkar-hit-his-100th-international-ton-7230297/",
+          "quote": "March 16, 2012, India vs Bangladesh: On this day, Sachin Tendulkar had finally reached where no cricketer had been before."
+        },
+        {
+          "field": "note",
+          "claim": "The BBC report of the 100th century against Bangladesh is dated 16 March 2012.",
+          "url": "https://www.bbc.com/sport/cricket/15647684",
+          "quote": "Published 16 March 2012"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "d83c15c277ecf727"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "cri-0010",
+      "cat": "cricket",
+      "tier": 1,
+      "format": "qa",
+      "q": "MS Dhoni captained which IPL franchise to five titles?",
+      "a": "Chennai Super Kings",
+      "alt": [
+        "CSK",
+        "Chennai"
+      ],
+      "options": [],
+      "hint": "The team's anthem is called 'Whistle Podu'.",
+      "note": "The fifth came in 2023, when they beat Gujarat Titans by five wickets in a rain-hit final in Ahmedabad.",
+      "subjects": [
+        "wd:Q1292535",
+        "wd:Q470774",
+        "wd:Q396412"
+      ],
+      "angle": "team a captain led to titles",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "Dhoni's title count as captain would change if he led the side to another title."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Dhoni captained CSK from 2008 to 2023, reaching ten finals and winning five.",
+          "url": "https://en.wikipedia.org/wiki/Chennai_Super_Kings",
+          "rev": 1389651142,
+          "quote": "Dhoni led the team from 2008 to 2023 and is one of the most successful captains in the IPL, having led the Super Kings to ten finals of which the team has won five."
+        },
+        {
+          "field": "a",
+          "claim": "CSK won its fifth IPL title in 2023.",
+          "url": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/csk-wins-ipl-2023-final-vs-gt-chennai-super-kings-fifth-title-ms-dhoni-equals-mumbai-indians/article66909605.ece",
+          "quote": "CSK, which had finished ninth last year, equalled Mumbai Indians with its fifth title in the IPL."
+        },
+        {
+          "field": "a",
+          "claim": "Dhoni was captain for that fifth title, equalling Rohit Sharma's tally as captain.",
+          "url": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/csk-wins-ipl-2023-final-vs-gt-chennai-super-kings-fifth-title-ms-dhoni-equals-mumbai-indians/article66909605.ece",
+          "quote": "Captain Dhoni, playing in his 11th final, also equalled Rohit Sharma for the most titles as captain."
+        },
+        {
+          "field": "hint",
+          "claim": "CSK's anthem is 'Whistle Podu'.",
+          "url": "https://en.wikipedia.org/wiki/Chennai_Super_Kings",
+          "rev": 1389651142,
+          "quote": "The team's anthem is titled \"Whistle Podu\""
+        },
+        {
+          "field": "note",
+          "claim": "CSK beat Gujarat Titans by five wickets in the rain-hit 2023 final in Ahmedabad.",
+          "url": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/csk-wins-ipl-2023-final-vs-gt-chennai-super-kings-fifth-title-ms-dhoni-equals-mumbai-indians/article66909605.ece",
+          "quote": "Chennai Super Kings beat Gujarat Titans in the IPL 2023 final by five wickets in a rain-hit match at the Narendra Modi Stadium in Ahmedabad on Tuesday."
+        },
+        {
+          "field": "note",
+          "claim": "The five-wicket win over Gujarat Titans brought the fifth title.",
+          "url": "https://en.wikipedia.org/wiki/Chennai_Super_Kings",
+          "rev": 1389651142,
+          "quote": "the Super Kings beat defending champions Gujarat Titans by five wickets to win a record equaling fifth title"
+        },
+        {
+          "field": "note",
+          "claim": "The final was played in Ahmedabad.",
+          "url": "https://en.wikipedia.org/wiki/Chennai_Super_Kings",
+          "rev": 1389651142,
+          "quote": "In the final in Ahmedabad"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a53bd7612050bb5f"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "cri-0011",
+      "cat": "cricket",
+      "tier": 2,
+      "format": "qa",
+      "q": "Who was India's captain when they won the Women's Cricket World Cup for the first time, in 2025?",
+      "a": "Harmanpreet Kaur",
+      "alt": [
+        "Harmanpreet",
+        "Harmanpreet Kaur Bhullar"
+      ],
+      "options": [],
+      "hint": "She was born in Moga, Punjab.",
+      "note": "India beat South Africa in the final at the DY Patil Stadium in Navi Mumbai, and she took the catch that dismissed Nadine de Klerk.",
+      "subjects": [
+        "wd:Q3525920",
+        "wd:Q116954206",
+        "wd:Q6019705"
+      ],
+      "angle": "winning captain",
+      "time": {
+        "kind": "stable",
+        "why": "India's first Women's World Cup title, won in 2025, is a finished event."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "India won their first Women's World Cup by beating South Africa in the 2025 final.",
+          "url": "https://en.wikipedia.org/wiki/2025_Women%27s_Cricket_World_Cup_final",
+          "rev": 1387730102,
+          "quote": "India defeated South Africa by 52 runs to win their maiden World Cup."
+        },
+        {
+          "field": "q",
+          "claim": "It was India's maiden Women's World Cup title.",
+          "url": "https://www.icc-cricket.com/tournaments/womens-cricket-worldcup-2025/news/key-records-broken-by-champions-india-in-cwc25-final",
+          "quote": "Hosts India clinched their maiden ICC Women's Cricket World Cup title with a superb win over South Africa in the final."
+        },
+        {
+          "field": "a",
+          "claim": "Harmanpreet Kaur captained the team that won the 2025 Women's World Cup.",
+          "url": "https://en.wikipedia.org/wiki/Harmanpreet_Kaur",
+          "rev": 1388954174,
+          "quote": "She captained the Indian team that won the 2025 Women's Cricket World Cup"
+        },
+        {
+          "field": "a",
+          "claim": "The ICC names Harmanpreet Kaur as India's captain at the 2025 tournament.",
+          "url": "https://www.icc-cricket.com/tournaments/womens-cricket-worldcup-2025/news/key-records-broken-by-champions-india-in-cwc25-final",
+          "quote": "India captain Harmanpreet Kaur now holds the record for the most runs in the knockout stages"
+        },
+        {
+          "field": "a",
+          "claim": "Harmanpreet Kaur was India's captain for the final.",
+          "url": "https://sportstar.thehindu.com/cricket/womens-cricket/india-vs-south-africa-women-odi-world-cup-final-toss-update-live-navi-mumbai-2025/article70232158.ece",
+          "quote": "home captain Harmanpreet Kaur"
+        },
+        {
+          "field": "hint",
+          "claim": "She was born in Moga.",
+          "url": "https://en.wikipedia.org/wiki/Harmanpreet_Kaur",
+          "rev": 1388954174,
+          "quote": "was born on 8 March 1989 in Moga"
+        },
+        {
+          "field": "hint",
+          "claim": "Moga is in Punjab.",
+          "url": "https://en.wikipedia.org/wiki/Harmanpreet_Kaur",
+          "rev": 1388954174,
+          "quote": "Moga, Punjab"
+        },
+        {
+          "field": "note",
+          "claim": "The final was played at the DY Patil Stadium in Navi Mumbai.",
+          "url": "https://en.wikipedia.org/wiki/2025_Women%27s_Cricket_World_Cup_final",
+          "rev": 1387730102,
+          "quote": "played at the DY Patil Stadium in Navi Mumbai on 2 November 2025"
+        },
+        {
+          "field": "note",
+          "claim": "India played South Africa in the final at the DY Patil Stadium, Navi Mumbai.",
+          "url": "https://sportstar.thehindu.com/cricket/womens-cricket/india-vs-south-africa-women-odi-world-cup-final-toss-update-live-navi-mumbai-2025/article70232158.ece",
+          "quote": "India will take on South Africa in the final of the 2025 Women’s ODI World Cup at the D.Y. Patil Stadium in Navi Mumbai"
+        },
+        {
+          "field": "note",
+          "claim": "Harmanpreet took the catch that dismissed Nadine de Klerk in the final.",
+          "url": "https://en.wikipedia.org/wiki/Harmanpreet_Kaur",
+          "rev": 1388954174,
+          "quote": "In the final against South Africa, Harmanpreet took the catch that dismissed Nadine de Klerk"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "6a140850b273d657"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "cri-0012",
+      "cat": "cricket",
+      "tier": 2,
+      "format": "qa",
+      "q": "India lost the 2003 World Cup final to Australia. Who was India's captain in that match?",
+      "a": "Sourav Ganguly",
+      "alt": [
+        "Saurav Ganguly",
+        "Ganguly"
+      ],
+      "options": [],
+      "hint": "He later became president of the BCCI.",
+      "note": "Ricky Ponting's unbeaten 140 set up Australia's 125-run win.",
+      "subjects": [
+        "wd:Q561487",
+        "wd:Q7683037"
+      ],
+      "angle": "captain in a World Cup final",
+      "time": {
+        "kind": "stable",
+        "why": "The 2003 final is a finished event."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Australia beat India in the 2003 World Cup final.",
+          "url": "https://en.wikipedia.org/wiki/2003_Cricket_World_Cup_final",
+          "rev": 1389308659,
+          "quote": "Australia won the match by 125 runs to claim the title for the third time."
+        },
+        {
+          "field": "q",
+          "claim": "India lost the 2003 final to Australia.",
+          "url": "https://news.bbc.co.uk/sport3/cwc2003/low/newsid_2870000/newsid_2870700/2870785.stm",
+          "quote": "India 234 all out (39.2 overs) lost to Australia 359-2 by 125 runs"
+        },
+        {
+          "field": "a",
+          "claim": "Sourav Ganguly was India's captain in the final.",
+          "url": "https://en.wikipedia.org/wiki/2003_Cricket_World_Cup_final",
+          "rev": 1389308659,
+          "quote": "India captain Sourav Ganguly decided to field first"
+        },
+        {
+          "field": "a",
+          "claim": "Ganguly was one of India's most successful captains.",
+          "url": "https://www.bbc.com/news/world-asia-india-50135057",
+          "quote": "Sourav Ganguly, one of India's most successful cricket captains, takes over as president of the country's cricket board on Wednesday"
+        },
+        {
+          "field": "hint",
+          "claim": "Ganguly was elected BCCI president in 2019.",
+          "url": "https://en.wikipedia.org/wiki/Sourav_Ganguly",
+          "rev": 1389085285,
+          "quote": "He was elected as president of the Board of Control for Cricket in India in 2019."
+        },
+        {
+          "field": "hint",
+          "claim": "Ganguly was elected unopposed as president of India's cricket board.",
+          "url": "https://www.bbc.com/news/world-asia-india-50135057",
+          "quote": "Ganguly was elected unopposed as president of the cricket board earlier this month"
+        },
+        {
+          "field": "note",
+          "claim": "Ricky Ponting made an unbeaten 140 in the final.",
+          "url": "https://news.bbc.co.uk/sport3/cwc2003/low/newsid_2870000/newsid_2870700/2870785.stm",
+          "quote": "Ricky Ponting earlier blazed an unbeaten 140 to propel Australia to their highest one-day score."
+        },
+        {
+          "field": "note",
+          "claim": "Ponting finished on 140 not out.",
+          "url": "https://en.wikipedia.org/wiki/2003_Cricket_World_Cup_final",
+          "rev": 1389308659,
+          "quote": "Ponting had scored 140 not out"
+        },
+        {
+          "field": "note",
+          "claim": "Australia won by 125 runs.",
+          "url": "https://news.bbc.co.uk/sport3/cwc2003/low/newsid_2870000/newsid_2870700/2870785.stm",
+          "quote": "India 234 all out (39.2 overs) lost to Australia 359-2 by 125 runs"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "65bacb0226c077d6"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "cri-0013",
+      "cat": "cricket",
+      "tier": 2,
+      "format": "qa",
+      "q": "When India won the 2011 Cricket World Cup, which of their players was the Player of the Tournament?",
+      "a": "Yuvraj Singh",
+      "alt": [
+        "Yuvraj",
+        "Yuvi"
+      ],
+      "options": [],
+      "hint": "He hit six sixes in an over at the 2007 T20 World Cup.",
+      "note": "He scored 362 runs, took 15 wickets and won four Player of the Match awards in the tournament.",
+      "subjects": [
+        "wd:Q2723790",
+        "wd:Q911295"
+      ],
+      "angle": "tournament award",
+      "time": {
+        "kind": "stable",
+        "why": "The 2011 World Cup award is a finished event."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "India won the 2011 World Cup, beating Sri Lanka in the final.",
+          "url": "https://en.wikipedia.org/wiki/2011_Cricket_World_Cup",
+          "rev": 1387728384,
+          "quote": "India defeated Sri Lanka by six wickets in the final at Wankhede Stadium in Mumbai"
+        },
+        {
+          "field": "q",
+          "claim": "India beat Sri Lanka in the 2011 final.",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/Yuvraj-Singh-named-man-of-the-tournament/articleshow/7853695.cms",
+          "quote": "India vanquished Lanka by six wickets in the summit clash"
+        },
+        {
+          "field": "a",
+          "claim": "Yuvraj Singh was Player of the Tournament at the 2011 World Cup.",
+          "url": "https://en.wikipedia.org/wiki/2011_Cricket_World_Cup",
+          "rev": 1387728384,
+          "quote": "India's Yuvraj Singh was declared the player of the tournament."
+        },
+        {
+          "field": "a",
+          "claim": "Yuvraj Singh was named man of the 2011 World Cup.",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/Yuvraj-Singh-named-man-of-the-tournament/articleshow/7853695.cms",
+          "quote": "Flamboyant left-hander Yuvraj Singh was declared as the man of the 2011 World Cup"
+        },
+        {
+          "field": "hint",
+          "claim": "Yuvraj hit six sixes in one over from Stuart Broad.",
+          "url": "https://en.wikipedia.org/wiki/Yuvraj_Singh",
+          "rev": 1389883207,
+          "quote": "he famously hit six sixes in one over bowled by Stuart Broad"
+        },
+        {
+          "field": "hint",
+          "claim": "It happened in a match against England at the 2007 World Twenty20.",
+          "url": "https://en.wikipedia.org/wiki/Yuvraj_Singh",
+          "rev": 1389883207,
+          "quote": "In a match against England at the 2007 World Twenty20"
+        },
+        {
+          "field": "hint",
+          "claim": "Yuvraj hit Stuart Broad for six sixes in an over at the 2007 T20 World Cup.",
+          "url": "https://www.hindustantimes.com/cricket/match-referee-checked-my-bat-yuvraj-singh-reveals-how-questions-were-raised-after-his-six-sixes-off-stuart-broad/story-a92EMTO7nJQ0zIro7w8CbJ.html",
+          "quote": "Former India all-rounder Yuvraj Singh cemented his name in cricketing history after he slammed England fast bowler Stuart Broad for six sixes in an over during the 2007 T20 World Cup."
+        },
+        {
+          "field": "note",
+          "claim": "In 2011 he scored 362 runs, took 15 wickets and won four match awards.",
+          "url": "https://en.wikipedia.org/wiki/Yuvraj_Singh",
+          "rev": 1389883207,
+          "quote": "where he scored 362 runs including one century and four fifties, took 15 wickets, won four Man of the Match awards"
+        },
+        {
+          "field": "note",
+          "claim": "He made 362 runs and took 15 wickets in the tournament.",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/Yuvraj-Singh-named-man-of-the-tournament/articleshow/7853695.cms",
+          "quote": "the Punjab-born Yuvraj amassed 362 runs and took 15 wickets with his slow left-arm spinners"
+        },
+        {
+          "field": "note",
+          "claim": "He won four man of the match awards in the tournament.",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/Yuvraj-Singh-named-man-of-the-tournament/articleshow/7853695.cms",
+          "quote": "who bagged four man of the match awards in the mega event"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "b54b184cf89d1499"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "cri-0014",
+      "cat": "cricket",
+      "tier": 3,
+      "format": "qa",
+      "q": "Who became the first Indian to score a Test triple century, against Pakistan at Multan in 2004?",
+      "a": "Virender Sehwag",
+      "alt": [
+        "Sehwag",
+        "Viru"
+      ],
+      "options": [],
+      "hint": "He was nicknamed the 'Nawab of Najafgarh'.",
+      "note": "He later made a second triple century, 319 against South Africa in Chennai in 2008.",
+      "subjects": [
+        "wd:Q3345479"
+      ],
+      "angle": "first Indian Test triple century",
+      "time": {
+        "kind": "stable",
+        "why": "A first achieved in 2004 cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Sehwag became the first Indian Test triple-centurion in 2004, against Pakistan in Multan.",
+          "url": "https://en.wikipedia.org/wiki/Virender_Sehwag",
+          "rev": 1389331598,
+          "quote": "In early 2004, he became the first Indian to score a triple century in Test cricket, with 309 against Pakistan in the First Test in Multan"
+        },
+        {
+          "field": "a",
+          "claim": "Sehwag was the first Indian to score a Test triple century, at Multan in 2004.",
+          "url": "https://www.hindustantimes.com/cricket/one-of-the-most-destructive-openers-in-test-history-vvs-laxman-lauds-virender-sehwag/story-v9ZHF10W4itf6tIeE23gUN.html",
+          "quote": "Sehwag, who started as a middle-order batsman, was the first Indian to score a triple ton in Test cricket when he achieved the milestone against Pakistan at Multan in 2004."
+        },
+        {
+          "field": "a",
+          "claim": "Sehwag was the first Indian with a Test triple century.",
+          "url": "https://www.thehindu.com/sport/cricket/indias-virender-sehwag-diana-edulji-and-sri-lankas-aravind-dsilva-enter-iccs-hall-of-fame/article67528110.ece",
+          "quote": "the first Indian with a Triple century"
+        },
+        {
+          "field": "hint",
+          "claim": "Sehwag was nicknamed the 'Nawab of Najafgarh'.",
+          "url": "https://en.wikipedia.org/wiki/Virender_Sehwag",
+          "rev": 1389331598,
+          "quote": "which later earned him the nickname \"Nawab of Najafgarh\""
+        },
+        {
+          "field": "note",
+          "claim": "His second triple century was 319 against South Africa in Chennai in 2008.",
+          "url": "https://en.wikipedia.org/wiki/Virender_Sehwag",
+          "rev": 1389331598,
+          "quote": "309 against Pakistan in Multan in 2004 and 319 against South Africa in Chennai in 2008"
+        },
+        {
+          "field": "note",
+          "claim": "He scored 319 against South Africa in Chennai in 2008.",
+          "url": "https://www.thehindu.com/sport/cricket/indias-virender-sehwag-diana-edulji-and-sri-lankas-aravind-dsilva-enter-iccs-hall-of-fame/article67528110.ece",
+          "quote": "319 which was against South Africa in Chennai in 2008"
+        },
+        {
+          "field": "note",
+          "claim": "He scored another triple century against South Africa in Chennai in 2008.",
+          "url": "https://www.hindustantimes.com/cricket/one-of-the-most-destructive-openers-in-test-history-vvs-laxman-lauds-virender-sehwag/story-v9ZHF10W4itf6tIeE23gUN.html",
+          "quote": "Sehwag went on to score another triple century at Channai against South Africa in 2008."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "33dfd1b7d0a8d39a"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "cri-0015",
+      "cat": "cricket",
+      "tier": 3,
+      "format": "qa",
+      "q": "Who hit a six off the final ball to win the 2018 Nidahas Trophy final for India against Bangladesh?",
+      "a": "Dinesh Karthik",
+      "alt": [
+        "DK",
+        "Karthik"
+      ],
+      "options": [],
+      "hint": "He captained Tamil Nadu in domestic cricket.",
+      "note": "He made 29 not out off eight balls. As a boy he went to school in Kuwait.",
+      "subjects": [
+        "wd:Q3519679",
+        "wd:Q29026985"
+      ],
+      "angle": "match-winning last-ball six in a final",
+      "time": {
+        "kind": "stable",
+        "why": "The 2018 final is a finished event."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Nidahas Trophy was played in March 2018.",
+          "url": "https://en.wikipedia.org/wiki/Dinesh_Karthik",
+          "rev": 1388951071,
+          "quote": "Karthik was again named to the squad for the March 2018 Nidahas Trophy Tri-Nation T20 series"
+        },
+        {
+          "field": "q",
+          "claim": "The final was against Bangladesh.",
+          "url": "https://en.wikipedia.org/wiki/Dinesh_Karthik",
+          "rev": 1388951071,
+          "quote": "He played a match-winning knock of an unbeaten 29 off eight balls in the final of the tournament against Bangladesh."
+        },
+        {
+          "field": "q",
+          "claim": "The report on the final was published in March 2018.",
+          "url": "https://indianexpress.com/article/sports/cricket/nidahas-trophy-final-dinesh-karthik-the-last-ball-action-hero-5102618/",
+          "quote": "This is an archive article published on March 19, 2018"
+        },
+        {
+          "field": "a",
+          "claim": "Karthik's six off the last ball won the final.",
+          "url": "https://en.wikipedia.org/wiki/Dinesh_Karthik",
+          "rev": 1388951071,
+          "quote": "Karthik's assault (which included a six when requiring five runs off the last ball) won the match and the tournament."
+        },
+        {
+          "field": "a",
+          "claim": "Karthik hit a six off the last ball with five needed.",
+          "url": "https://indianexpress.com/article/sports/cricket/nidahas-trophy-final-dinesh-karthik-the-last-ball-action-hero-5102618/",
+          "quote": "With five required off the last ball, Dinesh Karthik smears a six over cover to nail his Javed Miandad moment."
+        },
+        {
+          "field": "hint",
+          "claim": "Karthik captained Tamil Nadu in domestic cricket.",
+          "url": "https://en.wikipedia.org/wiki/Dinesh_Karthik",
+          "rev": 1388951071,
+          "quote": "Karthik played for the India national cricket team and also captained Tamil Nadu in domestic cricket."
+        },
+        {
+          "field": "note",
+          "claim": "He made an unbeaten 29 off eight balls in the final.",
+          "url": "https://en.wikipedia.org/wiki/Dinesh_Karthik",
+          "rev": 1388951071,
+          "quote": "He played a match-winning knock of an unbeaten 29 off eight balls in the final of the tournament against Bangladesh."
+        },
+        {
+          "field": "note",
+          "claim": "He scored 29 off eight balls to win the match.",
+          "url": "https://indianexpress.com/article/sports/cricket/nidahas-trophy-final-dinesh-karthik-the-last-ball-action-hero-5102618/",
+          "quote": "He blasted 29 off eight balls to clinch the match and tournament."
+        },
+        {
+          "field": "note",
+          "claim": "He did his early schooling in Kuwait.",
+          "url": "https://en.wikipedia.org/wiki/Dinesh_Karthik",
+          "rev": 1388951071,
+          "quote": "He did his initial schooling at Carmel School and Fahaheel Al-Watanieh School in Kuwait"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "34054a96db11ec51"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "cri-0016",
+      "cat": "cricket",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which former India captain was the first woman to receive the BCCI's lifetime achievement award?",
+      "a": "Shantha Rangaswamy",
+      "alt": [
+        "Shanta Rangaswamy"
+      ],
+      "options": [],
+      "hint": "India's first women's Test win, at Patna, came under her captaincy.",
+      "note": "In 2019 she also joined the BCCI's apex council.",
+      "subjects": [
+        "wd:Q3521023",
+        "wd:Q2907539"
+      ],
+      "angle": "first woman to receive an award",
+      "time": {
+        "kind": "stable",
+        "why": "Being the first woman to receive the award is a past first and cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Shantha Rangaswamy captained India's women.",
+          "url": "https://en.wikipedia.org/wiki/Shantha_Rangaswamy",
+          "rev": 1387450938,
+          "quote": "captaining the side in 8 matches in 1976-77 and four in 1983–84"
+        },
+        {
+          "field": "q",
+          "claim": "She is a former India captain.",
+          "url": "https://www.thehindu.com/sport/cricket/never-imagined-a-female-cricketer-will-be-part-of-male-dominated-bcci-shantha/article29654562.ece",
+          "quote": "Former India captain Shantha Rangaswamy, who is set to be a part of the powerful nine-member BCCI apex council"
+        },
+        {
+          "field": "a",
+          "claim": "She was the first recipient of the BCCI's Lifetime Achievement Award for Women.",
+          "url": "https://en.wikipedia.org/wiki/Shantha_Rangaswamy",
+          "rev": 1387450938,
+          "quote": "She is also the first recipient of the Lifetime Achievement Award for Women from the Board of Control for Cricket in India (BCCI)."
+        },
+        {
+          "field": "a",
+          "claim": "She was the first woman to receive the BCCI's lifetime achievement award.",
+          "url": "https://www.thehindu.com/sport/cricket/never-imagined-a-female-cricketer-will-be-part-of-male-dominated-bcci-shantha/article29654562.ece",
+          "quote": "She was the first woman recipient of BCCI’s lifetime achievement award"
+        },
+        {
+          "field": "hint",
+          "claim": "India's first women's Test win came at Patna under her captaincy.",
+          "url": "https://en.wikipedia.org/wiki/Shantha_Rangaswamy",
+          "rev": 1387450938,
+          "quote": "India recorded its first-ever Test win in November 1976 against West Indies under Shantha's captaincy at the Moin-ul-Haq Stadium in Patna."
+        },
+        {
+          "field": "hint",
+          "claim": "Her India side recorded its first Test win at Patna.",
+          "url": "https://web.archive.org/web/20170928010002/https://www.icc-cricket.com/womens-world-cup/news/441451",
+          "quote": "There were around 25,000 people at the Moin-ul-Haq Stadium in Patna to witness Shantha Rangaswamy’s India record its first-ever Test win"
+        },
+        {
+          "field": "note",
+          "claim": "In October 2019 she joined the BCCI Apex Council.",
+          "url": "https://en.wikipedia.org/wiki/Shantha_Rangaswamy",
+          "rev": 1387450938,
+          "quote": "In October 2019, she became the first Indian female cricketer to represent the Indian Cricketers' Association and the BCCI Apex Council."
+        },
+        {
+          "field": "note",
+          "claim": "In 2019 she was set to join the BCCI apex council.",
+          "url": "https://www.thehindu.com/sport/cricket/never-imagined-a-female-cricketer-will-be-part-of-male-dominated-bcci-shantha/article29654562.ece",
+          "quote": "Former India captain Shantha Rangaswamy, who is set to be a part of the powerful nine-member BCCI apex council"
+        },
+        {
+          "field": "note",
+          "claim": "The Hindu report on her apex council place is dated October 2019.",
+          "url": "https://www.thehindu.com/sport/cricket/never-imagined-a-female-cricketer-will-be-part-of-male-dominated-bcci-shantha/article29654562.ece",
+          "quote": "Published - October 11, 2019"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e2a542ca3af3d309"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "cri-0017",
+      "cat": "cricket",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which team won the Ranji Trophy for the first time in the 2017–18 season, beating Delhi in the final?",
+      "a": "Vidarbha",
+      "alt": [
+        "Vidarbha cricket team"
+      ],
+      "options": [],
+      "hint": "Its home ground is in Nagpur.",
+      "note": "They beat Delhi by nine wickets in the final at the Holkar Stadium in Indore.",
+      "subjects": [
+        "wd:Q1705906",
+        "wd:Q39056809",
+        "wd:Q3051958"
+      ],
+      "angle": "first domestic title",
+      "time": {
+        "kind": "stable",
+        "why": "A first title won in the 2017–18 season cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The 2017–18 season was the 84th Ranji Trophy.",
+          "url": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Ranji_Trophy",
+          "rev": 1389309486,
+          "quote": "The 2017–18 Ranji Trophy was the 84th season of the Ranji Trophy"
+        },
+        {
+          "field": "a",
+          "claim": "Vidarbha beat Delhi in the 2017–18 final to win their first Ranji Trophy.",
+          "url": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Ranji_Trophy",
+          "rev": 1389309486,
+          "quote": "Vidarbha won the tournament, beating Delhi by 9 wickets in the final, to win their first Ranji Trophy title."
+        },
+        {
+          "field": "a",
+          "claim": "Vidarbha won the Ranji Trophy for the first time by beating Delhi.",
+          "url": "https://www.hindustantimes.com/cricket/ranji-trophy-final-delhi-vs-vidarbha-live-cricket-score-day-4/story-9vjCC9dPxHnHHZJryDhTyL.html",
+          "quote": "Vidarbha won the Ranji Trophy title for the first time as they defeated Delhi by nine wickets in Indore."
+        },
+        {
+          "field": "a",
+          "claim": "Vidarbha beat Delhi in the final for their first Ranji Trophy.",
+          "url": "https://en.wikipedia.org/wiki/Vidarbha_cricket_team",
+          "rev": 1388474528,
+          "quote": "In the final, they beat Delhi by 9 wickets to win their first Ranji Trophy."
+        },
+        {
+          "field": "q",
+          "claim": "The final ended on 1 January 2018, in the 2017–18 season.",
+          "url": "https://www.hindustantimes.com/cricket/ranji-trophy-final-delhi-vs-vidarbha-live-cricket-score-day-4/story-9vjCC9dPxHnHHZJryDhTyL.html",
+          "quote": "Updated on: Jan 1, 2018"
+        },
+        {
+          "field": "hint",
+          "claim": "Vidarbha's home ground is in Nagpur.",
+          "url": "https://en.wikipedia.org/wiki/Vidarbha_cricket_team",
+          "rev": 1388474528,
+          "quote": "superseded by the newly developed Vidarbha Cricket Association Stadium at Jamtha in Nagpur"
+        },
+        {
+          "field": "note",
+          "claim": "They beat Delhi by nine wickets at the Holkar Stadium in Indore.",
+          "url": "https://www.hindustantimes.com/cricket/ranji-trophy-final-delhi-vs-vidarbha-live-cricket-score-day-4/story-9vjCC9dPxHnHHZJryDhTyL.html",
+          "quote": "Vidarbha have created history by winning the Ranji Trophy for the first time in history with a thumping nine-wicket win over Delhi at the Holkar stadium in Indore."
+        },
+        {
+          "field": "note",
+          "claim": "The winning margin was nine wickets.",
+          "url": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Ranji_Trophy",
+          "rev": 1389309486,
+          "quote": "Vidarbha won the tournament, beating Delhi by 9 wickets in the final, to win their first Ranji Trophy title."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "37a6060f820092c5"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "cri-0018",
+      "cat": "cricket",
+      "tier": 4,
+      "format": "qa",
+      "q": "Who captained India to Test series wins in both the West Indies and England in 1971?",
+      "a": "Ajit Wadekar",
+      "alt": [
+        "Wadekar"
+      ],
+      "options": [],
+      "hint": "He later managed the Indian team in the 1990s.",
+      "note": "He also led India in their first one-day international, in England in 1974.",
+      "subjects": [
+        "wd:Q3521097"
+      ],
+      "angle": "captain of historic overseas series wins",
+      "time": {
+        "kind": "stable",
+        "why": "The 1971 series wins are finished events."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Wadekar captained India to series wins in the West Indies and England in 1971.",
+          "url": "https://en.wikipedia.org/wiki/Ajit_Wadekar",
+          "rev": 1387730542,
+          "quote": "Wadekar also captained the Indian cricket team which won series in the West Indies and England in 1971"
+        },
+        {
+          "field": "a",
+          "claim": "Wadekar led India to wins in England and the West Indies in 1971.",
+          "url": "https://www.bbc.com/sport/cricket/45203185",
+          "quote": "The left-handed batsman, who led India to triumphs in England and West Indies in 1971"
+        },
+        {
+          "field": "hint",
+          "claim": "Wadekar managed the Indian team in the 1990s.",
+          "url": "https://www.thehindu.com/sport/cricket/ajit-wadekar-death-a-personal-loss-for-many-cricketers/article24699416.ece",
+          "quote": "Most cricketers from the Indian team that he managed in the 1990s looked up to him as a guiding force."
+        },
+        {
+          "field": "hint",
+          "claim": "Wadekar came back as team manager in the 1990s.",
+          "url": "https://www.icc-cricket.com/news/polite-but-tough-ajit-wadekar-did-it-his-way",
+          "quote": "Wadekar seemed to have gone away from cricket after that, but he returned as manager in the 1990s"
+        },
+        {
+          "field": "hint",
+          "claim": "Wadekar was India's manager in the 1990s.",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/former-india-test-captain-ajit-wadekar-passes-away/articleshow/65416624.cms",
+          "quote": "Wadekar also served as India's manager in the '90s"
+        },
+        {
+          "field": "hint",
+          "claim": "Wadekar later served as India's manager.",
+          "url": "https://www.bbc.com/sport/cricket/45203185",
+          "quote": "Wadekar later served as coach, manager and chairman of selectors for India."
+        },
+        {
+          "field": "note",
+          "claim": "Wadekar captained India in their first ODI, in 1974.",
+          "url": "https://www.bbc.com/sport/cricket/45203185",
+          "quote": "After leading India to their first Test series win in England, Wadekar captained them in their first ODI in 1974"
+        },
+        {
+          "field": "note",
+          "claim": "Wadekar was captain on the 1974 tour of England.",
+          "url": "https://en.wikipedia.org/wiki/Ajit_Wadekar",
+          "rev": 1387730542,
+          "quote": "Wadekar continued to be the captain of the Indian team that toured England in 1974."
+        },
+        {
+          "field": "note",
+          "claim": "India's first ODI was played on that 1974 tour, with Wadekar in the side.",
+          "url": "https://en.wikipedia.org/wiki/Ajit_Wadekar",
+          "rev": 1387730542,
+          "quote": "He represented India in its first ever One Day International (ODI) game during that tour."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "9cb39e757a4cfc24"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
     }
   ]
 }

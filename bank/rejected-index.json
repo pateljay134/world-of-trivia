@@ -57,6 +57,47 @@
       "codes": [
         "tier"
       ]
+    },
+    {
+      "fp": "1d616568ed1b03",
+      "cat": "chess",
+      "run": "2026-12-06-wave2",
+      "codes": [
+        "tier"
+      ]
+    },
+    {
+      "fp": "114a846c266cd0",
+      "cat": "kabaddi-kho-kho",
+      "run": "2026-12-06-wave2",
+      "codes": [
+        "other"
+      ]
+    },
+    {
+      "fp": "1acca2e0afea82",
+      "cat": "sports-india",
+      "run": "2026-12-06-wave2",
+      "codes": [
+        "hint"
+      ]
+    },
+    {
+      "fp": "0c1c03c4d59a7a",
+      "cat": "traditional-games",
+      "run": "2026-12-06-wave2",
+      "codes": [
+        "hint",
+        "ambiguous-or-wrong"
+      ]
+    },
+    {
+      "fp": "1ca105ed1235c5",
+      "cat": "traditional-games",
+      "run": "2026-12-06-wave2",
+      "codes": [
+        "other"
+      ]
     }
   ]
 }

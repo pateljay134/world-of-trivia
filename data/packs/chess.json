@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "cat": "chess",
+  "count": 3,
+  "questions": [
+    {
+      "id": "chs-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Nicknamed the 'Lightning Kid' for his fast play, who became India's first chess grandmaster?",
+      "a": "Viswanathan Anand",
+      "alt": [
+        "Vishy Anand",
+        "Anand",
+        "V. Anand",
+        "Vishwanathan Anand"
+      ],
+      "hint": "He lost his world title to Magnus Carlsen in 2013.",
+      "note": "He won the FIDE world championship in 2000, beating Alexei Shirov in the final.",
+      "subjects": [
+        "wd:Q45747"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Viswanathan_Anand"
+    },
+    {
+      "id": "chs-0002",
+      "tier": 4,
+      "format": "qa",
+      "q": "In September 2024, India won both the open and women's team golds at the Chess Olympiad in which city?",
+      "a": "Budapest",
+      "alt": [],
+      "hint": "The host city stands on the River Danube.",
+      "note": "Indian players also won four individual board gold medals at that Olympiad.",
+      "subjects": [
+        "wd:Q113481707",
+        "wd:Q1781"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/45th_Chess_Olympiad"
+    },
+    {
+      "id": "chs-0003",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which American beat the Soviet Union's Boris Spassky in Iceland in 1972 to become world chess champion?",
+      "a": "Bobby Fischer",
+      "alt": [
+        "Fischer",
+        "Robert Fischer",
+        "Robert James Fischer"
+      ],
+      "hint": "A chess variant he introduced, also called Chess960, carries his name.",
+      "note": "He refused to defend the title in 1975, and Anatoly Karpov was named champion by default.",
+      "subjects": [
+        "wd:Q41314",
+        "wd:Q596416"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.bbc.com/news/magazine-14013115"
+    }
+  ]
+}

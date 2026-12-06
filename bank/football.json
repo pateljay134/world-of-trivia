@@ -1,0 +1,1070 @@
+{
+  "category": "football",
+  "next": 11,
+  "questions": [
+    {
+      "id": "fbl-0001",
+      "cat": "football",
+      "tier": 2,
+      "format": "qa",
+      "q": "Brazil's Edson Arantes do Nascimento won the World Cup three times. By what one-word name is he known worldwide?",
+      "a": "Pelé",
+      "alt": [
+        "Pele"
+      ],
+      "options": [],
+      "hint": "He was nicknamed 'O Rei', meaning 'the King'.",
+      "note": "He was named after the American inventor Thomas Edison.",
+      "subjects": [
+        "wd:Q12897"
+      ],
+      "angle": "birth name",
+      "time": {
+        "kind": "stable",
+        "why": "His birth name and his three World Cup titles are fixed history."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Pelé won three World Cups",
+          "url": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+          "rev": 1387328868,
+          "quote": "During his international career, he won three FIFA World Cup titles"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: Pelé won the World Cup three times, in 1958, 1962 and 1970",
+          "url": "https://www.bbc.co.uk/sport/football/64122039",
+          "quote": "The only player to win the World Cup three times, lifting the trophy in 1958, 1962 and 1970, Pele was named Fifa's Player of the Century in 2000."
+        },
+        {
+          "field": "a",
+          "claim": "Pelé was born Edson Arantes do Nascimento",
+          "url": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+          "rev": 1387328868,
+          "quote": "Pelé was born Edson Arantes do Nascimento on 23 October 1940"
+        },
+        {
+          "field": "hint",
+          "claim": "He was nicknamed O Rei, the King",
+          "url": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+          "rev": 1387328868,
+          "quote": "He was nicknamed \"O Rei\" (\"the King\") following the 1958 World Cup"
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: Pelé was known as The King",
+          "url": "https://www.bbc.com/news/world-latin-america-64125254",
+          "quote": "\"The King\", who won three World Cups and was widely considered the greatest footballer of all time"
+        },
+        {
+          "field": "note",
+          "claim": "He was named after Thomas Edison",
+          "url": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+          "rev": 1387328868,
+          "quote": "Pelé was named after the American inventor Thomas Edison"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "5bb19aefe4ad6906"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "fbl-0002",
+      "cat": "football",
+      "tier": 3,
+      "format": "qa",
+      "q": "Under manager Claudio Ranieri, which English side known as the Foxes won the 2015-16 Premier League title?",
+      "a": "Leicester City",
+      "alt": [
+        "Leicester City F.C.",
+        "Leicester"
+      ],
+      "options": [],
+      "hint": "Striker Jamie Vardy and winger Riyad Mahrez starred for them that season.",
+      "note": "It was the first top-flight league title in the club's history.",
+      "subjects": [
+        "wd:Q19481",
+        "wd:Q19346732"
+      ],
+      "angle": "title-winning club",
+      "time": {
+        "kind": "stable",
+        "why": "The champion of a completed season is fixed."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Ranieri was appointed Leicester manager for the 2015-16 season",
+          "url": "https://en.wikipedia.org/wiki/Leicester_City_F.C.",
+          "rev": 1389291064,
+          "quote": "On 13 July 2015, the club appointed Claudio Ranieri as their new manager ahead of the 2015–16 Premier League season"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: Ranieri managed Leicester during the 2016 title run",
+          "url": "https://www.bbc.co.uk/sport/football/36122771",
+          "quote": "Manchester United manager Louis van Gaal gave his counterpart Ranieri a warm, almost congratulatory, greeting at the final whistle"
+        },
+        {
+          "field": "q",
+          "claim": "Leicester are known as the Foxes",
+          "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Leicester_City_F.C._season",
+          "rev": 1388307468,
+          "quote": "the Foxes confirmed a friendly against Rotherham United"
+        },
+        {
+          "field": "a",
+          "claim": "Leicester were champions of the 2015-16 Premier League",
+          "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Leicester_City_F.C._season",
+          "rev": 1388307468,
+          "quote": "Leicester were confirmed as champions of the 2015–16 Premier League season on 2 May 2016, finishing top of England's highest league for the first time in the club's history"
+        },
+        {
+          "field": "a",
+          "claim": "Second source: Leicester, the Foxes, finished as Premier League champions",
+          "url": "https://www.bbc.co.uk/sport/football/36240331",
+          "quote": "Leicester City fought back from a goal down to draw at Chelsea, the team they deposed as Premier League champions. The Foxes completed their campaign 10 points clear of second-placed Arsenal"
+        },
+        {
+          "field": "a",
+          "claim": "Second source date: the season-ending report is from 15 May 2016",
+          "url": "https://www.bbc.co.uk/sport/football/36240331",
+          "quote": "Chelsea 1-1 Leicester City Published 15 May 2016"
+        },
+        {
+          "field": "hint",
+          "claim": "Jamie Vardy and Riyad Mahrez starred for Leicester that season",
+          "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Leicester_City_F.C._season",
+          "rev": 1388307468,
+          "quote": "striker Jamie Vardy broke the record for consecutive games with a goal in the Premier League (11) and winger Riyad Mahrez became both the first African and Algerian player"
+        },
+        {
+          "field": "note",
+          "claim": "It was the club's first top-flight title",
+          "url": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Leicester_City_F.C._season",
+          "rev": 1388307468,
+          "quote": "Leicester were confirmed as champions of the 2015–16 Premier League season on 2 May 2016, finishing top of England's highest league for the first time in the club's history"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: a first top-flight crown for Leicester",
+          "url": "https://www.bbc.co.uk/sport/football/36122771",
+          "quote": "this dream journey towards a first top-flight crown reaches its conclusion"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "db3de3b738242a83"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "fbl-0003",
+      "cat": "football",
+      "tier": 3,
+      "format": "qa",
+      "q": "At Belo Horizonte in July 2014, Germany crushed Brazil in a World Cup semi-final. What was the score?",
+      "a": "7-1",
+      "alt": [
+        "7–1",
+        "1-7",
+        "Germany 7, Brazil 1",
+        "seven-one"
+      ],
+      "options": [],
+      "hint": "Germany were 5-0 up within 29 minutes.",
+      "note": "In Brazil the match is known as the Mineiraço; it was played at the Mineirão stadium.",
+      "subjects": [
+        "wd:Q17329128"
+      ],
+      "angle": "match score",
+      "time": {
+        "kind": "stable",
+        "why": "The result of a 2014 match is fixed."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The 2014 World Cup semi-final was played on 8 July 2014 in Belo Horizonte",
+          "url": "https://en.wikipedia.org/wiki/Brazil_v_Germany_(2014_FIFA_World_Cup)",
+          "rev": 1388971568,
+          "quote": "was the first of two semi-final matches of the 2014 FIFA World Cup that took place on 8 July 2014 at the Mineirão stadium in Belo Horizonte"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: Germany heavily beat Brazil in the semi-final in Belo Horizonte",
+          "url": "https://www.bbc.co.uk/sport/football/28102403",
+          "quote": "Germany inflicted their heaviest defeat in the first semi-final in Belo Horizonte"
+        },
+        {
+          "field": "a",
+          "claim": "The match ended 7-1",
+          "url": "https://en.wikipedia.org/wiki/Brazil_v_Germany_(2014_FIFA_World_Cup)",
+          "rev": 1388971568,
+          "quote": "Brazil scored a consolation goal through Oscar in the last minute, ending the match 7–1"
+        },
+        {
+          "field": "a",
+          "claim": "Second source: Brazil 1-7 Germany on 8 July 2014",
+          "url": "https://www.bbc.co.uk/sport/football/28102403",
+          "quote": "Brazil 1-7 Germany Published 8 July 2014"
+        },
+        {
+          "field": "hint",
+          "claim": "Germany led 5-0 within 29 minutes",
+          "url": "https://en.wikipedia.org/wiki/Brazil_v_Germany_(2014_FIFA_World_Cup)",
+          "rev": 1388971568,
+          "quote": "Germany led 5–0 within 29 minutes"
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: Germany 5-0 up in 29 minutes",
+          "url": "https://www.bbc.co.uk/sport/football/28102403",
+          "quote": "Story of the match: Germany 5-0 up in 29 mins"
+        },
+        {
+          "field": "note",
+          "claim": "In Brazil the match is called the Mineiraço",
+          "url": "https://en.wikipedia.org/wiki/Brazil_v_Germany_(2014_FIFA_World_Cup)",
+          "rev": 1388971568,
+          "quote": "or Mineiraço in Brazil"
+        },
+        {
+          "field": "note",
+          "claim": "The match was played at the Mineirão stadium",
+          "url": "https://en.wikipedia.org/wiki/Brazil_v_Germany_(2014_FIFA_World_Cup)",
+          "rev": 1388971568,
+          "quote": "was the first of two semi-final matches of the 2014 FIFA World Cup that took place on 8 July 2014 at the Mineirão stadium in Belo Horizonte"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "0961f7c00efea8c4"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "fbl-0004",
+      "cat": "football",
+      "tier": 4,
+      "format": "qa",
+      "q": "Nicknamed 'the Chinese Wall', defender Gostha Pal spent most of his career with which Kolkata club?",
+      "a": "Mohun Bagan AC",
+      "alt": [
+        "Mohun Bagan",
+        "Mohun Bagan Athletic Club",
+        "Mohun Bagan Super Giant"
+      ],
+      "options": [],
+      "hint": "The club's signature colours are green and maroon.",
+      "note": "Gostha Pal Sarani, the Kolkata road from Eden Gardens to Outram Ghat, is named after him.",
+      "subjects": [
+        "wd:Q5587539",
+        "wd:Q935022"
+      ],
+      "angle": "club of a historic player",
+      "time": {
+        "kind": "stable",
+        "why": "His playing career ended decades ago."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Gostha Pal was a defender",
+          "url": "https://en.wikipedia.org/wiki/Gostha_Pal",
+          "rev": 1385038821,
+          "quote": "Gostha Behari Paul (20 August 1896 – 8 April 1976) was an Indian footballer who played primarily as a defender"
+        },
+        {
+          "field": "q",
+          "claim": "He was nicknamed the Chinese wall",
+          "url": "https://en.wikipedia.org/wiki/Gostha_Pal",
+          "rev": 1385038821,
+          "quote": "Nicknamed \"the Chinese wall"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: the Chinese wall nickname",
+          "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/People-forgetting-Gostha-Paul-Son/articleshow/4916338.cms",
+          "quote": "Rabindranath Tagore who told him, \"Yes you truly are the Chinese wall!\""
+        },
+        {
+          "field": "a",
+          "claim": "He spent most of his career at Mohun Bagan",
+          "url": "https://en.wikipedia.org/wiki/Gostha_Pal",
+          "rev": 1385038821,
+          "quote": "Spending most of his career in Mohun Bagan"
+        },
+        {
+          "field": "a",
+          "claim": "Second source: Mohun Bagan was his club",
+          "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/People-forgetting-Gostha-Paul-Son/articleshow/4916338.cms",
+          "quote": "On the suggestion of the football stalwart's club Mohun Bagan, a street - Gostha Paul Sarani from Eden Gardens to Outram Ghat - was named in 1984"
+        },
+        {
+          "field": "a",
+          "claim": "Mohun Bagan is a Kolkata club",
+          "url": "https://en.wikipedia.org/wiki/Mohun_Bagan_AC",
+          "rev": 1384037653,
+          "quote": "Indian professional multi-sports club based in Kolkata, West Bengal"
+        },
+        {
+          "field": "hint",
+          "claim": "Mohun Bagan's signature colours are green and maroon",
+          "url": "https://en.wikipedia.org/wiki/Mohun_Bagan_Super_Giant",
+          "rev": 1388881887,
+          "quote": "all the while retaining the signature Green and Maroon colours and the sailboat"
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: his club's colours were green and maroon",
+          "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/People-forgetting-Gostha-Paul-Son/articleshow/4916338.cms",
+          "quote": "Since then the legend never donned colours other than the prestigious green and maroon."
+        },
+        {
+          "field": "note",
+          "claim": "Gostha Paul Sarani, from Eden Gardens to Outram Ghat, was named in his memory",
+          "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/People-forgetting-Gostha-Paul-Son/articleshow/4916338.cms",
+          "quote": "On the suggestion of the football stalwart's club Mohun Bagan, a street - Gostha Paul Sarani from Eden Gardens to Outram Ghat - was named in 1984"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: Gostha Pal Sarani, opposite Eden Gardens, is named after him",
+          "url": "https://en.wikipedia.org/wiki/Gostha_Pal",
+          "rev": 1385038821,
+          "quote": "a statue was erected in memory of him at the Gostha Pal Sarani (named after him) in 1984, in opposite to the Eden Gardens at Kolkata Maidan area"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "cf8d4af418319608"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "fbl-0005",
+      "cat": "football",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which coach guided India to the football gold medal at the 1962 Asian Games in Jakarta?",
+      "a": "Syed Abdul Rahim",
+      "alt": [
+        "S. A. Rahim",
+        "SA Rahim",
+        "Abdul Rahim",
+        "Rahim"
+      ],
+      "options": [],
+      "hint": "Ajay Devgn played him in the film Maidaan.",
+      "note": "India beat South Korea 2-1 in that final.",
+      "subjects": [
+        "wd:Q3506857",
+        "wd:Q3076639"
+      ],
+      "angle": "coach of a gold-winning team",
+      "time": {
+        "kind": "stable",
+        "why": "A 1962 result and its coach are fixed history."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "India won football gold at the 1962 Asian Games in Jakarta",
+          "url": "https://sportstar.thehindu.com/football/on-this-day-indian-football-team-asian-games-1962-gold-arun-ghosh-south-korea-jakarta/article32523326.ece",
+          "quote": "Arun Ghosh still gets goosebumps revisiting the gold that India won in the Asian Games in Jakarta in 1962."
+        },
+        {
+          "field": "a",
+          "claim": "Coach Syed Abdul Rahim guided India to the 1962 Asian Games gold",
+          "url": "https://sportstar.thehindu.com/football/on-this-day-indian-football-team-asian-games-1962-gold-arun-ghosh-south-korea-jakarta/article32523326.ece",
+          "quote": "Ghosh paid tribute to the celebrated coach Syed Abdul Rahim, who guided India to the fourth place in the 1956 Olympics besides the 1962 Asian Games gold."
+        },
+        {
+          "field": "a",
+          "claim": "Second source: India won the 1962 Asian Games during Rahim's tenure",
+          "url": "https://en.wikipedia.org/wiki/Syed_Abdul_Rahim",
+          "rev": 1389897942,
+          "quote": "During Rahim's tenure, the Indian football team enjoyed a great deal of success. Apart from winning the Asian games in 1951 and 1962"
+        },
+        {
+          "field": "hint",
+          "claim": "Maidaan is a biopic about Rahim",
+          "url": "https://en.wikipedia.org/wiki/Syed_Abdul_Rahim",
+          "rev": 1389897942,
+          "quote": "A biopic on Rahim named Maidaan"
+        },
+        {
+          "field": "hint",
+          "claim": "Ajay Devgn played Rahim in Maidaan",
+          "url": "https://en.wikipedia.org/wiki/Syed_Abdul_Rahim",
+          "rev": 1389897942,
+          "quote": "with Ajay Devgn as Rahim in lead role, was released theatrically on Eid al-Fitr 2024"
+        },
+        {
+          "field": "note",
+          "claim": "India beat South Korea 2-1 in the 1962 final",
+          "url": "https://en.wikipedia.org/wiki/Football_at_the_1962_Asian_Games",
+          "rev": 1389753098,
+          "quote": "India defeated South Korea 2–1 to win the gold medal"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: 2-1 over South Korea in the final",
+          "url": "https://sportstar.thehindu.com/football/on-this-day-indian-football-team-asian-games-1962-gold-arun-ghosh-south-korea-jakarta/article32523326.ece",
+          "quote": "India defeated South Korea 2-1 in the final, which was held on September 4, 1962"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "782c0680e35b09dc"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "fbl-0006",
+      "cat": "football",
+      "tier": 5,
+      "format": "qa",
+      "q": "Whose goal gave India a 1-0 win over Iran in the football final of the 1951 Asian Games in New Delhi?",
+      "a": "Sheoo Mewalal",
+      "alt": [
+        "Sahu Mewalal",
+        "S. Mewalal",
+        "Mewalal"
+      ],
+      "options": [],
+      "hint": "He was a striker in Kolkata football, known for his bicycle kicks.",
+      "note": "His second-half volley settled the final, and Sailen Manna captained the side.",
+      "subjects": [
+        "wd:Q2789611",
+        "wd:Q1147305"
+      ],
+      "angle": "goal scorer in a final",
+      "time": {
+        "kind": "stable",
+        "why": "A 1951 result is fixed history."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The first Asian Games were held in New Delhi",
+          "url": "https://en.wikipedia.org/wiki/Football_at_the_1951_Asian_Games",
+          "rev": 1384597093,
+          "quote": "The first edition of the Asian Games was held in New Delhi"
+        },
+        {
+          "field": "q",
+          "claim": "The gold medal match was played in March 1951",
+          "url": "https://en.wikipedia.org/wiki/Football_at_the_1951_Asian_Games",
+          "rev": 1384597093,
+          "quote": "ended with the gold medal match on 10 March 1951"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: hosts India won the inaugural Asian Games gold by beating Iran by one goal",
+          "url": "https://www.the-aiff.com/article/indian-football-down-the-years-looking-back-at-the-glorious-moments",
+          "quote": "A young nation took the bold step to host the inaugural Asian Games and won the football gold medal beating mighty Iran by a solitary goal in the final."
+        },
+        {
+          "field": "q",
+          "claim": "Second source for the year 1951",
+          "url": "https://www.the-aiff.com/article/indian-football-down-the-years-looking-back-at-the-glorious-moments",
+          "quote": "1951 Asian Games: A Golden Beginning"
+        },
+        {
+          "field": "a",
+          "claim": "Sheoo Mewalal scored the only goal as India beat Iran 1-0 in the final",
+          "url": "https://en.wikipedia.org/wiki/Football_at_the_1951_Asian_Games",
+          "rev": 1384597093,
+          "quote": "Hosts India and Iran contested the final. Sheoo Mewalal scored the only goal of the match as India defeated Iran 1–0 to win the gold medal."
+        },
+        {
+          "field": "a",
+          "claim": "Second source: S Mewalal's volley decided the final",
+          "url": "https://www.the-aiff.com/article/indian-football-down-the-years-looking-back-at-the-glorious-moments",
+          "quote": "the man who made the difference in the final was diminutive, but prolific striker S Mewalal. His fine second half volley clinched the deal in favour of the hosts."
+        },
+        {
+          "field": "a",
+          "claim": "Sheoo Mewalal is also known as Sahu Mewalal",
+          "url": "https://en.wikipedia.org/wiki/Sheoo_Mewalal",
+          "rev": 1386888303,
+          "quote": "Sheoo Mewalal (also known as Sahu Mewalal"
+        },
+        {
+          "field": "hint",
+          "claim": "He was a footballer in Kolkata",
+          "url": "https://en.wikipedia.org/wiki/Sheoo_Mewalal",
+          "rev": 1386888303,
+          "quote": "was an Indian footballer in Kolkata"
+        },
+        {
+          "field": "hint",
+          "claim": "He was a striker known for bicycle kicks",
+          "url": "https://en.wikipedia.org/wiki/Sheoo_Mewalal",
+          "rev": 1386888303,
+          "quote": "He played as a striker and was known for his fitness, bicycle kicks"
+        },
+        {
+          "field": "note",
+          "claim": "His second-half volley settled the final",
+          "url": "https://www.the-aiff.com/article/indian-football-down-the-years-looking-back-at-the-glorious-moments",
+          "quote": "the man who made the difference in the final was diminutive, but prolific striker S Mewalal. His fine second half volley clinched the deal in favour of the hosts."
+        },
+        {
+          "field": "note",
+          "claim": "Sailen Manna captained the 1951 team",
+          "url": "https://www.the-aiff.com/article/indian-football-down-the-years-looking-back-at-the-glorious-moments",
+          "quote": "The team, skippered by Sailen Manna and coached by SA Rahim"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "43059f65b4335173"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "fbl-0007",
+      "cat": "football",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which Argentine manager led Tottenham Hotspur to their first Champions League final?",
+      "a": "Mauricio Pochettino",
+      "alt": [
+        "Pochettino"
+      ],
+      "options": [],
+      "hint": "He joined Tottenham after managing Southampton.",
+      "note": "Spurs lost that final, played in Madrid, to Liverpool.",
+      "subjects": [
+        "wd:Q313000",
+        "wd:Q18741",
+        "wd:Q28842926"
+      ],
+      "angle": "manager of a club's first final",
+      "time": {
+        "kind": "stable",
+        "why": "Tottenham's first Champions League final (2019) is past and fixed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Pochettino is an Argentine manager",
+          "url": "https://en.wikipedia.org/wiki/Mauricio_Pochettino",
+          "rev": 1389873609,
+          "quote": "is an Argentine professional football manager and former footballer"
+        },
+        {
+          "field": "a",
+          "claim": "Pochettino led Tottenham to their first Champions League final",
+          "url": "https://en.wikipedia.org/wiki/Mauricio_Pochettino",
+          "rev": 1389873609,
+          "quote": "On 8 May 2019, Pochettino led Tottenham to their first ever Champions League final after defeating Ajax on away goals"
+        },
+        {
+          "field": "a",
+          "claim": "Second source: under the Argentine, Spurs reached the first Champions League final in club history",
+          "url": "https://www.bbc.co.uk/sport/football/50482477",
+          "quote": "Under the Argentine they achieved that feat in four of his five seasons in charge and reached a Champions League final, the first in the club's history."
+        },
+        {
+          "field": "hint",
+          "claim": "He joined Tottenham after managing Southampton",
+          "url": "https://www.bbc.co.uk/sport/football/50480860",
+          "quote": "Pochettino was named Tottenham boss on 28 May, 2014 after taking Southampton to their best ever finish in the Premier League."
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: he was Southampton's manager",
+          "url": "https://en.wikipedia.org/wiki/Mauricio_Pochettino",
+          "rev": 1389873609,
+          "quote": "In 2013, he was appointed at Premier League club Southampton"
+        },
+        {
+          "field": "note",
+          "claim": "The final in Madrid was lost to Liverpool",
+          "url": "https://en.wikipedia.org/wiki/Mauricio_Pochettino",
+          "rev": 1389873609,
+          "quote": "The final in Madrid ended in a 2–0 defeat to Liverpool"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: Spurs lost the final to Liverpool in Madrid",
+          "url": "https://www.bbc.co.uk/sport/football/50480860",
+          "quote": "led the club to the Champions League final last season, where they lost to Liverpool in Madrid"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "508a21c97720a8fa"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "fbl-0008",
+      "cat": "football",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which football star was honoured with a 70-foot statue, showing him holding the World Cup, in Kolkata's Lake Town in December 2025?",
+      "a": "Lionel Messi",
+      "alt": [
+        "Messi",
+        "Leo Messi"
+      ],
+      "options": [],
+      "hint": "He made his professional debut for Barcelona.",
+      "note": "Artist Monti Pal made the statue, which was installed at Sreebhumi Sporting Club; Messi unveiled it virtually rather than in person.",
+      "subjects": [
+        "wd:Q615",
+        "wd:Q137384507"
+      ],
+      "angle": "statue unveiled during his India tour",
+      "time": {
+        "kind": "stable",
+        "why": "A one-off unveiling on 13 December 2025; later events cannot change it."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "On 13 December 2025 a 70-foot statue of Messi was unveiled in Lake Town, Kolkata",
+          "url": "https://en.wikipedia.org/wiki/Lionel_Messi%27s_2025_tour_of_India",
+          "rev": 1388137493,
+          "quote": "On 13 December 2025, a 70-foot (21-metre) statue of Messi was unveiled at the Sree Bhumi Sporting Club in Lake Town, Kolkata"
+        },
+        {
+          "field": "q",
+          "claim": "The statue shows him holding the World Cup trophy",
+          "url": "https://en.wikipedia.org/wiki/Lionel_Messi%27s_2025_tour_of_India",
+          "rev": 1388137493,
+          "quote": "depicting Messi holding a FIFA World Cup trophy"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: a 70-foot statue was unveiled by Messi during his Kolkata visit",
+          "url": "https://www.outlookindia.com/art-entertainment/lionel-messi-poses-with-shah-rukh-khan-and-abram-unveils-70-ft-statue-in-kolkata",
+          "quote": "A huge 70-foot statue was virtually unveiled by Messi in the presence of TMC MLA Sujit Bose and Shah Rukh Khan"
+        },
+        {
+          "field": "q",
+          "claim": "Second source for the date: the Outlook report of the unveiling was published on 13 December 2025",
+          "url": "https://www.outlookindia.com/art-entertainment/lionel-messi-poses-with-shah-rukh-khan-and-abram-unveils-70-ft-statue-in-kolkata",
+          "quote": "Published at: 13 December 2025 12:03 pm"
+        },
+        {
+          "field": "q",
+          "claim": "Third source: a 70ft statue of Messi was unveiled in Kolkata",
+          "url": "https://www.bbc.com/news/articles/c4g66nll48do",
+          "quote": "the unveiling of a 70ft (21m) statue of himself in Kolkata"
+        },
+        {
+          "field": "q",
+          "claim": "The BBC report of the unveiling is dated 13 December 2025",
+          "url": "https://www.bbc.com/news/articles/c4g66nll48do",
+          "quote": "Angry fans throw chairs and bottles at Messi event in India 13 December 2025"
+        },
+        {
+          "field": "q",
+          "claim": "Second source for the place: the statue was installed at Sreebhumi Sporting Club in Lake Town",
+          "url": "https://www.thehindu.com/sport/lionel-messis-tour-of-india-the-full-itinerary/article70389370.ece",
+          "quote": "It is being installed at the Sreebhumi Sporting Club in Lake Town."
+        },
+        {
+          "field": "q",
+          "claim": "Second source for the date: the Kolkata visit began on 13 December 2025",
+          "url": "https://www.thehindu.com/sport/football/messi-kolkata-goat-india-tour-updates-december-13/article70390512.ece",
+          "quote": "touchdown in the early hours of Saturday (December 13, 2025) sent the city into an frenzy"
+        },
+        {
+          "field": "a",
+          "claim": "The footballer is Lionel Messi, who toured India in December 2025 on his G.O.A.T. India Tour",
+          "url": "https://en.wikipedia.org/wiki/Lionel_Messi%27s_2025_tour_of_India",
+          "rev": 1388137493,
+          "quote": "Lionel Messi's G.O.A.T. India Tour 2025 was a promotional and fan engagement tour by Argentine footballer Lionel Messi across India during December 2025."
+        },
+        {
+          "field": "hint",
+          "claim": "Messi made his professional debut for Barcelona",
+          "url": "https://en.wikipedia.org/wiki/Lionel_Messi",
+          "rev": 1389313555,
+          "quote": "In 2004, Messi made his professional debut for the La Liga club Barcelona at age 17."
+        },
+        {
+          "field": "note",
+          "claim": "The 70-foot statue was made by artist Monti Pal",
+          "url": "https://www.thehindu.com/sport/lionel-messis-tour-of-india-the-full-itinerary/article70389370.ece",
+          "quote": "a 70-foot statue of his, made by artist Monti Pal"
+        },
+        {
+          "field": "note",
+          "claim": "The statue was installed at Sreebhumi Sporting Club in Lake Town",
+          "url": "https://www.thehindu.com/sport/lionel-messis-tour-of-india-the-full-itinerary/article70389370.ece",
+          "quote": "It is being installed at the Sreebhumi Sporting Club in Lake Town."
+        },
+        {
+          "field": "note",
+          "claim": "Messi unveiled the statue virtually",
+          "url": "https://www.outlookindia.com/art-entertainment/lionel-messi-poses-with-shah-rukh-khan-and-abram-unveils-70-ft-statue-in-kolkata",
+          "quote": "A huge 70-foot statue was virtually unveiled by Messi"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: Messi took part in the unveiling virtually, not in person",
+          "url": "https://www.bbc.com/news/articles/c4g66nll48do",
+          "quote": "Messi appeared virtually due to security concerns."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "d3253ab878dc033c"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "fbl-0009",
+      "cat": "football",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Portuguese football superstar was born in Funchal, the capital of the island of Madeira?",
+      "a": "Cristiano Ronaldo",
+      "alt": [
+        "Ronaldo",
+        "CR7"
+      ],
+      "options": [],
+      "hint": "He began his career at Sporting CP before moving to Manchester United.",
+      "note": "Madeira's airport, in Santa Cruz near Funchal, was renamed Cristiano Ronaldo International Airport in his honour.",
+      "subjects": [
+        "wd:Q11571",
+        "wd:Q26253"
+      ],
+      "angle": "birthplace",
+      "time": {
+        "kind": "stable",
+        "why": "A birthplace and a past airport renaming cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Cristiano Ronaldo was born in Funchal",
+          "url": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+          "rev": 1389629732,
+          "quote": "Cristiano Ronaldo dos Santos Aveiro was born on 5 February 1985 in the São Pedro parish of Funchal"
+        },
+        {
+          "field": "q",
+          "claim": "Funchal is the capital of the Portuguese island of Madeira",
+          "url": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+          "rev": 1389629732,
+          "quote": "the capital of the Portuguese island of Madeira"
+        },
+        {
+          "field": "a",
+          "claim": "Cristiano Ronaldo is a Portuguese footballer",
+          "url": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+          "rev": 1389629732,
+          "quote": "is a Portuguese professional footballer"
+        },
+        {
+          "field": "hint",
+          "claim": "He began his career at Sporting CP before signing for Manchester United",
+          "url": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+          "rev": 1389629732,
+          "quote": "Ronaldo began his career with Sporting CP before signing with Manchester United in 2003"
+        },
+        {
+          "field": "note",
+          "claim": "Madeira's airport is in the civil parish of Santa Cruz, not in Funchal",
+          "url": "https://en.wikipedia.org/wiki/Madeira_Airport",
+          "rev": 1385634468,
+          "quote": "is an international airport in the civil parish of Santa Cruz in the Portuguese archipelago and autonomous region of Madeira"
+        },
+        {
+          "field": "note",
+          "claim": "The airport lies near Funchal, east-northeast of the regional capital",
+          "url": "https://en.wikipedia.org/wiki/Madeira_Airport",
+          "rev": 1385634468,
+          "quote": "east-northeast of the regional capital, Funchal"
+        },
+        {
+          "field": "note",
+          "claim": "Cristiano Ronaldo International Airport is also known as Madeira Airport",
+          "url": "https://en.wikipedia.org/wiki/Madeira_Airport",
+          "rev": 1385634468,
+          "quote": "also known as Madeira Airport"
+        },
+        {
+          "field": "note",
+          "claim": "The airport is officially named after Cristiano Ronaldo",
+          "url": "https://en.wikipedia.org/wiki/Madeira_Airport",
+          "rev": 1385634468,
+          "quote": "the airport is officially named after footballer and Madeiran native Cristiano Ronaldo"
+        },
+        {
+          "field": "note",
+          "claim": "The airport was renamed in honour of Ronaldo",
+          "url": "https://en.wikipedia.org/wiki/Madeira_Airport",
+          "rev": 1385634468,
+          "quote": "in honour of Madeiran native football player Cristiano Ronaldo"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: a ceremony named Madeira's airport after Ronaldo",
+          "url": "https://www.bbc.co.uk/news/world-europe-43598431",
+          "quote": "The first bust was revealed in March last year at a ceremony to name Madeira's airport after Ronaldo"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "91dfa98682cf8ec9"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "fbl-0010",
+      "cat": "football",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which forward is the all-time top goalscorer for India's men's national football team?",
+      "a": "Sunil Chhetri",
+      "alt": [
+        "Chhetri"
+      ],
+      "options": [],
+      "hint": "In 2021 he became the first footballer to receive the Khel Ratna award.",
+      "note": "He retired from international football in June 2024, returned in March 2025, and retired again after India failed to qualify for the 2027 Asian Cup.",
+      "subjects": [
+        "wd:Q561004",
+        "wd:Q212206"
+      ],
+      "angle": "national scoring record",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-06-06",
+        "why": "An all-time scoring record can change while players are active."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Chhetri plays as a forward",
+          "url": "https://en.wikipedia.org/wiki/Sunil_Chhetri",
+          "rev": 1387843186,
+          "quote": "is an Indian professional footballer who plays as a forward"
+        },
+        {
+          "field": "a",
+          "claim": "Chhetri is the all-time top goalscorer of the India national team",
+          "url": "https://en.wikipedia.org/wiki/Sunil_Chhetri",
+          "rev": 1387843186,
+          "quote": "the most-capped player and all-time top goalscorer of the India national team"
+        },
+        {
+          "field": "a",
+          "claim": "Second source: Chhetri became the national team's highest scorer",
+          "url": "https://indianexpress.com/article/sports/football/sunil-chhetri-comes-back-from-retirement-to-play-vs-bangladesh-9872639/",
+          "quote": "His first goal came against Pakistan in 2005 and he went past IM Vijayan’s six goals in the 2011 SAFF Championship, netting 7, before becoming the national team’s highest scorer."
+        },
+        {
+          "field": "hint",
+          "claim": "He received the Khel Ratna in 2021",
+          "url": "https://en.wikipedia.org/wiki/Sunil_Chhetri",
+          "rev": 1387843186,
+          "quote": "In 2021, he received the Khel Ratna Award"
+        },
+        {
+          "field": "hint",
+          "claim": "He was the first footballer to receive the Khel Ratna",
+          "url": "https://en.wikipedia.org/wiki/Sunil_Chhetri",
+          "rev": 1387843186,
+          "quote": "India's highest sporting honor and became the first footballer to receive the award"
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: he is the first footballer to win the Khel Ratna",
+          "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/sunil-chhetri-footballs-first-khel-ratna-awardee-says-it-has-been-a-dream-journey/articleshow/87510483.cms",
+          "quote": "He is the first footballer to win the Khel Ratna, the country's highest sporting award."
+        },
+        {
+          "field": "hint",
+          "claim": "Second source for the year: the Khel Ratna award for 2021",
+          "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/sunil-chhetri-footballs-first-khel-ratna-awardee-says-it-has-been-a-dream-journey/articleshow/87510483.cms",
+          "quote": "Chhetri was on Tuesday named among 12 sportspersons to be conferred with the Major Dhyan Chand Khel Ratna award for 2021"
+        },
+        {
+          "field": "note",
+          "claim": "He retired from international football in June 2024",
+          "url": "https://en.wikipedia.org/wiki/Sunil_Chhetri",
+          "rev": 1387843186,
+          "quote": "He announced his retirement from all forms of international football in June 2024, playing his last match for India against Kuwait"
+        },
+        {
+          "field": "note",
+          "claim": "He came out of international retirement in March 2025",
+          "url": "https://en.wikipedia.org/wiki/Sunil_Chhetri",
+          "rev": 1387843186,
+          "quote": "On 6 March 2025 though, it was announced that Chhetri had come out of international retirement to help the national team"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: recalled for the March window less than a year after retiring the previous June",
+          "url": "https://indianexpress.com/article/sports/football/sunil-chhetri-comes-back-from-retirement-to-play-vs-bangladesh-9872639/",
+          "quote": "less than 12 months into his retirement last June, Sunil Chhetri has been summoned to join up with the Indian national team for the March international window"
+        },
+        {
+          "field": "note",
+          "claim": "Second source date: the recall report was published on 6 March 2025",
+          "url": "https://indianexpress.com/article/sports/football/sunil-chhetri-comes-back-from-retirement-to-play-vs-bangladesh-9872639/",
+          "quote": "This is an archive article published on March 6, 2025"
+        },
+        {
+          "field": "note",
+          "claim": "After India's failed 2027 AFC Asian Cup qualifying campaign, he ended his national team career",
+          "url": "https://en.wikipedia.org/wiki/Sunil_Chhetri",
+          "rev": 1387843186,
+          "quote": "Following an unsuccessful 2027 AFC Asian Cup qualification campaign, Chhetri confirmed he had ended his national team career."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: with India knocked out of 2027 Asian Cup qualifying, he ended his national team career",
+          "url": "https://timesofindia.indiatimes.com/city/goa/sunil-chhetri-calls-time-on-india-career/articleshow/125142510.cms",
+          "quote": "with India knocked out of the Asian Cup 2027 final round qualifiers, the veteran striker has now put a full stop to his national team career"
+        },
+        {
+          "field": "note",
+          "claim": "The Times of India report on his second international retirement was updated on 7 November 2025",
+          "url": "https://timesofindia.indiatimes.com/city/goa/sunil-chhetri-calls-time-on-india-career/articleshow/125142510.cms",
+          "quote": "Updated: Nov 07, 2025, 13:32 IST"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "b7414f3b672c5723"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    }
+  ]
+}

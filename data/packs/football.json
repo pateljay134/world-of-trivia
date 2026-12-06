@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "cat": "football",
+  "count": 10,
+  "questions": [
+    {
+      "id": "fbl-0001",
+      "tier": 2,
+      "format": "qa",
+      "q": "Brazil's Edson Arantes do Nascimento won the World Cup three times. By what one-word name is he known worldwide?",
+      "a": "Pelé",
+      "alt": [
+        "Pele"
+      ],
+      "hint": "He was nicknamed 'O Rei', meaning 'the King'.",
+      "note": "He was named after the American inventor Thomas Edison.",
+      "subjects": [
+        "wd:Q12897"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Pel%C3%A9"
+    },
+    {
+      "id": "fbl-0002",
+      "tier": 3,
+      "format": "qa",
+      "q": "Under manager Claudio Ranieri, which English side known as the Foxes won the 2015-16 Premier League title?",
+      "a": "Leicester City",
+      "alt": [
+        "Leicester City F.C.",
+        "Leicester"
+      ],
+      "hint": "Striker Jamie Vardy and winger Riyad Mahrez starred for them that season.",
+      "note": "It was the first top-flight league title in the club's history.",
+      "subjects": [
+        "wd:Q19481",
+        "wd:Q19346732"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Leicester_City_F.C._season"
+    },
+    {
+      "id": "fbl-0003",
+      "tier": 3,
+      "format": "qa",
+      "q": "At Belo Horizonte in July 2014, Germany crushed Brazil in a World Cup semi-final. What was the score?",
+      "a": "7-1",
+      "alt": [
+        "7–1",
+        "1-7",
+        "Germany 7, Brazil 1",
+        "seven-one"
+      ],
+      "hint": "Germany were 5-0 up within 29 minutes.",
+      "note": "In Brazil the match is known as the Mineiraço; it was played at the Mineirão stadium.",
+      "subjects": [
+        "wd:Q17329128"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Brazil_v_Germany_(2014_FIFA_World_Cup)"
+    },
+    {
+      "id": "fbl-0004",
+      "tier": 4,
+      "format": "qa",
+      "q": "Nicknamed 'the Chinese Wall', defender Gostha Pal spent most of his career with which Kolkata club?",
+      "a": "Mohun Bagan AC",
+      "alt": [
+        "Mohun Bagan",
+        "Mohun Bagan Athletic Club",
+        "Mohun Bagan Super Giant"
+      ],
+      "hint": "The club's signature colours are green and maroon.",
+      "note": "Gostha Pal Sarani, the Kolkata road from Eden Gardens to Outram Ghat, is named after him.",
+      "subjects": [
+        "wd:Q5587539",
+        "wd:Q935022"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Gostha_Pal"
+    },
+    {
+      "id": "fbl-0005",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which coach guided India to the football gold medal at the 1962 Asian Games in Jakarta?",
+      "a": "Syed Abdul Rahim",
+      "alt": [
+        "S. A. Rahim",
+        "SA Rahim",
+        "Abdul Rahim",
+        "Rahim"
+      ],
+      "hint": "Ajay Devgn played him in the film Maidaan.",
+      "note": "India beat South Korea 2-1 in that final.",
+      "subjects": [
+        "wd:Q3506857",
+        "wd:Q3076639"
+      ],
+      "added": "2026-12-06",
+      "src": "https://sportstar.thehindu.com/football/on-this-day-indian-football-team-asian-games-1962-gold-arun-ghosh-south-korea-jakarta/article32523326.ece"
+    },
+    {
+      "id": "fbl-0006",
+      "tier": 5,
+      "format": "qa",
+      "q": "Whose goal gave India a 1-0 win over Iran in the football final of the 1951 Asian Games in New Delhi?",
+      "a": "Sheoo Mewalal",
+      "alt": [
+        "Sahu Mewalal",
+        "S. Mewalal",
+        "Mewalal"
+      ],
+      "hint": "He was a striker in Kolkata football, known for his bicycle kicks.",
+      "note": "His second-half volley settled the final, and Sailen Manna captained the side.",
+      "subjects": [
+        "wd:Q2789611",
+        "wd:Q1147305"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Football_at_the_1951_Asian_Games"
+    },
+    {
+      "id": "fbl-0007",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which Argentine manager led Tottenham Hotspur to their first Champions League final?",
+      "a": "Mauricio Pochettino",
+      "alt": [
+        "Pochettino"
+      ],
+      "hint": "He joined Tottenham after managing Southampton.",
+      "note": "Spurs lost that final, played in Madrid, to Liverpool.",
+      "subjects": [
+        "wd:Q313000",
+        "wd:Q18741",
+        "wd:Q28842926"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Mauricio_Pochettino"
+    },
+    {
+      "id": "fbl-0008",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which football star was honoured with a 70-foot statue, showing him holding the World Cup, in Kolkata's Lake Town in December 2025?",
+      "a": "Lionel Messi",
+      "alt": [
+        "Messi",
+        "Leo Messi"
+      ],
+      "hint": "He made his professional debut for Barcelona.",
+      "note": "Artist Monti Pal made the statue, which was installed at Sreebhumi Sporting Club; Messi unveiled it virtually rather than in person.",
+      "subjects": [
+        "wd:Q615",
+        "wd:Q137384507"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Lionel_Messi%27s_2025_tour_of_India"
+    },
+    {
+      "id": "fbl-0009",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Portuguese football superstar was born in Funchal, the capital of the island of Madeira?",
+      "a": "Cristiano Ronaldo",
+      "alt": [
+        "Ronaldo",
+        "CR7"
+      ],
+      "hint": "He began his career at Sporting CP before moving to Manchester United.",
+      "note": "Madeira's airport, in Santa Cruz near Funchal, was renamed Cristiano Ronaldo International Airport in his honour.",
+      "subjects": [
+        "wd:Q11571",
+        "wd:Q26253"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
+    },
+    {
+      "id": "fbl-0010",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which forward is the all-time top goalscorer for India's men's national football team?",
+      "a": "Sunil Chhetri",
+      "alt": [
+        "Chhetri"
+      ],
+      "hint": "In 2021 he became the first footballer to receive the Khel Ratna award.",
+      "note": "He retired from international football in June 2024, returned in March 2025, and retired again after India failed to qualify for the 2027 Asian Cup.",
+      "subjects": [
+        "wd:Q561004",
+        "wd:Q212206"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-06-06",
+      "src": "https://en.wikipedia.org/wiki/Sunil_Chhetri"
+    }
+  ]
+}

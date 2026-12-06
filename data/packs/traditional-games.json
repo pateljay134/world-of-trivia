@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "cat": "traditional-games",
+  "count": 8,
+  "questions": [
+    {
+      "id": "trg-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which tabletop game of Indian origin has players flick a striker to pocket black and white pieces and a red queen?",
+      "a": "Carrom",
+      "alt": [
+        "Carom",
+        "Karrom",
+        "Carrom board"
+      ],
+      "hint": "Players sprinkle fine powder on its board so the pieces slide easily.",
+      "note": "Its name probably comes from 'carom', meaning to strike and rebound.",
+      "subjects": [
+        "wd:Q900489"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Carrom"
+    },
+    {
+      "id": "trg-0002",
+      "tier": 2,
+      "format": "qa",
+      "q": "The vallam kali snake-boat races are closely associated with which harvest festival?",
+      "a": "Onam",
+      "alt": [
+        "Thiruvonam",
+        "Onam festival"
+      ],
+      "hint": "In Hindu legend, it marks the yearly return of the benevolent king Mahabali to visit his people.",
+      "note": "Races are accompanied by vanchippattu, or 'boat songs', a form of Malayalam poetry.",
+      "subjects": [
+        "wd:Q3533693",
+        "wd:Q1969250"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Vallam_kali"
+    },
+    {
+      "id": "trg-0003",
+      "tier": 3,
+      "format": "qa",
+      "q": "Chess is widely believed to descend from which ancient Indian board game?",
+      "a": "Chaturanga",
+      "alt": [
+        "Caturanga",
+        "Chaturang"
+      ],
+      "hint": "Its name refers to the divisions of an army: elephants, chariots, cavalry and infantry.",
+      "note": "In Sassanid Persia it became shatranj, the form of chess later brought to Europe.",
+      "subjects": [
+        "wd:Q206230",
+        "wd:Q718"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Chaturanga"
+    },
+    {
+      "id": "trg-0004",
+      "tier": 4,
+      "format": "qa",
+      "q": "Thang-ta, a martial art whose name means 'sword and spear', comes from which northeastern state?",
+      "a": "Manipur",
+      "alt": [],
+      "hint": "English tea planters in Assam learned polo from people of this state.",
+      "note": "Thang-ta is a Meitei art; it and its weaponless sibling, sarit sarak, are forms of Huiyen Lallong.",
+      "subjects": [
+        "wd:Q7710274",
+        "wd:Q1193"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Thang_Ta"
+    },
+    {
+      "id": "trg-0005",
+      "tier": 4,
+      "format": "qa",
+      "q": "In 2013, which state declared mallakhamb, gymnastics on an upright wooden pole, its official state sport?",
+      "a": "Madhya Pradesh",
+      "alt": [
+        "MP"
+      ],
+      "hint": "Enthusiasts in this state's city of Ujjain founded the Mallakhamb Federation of India.",
+      "note": "Its name joins malla, meaning wrestler, and khamba, meaning pole.",
+      "subjects": [
+        "wd:Q1380338",
+        "wd:Q1188"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.hindustantimes.com/photos/india-news/photos-mallakamb-the-art-of-aerial-yoga/photo-P5Ml0CXIN6UMPP5846OexJ.html"
+    },
+    {
+      "id": "trg-0006",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which flexible, whip-like sword, worn coiled around the waist like a belt, is used in kalaripayattu?",
+      "a": "Urumi",
+      "alt": [
+        "Chuttuval",
+        "Chuttuvaal"
+      ],
+      "hint": "A Malayalam film directed by Santosh Sivan and starring Prithviraj Sukumaran shares its name.",
+      "note": "In Kerala it is also called chuttuval, from the Malayalam words for 'coiling' and 'sword'.",
+      "subjects": [
+        "wd:Q587488",
+        "wd:Q841285"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Urumi"
+    },
+    {
+      "id": "trg-0007",
+      "tier": 2,
+      "format": "qa",
+      "q": "Ludo was derived from which old Indian board game, traditionally played by throwing cowrie shells to decide each move?",
+      "a": "Pachisi",
+      "alt": [
+        "Pachchisi",
+        "Chaupar",
+        "Chaupad",
+        "Chopad",
+        "Chausar"
+      ],
+      "hint": "Fatehpur Sikri has a courtyard laid out as a giant board for it, where people are said to have served as the pieces.",
+      "note": "Parcheesi and Sorry! are other commercial versions of games in this family.",
+      "subjects": [
+        "wd:Q796171",
+        "wd:Q1030283"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.thehindu.com/life-and-style/ludo-emerges-as-the-most-popular-game-during-lockdown/article31820178.ece"
+    },
+    {
+      "id": "trg-0008",
+      "tier": 5,
+      "format": "qa",
+      "q": "Pallanguzhi, a South Indian game of moving seeds or cowrie shells around a board of pits, belongs to which family of games?",
+      "a": "Mancala",
+      "alt": [
+        "Mancala games",
+        "Mancala family",
+        "Count-and-capture games",
+        "Count and capture games",
+        "Count and capture",
+        "Sowing games"
+      ],
+      "hint": "The family's name comes from an Arabic root meaning 'to move'.",
+      "note": "Pallanguzhi is played especially in Tamil Nadu and Kerala. Its board has 14 pits, so it is also called 'fourteen pits'.",
+      "subjects": [
+        "wd:Q3521217",
+        "wd:Q267989"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Pallanguzhi"
+    }
+  ]
+}

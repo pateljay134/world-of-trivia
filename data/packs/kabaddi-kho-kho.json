@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "cat": "kabaddi-kho-kho",
+  "count": 9,
+  "questions": [
+    {
+      "id": "kab-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Modern kabaddi, the sport of raiders and defenders, originated in which country?",
+      "a": "India",
+      "alt": [
+        "Bharat"
+      ],
+      "hint": "Its first national tournament was held in Baroda in 1923.",
+      "note": "At the 1936 Berlin Olympics, an Amravati-based sports organisation demonstrated kabaddi.",
+      "subjects": [
+        "wd:Q148636",
+        "wd:Q668"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kabaddi"
+    },
+    {
+      "id": "kab-0002",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Bollywood actor owns the Pro Kabaddi League team Jaipur Pink Panthers?",
+      "a": "Abhishek Bachchan",
+      "alt": [],
+      "hint": "He starred in Mani Ratnam's Hindi film Guru.",
+      "note": "Amazon Prime Video's 2020 series Sons of the Soil followed his team through a Pro Kabaddi season.",
+      "subjects": [
+        "wd:Q187058",
+        "wd:Q18126173",
+        "wd:Q17069491"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Jaipur_Pink_Panthers"
+    },
+    {
+      "id": "kab-0003",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which South Asian country adopted kabaddi as its national sport?",
+      "a": "Bangladesh",
+      "alt": [],
+      "hint": "There, the game is also known as ha-du-du.",
+      "note": "Kabaddi is also the state sport of several Indian states, including Bihar, Maharashtra and Tamil Nadu.",
+      "subjects": [
+        "wd:Q148636",
+        "wd:Q902"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kabaddi"
+    },
+    {
+      "id": "kab-0004",
+      "tier": 3,
+      "format": "qa",
+      "q": "At the first Kho Kho World Cup in January 2025, India won both the men's and women's finals against which country?",
+      "a": "Nepal",
+      "alt": [],
+      "hint": "The country lies mainly in the Himalayas.",
+      "note": "India's men won their final 54–36 in New Delhi; the women had already beaten the same opponents in theirs.",
+      "subjects": [
+        "wd:Q131127331",
+        "wd:Q837",
+        "wd:Q3520517"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/2025_Kho_Kho_World_Cup"
+    },
+    {
+      "id": "kab-0005",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which team won the first season of Ultimate Kho Kho, the franchise league launched in 2022?",
+      "a": "Odisha Juggernauts",
+      "alt": [
+        "Odisha"
+      ],
+      "hint": "The champions represent a state in eastern India.",
+      "note": "Named after Jagannath, the team beat Telugu Yoddhas 46–45 in the final in Pune.",
+      "subjects": [
+        "wd:Q124053785",
+        "wd:Q115821082"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Odisha_Juggernauts"
+    },
+    {
+      "id": "kab-0006",
+      "tier": 1,
+      "format": "qa",
+      "q": "In the Indian tag game where seated chasers face alternate directions, what word must the active chaser call to pass on the chase?",
+      "a": "Kho",
+      "alt": [],
+      "hint": "It is a sound word that comes from Marathi.",
+      "note": "The active chaser cannot cross the central lane or turn back, so the chase passes to a seated teammate facing the other half.",
+      "subjects": [
+        "wd:Q3520517"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.khokho.net/how-to-play"
+    },
+    {
+      "id": "kab-0007",
+      "tier": 2,
+      "format": "qa",
+      "q": "In kabaddi, what is the term for defenders successfully stopping a raider?",
+      "a": "Tackle",
+      "alt": [
+        "A tackle",
+        "Tackling"
+      ],
+      "hint": "When the defending side has three or fewer players on the mat, it is called a 'super' one.",
+      "note": "The defending side earns a point, and the stopped raider sits out until revived when their team scores.",
+      "subjects": [
+        "wd:Q148636"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kabaddi"
+    },
+    {
+      "id": "kab-0008",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which country won men's kabaddi gold at the 2018 Asian Games, ending India's run of seven straight titles?",
+      "a": "Iran",
+      "alt": [],
+      "hint": "Their captain was defender Fazel Atrachali.",
+      "note": "Iran beat India in the semi-final in Jakarta, and Iran's women also won gold.",
+      "subjects": [
+        "wd:Q55617968",
+        "wd:Q794",
+        "wd:Q6067098"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kabaddi"
+    },
+    {
+      "id": "kab-0009",
+      "tier": 5,
+      "format": "qa",
+      "q": "A kabaddi raider chants the word 'kabaddi' to show the raid is done in one breath. What is this chant called?",
+      "a": "Cant",
+      "alt": [
+        "The cant"
+      ],
+      "hint": "In English, the same word means the jargon of a group, often used to exclude outsiders.",
+      "note": "The raider keeps saying 'kabaddi' so referees know no breath was taken; a raid often lasts at most 30 seconds.",
+      "subjects": [
+        "wd:Q148636"
+      ],
+      "added": "2026-12-06",
+      "src": "https://indianexpress.com/article/blogs/sports-blogs/everything-you-need-to-know-about-kabaddi/"
+    }
+  ]
+}

@@ -1,0 +1,1026 @@
+{
+  "category": "athletics",
+  "next": 11,
+  "questions": [
+    {
+      "id": "ath-0001",
+      "cat": "athletics",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which javelin thrower won India's first Olympic gold medal in athletics, at the Tokyo 2020 Games?",
+      "a": "Neeraj Chopra",
+      "alt": [
+        "Neeraj"
+      ],
+      "options": [],
+      "hint": "He is from a village in Panipat district, Haryana.",
+      "note": "His winning throw was 87.58 m, and he took silver at the 2024 Olympics.",
+      "subjects": [
+        "wd:Q24955843",
+        "event:tokyo-2020-olympics"
+      ],
+      "angle": "Olympic gold",
+      "time": {
+        "kind": "stable",
+        "why": "The Tokyo 2020 result and India's first athletics gold are settled history."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Chopra won the Olympic javelin gold at the 2020 Games",
+          "url": "https://en.wikipedia.org/wiki/Neeraj_Chopra",
+          "rev": 1388040585,
+          "quote": "He won the Olympic gold medal in 2020 and became the first Asian javelin thrower to do so."
+        },
+        {
+          "field": "q",
+          "claim": "The 2020 Olympics were held in Tokyo",
+          "url": "https://en.wikipedia.org/wiki/Neeraj_Chopra",
+          "rev": 1388040585,
+          "quote": "In preparation for the 2020 Tokyo Olympics"
+        },
+        {
+          "field": "q",
+          "claim": "It was India's first gold in athletics",
+          "url": "https://en.wikipedia.org/wiki/Neeraj_Chopra",
+          "rev": 1388040585,
+          "quote": "He became the first Indian athlete to win a gold medal in athletics"
+        },
+        {
+          "field": "q",
+          "claim": "His javelin gave India its first ever track and field medal, a gold, at the Tokyo Olympics",
+          "url": "https://indianexpress.com/article/olympics/neeraj-chopra-olympic-gold-ends-generations-of-heartache-7443233/",
+          "quote": "the glorious flight of Neeraj Chopra’s javelin gave the country its first-ever track and field medal, a gold."
+        },
+        {
+          "field": "a",
+          "claim": "Neeraj Chopra won the men's javelin gold at the 2020 Summer Olympics",
+          "url": "https://www.olympedia.org/athletes/143754",
+          "quote": "2020 Summer Olympics Athletics IND Neeraj Chopra Javelin Throw, Men (Olympic) 1 Gold"
+        },
+        {
+          "field": "hint",
+          "claim": "He comes from Khandra village in Panipat district, Haryana",
+          "url": "https://en.wikipedia.org/wiki/Neeraj_Chopra",
+          "rev": 1388040585,
+          "quote": "Khandra village in Panipat district of Haryana"
+        },
+        {
+          "field": "hint",
+          "claim": "The gold medallist is from Khandra village in Panipat",
+          "url": "https://indianexpress.com/article/olympics/neeraj-chopra-olympic-gold-ends-generations-of-heartache-7443233/",
+          "quote": "the breakthrough gold medal from the 23-year-old from Khandra village in Panipat ended years of near misses"
+        },
+        {
+          "field": "note",
+          "claim": "He won the final with a throw of 87.58 m",
+          "url": "https://en.wikipedia.org/wiki/Neeraj_Chopra",
+          "rev": 1388040585,
+          "quote": "In the final on 7 August, he won the gold medal with a throw of 87.58 m (287.3 ft) in his second attempt."
+        },
+        {
+          "field": "note",
+          "claim": "87.58 m was the best throw of the final",
+          "url": "https://indianexpress.com/article/olympics/neeraj-chopra-olympic-gold-ends-generations-of-heartache-7443233/",
+          "quote": "It was recorded at 87.58 metres, which was to be the best in the final."
+        },
+        {
+          "field": "note",
+          "claim": "He won silver at the 2024 Olympics",
+          "url": "https://en.wikipedia.org/wiki/Neeraj_Chopra",
+          "rev": 1388040585,
+          "quote": "After his silver at the 2024 Olympics"
+        },
+        {
+          "field": "note",
+          "claim": "He won javelin silver at the 2024 Summer Olympics",
+          "url": "https://www.olympedia.org/athletes/143754",
+          "quote": "2024 Summer Olympics Athletics IND Neeraj Chopra Javelin Throw, Men (Olympic) 2 Silver"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "4e425c0028ca3013"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "ath-0002",
+      "cat": "athletics",
+      "tier": 1,
+      "format": "qa",
+      "q": "Who ran 100 metres in a world-record 9.58 seconds at the 2009 World Championships in Berlin?",
+      "a": "Usain Bolt",
+      "alt": [
+        "Bolt"
+      ],
+      "options": [],
+      "hint": "He represented Jamaica.",
+      "note": "His 9.58 is still the world record, and he also set a 200 m world record of 19.19 seconds at those championships.",
+      "subjects": [
+        "wd:Q1189",
+        "event:2009-world-athletics-championships"
+      ],
+      "angle": "world record",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-06-06",
+        "why": "The note says the 100 m record still stands, and running records can fall."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Bolt ran a world-record 9.58 to win the 100 m at the 2009 World Championships",
+          "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+          "rev": 1389082894,
+          "quote": "Bolt set a new world record–which stands to this day–with a time of 9.58 s to win his first World Championship gold medal."
+        },
+        {
+          "field": "q",
+          "claim": "The 2009 World Championships were held in Berlin",
+          "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+          "rev": 1389082894,
+          "quote": "The 2009 World Championships were held during August at the Olympic Stadium in Berlin"
+        },
+        {
+          "field": "q",
+          "claim": "The 9.58 came on 16 August 2009 in the World Championships final in Berlin",
+          "url": "https://www.olympedia.org/athletes/105512",
+          "quote": "9.58 (16 August 2009; Berlin, GER; World Championships; Final.)"
+        },
+        {
+          "field": "a",
+          "claim": "Bolt set 100 m (9.58) and 200 m (19.19) world records at the 2009 Berlin World Championships",
+          "url": "https://www.olympedia.org/athletes/105512",
+          "quote": "repeated this performance at the 2009 World Championships in Berlin, winning the same three events and recording world records in the 100 (9.58) and 200 metres (19.19)."
+        },
+        {
+          "field": "hint",
+          "claim": "Bolt is Jamaican",
+          "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+          "rev": 1389082894,
+          "quote": "is a Jamaican retired sprinter"
+        },
+        {
+          "field": "hint",
+          "claim": "Bolt competed for Jamaica",
+          "url": "https://www.olympedia.org/athletes/105512",
+          "quote": "NOC Jamaica JAM"
+        },
+        {
+          "field": "note",
+          "claim": "Bolt still holds the 100 m world record",
+          "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+          "rev": 1389082894,
+          "quote": "he is an eight-time Olympic gold medalist and the world record holder in the 100"
+        },
+        {
+          "field": "note",
+          "claim": "Bolt has held the 100 m world record from 2008 to the present",
+          "url": "https://www.olympedia.org/athletes/105512",
+          "quote": "100 m – 31 May 2008 - present"
+        },
+        {
+          "field": "note",
+          "claim": "He set the 200 m world record of 19.19 in 2009",
+          "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+          "rev": 1389082894,
+          "quote": "setting 19.30 in 2008 and 19.19 in 2009"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "544f011db51c20dc"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "ath-0003",
+      "cat": "athletics",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Indian hurdler lost out on an Olympic bronze by just 0.01 seconds at Los Angeles in 1984?",
+      "a": "P. T. Usha",
+      "alt": [
+        "PT Usha",
+        "P.T. Usha",
+        "Usha"
+      ],
+      "options": [],
+      "hint": "Fans called her the 'Payyoli Express'.",
+      "note": "The bronze was decided by a photo finish, and she is said to have forgotten to dip at the line.",
+      "subjects": [
+        "wd:Q3284484",
+        "event:1984-los-angeles-olympics"
+      ],
+      "angle": "Olympic near miss",
+      "time": {
+        "kind": "stable",
+        "why": "A 1984 Olympic result cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "In the 1984 final she was fourth, 1/100 of a second behind the bronze medallist",
+          "url": "https://en.wikipedia.org/wiki/P._T._Usha",
+          "rev": 1389559514,
+          "quote": "At the final, she came fourth, at 55.42 seconds, falling behind the eventual bronze medalist by 1/100 of a second."
+        },
+        {
+          "field": "q",
+          "claim": "At Los Angeles 1984 she missed bronze in the 400 m hurdles final by 1/100 second",
+          "url": "https://www.newindianexpress.com/sport/other/2019/sep/25/pt-usha-conferred-with-iaaf-veteran-pin-award-2038944.html",
+          "quote": "Usha is known for her stellar performance at the 1984 Los Angeles Olympics, where she missed the bronze medal in the 400m hurdles finals by 1/100 second."
+        },
+        {
+          "field": "a",
+          "claim": "Usha lost the bronze by 1/100th of a second",
+          "url": "https://indianathletics.in/payyoli-express-pt-usha/",
+          "quote": "Usha lost the bronze by 1/100th of a second."
+        },
+        {
+          "field": "hint",
+          "claim": "She was called the Payyoli Express",
+          "url": "https://www.thehindu.com/todays-paper/tp-features/tp-sundaymagazine/she-set-the-track-ablaze/article1982401.ece",
+          "quote": "No wonder they called her Asia's “Golden Girl” and “Payyoli Express”."
+        },
+        {
+          "field": "hint",
+          "claim": "Usha is known as the Payyoli Express",
+          "url": "https://www.newindianexpress.com/sport/other/2019/sep/25/pt-usha-conferred-with-iaaf-veteran-pin-award-2038944.html",
+          "quote": "The 'Payyoli Express' was awarded"
+        },
+        {
+          "field": "note",
+          "claim": "Third place was decided by a photo finish",
+          "url": "https://indianathletics.in/payyoli-express-pt-usha/",
+          "quote": "There was a nail-biting photo finish for the third place."
+        },
+        {
+          "field": "note",
+          "claim": "Usha is said to have forgotten to dip at the finish line",
+          "url": "https://indianexpress.com/article/olympics/neeraj-chopra-olympic-gold-ends-generations-of-heartache-7443233/",
+          "quote": "37 years after PT Usha forgot to dip at the finish line resulting in heart-breaking fourth-place finishes"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "9efb218b9b6c5209"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "ath-0004",
+      "cat": "athletics",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Indian sprinter was popularly known as 'The Flying Sikh'?",
+      "a": "Milkha Singh",
+      "alt": [
+        "Milkha"
+      ],
+      "options": [],
+      "hint": "Farhan Akhtar played him in a biopic.",
+      "note": "He won the 440 yards at the 1958 British Empire and Commonwealth Games.",
+      "subjects": [
+        "wd:Q269014"
+      ],
+      "angle": "nickname",
+      "time": {
+        "kind": "stable",
+        "why": "A historical nickname and a 1958 result."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Milkha Singh got the nickname The Flying Sikh",
+          "url": "https://en.wikipedia.org/wiki/Milkha_Singh",
+          "rev": 1389473674,
+          "quote": "led to him acquiring the nickname of The Flying Sikh"
+        },
+        {
+          "field": "q",
+          "claim": "He was an Indian sprinter",
+          "url": "https://en.wikipedia.org/wiki/Milkha_Singh",
+          "rev": 1389473674,
+          "quote": "was an Indian track and field sprinter who was introduced to the sport while serving in the Indian Army"
+        },
+        {
+          "field": "a",
+          "claim": "Milkha Singh was known as The Flying Sikh",
+          "url": "https://www.olympedia.org/athletes/71424",
+          "quote": "Milkha Singh, known as “The Flying Sikh,” just missed a medal"
+        },
+        {
+          "field": "hint",
+          "claim": "A biographical film was made about his life",
+          "url": "https://en.wikipedia.org/wiki/Milkha_Singh",
+          "rev": 1389473674,
+          "quote": "biographical film of Singh's life"
+        },
+        {
+          "field": "hint",
+          "claim": "Farhan Akhtar played the title role",
+          "url": "https://en.wikipedia.org/wiki/Milkha_Singh",
+          "rev": 1389473674,
+          "quote": "stars Farhan Akhtar in the title role"
+        },
+        {
+          "field": "note",
+          "claim": "He won the 440 yards gold at the 1958 British Empire and Commonwealth Games",
+          "url": "https://en.wikipedia.org/wiki/Milkha_Singh",
+          "rev": 1389473674,
+          "quote": "He then won a gold medal in the 400 m (440 yards at this time) competition at the 1958 British Empire and Commonwealth Games with a time of 46.6 seconds."
+        },
+        {
+          "field": "note",
+          "claim": "He won the 440 yards at the 1958 British Empire and Commonwealth Games",
+          "url": "https://www.olympedia.org/athletes/71424",
+          "quote": "He also won gold in the 440 yards at the 1958 British Empire and Commonwealth Games"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "195fd213f50a3e6b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "ath-0005",
+      "cat": "athletics",
+      "tier": 3,
+      "format": "qa",
+      "q": "In 2003, which long jumper became the first Indian to win a medal at the World Championships in Athletics?",
+      "a": "Anju Bobby George",
+      "alt": [
+        "Anju George",
+        "Anju"
+      ],
+      "options": [],
+      "hint": "She was born near Changanassery in Kerala.",
+      "note": "Her bronze-winning jump in Paris measured 6.70 m, and she finished fifth at the 2004 Athens Olympics.",
+      "subjects": [
+        "wd:Q465054",
+        "event:2003-world-athletics-championships"
+      ],
+      "angle": "first World Championships medal",
+      "time": {
+        "kind": "stable",
+        "why": "A 'first' about 2003 cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "She won long jump bronze at the 2003 World Championships in Athletics in Paris",
+          "url": "https://en.wikipedia.org/wiki/Anju_Bobby_George",
+          "rev": 1389114856,
+          "quote": "Anju made history when she won the bronze medal clearing 6.70 m in Long Jump at the 2003 World Championships in Athletics in Paris"
+        },
+        {
+          "field": "q",
+          "claim": "She was the first Indian to win a World Championships medal",
+          "url": "https://en.wikipedia.org/wiki/Anju_Bobby_George",
+          "rev": 1389114856,
+          "quote": "she became the first Indian athlete ever to win a medal at the World Championships"
+        },
+        {
+          "field": "q",
+          "claim": "She is the first Indian to win a medal at the World Athletics Championships",
+          "url": "https://english.mathrubhumi.com/sports/sports-news/anju-bobby-george-bags-bbc-lifetime-achievement-award-sports-1.5504670",
+          "quote": "She is the first Indian athlete ever to win a medal in the world athletics championship."
+        },
+        {
+          "field": "a",
+          "claim": "Anju Bobby George won long jump bronze at the 2003 World Championships",
+          "url": "https://www.olympedia.org/athletes/106534",
+          "quote": "2003 Saint-Denis bronze: long jump"
+        },
+        {
+          "field": "hint",
+          "claim": "She was born in Changanassery, Kerala",
+          "url": "https://www.olympedia.org/athletes/106534",
+          "quote": "Born 19 April 1977 in Changanassery, Kerala IND"
+        },
+        {
+          "field": "hint",
+          "claim": "Her family is from a village near Changanassery",
+          "url": "https://en.wikipedia.org/wiki/Anju_Bobby_George",
+          "rev": 1389114856,
+          "quote": "in the village of Cheeranchira near Changanassery town"
+        },
+        {
+          "field": "note",
+          "claim": "She cleared 6.70 m for the 2003 bronze in Paris",
+          "url": "https://english.mathrubhumi.com/sports/sports-news/anju-bobby-george-bags-bbc-lifetime-achievement-award-sports-1.5504670",
+          "quote": "Anju bagged a bronze medal by clearing 6.70 m in the long jump at the World Athletic Championship 2003 in Paris."
+        },
+        {
+          "field": "note",
+          "claim": "She finished fifth at the 2004 Athens Olympics",
+          "url": "https://en.wikipedia.org/wiki/Anju_Bobby_George",
+          "rev": 1389114856,
+          "quote": "She achieved her personal best of 6.83 m at the 2004 Olympic Games at Athens which brought her the fifth position."
+        },
+        {
+          "field": "note",
+          "claim": "She placed fifth in the 2004 Olympic long jump",
+          "url": "https://www.olympedia.org/athletes/106534",
+          "quote": "2004 Summer Olympics Athletics IND Anju Bobby George Long Jump, Women (Olympic) 5"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "d70dd0be49fe8cfd"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "ath-0006",
+      "cat": "athletics",
+      "tier": 4,
+      "format": "qa",
+      "q": "Adidas's 2004 'Impossible is Nothing' campaign featured David Beckham, Muhammad Ali and which marathon runner from Punjab?",
+      "a": "Fauja Singh",
+      "alt": [
+        "Fauja"
+      ],
+      "options": [],
+      "hint": "He ran his first marathon, in London in 2000, at a claimed age of 89.",
+      "note": "In 2011 he reportedly became the first person over 100 to finish a marathon, in Toronto.",
+      "subjects": [
+        "wd:Q888234",
+        "brand:adidas-impossible-is-nothing"
+      ],
+      "angle": "advertising campaign",
+      "time": {
+        "kind": "stable",
+        "why": "A 2004 campaign and past races."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "In 2004 he appeared in an Adidas campaign with David Beckham and Muhammad Ali",
+          "url": "https://en.wikipedia.org/wiki/Fauja_Singh",
+          "rev": 1387394453,
+          "quote": "That same year, in 2004, he was featured in an advertising campaign for sportswear manufacturer Adidas alongside David Beckham and Muhammad Ali."
+        },
+        {
+          "field": "q",
+          "claim": "Adidas signed him for its 2004 Impossible is Nothing campaign, which also featured Muhammad Ali",
+          "url": "https://www.bbc.co.uk/news/articles/c2d0yep9d37o",
+          "quote": "Singh shot to international fame when Adidas signed him for their 2004 Impossible is Nothing advertising campaign, which also featured legends such as Muhammad Ali."
+        },
+        {
+          "field": "q",
+          "claim": "The Impossible is Nothing campaign also featured David Beckham",
+          "url": "https://news.bbc.co.uk/sport2/hi/funny_old_game/4631111.stm",
+          "quote": "Adidas signed up Fauja alongside David Beckham and Jonny Wilkinson as part of its 'Impossible is nothing' campaign."
+        },
+        {
+          "field": "q",
+          "claim": "He is from Punjab",
+          "url": "https://news.bbc.co.uk/2/hi/uk_news/scotland/4084162.stm",
+          "quote": "Fauja Singh, who is from the Punjab in India, but now lives in Ilford, Essex"
+        },
+        {
+          "field": "a",
+          "claim": "Fauja Singh was born in Beas Pind, Jalandhar, Punjab",
+          "url": "https://en.wikipedia.org/wiki/Fauja_Singh",
+          "rev": 1387394453,
+          "quote": "claimed to have been born in Beas Pind, Jalandhar, Punjab, British India"
+        },
+        {
+          "field": "hint",
+          "claim": "His marathon debut was London in 2000, aged 89",
+          "url": "https://news.bbc.co.uk/sport2/hi/funny_old_game/4631111.stm",
+          "quote": "Marathon debut: London, 2000 aged 89"
+        },
+        {
+          "field": "hint",
+          "claim": "His first race was the 2000 London Marathon",
+          "url": "https://en.wikipedia.org/wiki/Fauja_Singh",
+          "rev": 1387394453,
+          "quote": "Singh ran his first race, the London Marathon, in 2000."
+        },
+        {
+          "field": "hint",
+          "claim": "He took up running at a claimed age of 89",
+          "url": "https://en.wikipedia.org/wiki/Fauja_Singh",
+          "rev": 1387394453,
+          "quote": "At the claimed age of 89, Singh took seriously to running"
+        },
+        {
+          "field": "hint",
+          "claim": "He began running at 89 and ran marathons from 2000",
+          "url": "https://www.bbc.co.uk/news/articles/c2d0yep9d37o",
+          "quote": "He began running at 89 and ran nine full marathons between 2000 and 2013"
+        },
+        {
+          "field": "note",
+          "claim": "In 2011 he was claimed to be the first 100-year-old to finish a marathon, in Toronto",
+          "url": "https://en.wikipedia.org/wiki/Fauja_Singh",
+          "rev": 1387394453,
+          "quote": "on 16 October 2011, Singh was claimed to have become the first 100-year-old to finish a marathon, completing the Toronto Waterfront Marathon in 8:11:06."
+        },
+        {
+          "field": "note",
+          "claim": "In 2011 he reportedly became the first person over 100 to finish a marathon, in Toronto",
+          "url": "https://www.bbc.co.uk/news/articles/c2d0yep9d37o",
+          "quote": "In 2011, he reportedly became the first person over 100 to finish a full marathon, in Toronto."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "58270d5f9184a968"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "ath-0007",
+      "cat": "athletics",
+      "tier": 4,
+      "format": "qa",
+      "q": "In 1954, who became the first person to run a mile in under four minutes?",
+      "a": "Roger Bannister",
+      "alt": [
+        "Sir Roger Bannister",
+        "Bannister"
+      ],
+      "options": [],
+      "hint": "He was an English medical student who later became a neurologist.",
+      "note": "He ran 3 minutes 59.4 seconds at Iffley Road, Oxford, on 6 May 1954, and the record lasted just 46 days.",
+      "subjects": [
+        "wd:Q319351"
+      ],
+      "angle": "first sub-four-minute mile",
+      "time": {
+        "kind": "stable",
+        "why": "A 1954 'first' cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Bannister ran the first sub-four-minute mile",
+          "url": "https://en.wikipedia.org/wiki/Roger_Bannister",
+          "rev": 1380549356,
+          "quote": "who ran the first sub-4-minute mile"
+        },
+        {
+          "field": "q",
+          "claim": "He did it on 6 May 1954 in Oxford",
+          "url": "https://en.wikipedia.org/wiki/Roger_Bannister",
+          "rev": 1380549356,
+          "quote": "He accomplished this feat on 6 May 1954 at Iffley Road track in Oxford"
+        },
+        {
+          "field": "a",
+          "claim": "Roger Bannister was the first person to run a mile in under four minutes",
+          "url": "https://www.bbc.co.uk/sport/athletics/43273249",
+          "quote": "Sir Roger Bannister, the first person to run a mile in under four minutes"
+        },
+        {
+          "field": "hint",
+          "claim": "He was English and a neurologist",
+          "url": "https://en.wikipedia.org/wiki/Roger_Bannister",
+          "rev": 1380549356,
+          "quote": "was an English neurologist"
+        },
+        {
+          "field": "hint",
+          "claim": "He was a medical student while he trained",
+          "url": "https://en.wikipedia.org/wiki/Roger_Bannister",
+          "rev": 1380549356,
+          "quote": "while he was a medical student at the nearby St Mary's Hospital"
+        },
+        {
+          "field": "hint",
+          "claim": "He finished his clinical studies at St Mary's Hospital, London",
+          "url": "https://www.olympedia.org/athletes/68857",
+          "quote": "He took a BA in physiology before moving to St Marys’ Hospital, London to finish his clinical studies"
+        },
+        {
+          "field": "note",
+          "claim": "He ran 3:59.4 at Iffley Road, Oxford, on 6 May 1954, a record that stood for 46 days",
+          "url": "https://www.bbc.co.uk/sport/athletics/43273249",
+          "quote": "His time of three minutes 59.4 seconds, set at Iffley Road sports ground in Oxford on 6 May 1954, stood as a record for just 46 days"
+        },
+        {
+          "field": "note",
+          "claim": "His time was 3 minutes 59.4 seconds",
+          "url": "https://en.wikipedia.org/wiki/Roger_Bannister",
+          "rev": 1380549356,
+          "quote": "exact time, which was 3 minutes and 59.4 seconds"
+        },
+        {
+          "field": "note",
+          "claim": "His record was broken 46 days later",
+          "url": "https://en.wikipedia.org/wiki/Roger_Bannister",
+          "rev": 1380549356,
+          "quote": "Just 46 days later, on 21 June 1954, Bannister's record was broken by his rival, John Landy"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "cf2a2159bfafa873"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "ath-0008",
+      "cat": "athletics",
+      "tier": 4,
+      "format": "qa",
+      "q": "Who won the marathon at the 1960 Rome Olympics while running barefoot?",
+      "a": "Abebe Bikila",
+      "alt": [
+        "Bikila",
+        "Abebe"
+      ],
+      "options": [],
+      "hint": "He was Ethiopian and won the Olympic marathon again in 1964.",
+      "note": "New shoes he bought in Rome gave him blisters, so he raced without them.",
+      "subjects": [
+        "wd:Q52596",
+        "event:1960-rome-olympics"
+      ],
+      "angle": "barefoot Olympic win",
+      "time": {
+        "kind": "stable",
+        "why": "A 1960 Olympic result cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "He won gold at the 1960 Rome Olympics running barefoot",
+          "url": "https://en.wikipedia.org/wiki/Abebe_Bikila",
+          "rev": 1389375415,
+          "quote": "He was the first Ethiopian Olympic gold medalist, winning his first gold medal at the 1960 Summer Olympics in Rome while running barefoot."
+        },
+        {
+          "field": "q",
+          "claim": "He won the Olympic marathon gold in Rome",
+          "url": "https://worldathletics.org/news/feature/abebe-bikila-1960-olympic-marathon-victory",
+          "quote": "became the first black African to win an Olympic marathon gold medal on the streets of Rome"
+        },
+        {
+          "field": "q",
+          "claim": "He ran the race barefoot",
+          "url": "https://worldathletics.org/news/feature/abebe-bikila-1960-olympic-marathon-victory",
+          "quote": "he opted to run barefoot for the biggest race of his career"
+        },
+        {
+          "field": "a",
+          "claim": "Abebe Bikila won the Olympic marathon in 1960 and 1964",
+          "url": "https://www.olympedia.org/athletes/67392",
+          "quote": "He was the first person to win the Olympic marathon consecutively, doing so in 1960 and 1964."
+        },
+        {
+          "field": "hint",
+          "claim": "He was an Ethiopian marathon runner and back-to-back Olympic champion",
+          "url": "https://en.wikipedia.org/wiki/Abebe_Bikila",
+          "rev": 1389375415,
+          "quote": "was an Ethiopian marathon runner who was a back-to-back Olympic marathon champion"
+        },
+        {
+          "field": "hint",
+          "claim": "He won his second gold at the 1964 Tokyo Olympics",
+          "url": "https://en.wikipedia.org/wiki/Abebe_Bikila",
+          "rev": 1389375415,
+          "quote": "At the 1964 Tokyo Olympics, he won his second gold medal"
+        },
+        {
+          "field": "note",
+          "claim": "New shoes bought in Rome gave him blisters, so he ran barefoot",
+          "url": "https://en.wikipedia.org/wiki/Abebe_Bikila",
+          "rev": 1389375415,
+          "quote": "In Rome, Abebe purchased new running shoes, but they did not fit well and gave him blisters. He consequently decided to run barefoot instead."
+        },
+        {
+          "field": "note",
+          "claim": "The shoes he picked up gave him blisters",
+          "url": "https://worldathletics.org/news/feature/abebe-bikila-1960-olympic-marathon-victory",
+          "quote": "after picking up a pair of shoes which gave him blisters"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "3297386a88dcd2a3"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "ath-0009",
+      "cat": "athletics",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Odisha sprinter ran 10.26 seconds at the 2016 Federation Cup to set a new Indian 100 m record?",
+      "a": "Amiya Kumar Mallick",
+      "alt": [
+        "Amiya Mallick",
+        "Amiya Kumar Mallik"
+      ],
+      "options": [],
+      "hint": "In 2014 he trained in Jamaica under Glen Mills, the coach of Usain Bolt.",
+      "note": "He beat the old national record of 10.30 seconds in the semi-finals.",
+      "subjects": [
+        "wd:Q24951621"
+      ],
+      "angle": "national record",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-06-06",
+        "why": "The question is fixed to 2016, but the topic rules ask that record questions carry a recheck date."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "He set the national 100 m record of 10.26 on 28 April 2016 at the Federation Cup in New Delhi",
+          "url": "https://en.wikipedia.org/wiki/Amiya_Kumar_Mallick",
+          "rev": 1387660255,
+          "quote": "Mallick set the national 100 metres record on 28 April 2016 during the semifinals of the National Federation Cup in New Delhi, running 10.26 seconds."
+        },
+        {
+          "field": "q",
+          "claim": "He broke the national record with 10.26 in the semi-final",
+          "url": "https://indianexpress.com/article/sports/sport-others/sprinter-amiya-kumar-mallick-hits-a-speed-breaker-federation-cup-2775339/",
+          "quote": "In the semifinal, Mallick raised the bar further and shattered the national record of 10.30 by stopping the clock at 10.26 seconds."
+        },
+        {
+          "field": "q",
+          "claim": "The race was at the Federation Cup",
+          "url": "https://indianexpress.com/article/sports/sport-others/sprinter-amiya-kumar-mallick-hits-a-speed-breaker-federation-cup-2775339/",
+          "quote": "Those who saw Mallick run the heats of the 100 metres in the Federation Cup on Thursday morning"
+        },
+        {
+          "field": "q",
+          "claim": "The report is dated April 2016",
+          "url": "https://indianexpress.com/article/sports/sport-others/sprinter-amiya-kumar-mallick-hits-a-speed-breaker-federation-cup-2775339/",
+          "quote": "This is an archive article published on April 29, 2016"
+        },
+        {
+          "field": "q",
+          "claim": "He is a sprinter from Odisha",
+          "url": "https://en.wikipedia.org/wiki/Amiya_Kumar_Mallick",
+          "rev": 1387660255,
+          "quote": "is an Indian sprinter from Odisha"
+        },
+        {
+          "field": "a",
+          "claim": "Amiya Mallick is an Orissa (Odisha) sprinter",
+          "url": "https://www.news18.com/news/india/orissa-sprinter-amiya-mallick-to-train-under-usain-bolts-coach-660287.html",
+          "quote": "Orissa sprinter Amiya Mallick"
+        },
+        {
+          "field": "hint",
+          "claim": "In 2014 he trained under Glen Mills",
+          "url": "https://en.wikipedia.org/wiki/Amiya_Kumar_Mallick",
+          "rev": 1387660255,
+          "quote": "In 2014, he trained for four months under Glen Mills"
+        },
+        {
+          "field": "hint",
+          "claim": "Glen Mills coached Usain Bolt",
+          "url": "https://en.wikipedia.org/wiki/Amiya_Kumar_Mallick",
+          "rev": 1387660255,
+          "quote": "who coached Usain Bolt and Yohan Blake"
+        },
+        {
+          "field": "hint",
+          "claim": "In January 2014 he was set to train under Bolt's coach Glen Mills",
+          "url": "https://www.news18.com/news/india/orissa-sprinter-amiya-mallick-to-train-under-usain-bolts-coach-660287.html",
+          "quote": "is set to train under Jamaican sprint king Usain Bolt's coach Glen Mills"
+        },
+        {
+          "field": "hint",
+          "claim": "The training report is dated January 2014",
+          "url": "https://www.news18.com/news/india/orissa-sprinter-amiya-mallick-to-train-under-usain-bolts-coach-660287.html",
+          "quote": "Last Updated: January 07, 2014"
+        },
+        {
+          "field": "hint",
+          "claim": "Mills's Racers Track Club is in Jamaica",
+          "url": "https://www.news18.com/news/india/orissa-sprinter-amiya-mallick-to-train-under-usain-bolts-coach-660287.html",
+          "quote": "Racers Track Club -- the institute founded by Mills in Jamaica"
+        },
+        {
+          "field": "note",
+          "claim": "He beat the previous national record of 10.30 seconds",
+          "url": "https://en.wikipedia.org/wiki/Amiya_Kumar_Mallick",
+          "rev": 1387660255,
+          "quote": "He bettered the previous national record of 10.30 seconds jointly held by Anil Kumar Prakash (2005) and Abdul Najeeb Qureshi (2010)."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "f0de895716b57a83"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "ath-0010",
+      "cat": "athletics",
+      "tier": 5,
+      "format": "qa",
+      "q": "In 1965, which Kolar-born sprinter received the Arjuna Award?",
+      "a": "Kenneth Powell",
+      "alt": [
+        "Ken Powell",
+        "Kenny Powell",
+        "Kenneth Lawrence Powell"
+      ],
+      "options": [],
+      "hint": "He was known as 'The Gentleman Sprinter'.",
+      "note": "He ran the 100 m and 200 m for India at the 1964 Tokyo Olympics.",
+      "subjects": [
+        "wd:Q16105455",
+        "award:arjuna-award"
+      ],
+      "angle": "award first",
+      "time": {
+        "kind": "stable",
+        "why": "A 1965 award, a fixed fact about the past; the question no longer makes a 'first' claim."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "He received the Arjuna Award in 1965",
+          "url": "https://en.wikipedia.org/wiki/Kenneth_Powell_(sprinter)",
+          "rev": 1368838632,
+          "quote": "Powell received the Arjuna Award from the Government of India in 1965."
+        },
+        {
+          "field": "q",
+          "claim": "He received the Arjuna Award in 1965",
+          "url": "https://www.olympedia.org/athletes/71403",
+          "quote": "Powell was honoured with the Arjuna Award in 1965"
+        },
+        {
+          "field": "q",
+          "claim": "He was born in Kolar",
+          "url": "https://en.wikipedia.org/wiki/Kenneth_Powell_(sprinter)",
+          "rev": 1368838632,
+          "quote": "Powell was born on 20 April 1940 in Kolar"
+        },
+        {
+          "field": "a",
+          "claim": "Ken Powell was born in Kolar, Karnataka",
+          "url": "https://www.olympedia.org/athletes/71403",
+          "quote": "Born 20 April 1940 in Kolar, Karnataka IND"
+        },
+        {
+          "field": "hint",
+          "claim": "He was known as The Gentleman Sprinter",
+          "url": "https://www.olympedia.org/athletes/71403",
+          "quote": "Ken Powell was a track athlete from India who was known as The Gentleman Sprinter."
+        },
+        {
+          "field": "note",
+          "claim": "He ran the 100 m and 200 m at the 1964 Tokyo Olympics",
+          "url": "https://www.olympedia.org/athletes/71403",
+          "quote": "Powell represented India at the 1964 Tokyo Olympics. He ran in the 100 and 200 metres but did not advance from the heats in either race."
+        },
+        {
+          "field": "note",
+          "claim": "He competed at the 1964 Olympics",
+          "url": "https://en.wikipedia.org/wiki/Kenneth_Powell_(sprinter)",
+          "rev": 1368838632,
+          "quote": "He competed in the 1964 Olympics and the 1970 Asian Games."
+        },
+        {
+          "field": "note",
+          "claim": "At those Olympics he ran the 100 m and the 200 m",
+          "url": "https://en.wikipedia.org/wiki/Kenneth_Powell_(sprinter)",
+          "rev": 1368838632,
+          "quote": "In the same Olympics, he also represented the country in the 100 metres and the 200 metres sprint events."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "6a9a21bad21f0955"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    }
+  ]
+}

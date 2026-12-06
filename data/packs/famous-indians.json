@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cat": "famous-indians",
-  "count": 8,
+  "count": 16,
   "questions": [
     {
       "id": "fin-0001",
@@ -151,6 +151,165 @@
       ],
       "added": "2026-12-06",
       "src": "https://en.wikipedia.org/wiki/JRD_Tata"
+    },
+    {
+      "id": "fin-0009",
+      "tier": 1,
+      "format": "qa",
+      "q": "Before his film career, what job did Rajinikanth hold with the Bangalore Transport Service?",
+      "a": "Bus conductor",
+      "alt": [
+        "Conductor",
+        "Bus ticket conductor"
+      ],
+      "hint": "His friend Raj Bahadur joined the same service as a driver.",
+      "note": "In his Dadasaheb Phalke Award speech, he credited Raj Bahadur with spotting his acting talent.",
+      "subjects": [
+        "wd:Q60068",
+        "org:bangalore-transport-service"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Rajinikanth"
+    },
+    {
+      "id": "fin-0010",
+      "tier": 2,
+      "format": "qa",
+      "q": "In 1973, which Indian Army chief became the country's first field marshal?",
+      "a": "Sam Manekshaw",
+      "alt": [
+        "Manekshaw",
+        "Sam Bahadur",
+        "Field Marshal Sam Manekshaw",
+        "Sam Hormusji Framji Jamshedji Manekshaw"
+      ],
+      "hint": "Vicky Kaushal played him in a biopic.",
+      "note": "He was nicknamed Sam Bahadur, 'Sam the Brave'.",
+      "subjects": [
+        "wd:Q558194"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Sam_Manekshaw"
+    },
+    {
+      "id": "fin-0011",
+      "tier": 3,
+      "format": "qa",
+      "q": "The 1995 romance Barsaat earned which newcomer the Filmfare Award for Best Male Debut?",
+      "a": "Bobby Deol",
+      "alt": [
+        "Bobby",
+        "Vijay Singh Deol"
+      ],
+      "hint": "He later played the main antagonist opposite Ranbir Kapoor in Animal.",
+      "note": "His co-star Twinkle Khanna, also a debutant, won Best Female Debut for the same film.",
+      "subjects": [
+        "wd:Q48619",
+        "wd:Q4864967",
+        "wd:Q1414555"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Bobby_Deol"
+    },
+    {
+      "id": "fin-0012",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Indian Army captain received the Param Vir Chakra for his actions with UN forces in the Congo in 1961?",
+      "a": "Gurbachan Singh Salaria",
+      "alt": [
+        "G. S. Salaria",
+        "Captain Salaria",
+        "Gurbachan Salaria",
+        "Captain G. S. Salaria"
+      ],
+      "hint": "He served with the 3rd Battalion, 1 Gorkha Rifles.",
+      "note": "No other UN peacekeeper has received the Param Vir Chakra.",
+      "subjects": [
+        "wd:Q5619881",
+        "wd:Q1650629"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Gurbachan_Singh_Salaria"
+    },
+    {
+      "id": "fin-0013",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which photographer, known by the pseudonym 'Dalda 13', is regarded as India's first woman photojournalist?",
+      "a": "Homai Vyarawalla",
+      "alt": [
+        "Homai Vyarawala",
+        "Homai"
+      ],
+      "hint": "She photographed Mountbatten's final salute before he left India.",
+      "note": "In 2011 she received the Padma Vibhushan, India's second-highest civilian honour.",
+      "subjects": [
+        "wd:Q2548564"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Homai_Vyarawalla"
+    },
+    {
+      "id": "fin-0014",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Indian poet won the Nobel Prize in Literature in 1913?",
+      "a": "Rabindranath Tagore",
+      "alt": [
+        "Tagore",
+        "Rabindranath Thakur",
+        "Gurudev Tagore"
+      ],
+      "hint": "He also wrote the song that became India's national anthem.",
+      "note": "The prize citation praised his 'profoundly sensitive, fresh and beautiful verse'; Gitanjali: Song Offerings, his own English translations, came out in 1912.",
+      "subjects": [
+        "wd:Q7241",
+        "wd:Q37922"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.nobelprize.org/prizes/literature/1913/tagore/facts/"
+    },
+    {
+      "id": "fin-0015",
+      "tier": 3,
+      "format": "qa",
+      "q": "Who is hailed as the 'Father of the White Revolution' for transforming India's milk production?",
+      "a": "Verghese Kurien",
+      "alt": [
+        "Dr Verghese Kurien",
+        "Kurien",
+        "Dr Kurien"
+      ],
+      "hint": "He rose from engineer to general manager of the Anand milk cooperative that became Amul.",
+      "note": "India observes National Milk Day on his birthday, 26 November.",
+      "subjects": [
+        "wd:Q180385",
+        "wd:Q2721482"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Verghese_Kurien"
+    },
+    {
+      "id": "fin-0016",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Indian Air Force pilot trained in the Soviet Union as the reserve for Rakesh Sharma's 1984 spaceflight?",
+      "a": "Ravish Malhotra",
+      "alt": [
+        "Air Commodore Ravish Malhotra",
+        "Malhotra"
+      ],
+      "hint": "He was awarded the Kirti Chakra in 1985.",
+      "note": "He trained with Sharma at the Yuri Gagarin Cosmonaut Training Center in Star City.",
+      "subjects": [
+        "wd:Q1246221",
+        "wd:Q685316"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Ravish_Malhotra"
     }
   ]
 }

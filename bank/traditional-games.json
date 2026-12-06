@@ -1,0 +1,740 @@
+{
+  "category": "traditional-games",
+  "next": 9,
+  "questions": [
+    {
+      "id": "trg-0001",
+      "cat": "traditional-games",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which tabletop game of Indian origin has players flick a striker to pocket black and white pieces and a red queen?",
+      "a": "Carrom",
+      "alt": [
+        "Carom",
+        "Karrom",
+        "Carrom board"
+      ],
+      "options": [],
+      "hint": "Players sprinkle fine powder on its board so the pieces slide easily.",
+      "note": "Its name probably comes from 'carom', meaning to strike and rebound.",
+      "subjects": [
+        "wd:Q900489"
+      ],
+      "angle": "identify the game from its equipment",
+      "time": {
+        "kind": "stable",
+        "why": "The origin and equipment of a traditional game do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Carrom is a tabletop game of Indian origin in which discs are flicked towards the corners of the board.",
+          "url": "https://en.wikipedia.org/wiki/Carrom",
+          "rev": 1367472413,
+          "quote": "Carrom is a tabletop game of Indian origin in which players flip or flick discs, attempting to knock them to the corners of the board"
+        },
+        {
+          "field": "q",
+          "claim": "A striker is used to hit the pieces into the pockets.",
+          "url": "https://en.wikipedia.org/wiki/Carrom",
+          "rev": 1367472413,
+          "quote": "Striker pieces are used to hit the carrom men and the queen across the board to the pockets"
+        },
+        {
+          "field": "q",
+          "claim": "The pieces are white and black carrom men and a red queen.",
+          "url": "https://en.wikipedia.org/wiki/Carrom",
+          "rev": 1367472413,
+          "quote": "9 white carrom men, 9 black carrom men and 1 red queen"
+        },
+        {
+          "field": "a",
+          "claim": "The game described is carrom.",
+          "url": "https://en.wikipedia.org/wiki/Carrom",
+          "rev": 1367472413,
+          "quote": "Carrom is a tabletop game of Indian origin in which players flip or flick discs, attempting to knock them to the corners of the board"
+        },
+        {
+          "field": "hint",
+          "claim": "Fine powder is used on the board so the pieces slide more easily.",
+          "url": "https://en.wikipedia.org/wiki/Carrom",
+          "rev": 1367472413,
+          "quote": "Fine-grained powder is used on the board to enable the pieces to slide more easily."
+        },
+        {
+          "field": "note",
+          "claim": "The word carrom probably comes from carom, meaning to strike and rebound.",
+          "url": "https://en.wikipedia.org/wiki/Carrom",
+          "rev": 1367472413,
+          "quote": "The word carrom probably comes from carom, which means 'to strike and rebound'."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "4d42763837ac6a6a"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "trg-0002",
+      "cat": "traditional-games",
+      "tier": 2,
+      "format": "qa",
+      "q": "The vallam kali snake-boat races are closely associated with which harvest festival?",
+      "a": "Onam",
+      "alt": [
+        "Thiruvonam",
+        "Onam festival"
+      ],
+      "options": [],
+      "hint": "In Hindu legend, it marks the yearly return of the benevolent king Mahabali to visit his people.",
+      "note": "Races are accompanied by vanchippattu, or 'boat songs', a form of Malayalam poetry.",
+      "subjects": [
+        "wd:Q3533693",
+        "wd:Q1969250"
+      ],
+      "angle": "festival linked to a traditional sport",
+      "time": {
+        "kind": "stable",
+        "why": "A long-standing link between a festival and its traditional races."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Vallam kali is the snake boat race of Kerala.",
+          "url": "https://en.wikipedia.org/wiki/Vallam_kali",
+          "rev": 1388152856,
+          "quote": "also known as snake boat race, is a traditional boat race held in the Punnamada Lake of Kerala"
+        },
+        {
+          "field": "a",
+          "claim": "The races are closely associated with the Onam festival.",
+          "url": "https://en.wikipedia.org/wiki/Vallam_kali",
+          "rev": 1388152856,
+          "quote": "These races typically take place during the monsoon season, from July to September, and are closely associated with the Onam festival"
+        },
+        {
+          "field": "q",
+          "claim": "Onam is a harvest festival.",
+          "url": "https://en.wikipedia.org/wiki/Onam",
+          "rev": 1388147752,
+          "quote": "is a Hindu harvest festival mostly celebrated in the Indian state of Kerala"
+        },
+        {
+          "field": "hint",
+          "claim": "Onam is associated with the Hindu legend of the benevolent king Mahabali.",
+          "url": "https://en.wikipedia.org/wiki/Onam",
+          "rev": 1388147752,
+          "quote": "It is traditionally associated with the Hindu mythological legend of the benevolent asura king Mahabali"
+        },
+        {
+          "field": "hint",
+          "claim": "In the legend, Mahabali returns each year to visit his people.",
+          "url": "https://en.wikipedia.org/wiki/Onam",
+          "rev": 1388147752,
+          "quote": "who is said to have ruled Kerala, returning each year to visit his people"
+        },
+        {
+          "field": "note",
+          "claim": "Vanchippattu, literally 'boatsong', is a form of Malayalam poetry used during vallam kali.",
+          "url": "https://en.wikipedia.org/wiki/Vallam_kali",
+          "rev": 1388152856,
+          "quote": "Vanchippattu (lit. '\"boatsong\"') is a form of poetry in the Malayalam language that is commonly used during vallam kali and related festivals"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "c0c4f4958b8f0e3c"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "trg-0003",
+      "cat": "traditional-games",
+      "tier": 3,
+      "format": "qa",
+      "q": "Chess is widely believed to descend from which ancient Indian board game?",
+      "a": "Chaturanga",
+      "alt": [
+        "Caturanga",
+        "Chaturang"
+      ],
+      "options": [],
+      "hint": "Its name refers to the divisions of an army: elephants, chariots, cavalry and infantry.",
+      "note": "In Sassanid Persia it became shatranj, the form of chess later brought to Europe.",
+      "subjects": [
+        "wd:Q206230",
+        "wd:Q718"
+      ],
+      "angle": "ancestor of chess",
+      "time": {
+        "kind": "stable",
+        "why": "An established historical view about an ancient game."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Chaturanga is an ancient Indian board game.",
+          "url": "https://en.wikipedia.org/wiki/Chaturanga",
+          "rev": 1380512322,
+          "quote": "is an ancient Indian strategy board game"
+        },
+        {
+          "field": "a",
+          "claim": "The prevailing view among chess historians is that chaturanga is the ancestor of chess.",
+          "url": "https://en.wikipedia.org/wiki/Chaturanga",
+          "rev": 1380512322,
+          "quote": "the prevailing view among chess historians is that chaturanga is the common ancestor of the board games chess"
+        },
+        {
+          "field": "hint",
+          "claim": "The name refers to the divisions of an army: elephantry, chariotry, cavalry and infantry.",
+          "url": "https://en.wikipedia.org/wiki/Chaturanga",
+          "rev": 1380512322,
+          "quote": "Chaturanga refers to four divisions of an army, namely elephantry, chariotry, cavalry and infantry"
+        },
+        {
+          "field": "note",
+          "claim": "In Sassanid Persia it became shatranj, the form of chess brought to Europe.",
+          "url": "https://en.wikipedia.org/wiki/Chaturanga",
+          "rev": 1380512322,
+          "quote": "It was adopted as chatrang (shatranj) in Sassanid Persia, which in turn was the form of chess brought to late-medieval Europe"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e812b72cc30e6994"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "trg-0004",
+      "cat": "traditional-games",
+      "tier": 4,
+      "format": "qa",
+      "q": "Thang-ta, a martial art whose name means 'sword and spear', comes from which northeastern state?",
+      "a": "Manipur",
+      "alt": [],
+      "options": [],
+      "hint": "English tea planters in Assam learned polo from people of this state.",
+      "note": "Thang-ta is a Meitei art; it and its weaponless sibling, sarit sarak, are forms of Huiyen Lallong.",
+      "subjects": [
+        "wd:Q7710274",
+        "wd:Q1193"
+      ],
+      "angle": "state of origin of a martial art",
+      "time": {
+        "kind": "stable",
+        "why": "Where a traditional martial art comes from does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Thang means sword and ta means spear.",
+          "url": "https://en.wikipedia.org/wiki/Thang_Ta",
+          "rev": 1389305702,
+          "quote": "In the Meitei language, \"Thang\" means sword and \"Ta\" means spear"
+        },
+        {
+          "field": "a",
+          "claim": "Thang-ta originated in present-day Manipur.",
+          "url": "https://en.wikipedia.org/wiki/Thang_Ta",
+          "rev": 1389305702,
+          "quote": "It originated from the kingdom of Ancient Kangleipak (present day Manipur state)"
+        },
+        {
+          "field": "q",
+          "claim": "Manipur is a state in northeastern India.",
+          "url": "https://en.wikipedia.org/wiki/Manipur",
+          "rev": 1389237479,
+          "quote": "is a state in northeastern India, with Imphal as its capital city"
+        },
+        {
+          "field": "hint",
+          "claim": "English tea planters in Assam learned polo from Manipuris.",
+          "url": "https://en.wikipedia.org/wiki/Polo",
+          "rev": 1389416346,
+          "quote": "A European polo club was established in the town of Silchar in Assam, India in 1859, by English tea planters having learnt it from Manipuri incomers"
+        },
+        {
+          "field": "note",
+          "claim": "Thang-ta is a Meitei martial art.",
+          "url": "https://en.wikipedia.org/wiki/Thang_Ta",
+          "rev": 1389305702,
+          "quote": "is a classical Meitei traditional martial art form"
+        },
+        {
+          "field": "note",
+          "claim": "Thang-ta and its weaponless sibling sarit sarak are forms of Huiyen Lallong.",
+          "url": "https://en.wikipedia.org/wiki/Thang_Ta",
+          "rev": 1389305702,
+          "quote": "It is considered the sibling of Sarit Sarak, which uses no weapons. Thang Ta and Sarit Sarak are considered subforms of the Huiyen Lallong martial art form"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "f0fa92c46f092e78"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "trg-0005",
+      "cat": "traditional-games",
+      "tier": 4,
+      "format": "qa",
+      "q": "In 2013, which state declared mallakhamb, gymnastics on an upright wooden pole, its official state sport?",
+      "a": "Madhya Pradesh",
+      "alt": [
+        "MP"
+      ],
+      "options": [],
+      "hint": "Enthusiasts in this state's city of Ujjain founded the Mallakhamb Federation of India.",
+      "note": "Its name joins malla, meaning wrestler, and khamba, meaning pole.",
+      "subjects": [
+        "wd:Q1380338",
+        "wd:Q1188"
+      ],
+      "angle": "state that adopted it as state sport",
+      "time": {
+        "kind": "stable",
+        "why": "A dated past declaration; the year is in the question."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "On 9 April 2013 Madhya Pradesh declared mallakhamba an official state sport.",
+          "url": "https://en.wikipedia.org/wiki/Mallakhamba",
+          "rev": 1387389218,
+          "quote": "On April 9, 2013, the Indian state of Madhya Pradesh declared mallakhamba to be an official state sport"
+        },
+        {
+          "field": "a",
+          "claim": "Madhya Pradesh declared mallakhamb its state sport on 9 April 2013.",
+          "url": "https://www.hindustantimes.com/photos/india-news/photos-mallakamb-the-art-of-aerial-yoga/photo-P5Ml0CXIN6UMPP5846OexJ.html",
+          "quote": "On April 9, 2013, Madhya Pradesh declared mallakhamb as the state sport."
+        },
+        {
+          "field": "a",
+          "claim": "The state was Madhya Pradesh.",
+          "url": "https://en.wikipedia.org/wiki/Mallakhamba",
+          "rev": 1387389218,
+          "quote": "On April 9, 2013, the Indian state of Madhya Pradesh declared mallakhamba to be an official state sport"
+        },
+        {
+          "field": "q",
+          "claim": "Mallakhamb is gymnastics performed on a vertical pole.",
+          "url": "https://en.wikipedia.org/wiki/Mallakhamba",
+          "rev": 1387389218,
+          "quote": "in which a group of gymnasts perform aerial yoga and gymnastic postures using wrestling grips in concert with a stationary vertical pole"
+        },
+        {
+          "field": "q",
+          "claim": "The pole is made of wood (shisham).",
+          "url": "https://en.wikipedia.org/wiki/Mallakhamba",
+          "rev": 1387389218,
+          "quote": "The pole is usually made from shisham (Indian rosewood) polished with castor oil"
+        },
+        {
+          "field": "hint",
+          "claim": "Enthusiasts in Ujjain, Madhya Pradesh, founded the Mallakhamb Federation of India.",
+          "url": "https://en.wikipedia.org/wiki/Mallakhamba",
+          "rev": 1387389218,
+          "quote": "Bamshankar Joshi and other mallakhamba enthusiasts in Ujjain, Madhya Pradesh, founded an all-India level organization named the Mallakhamb Federation of India"
+        },
+        {
+          "field": "note",
+          "claim": "The name joins malla (wrestler) and khamba (pole).",
+          "url": "https://en.wikipedia.org/wiki/Mallakhamba",
+          "rev": 1387389218,
+          "quote": "The name mallakhamba derives from the terms malla, meaning wrestler, and khamba, which means a pole"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "c4fabbf088da6588"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "trg-0006",
+      "cat": "traditional-games",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which flexible, whip-like sword, worn coiled around the waist like a belt, is used in kalaripayattu?",
+      "a": "Urumi",
+      "alt": [
+        "Chuttuval",
+        "Chuttuvaal"
+      ],
+      "options": [],
+      "hint": "A Malayalam film directed by Santosh Sivan and starring Prithviraj Sukumaran shares its name.",
+      "note": "In Kerala it is also called chuttuval, from the Malayalam words for 'coiling' and 'sword'.",
+      "subjects": [
+        "wd:Q587488",
+        "wd:Q841285"
+      ],
+      "angle": "name of a traditional weapon",
+      "time": {
+        "kind": "stable",
+        "why": "The name and use of a traditional weapon do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The urumi is an Indian sword with a flexible, whip-like blade worn around the waist.",
+          "url": "https://en.wikipedia.org/wiki/Urumi",
+          "rev": 1381710892,
+          "quote": "An urumi is an Indian sword with a flexible, whip-like blade, secretly worn around the waist"
+        },
+        {
+          "field": "q",
+          "claim": "When not in use it is worn coiled around the waist like a belt.",
+          "url": "https://en.wikipedia.org/wiki/Urumi",
+          "rev": 1381710892,
+          "quote": "When not in use, the urumi is usually worn coiled around the waist like a belt, with the handle at the wearer's side"
+        },
+        {
+          "field": "a",
+          "claim": "The urumi is taught in kalaripayattu.",
+          "url": "https://en.wikipedia.org/wiki/Urumi",
+          "rev": 1381710892,
+          "quote": "the urumi is almost always taught last in Indian martial arts such as Kalaripayattu"
+        },
+        {
+          "field": "hint",
+          "claim": "Urumi is the title of a Malayalam-language film.",
+          "url": "https://en.wikipedia.org/wiki/Urumi_(film)",
+          "rev": 1387967111,
+          "quote": "Urumi (also known as Urumi: The Warriors Who Wanted to Kill Vasco Da Gama) is a 2011 Indian Malayalam-language epic historical drama film"
+        },
+        {
+          "field": "hint",
+          "claim": "The film was directed by Santosh Sivan and stars Prithviraj Sukumaran.",
+          "url": "https://en.wikipedia.org/wiki/Urumi_(film)",
+          "rev": 1387967111,
+          "quote": "It was directed and co-produced by Santosh Sivan. It features an ensemble cast including Prithviraj Sukumaran"
+        },
+        {
+          "field": "note",
+          "claim": "In Kerala it is also called chuttuval, from the Malayalam for coiling and sword.",
+          "url": "https://en.wikipedia.org/wiki/Urumi",
+          "rev": 1381710892,
+          "quote": "In Kerala, it is also called chuttuval, from the Malayalam words for \"coiling,\" or \"spinning,\" (chuttu) and \"sword\" (val)"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "0a294d2e38259cd9"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "trg-0007",
+      "cat": "traditional-games",
+      "tier": 2,
+      "format": "qa",
+      "q": "Ludo was derived from which old Indian board game, traditionally played by throwing cowrie shells to decide each move?",
+      "a": "Pachisi",
+      "alt": [
+        "Pachchisi",
+        "Chaupar",
+        "Chaupad",
+        "Chopad",
+        "Chausar"
+      ],
+      "options": [],
+      "hint": "Fatehpur Sikri has a courtyard laid out as a giant board for it, where people are said to have served as the pieces.",
+      "note": "Parcheesi and Sorry! are other commercial versions of games in this family.",
+      "subjects": [
+        "wd:Q796171",
+        "wd:Q1030283"
+      ],
+      "angle": "Indian ancestor of a world-famous board game",
+      "time": {
+        "kind": "stable",
+        "why": "The history of where a game came from does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Ludo was derived from the Indian game Pachisi.",
+          "url": "https://www.thehindu.com/life-and-style/ludo-emerges-as-the-most-popular-game-during-lockdown/article31820178.ece",
+          "quote": "has been Ludo, derived from the medieval Indian game Pachisi"
+        },
+        {
+          "field": "a",
+          "claim": "Indian Ludo is based on Pachisi, first played on cloth boards with cowrie shells.",
+          "url": "https://en.wikipedia.org/wiki/Ludo",
+          "rev": 1387446041,
+          "quote": "The Indian Ludo is based on the ancient game Pachisi. It was first played on cloth boards using cowrie shells and small tokens."
+        },
+        {
+          "field": "a",
+          "claim": "Pachisi was adapted into Ludo.",
+          "url": "https://en.wikipedia.org/wiki/Snakes_and_ladders",
+          "rev": 1384204868,
+          "quote": "They included gyan chauper and pachisi (which was adapted into Ludo, Parcheesi, and other cross and circle games)"
+        },
+        {
+          "field": "q",
+          "claim": "In pachisi, moves are decided by throwing cowrie shells.",
+          "url": "https://en.wikipedia.org/wiki/Pachisi",
+          "rev": 1386619684,
+          "quote": "A player's pieces move around the board based upon a throw of six or seven cowrie shells as lots"
+        },
+        {
+          "field": "a",
+          "claim": "Ludo is also listed as derived from chaupar, so chaupar is accepted.",
+          "url": "https://en.wikipedia.org/wiki/Chaupar",
+          "rev": 1371935762,
+          "quote": "Games derived from the Chauper include Gyan chauper and Ludo"
+        },
+        {
+          "field": "a",
+          "claim": "Chaupar is also spelled chopad or chaupad.",
+          "url": "https://en.wikipedia.org/wiki/Chaupar",
+          "rev": 1371935762,
+          "quote": "chopad or chaupad or pagade"
+        },
+        {
+          "field": "a",
+          "claim": "Chausar is another name for chaupar, so it is accepted.",
+          "url": "https://www.penn.museum/sites/expedition/the-indian-games-of-pachisi-chaupar-and-chausar/",
+          "quote": "The first of these games to be described in ancient Indian sources is chaupar or chausar."
+        },
+        {
+          "field": "a",
+          "claim": "The Chaupar article illustrates the game with a chausar board.",
+          "url": "https://en.wikipedia.org/wiki/Chaupar",
+          "rev": 1371935762,
+          "quote": "Fabric chausar board"
+        },
+        {
+          "field": "hint",
+          "claim": "Fatehpur Sikri has a Pachisi Court, a square marked out as a large board for the game.",
+          "url": "https://en.wikipedia.org/wiki/Fatehpur_Sikri",
+          "rev": 1388801278,
+          "quote": "Pachisi Court: A square marked out as a large board game"
+        },
+        {
+          "field": "hint",
+          "claim": "Humans are said to have been moved as the pieces on Fatehpur Sikri's Pachisi court.",
+          "url": "https://timesofindia.indiatimes.com/jewel-of-akbars-vision/articleshow/2219639.cms",
+          "quote": "the checkered Pachisi court on which humans are said to have been moved as boardgame pieces"
+        },
+        {
+          "field": "note",
+          "claim": "Parcheesi and Sorry! are commercial versions of similar games.",
+          "url": "https://en.wikipedia.org/wiki/Pachisi",
+          "rev": 1386619684,
+          "quote": "Parcheesi, Patchesi, Sorry!, and Ludo are among the commercial versions of similar games"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "1bb7a036d0004d97"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "trg-0008",
+      "cat": "traditional-games",
+      "tier": 5,
+      "format": "qa",
+      "q": "Pallanguzhi, a South Indian game of moving seeds or cowrie shells around a board of pits, belongs to which family of games?",
+      "a": "Mancala",
+      "alt": [
+        "Mancala games",
+        "Mancala family",
+        "Count-and-capture games",
+        "Count and capture games",
+        "Count and capture",
+        "Sowing games"
+      ],
+      "options": [],
+      "hint": "The family's name comes from an Arabic root meaning 'to move'.",
+      "note": "Pallanguzhi is played especially in Tamil Nadu and Kerala. Its board has 14 pits, so it is also called 'fourteen pits'.",
+      "subjects": [
+        "wd:Q3521217",
+        "wd:Q267989"
+      ],
+      "angle": "family a regional game belongs to",
+      "time": {
+        "kind": "stable",
+        "why": "A game's classification and history do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Pallanguzhi is a traditional game played in South India.",
+          "url": "https://en.wikipedia.org/wiki/Pallanguzhi",
+          "rev": 1384833429,
+          "quote": "is a traditional ancient mancala game played in South India, especially Tamil Nadu and Kerala"
+        },
+        {
+          "field": "q",
+          "claim": "Its pits hold cowry shells, seeds or pebbles as counters.",
+          "url": "https://en.wikipedia.org/wiki/Pallanguzhi",
+          "rev": 1384833429,
+          "quote": "The pits contain cowry shells, seeds or small pebbles used as counters"
+        },
+        {
+          "field": "a",
+          "claim": "Pallanguzhi is a mancala game.",
+          "url": "https://en.wikipedia.org/wiki/Pallanguzhi",
+          "rev": 1384833429,
+          "quote": "is a traditional ancient mancala game played in South India, especially Tamil Nadu and Kerala"
+        },
+        {
+          "field": "a",
+          "claim": "Mancala is a family of board games played with seeds or stones and rows of pits.",
+          "url": "https://en.wikipedia.org/wiki/Mancala",
+          "rev": 1379503915,
+          "quote": "is a family of two-player turn-based strategy board games played with small stones, beans, marbles, or seeds, and rows of holes or pits in the earth, a board, or other playing surface"
+        },
+        {
+          "field": "a",
+          "claim": "The mancala family is also called sowing games or count-and-capture games, so these names are accepted.",
+          "url": "https://en.wikipedia.org/wiki/History_of_games",
+          "rev": 1387752161,
+          "quote": "Mancala is a family of board games played around the world, sometimes called \"sowing\" games, or \"count-and-capture\" games, which describes the gameplay."
+        },
+        {
+          "field": "a",
+          "claim": "The English phrase 'count and capture' is used to describe mancala gameplay.",
+          "url": "https://en.wikipedia.org/wiki/Mancala",
+          "rev": 1379503915,
+          "quote": "This leads to the English phrase \"count and capture\" sometimes used to describe the gameplay"
+        },
+        {
+          "field": "hint",
+          "claim": "The word mancala comes from an Arabic root meaning 'to move'.",
+          "url": "https://en.wikipedia.org/wiki/Mancala",
+          "rev": 1379503915,
+          "quote": "derived from an Arabic root naqala (ن-ق-ل) meaning \"to move\""
+        },
+        {
+          "field": "note",
+          "claim": "It is played especially in Tamil Nadu and Kerala.",
+          "url": "https://en.wikipedia.org/wiki/Pallanguzhi",
+          "rev": 1384833429,
+          "quote": "is a traditional ancient mancala game played in South India, especially Tamil Nadu and Kerala"
+        },
+        {
+          "field": "note",
+          "claim": "Its board has fourteen pits, so it is also called 'fourteen pits'.",
+          "url": "https://en.wikipedia.org/wiki/Pallanguzhi",
+          "rev": 1384833429,
+          "quote": "a wooden board that has fourteen pits in all (hence, it is also called fourteen pits, or pathinālam kuḻi"
+        },
+        {
+          "field": "note",
+          "claim": "The pallankuzhi board has 14 pits.",
+          "url": "https://www.thehindu.com/features/metroplus/society/Top-of-the-game/article14587043.ece",
+          "quote": "as I settle myself for a game of pallankuzhi. The rules are simple First, each of the 14 pits on the board are filled with five pebbles each."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "77119218481421c5"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    }
+  ]
+}

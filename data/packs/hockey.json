@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "cat": "hockey",
+  "count": 8,
+  "questions": [
+    {
+      "id": "hoc-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which star played Kabir Khan, coach of India's women's hockey team, in the 2007 film Chak De! India?",
+      "a": "Shah Rukh Khan",
+      "alt": [
+        "SRK",
+        "Shahrukh Khan",
+        "Shah Rukh"
+      ],
+      "hint": "The media call him the 'Baadshah of Bollywood'.",
+      "note": "His character is a disgraced former India captain, and the title song 'Chak De! India' became a sports anthem in India.",
+      "subjects": [
+        "wd:Q1029548",
+        "wd:Q9535"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Chak_De!_India"
+    },
+    {
+      "id": "hoc-0002",
+      "tier": 2,
+      "format": "qa",
+      "q": "In hockey, which set piece is awarded when a defender accidentally fouls in the circle without preventing a probable goal?",
+      "a": "Penalty corner",
+      "alt": [
+        "Short corner",
+        "PC"
+      ],
+      "hint": "India's drag-flicker Harmanpreet Singh is known for scoring from it.",
+      "note": "If the foul prevents a probable goal, a penalty stroke is given instead.",
+      "subjects": [
+        "wd:Q2352808"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Field_hockey"
+    },
+    {
+      "id": "hoc-0003",
+      "tier": 3,
+      "format": "qa",
+      "q": "India's men beat Spain 4–3 in Moscow to win their eighth Olympic hockey gold. In which year?",
+      "a": "1980",
+      "alt": [],
+      "hint": "Their previous Olympic gold had come 16 years earlier, in Tokyo.",
+      "note": "Vasudevan Baskaran captained the side, and women's hockey made its Olympic debut at the same Games.",
+      "subjects": [
+        "wd:Q1005388",
+        "wd:Q931527"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Field_hockey_at_the_1980_Summer_Olympics_–_Men's_tournament"
+    },
+    {
+      "id": "hoc-0004",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Kerala-born goalkeeper played his last international match at the 2024 Paris Olympics?",
+      "a": "P. R. Sreejesh",
+      "alt": [
+        "PR Sreejesh",
+        "Sreejesh"
+      ],
+      "hint": "Fans call him 'the Wall of India'.",
+      "note": "Hockey India retired his jersey number in his honour and made him head coach of the junior men's team.",
+      "subjects": [
+        "wd:Q20580848"
+      ],
+      "added": "2026-12-06",
+      "src": "https://timesofindia.indiatimes.com/sports/hockey/top-stories/hockey-india-retires-no-16-jersey-in-honour-of-pr-sreejesh-appoints-him-as-junior-mens-team-coach/articleshow/112515978.cms"
+    },
+    {
+      "id": "hoc-0005",
+      "tier": 3,
+      "format": "qa",
+      "q": "In 1948, newly independent India beat Great Britain 4–0 in the Olympic hockey final. At which London stadium?",
+      "a": "Wembley Stadium",
+      "alt": [
+        "Wembley",
+        "Empire Stadium",
+        "Old Wembley"
+      ],
+      "hint": "It hosted English football's FA Cup final every year.",
+      "note": "It was India's fourth Olympic hockey gold in a row.",
+      "subjects": [
+        "wd:Q798903",
+        "wd:Q43279"
+      ],
+      "added": "2026-12-06",
+      "src": "https://timesofindia.indiatimes.com/sports/hockey/top-stories/success-that-day-tasted-the-best-72nd-anniversary-of-independent-indias-first-olympic-gold/articleshow/77499844.cms"
+    },
+    {
+      "id": "hoc-0006",
+      "tier": 5,
+      "format": "qa",
+      "q": "In 1952, Balbir Singh Sr. set an Olympic record for goals by one player in a hockey final. How many?",
+      "a": "5",
+      "alt": [
+        "Five",
+        "Five goals"
+      ],
+      "hint": "He scored nine goals at those Games, three of them in the semi-final.",
+      "note": "The final was against the Netherlands, and he also carried India's flag at the opening ceremony.",
+      "subjects": [
+        "wd:Q804684",
+        "wd:Q778190"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Balbir_Singh_Sr."
+    },
+    {
+      "id": "hoc-0007",
+      "tier": 5,
+      "format": "qa",
+      "q": "Who captained India to the men's Hockey World Cup title in 1975, when they beat Pakistan 2–1 in the final?",
+      "a": "Ajit Pal Singh",
+      "alt": [
+        "Ajitpal Singh",
+        "Ajit Pal Singh Kular"
+      ],
+      "hint": "He played at centre-half and came from Sansarpur in Punjab.",
+      "note": "Ashok Kumar scored the winning goal in the final, played in Kuala Lumpur.",
+      "subjects": [
+        "wd:Q4699794",
+        "wd:Q1255965"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Ajit_Pal_Singh"
+    },
+    {
+      "id": "hoc-0008",
+      "tier": 1,
+      "format": "qa",
+      "q": "At the Tokyo Olympics in 2021, India's men's hockey team beat Germany 5–4 in a medal match. Which medal did they win?",
+      "a": "Bronze",
+      "alt": [
+        "Bronze medal"
+      ],
+      "hint": "They won the same medal again at the Paris Olympics in 2024.",
+      "note": "It ended a 41-year wait for an Olympic hockey medal; Graham Reid was the coach.",
+      "subjects": [
+        "wd:Q32647843",
+        "wd:Q931527"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/India_men's_national_field_hockey_team"
+    }
+  ]
+}

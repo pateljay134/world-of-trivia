@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "cat": "badminton",
+  "count": 10,
+  "questions": [
+    {
+      "id": "bad-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "At the 2016 Rio Olympics, which badminton player became India's first female Olympic silver medallist?",
+      "a": "P. V. Sindhu",
+      "alt": [
+        "PV Sindhu",
+        "P.V. Sindhu",
+        "Sindhu",
+        "Pusarla Venkata Sindhu"
+      ],
+      "hint": "She was born in Hyderabad in 1995.",
+      "note": "Spain's Carolina Marín beat her in the final; she won bronze at Tokyo 2020 as well.",
+      "subjects": [
+        "wd:Q448360",
+        "wd:Q25301483"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.olympedia.org/athletes/130550"
+    },
+    {
+      "id": "bad-0002",
+      "tier": 2,
+      "format": "qa",
+      "q": "In 2022, India's men beat Indonesia 3–0 in Bangkok to win which badminton team trophy for the first time?",
+      "a": "Thomas Cup",
+      "alt": [
+        "The Thomas Cup"
+      ],
+      "hint": "Its women's counterpart is the Uber Cup.",
+      "note": "Indonesia, the defending champions, had won the trophy 14 times before that 2022 final.",
+      "subjects": [
+        "wd:Q1194788",
+        "wd:Q110369475"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.thehindu.com/sport/other-sports/thomas-cup-2022-finals-india-beat-indonesia-win-first-thomas-cup/article65416427.ece"
+    },
+    {
+      "id": "bad-0003",
+      "tier": 3,
+      "format": "qa",
+      "q": "In 1980, which player became the first Indian to win the men's singles title at the All England Championships?",
+      "a": "Prakash Padukone",
+      "alt": [
+        "Padukone"
+      ],
+      "hint": "He was born in Bangalore.",
+      "note": "He beat Indonesia's Liem Swie King in the final. He later co-founded Olympic Gold Quest with Geet Sethi.",
+      "subjects": [
+        "wd:Q1391342",
+        "wd:Q2647718"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Prakash_Padukone"
+    },
+    {
+      "id": "bad-0004",
+      "tier": 4,
+      "format": "qa",
+      "q": "At the Asian Games held in Hangzhou in 2023, which men's doubles pair won India's first-ever badminton gold at the Games?",
+      "a": "Satwiksairaj Rankireddy and Chirag Shetty",
+      "alt": [
+        "Satwik and Chirag",
+        "Satwik-Chirag",
+        "Satwiksairaj Rankireddy & Chirag Shetty",
+        "Chirag Shetty and Satwiksairaj Rankireddy",
+        "Rankireddy and Shetty"
+      ],
+      "hint": "That same month they became the first Indian pair ranked world No. 1.",
+      "note": "They beat South Korea's Choi Solgyu and Kim Wonho 21–18, 21–16 in the final.",
+      "subjects": [
+        "wd:Q27907566",
+        "wd:Q27783191",
+        "wd:Q79742516"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Satwiksairaj_Rankireddy"
+    },
+    {
+      "id": "bad-0005",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which player held India's national men's singles badminton crown for eight consecutive years, from 1980 through 1987?",
+      "a": "Syed Modi",
+      "alt": [],
+      "hint": "An annual international tournament in Lucknow is named after him.",
+      "note": "He also won the men's singles gold at the 1982 Commonwealth Games.",
+      "subjects": [
+        "wd:Q1293263"
+      ],
+      "added": "2026-12-06",
+      "src": "https://timesofindia.indiatimes.com/city/lucknow/syed-modi-international-a-spirit-waiting-to-rise-again/articleshow/125541084.cms"
+    },
+    {
+      "id": "bad-0006",
+      "tier": 4,
+      "format": "qa",
+      "q": "In its early years in British India, badminton was also known by the old name of which Indian city?",
+      "a": "Pune",
+      "alt": [
+        "Poona",
+        "Poonah"
+      ],
+      "hint": "The city is in Maharashtra.",
+      "note": "The modern name comes from Badminton House, the Duke of Beaufort's country estate in Gloucestershire.",
+      "subjects": [
+        "wd:Q7291",
+        "wd:Q1538"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.olympedia.org/sports/BDM"
+    },
+    {
+      "id": "bad-0007",
+      "tier": 1,
+      "format": "qa",
+      "q": "What is the cone-shaped, feathered projectile used in badminton called?",
+      "a": "Shuttlecock",
+      "alt": [
+        "Shuttle",
+        "Birdie"
+      ],
+      "hint": "The first part of its name comes from how it moves back and forth during a game.",
+      "note": "The 'shuttle' in its name comes from its back-and-forth motion, and the 'cock' from feathers that resemble a rooster's. The feathers usually come from geese or ducks.",
+      "subjects": [
+        "wd:Q874669",
+        "wd:Q7291"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Shuttlecock"
+    },
+    {
+      "id": "bad-0008",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which player opened India's Olympic badminton medal tally with a bronze at the 2012 London Games?",
+      "a": "Saina Nehwal",
+      "alt": [
+        "Saina"
+      ],
+      "hint": "She was born in Hisar, Haryana.",
+      "note": "In 2015 she became the first Indian woman to be ranked world No. 1 in badminton.",
+      "subjects": [
+        "wd:Q464311",
+        "wd:Q1345726"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.olympedia.org/athletes/112486"
+    },
+    {
+      "id": "bad-0009",
+      "tier": 3,
+      "format": "qa",
+      "q": "At the Paris 2024 Games, which player became the first Indian man to reach an Olympic badminton singles semi-final?",
+      "a": "Lakshya Sen",
+      "alt": [
+        "Lakshya"
+      ],
+      "hint": "He was born in the Almora district of Uttarakhand.",
+      "note": "Viktor Axelsen beat him in the semi-final, and he finished fourth after losing the bronze-medal match to Lee Zii Jia.",
+      "subjects": [
+        "wd:Q27780754",
+        "wd:Q116496075"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.thehindu.com/sport/olympics/paris-olympics-lakshya-sen-storms-into-the-semifinals/article68479211.ece"
+    },
+    {
+      "id": "bad-0010",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which Chinese player won Olympic men's singles badminton gold in both 2008 and 2012?",
+      "a": "Lin Dan",
+      "alt": [],
+      "hint": "He beat Malaysia's Lee Chong Wei in both of those finals.",
+      "note": "Fans and the media call him 'Super Dan'.",
+      "subjects": [
+        "wd:Q1390341"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.olympedia.org/athletes/105835"
+    }
+  ]
+}

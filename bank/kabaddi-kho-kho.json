@@ -1,0 +1,925 @@
+{
+  "category": "kabaddi-kho-kho",
+  "next": 10,
+  "questions": [
+    {
+      "id": "kab-0001",
+      "cat": "kabaddi-kho-kho",
+      "tier": 1,
+      "format": "qa",
+      "q": "Modern kabaddi, the sport of raiders and defenders, originated in which country?",
+      "a": "India",
+      "alt": [
+        "Bharat"
+      ],
+      "options": [],
+      "hint": "Its first national tournament was held in Baroda in 1923.",
+      "note": "At the 1936 Berlin Olympics, an Amravati-based sports organisation demonstrated kabaddi.",
+      "subjects": [
+        "wd:Q148636",
+        "wd:Q668"
+      ],
+      "angle": "origin country",
+      "time": {
+        "kind": "stable",
+        "why": "Where modern kabaddi originated is settled history."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "In kabaddi a raider enters the opposing half and tries to tag the defenders.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi",
+          "rev": 1389897814,
+          "quote": "During the game, a lone member of one team (\"raider\") enters the opposite half of the court and tries to tag members of the opposition team (\"defenders\") without being tackled."
+        },
+        {
+          "field": "a",
+          "claim": "Modern kabaddi originated in India.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi",
+          "rev": 1389897814,
+          "quote": "Modern kabaddi originated in the 1920s in India."
+        },
+        {
+          "field": "hint",
+          "claim": "The first national kabaddi tournament was held in Baroda in 1923.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi",
+          "rev": 1389897814,
+          "quote": "The first set of rules were formulated in present-day Maharashtra in 1921, and were modified further in 1923, when the first national tournament was held in Baroda."
+        },
+        {
+          "field": "hint",
+          "claim": "The first all-India kabaddi competition was organised in Baroda in 1923.",
+          "url": "https://indianexpress.com/article/research/from-mud-lines-to-champion-leagues-the-journey-of-kabaddi-in-india-10484198/",
+          "quote": "Sen writes that the first all-India kabaddi competition was organised in Baroda by the Hind Vijay Gymkhana in 1923."
+        },
+        {
+          "field": "note",
+          "claim": "An Amravati-based organisation demonstrated kabaddi at the 1936 Berlin Olympics.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi",
+          "rev": 1389897814,
+          "quote": "It was a demonstration sport at the 1936 Summer Olympics in Berlin where it was demonstrated by an Amravati-based sports organisation."
+        },
+        {
+          "field": "note",
+          "claim": "Kabaddi was presented at the 1936 Berlin Olympics.",
+          "url": "https://indianexpress.com/article/research/from-mud-lines-to-champion-leagues-the-journey-of-kabaddi-in-india-10484198/",
+          "quote": "It was at the 1936 Berlin Olympics that kabaddi was presented as India’s signature sport."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "eb06cd050b76bceb"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "kab-0002",
+      "cat": "kabaddi-kho-kho",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Bollywood actor owns the Pro Kabaddi League team Jaipur Pink Panthers?",
+      "a": "Abhishek Bachchan",
+      "alt": [],
+      "options": [],
+      "hint": "He starred in Mani Ratnam's Hindi film Guru.",
+      "note": "Amazon Prime Video's 2020 series Sons of the Soil followed his team through a Pro Kabaddi season.",
+      "subjects": [
+        "wd:Q187058",
+        "wd:Q18126173",
+        "wd:Q17069491"
+      ],
+      "angle": "team owner",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "Franchise ownership can change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Jaipur Pink Panthers plays in the Pro Kabaddi League.",
+          "url": "https://en.wikipedia.org/wiki/Jaipur_Pink_Panthers",
+          "rev": 1387697594,
+          "quote": "Jaipur Pink Panthers (JPP) is a professional kabaddi team from Jaipur that competes in the Pro Kabaddi League."
+        },
+        {
+          "field": "a",
+          "claim": "The team is owned by Bollywood actor Abhishek Bachchan.",
+          "url": "https://en.wikipedia.org/wiki/Jaipur_Pink_Panthers",
+          "rev": 1387697594,
+          "quote": "The team is owned by Bollywood actor Abhishek Bachchan"
+        },
+        {
+          "field": "a",
+          "claim": "Jaipur Pink Panthers is Abhishek Bachchan's Pro Kabaddi League team.",
+          "url": "https://indianexpress.com/article/entertainment/web-series/abhishek-bachchan-sons-of-the-soil-is-an-honest-look-at-jaipur-pink-panthers-journey-7063675/",
+          "quote": "Abhishek Bachchan unveils the journey of his Pro Kabaddi League team Jaipur Pink Panthers in Sons Of The Soil. The series releases on Amazon Prime Video on December 4."
+        },
+        {
+          "field": "a",
+          "claim": "Jaipur Pink Panthers is Abhishek Bachchan's team.",
+          "url": "https://www.thehindu.com/entertainment/big-b-aamir-srk-cheer-for-abhisheks-pink-panthers/article6254534.ece",
+          "quote": "Abhishek’s team Jaipur Pink Panthers lost to U Mumba at the NSCI Stadium here."
+        },
+        {
+          "field": "hint",
+          "claim": "Abhishek Bachchan starred in Mani Ratnam's Guru.",
+          "url": "https://en.wikipedia.org/wiki/Abhishek_Bachchan",
+          "rev": 1388112465,
+          "quote": "Bachchan earned critical acclaim for his performance in Mani Ratnam's Guru (2007)"
+        },
+        {
+          "field": "hint",
+          "claim": "Guru is a Hindi film.",
+          "url": "https://en.wikipedia.org/wiki/Abhishek_Bachchan",
+          "rev": 1388112465,
+          "quote": "Guru was noted as the best Hindi film since Lagaan"
+        },
+        {
+          "field": "hint",
+          "claim": "He is known as the star of Guru.",
+          "url": "https://www.thehindu.com/entertainment/big-b-aamir-srk-cheer-for-abhisheks-pink-panthers/article6254534.ece",
+          "quote": "showed support for the ‘Guru’ star’s team"
+        },
+        {
+          "field": "note",
+          "claim": "Amazon Prime Video released Sons of the Soil, following the team through a PKL season, in December 2020.",
+          "url": "https://en.wikipedia.org/wiki/Jaipur_Pink_Panthers",
+          "rev": 1387697594,
+          "quote": "On 4 December 2020, Amazon Prime Video released Sons of the Soil, a series following the team and its players throughout the 2019 Pro Kabaddi League season."
+        },
+        {
+          "field": "note",
+          "claim": "The series was announced for Amazon Prime Video in November 2020.",
+          "url": "https://indianexpress.com/article/entertainment/web-series/abhishek-bachchan-sons-of-the-soil-is-an-honest-look-at-jaipur-pink-panthers-journey-7063675/",
+          "quote": "This is an archive article published on November 24, 2020"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "b8046c3eba1c8aa0"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "kab-0003",
+      "cat": "kabaddi-kho-kho",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which South Asian country adopted kabaddi as its national sport?",
+      "a": "Bangladesh",
+      "alt": [],
+      "options": [],
+      "hint": "There, the game is also known as ha-du-du.",
+      "note": "Kabaddi is also the state sport of several Indian states, including Bihar, Maharashtra and Tamil Nadu.",
+      "subjects": [
+        "wd:Q148636",
+        "wd:Q902"
+      ],
+      "angle": "national sport",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "A national sport is an official status that can change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Bangladesh is a country in South Asia.",
+          "url": "https://en.wikipedia.org/wiki/Bangladesh",
+          "rev": 1389788112,
+          "quote": "Bangladesh, officially the People's Republic of Bangladesh, is a country in South Asia."
+        },
+        {
+          "field": "a",
+          "claim": "Kabaddi is the national sport of Bangladesh.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi",
+          "rev": 1389897814,
+          "quote": "It is included among the traditional games of South Asia and is the national sport of Bangladesh"
+        },
+        {
+          "field": "a",
+          "claim": "Kabaddi was designated Bangladesh's national sport.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi",
+          "rev": 1389897814,
+          "quote": "kabaddi was designated the national sport of Bangladesh in the same year"
+        },
+        {
+          "field": "hint",
+          "claim": "In Bengal, the region Bangladesh lies in, kabaddi is called ha-du-du.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi",
+          "rev": 1389897814,
+          "quote": "chedugudu in Andhra Pradesh, ha-du-du in Bengal, bhavatik in Maldives"
+        },
+        {
+          "field": "note",
+          "claim": "Kabaddi is the state sport of several Indian states.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi",
+          "rev": 1389897814,
+          "quote": "is the national sport of Bangladesh, the state sport of several Indian states"
+        },
+        {
+          "field": "note",
+          "claim": "Those states include Bihar, Maharashtra and Tamil Nadu.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi",
+          "rev": 1389897814,
+          "quote": "Kabaddi is the national sport of Bangladesh, and several states of India including Andhra Pradesh, Bihar, Maharashtra, Punjab, Tamil Nadu, and Telangana."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "7a5097ff9f2f9d31"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "kab-0004",
+      "cat": "kabaddi-kho-kho",
+      "tier": 3,
+      "format": "qa",
+      "q": "At the first Kho Kho World Cup in January 2025, India won both the men's and women's finals against which country?",
+      "a": "Nepal",
+      "alt": [],
+      "options": [],
+      "hint": "The country lies mainly in the Himalayas.",
+      "note": "India's men won their final 54–36 in New Delhi; the women had already beaten the same opponents in theirs.",
+      "subjects": [
+        "wd:Q131127331",
+        "wd:Q837",
+        "wd:Q3520517"
+      ],
+      "angle": "World Cup final opponent",
+      "time": {
+        "kind": "stable",
+        "why": "Result of the completed 2025 tournament."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The 2025 Kho Kho World Cup was the first edition.",
+          "url": "https://en.wikipedia.org/wiki/2025_Kho_Kho_World_Cup",
+          "rev": 1378375095,
+          "quote": "The 2025 Kho Kho World Cup was the first edition of the Kho Kho World Cup."
+        },
+        {
+          "field": "q",
+          "claim": "It was held in New Delhi from 13 to 19 January 2025.",
+          "url": "https://en.wikipedia.org/wiki/2025_Kho_Kho_World_Cup",
+          "rev": 1378375095,
+          "quote": "It was held at the Indira Gandhi Arena in New Delhi, India from 13 to 19 January 2025."
+        },
+        {
+          "field": "q",
+          "claim": "India's men won the inaugural title in New Delhi on 19 January 2025.",
+          "url": "https://www.thehindu.com/sport/other-sports/kho-kho-world-cup-after-women-indian-mens-team-also-crowned-champion/article69117372.ece",
+          "quote": "The Indian men's team beat Nepal 54-36 in the final to win the inaugural Kho Kho World Cup title in New Delhi on Sunday (January 19, 2025)."
+        },
+        {
+          "field": "a",
+          "claim": "India beat Nepal in both the men's and women's finals.",
+          "url": "https://en.wikipedia.org/wiki/2025_Kho_Kho_World_Cup",
+          "rev": 1378375095,
+          "quote": "India defeated Nepal in both the men's and women's competition to be crowned champions."
+        },
+        {
+          "field": "a",
+          "claim": "Both Indian teams beat Nepal in the World Cup finals.",
+          "url": "https://indianexpress.com/article/sports/sport-others/kho-kho-olympic-dreams-100-years-berlin-games-1936-9787648/",
+          "quote": "Indian women trounce Nepal 78-40, while Indian men sky-dive their way to 54-36 win against Nepal in World Cup finals."
+        },
+        {
+          "field": "hint",
+          "claim": "Nepal is mainly situated in the Himalayas.",
+          "url": "https://en.wikipedia.org/wiki/Nepal",
+          "rev": 1389497410,
+          "quote": "Nepal is a landlocked country in South Asia. It is mainly situated in the Himalayas"
+        },
+        {
+          "field": "note",
+          "claim": "India's men beat Nepal 54-36 in the final in New Delhi.",
+          "url": "https://www.thehindu.com/sport/other-sports/kho-kho-world-cup-after-women-indian-mens-team-also-crowned-champion/article69117372.ece",
+          "quote": "The Indian men's team beat Nepal 54-36 in the final to win the inaugural Kho Kho World Cup title in New Delhi on Sunday (January 19, 2025)."
+        },
+        {
+          "field": "note",
+          "claim": "India's men won 54-36 against Nepal.",
+          "url": "https://indianexpress.com/article/sports/sport-others/kho-kho-olympic-dreams-100-years-berlin-games-1936-9787648/",
+          "quote": "Indian women trounce Nepal 78-40, while Indian men sky-dive their way to 54-36 win against Nepal in World Cup finals."
+        },
+        {
+          "field": "note",
+          "claim": "The women had been crowned champions over Nepal before the men's final.",
+          "url": "https://www.thehindu.com/sport/other-sports/kho-kho-world-cup-after-women-indian-mens-team-also-crowned-champion/article69117372.ece",
+          "quote": "The Indian men's team title came after the women's side were also crowned the champions after defeating Nepal in the final."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "b765d7e1f35c65df"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "kab-0005",
+      "cat": "kabaddi-kho-kho",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which team won the first season of Ultimate Kho Kho, the franchise league launched in 2022?",
+      "a": "Odisha Juggernauts",
+      "alt": [
+        "Odisha"
+      ],
+      "options": [],
+      "hint": "The champions represent a state in eastern India.",
+      "note": "Named after Jagannath, the team beat Telugu Yoddhas 46–45 in the final in Pune.",
+      "subjects": [
+        "wd:Q124053785",
+        "wd:Q115821082"
+      ],
+      "angle": "first league champion",
+      "time": {
+        "kind": "stable",
+        "why": "Result of the completed 2022 season."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Ultimate Kho Kho, the sport's first franchise league, was unveiled in August 2022.",
+          "url": "https://en.wikipedia.org/wiki/Kho_kho",
+          "rev": 1388018385,
+          "quote": "The first franchise league for the sport, Ultimate Kho Kho, was unveiled in India in August 2022"
+        },
+        {
+          "field": "q",
+          "claim": "The inaugural season ran from August 14 to September 4, 2022.",
+          "url": "https://en.wikipedia.org/wiki/Kho_kho",
+          "rev": 1388018385,
+          "quote": "Its inaugural season ran from August 14 to September 4, 2022."
+        },
+        {
+          "field": "q",
+          "claim": "The Indian Express covered the league's start in August 2022.",
+          "url": "https://indianexpress.com/article/sports/sport-others/indigenous-sport-gets-modern-treatment-as-kho-kho-is-the-latest-to-try-league-format-8090505/",
+          "quote": "This is an archive article published on August 15, 2022"
+        },
+        {
+          "field": "q",
+          "claim": "The Ultimate Kho Kho league kicked off with six franchises.",
+          "url": "https://indianexpress.com/article/sports/sport-others/indigenous-sport-gets-modern-treatment-as-kho-kho-is-the-latest-to-try-league-format-8090505/",
+          "quote": "The Ultimate Kho Kho league kicked off with six franchises"
+        },
+        {
+          "field": "a",
+          "claim": "Odisha Juggernauts won the inaugural UKK season.",
+          "url": "https://en.wikipedia.org/wiki/Odisha_Juggernauts",
+          "rev": 1360344543,
+          "quote": "They won the inaugural UKK season by defeating Telugu Yoddhas 46–45 in the final."
+        },
+        {
+          "field": "a",
+          "claim": "Odisha Juggernauts were champions of the first season.",
+          "url": "https://sportstar.thehindu.com/other-sports/ultimate-kho-kho-2022-ukk-odisha-juggernauts-telugu-yoddhas-pune-maharashtra/article65898347.ece",
+          "quote": "Members of the Odisha Juggernauts team with the trophy after emerging as the champion in the first season."
+        },
+        {
+          "field": "hint",
+          "claim": "Odisha Juggernauts are an Ultimate Kho Kho team.",
+          "url": "https://en.wikipedia.org/wiki/Odisha_Juggernauts",
+          "rev": 1360344543,
+          "quote": "The Odisha Juggernauts (OJ) are a team in Ultimate Kho Kho (UKK)."
+        },
+        {
+          "field": "hint",
+          "claim": "Odisha is a state in eastern India.",
+          "url": "https://en.wikipedia.org/wiki/Odisha",
+          "rev": 1388043402,
+          "quote": "is a state located in eastern India"
+        },
+        {
+          "field": "note",
+          "claim": "The Juggernauts are named after Jagannath.",
+          "url": "https://en.wikipedia.org/wiki/Odisha_Juggernauts",
+          "rev": 1360344543,
+          "quote": "The Juggernauts are named after Jagannath."
+        },
+        {
+          "field": "note",
+          "claim": "They beat Telugu Yoddhas 46-45 in the final.",
+          "url": "https://en.wikipedia.org/wiki/Odisha_Juggernauts",
+          "rev": 1360344543,
+          "quote": "They won the inaugural UKK season by defeating Telugu Yoddhas 46–45 in the final."
+        },
+        {
+          "field": "note",
+          "claim": "The final ended 46-45 against Telugu Yoddhas.",
+          "url": "https://sportstar.thehindu.com/other-sports/ultimate-kho-kho-2022-ukk-odisha-juggernauts-telugu-yoddhas-pune-maharashtra/article65898347.ece",
+          "quote": "FINAL Odisha Juggernauts beat Telugu Yoddhas 46-45"
+        },
+        {
+          "field": "note",
+          "claim": "The season was played at the Balewadi Stadium in Pune.",
+          "url": "https://sportstar.thehindu.com/other-sports/ultimate-kho-kho-2022-ukk-odisha-juggernauts-telugu-yoddhas-pune-maharashtra/article65898347.ece",
+          "quote": "For over three weeks at the Balewadi Stadium in Pune"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "ccc4ffda39142500"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "kab-0006",
+      "cat": "kabaddi-kho-kho",
+      "tier": 1,
+      "format": "qa",
+      "q": "In the Indian tag game where seated chasers face alternate directions, what word must the active chaser call to pass on the chase?",
+      "a": "Kho",
+      "alt": [],
+      "options": [],
+      "hint": "It is a sound word that comes from Marathi.",
+      "note": "The active chaser cannot cross the central lane or turn back, so the chase passes to a seated teammate facing the other half.",
+      "subjects": [
+        "wd:Q3520517"
+      ],
+      "angle": "rule: the call that passes the chase",
+      "time": {
+        "kind": "stable",
+        "why": "A basic rule of the game."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Kho kho is a traditional Indian sport.",
+          "url": "https://en.wikipedia.org/wiki/Kho_kho",
+          "rev": 1388018385,
+          "quote": "Kho kho is a traditional Indian sport"
+        },
+        {
+          "field": "q",
+          "claim": "Kho kho is one of the most popular traditional tag games in the Indian subcontinent.",
+          "url": "https://en.wikipedia.org/wiki/Kho_kho",
+          "rev": 1388018385,
+          "quote": "It is one of the most popular traditional tag games in the Indian subcontinent"
+        },
+        {
+          "field": "q",
+          "claim": "Kho kho is a traditional Indian team sport that combines tag and running.",
+          "url": "https://www.khokho.net/how-to-play",
+          "quote": "Kho Kho is a traditional Indian team sport that's fast-paced and fun, combining elements of tag and running."
+        },
+        {
+          "field": "q",
+          "claim": "Eight of the nine chasers sit crouched in the central lane.",
+          "url": "https://en.wikipedia.org/wiki/Kho_kho",
+          "rev": 1388018385,
+          "quote": "with eight of them sitting (crouched) in the central lane"
+        },
+        {
+          "field": "q",
+          "claim": "The chasers line the central lane facing alternate directions.",
+          "url": "https://www.khokho.net/how-to-play",
+          "quote": "The game begins with the chasers kneeling along the central lane, facing alternate directions."
+        },
+        {
+          "field": "q",
+          "claim": "The active chaser hands the chase to a seated teammate by touching their back and saying 'Kho'.",
+          "url": "https://en.wikipedia.org/wiki/Kho_kho",
+          "rev": 1388018385,
+          "quote": "switches roles with a sitting teammate — by touching them on the back while saying \"Kho\""
+        },
+        {
+          "field": "a",
+          "claim": "The chaser calls out 'Kho' when passing the chase to the next chaser.",
+          "url": "https://www.khokho.net/how-to-play",
+          "quote": "A chaser can only tag a runner by hand, calling out \"Kho\" when passing the tag to the next chaser."
+        },
+        {
+          "field": "a",
+          "claim": "The chaser must say 'Kho' to signal the change.",
+          "url": "https://www.khokho.net/how-to-play",
+          "quote": "The chaser must say \"Kho\" clearly and audibly to signal the change."
+        },
+        {
+          "field": "hint",
+          "claim": "The word kho comes from Marathi and is an onomatopoeia.",
+          "url": "https://en.wikipedia.org/wiki/Kho_kho",
+          "rev": 1388018385,
+          "quote": "The name comes from Marathi: खोखो (khō-khō), the word kho is an onomatopoeia of the sound invoked while playing the game."
+        },
+        {
+          "field": "note",
+          "claim": "The active chaser may not cross the central lane or change direction.",
+          "url": "https://en.wikipedia.org/wiki/Kho_kho",
+          "rev": 1388018385,
+          "quote": "the active chaser is restricted from crossing the central lane to access the other half of the court and cannot change direction once they begin running toward either pole"
+        },
+        {
+          "field": "note",
+          "claim": "The active chaser cannot cross the central lane or turn back.",
+          "url": "https://www.khokho.net/how-to-play",
+          "quote": "The active chaser can run in either direction along the central lane but cannot cross it or turn back."
+        },
+        {
+          "field": "note",
+          "claim": "The seated teammate who takes over faces the other half.",
+          "url": "https://en.wikipedia.org/wiki/Kho_kho",
+          "rev": 1388018385,
+          "quote": "who is facing the other half"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "3ed6cee5eda75fcf"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "kab-0007",
+      "cat": "kabaddi-kho-kho",
+      "tier": 2,
+      "format": "qa",
+      "q": "In kabaddi, what is the term for defenders successfully stopping a raider?",
+      "a": "Tackle",
+      "alt": [
+        "A tackle",
+        "Tackling"
+      ],
+      "options": [],
+      "hint": "When the defending side has three or fewer players on the mat, it is called a 'super' one.",
+      "note": "The defending side earns a point, and the stopped raider sits out until revived when their team scores.",
+      "subjects": [
+        "wd:Q148636"
+      ],
+      "angle": "rule term: stopping a raider",
+      "time": {
+        "kind": "stable",
+        "why": "Basic kabaddi terminology."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Defenders try to keep the raider down before the raider gets back to their own half.",
+          "url": "https://indianexpress.com/article/blogs/sports-blogs/everything-you-need-to-know-about-kabaddi/",
+          "quote": "When the raider is kept down or thrown off court before getting back to his own half, the raider is forced out onto the sitting blocks temporarily until revived"
+        },
+        {
+          "field": "a",
+          "claim": "A raider successfully stopped by the defenders is a tackle.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi",
+          "rev": 1389897814,
+          "quote": "If the raider is successfully stopped (\"tackle\") or pushed out of the playing area by the defenders, the raider is out and the opposing team earns a point instead."
+        },
+        {
+          "field": "a",
+          "claim": "Defenders score when the raider is tackled.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi",
+          "rev": 1389897814,
+          "quote": "defenders earn a point if the raider is tackled, goes out of bounds or timed out"
+        },
+        {
+          "field": "hint",
+          "claim": "A super tackle comes when a side defends with three or fewer players on the mat.",
+          "url": "https://www.thehindu.com/sport/other-sports/india-fail-to-reach-mens-kabaddi-final-for-first-time-after-losing-to-iran/article24761396.ece",
+          "quote": "five super-tackle points — defending with three or fewer players on the mat"
+        },
+        {
+          "field": "hint",
+          "claim": "When the defending team has fewer than four players left on the field, a tackle is a super tackle.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi_in_India",
+          "rev": 1387386813,
+          "quote": "Additionally, when a defending team has less than four players left on the field, tackles are worth 2 points (\"super tackle\")."
+        },
+        {
+          "field": "note",
+          "claim": "The stopped raider is out and the defending team earns a point.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi",
+          "rev": 1389897814,
+          "quote": "If the raider is successfully stopped (\"tackle\") or pushed out of the playing area by the defenders, the raider is out and the opposing team earns a point instead."
+        },
+        {
+          "field": "note",
+          "claim": "Tackled players step out and are revived when their team scores.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi",
+          "rev": 1389897814,
+          "quote": "Tagged or tackled players temporarily step out of the game and can be revived when the team scores points."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "c9242c57e4c0a6d5"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "kab-0008",
+      "cat": "kabaddi-kho-kho",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which country won men's kabaddi gold at the 2018 Asian Games, ending India's run of seven straight titles?",
+      "a": "Iran",
+      "alt": [],
+      "options": [],
+      "hint": "Their captain was defender Fazel Atrachali.",
+      "note": "Iran beat India in the semi-final in Jakarta, and Iran's women also won gold.",
+      "subjects": [
+        "wd:Q55617968",
+        "wd:Q794",
+        "wd:Q6067098"
+      ],
+      "angle": "Asian Games champion",
+      "time": {
+        "kind": "stable",
+        "why": "Result of the 2018 Games."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Before 2018 India had won all seven Asian Games men's kabaddi titles.",
+          "url": "https://www.thehindu.com/sport/other-sports/india-fail-to-reach-mens-kabaddi-final-for-first-time-after-losing-to-iran/article24761396.ece",
+          "quote": "The Indian team’s 28-year dominance, in which it had won each of the seven editions so far, was nowhere visible."
+        },
+        {
+          "field": "q",
+          "claim": "India went into the 2018 Asian Games as seven-time gold medallists.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi_in_India",
+          "rev": 1387386813,
+          "quote": "Seven-time gold medalist India suffered their first-ever loss in 28 years at the 2018 Asian Games to South Korea"
+        },
+        {
+          "field": "q",
+          "claim": "Iran ended India's reign as Asian Games men's kabaddi champions.",
+          "url": "https://timesofindia.indiatimes.com/sports/asian-games/asian-games-kings-of-kabaddi-get-rude-iranian-lesson/articleshow/65524231.cms",
+          "quote": "India's reign as the men's kabaddi champions of the continent was ended on Thursday evening by a spirited bunch of Iranians"
+        },
+        {
+          "field": "q",
+          "claim": "India's defeat by Iran came at the 2018 Asian Games.",
+          "url": "https://www.thehindu.com/sport/other-sports/india-fail-to-reach-mens-kabaddi-final-for-first-time-after-losing-to-iran/article24761396.ece",
+          "quote": "Asian Games 2018: losing to Iran, India fail to reach men’s kabaddi final for first time"
+        },
+        {
+          "field": "a",
+          "claim": "Iran won the men's kabaddi competition at the 2018 Asian Games.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi",
+          "rev": 1389897814,
+          "quote": "The only exception was in 2018, when Iran won both the men's and women's kabaddi competition."
+        },
+        {
+          "field": "a",
+          "claim": "At the Jakarta Asian Games both Indian teams lost their titles to Iran.",
+          "url": "https://sportstar.thehindu.com/kabaddi/indian-kabaddi-preview-mens-womens-team-asian-games-2023-squad-schedule-hangzhou-2022-news-updates/article67311346.ece",
+          "quote": "the last Asian Games in Jakarta, Indonesia, sent shockwaves through the Indian kabaddi community as both teams surrendered their crowns to Iran"
+        },
+        {
+          "field": "a",
+          "claim": "Iran beat South Korea 26-16 in the men's gold medal match.",
+          "url": "https://web.archive.org/web/20180918091145/https://en.asiangames2018.id/schedule-results/sport/kabaddi/",
+          "quote": "Men's Team Gold Medal Match KOR Republic of Korea S 16 - 26 IRI IR Iran G"
+        },
+        {
+          "field": "a",
+          "claim": "Iran won both kabaddi golds in 2018, the only edition India did not win.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi_at_the_Asian_Games",
+          "rev": 1389801344,
+          "quote": "India has dominated the sport at the Asian Games, winning the gold medal in both men's and women's events at all editions except for 2018, when Iran won the gold medal in both events."
+        },
+        {
+          "field": "hint",
+          "claim": "Iran's captain Fazel Atrachali led their defence.",
+          "url": "https://www.thehindu.com/sport/other-sports/india-fail-to-reach-mens-kabaddi-final-for-first-time-after-losing-to-iran/article24761396.ece",
+          "quote": "captain Fazel Atrachali was the key, defending with a vice-like grip"
+        },
+        {
+          "field": "note",
+          "claim": "Iran beat India in the semi-final.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi_in_India",
+          "rev": 1387386813,
+          "quote": "In the semi-final, Iran beat India with a 27–18 win."
+        },
+        {
+          "field": "note",
+          "claim": "Iran beat India 27-18 in the men's semi-final.",
+          "url": "https://web.archive.org/web/20180918091145/https://en.asiangames2018.id/schedule-results/sport/kabaddi/",
+          "quote": "Men's Team Semifinals IRI IR Iran 27 - 18 IND India"
+        },
+        {
+          "field": "note",
+          "claim": "The 2018 Asian Games kabaddi events were held in Jakarta.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi_at_the_2018_Asian_Games",
+          "rev": 1302533948,
+          "quote": "Kabaddi at the 2018 Asian Games was held at the Garuda Theatre, Taman Mini Indonesia Indah, Jakarta, Indonesia, from 19 to 24 August 2018."
+        },
+        {
+          "field": "note",
+          "claim": "The semi-final report was filed from Jakarta.",
+          "url": "https://www.thehindu.com/sport/other-sports/india-fail-to-reach-mens-kabaddi-final-for-first-time-after-losing-to-iran/article24761396.ece",
+          "quote": "Updated - August 23, 2018 09:53 pm IST - Jakarta"
+        },
+        {
+          "field": "note",
+          "claim": "Iran also won the women's competition in 2018.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi",
+          "rev": 1389897814,
+          "quote": "The only exception was in 2018, when Iran won both the men's and women's kabaddi competition."
+        },
+        {
+          "field": "note",
+          "claim": "Iran's women beat India 27-24 in the women's gold medal match.",
+          "url": "https://web.archive.org/web/20180918091145/https://en.asiangames2018.id/schedule-results/sport/kabaddi/",
+          "quote": "Women's Team Gold Medal Match IND India S 24 - 27 IRI IR Iran G"
+        },
+        {
+          "field": "note",
+          "claim": "Both Indian teams, men's and women's, lost their titles to Iran in Jakarta.",
+          "url": "https://sportstar.thehindu.com/kabaddi/indian-kabaddi-preview-mens-womens-team-asian-games-2023-squad-schedule-hangzhou-2022-news-updates/article67311346.ece",
+          "quote": "the last Asian Games in Jakarta, Indonesia, sent shockwaves through the Indian kabaddi community as both teams surrendered their crowns to Iran"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "18d8b963a2c276c8"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "kab-0009",
+      "cat": "kabaddi-kho-kho",
+      "tier": 5,
+      "format": "qa",
+      "q": "A kabaddi raider chants the word 'kabaddi' to show the raid is done in one breath. What is this chant called?",
+      "a": "Cant",
+      "alt": [
+        "The cant"
+      ],
+      "options": [],
+      "hint": "In English, the same word means the jargon of a group, often used to exclude outsiders.",
+      "note": "The raider keeps saying 'kabaddi' so referees know no breath was taken; a raid often lasts at most 30 seconds.",
+      "subjects": [
+        "wd:Q148636"
+      ],
+      "angle": "rule term: the raider's chant",
+      "time": {
+        "kind": "stable",
+        "why": "Established kabaddi terminology."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The raider must chant 'kabaddi', known as the cant, to show the raid is on a single breath.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi",
+          "rev": 1389897814,
+          "quote": "While raiding, the raider must chant kabaddi (known as \"cant\"), confirming to referees that the raid is completed on a single breath without inhaling."
+        },
+        {
+          "field": "a",
+          "claim": "The chant is called the 'cant' and is uttered in a single breath.",
+          "url": "https://indianexpress.com/article/blogs/sports-blogs/everything-you-need-to-know-about-kabaddi/",
+          "quote": "the “Cant” of Kabaddi uttered in a single breath"
+        },
+        {
+          "field": "hint",
+          "claim": "In English, a cant is the jargon of a group, often used to exclude outsiders.",
+          "url": "https://en.wikipedia.org/wiki/Cant",
+          "rev": 1389028981,
+          "quote": "A cant is the jargon or language of a group, often employed to exclude or mislead people outside the group."
+        },
+        {
+          "field": "note",
+          "claim": "The chant confirms to referees that the raider has not inhaled.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi",
+          "rev": 1389897814,
+          "quote": "While raiding, the raider must chant kabaddi (known as \"cant\"), confirming to referees that the raid is completed on a single breath without inhaling."
+        },
+        {
+          "field": "note",
+          "claim": "A raid often lasts a maximum of 30 seconds.",
+          "url": "https://en.wikipedia.org/wiki/Kabaddi",
+          "rev": 1389897814,
+          "quote": "In a single raid, often lasting a maximum 30 seconds"
+        },
+        {
+          "field": "note",
+          "claim": "During the 30-second raid the chant shows the referee the raider is not holding breath.",
+          "url": "https://indianexpress.com/article/blogs/sports-blogs/everything-you-need-to-know-about-kabaddi/",
+          "quote": "when the 30 second raid is in play and shows the referee that the raider is exhaling and not holding his breath"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave2",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "8ffdfbfaca7d9f4c"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave2"
+    }
+  ]
+}
