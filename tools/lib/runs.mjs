@@ -2,7 +2,7 @@
 // bank. Raw agent text (which can include rejected, wrong statements and reference seeds) stays in .runs-raw/, which is
 // never committed; only counts, reasons and verified questions reach the public repo.
 
-import { readFile, writeFile, mkdir, appendFile } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, appendFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { checksum, normText, cyrb53 } from './checks.mjs';
 import { verifyHash, isLive, TIERS } from './question.mjs';
@@ -48,11 +48,53 @@ export function spreadTiers(n, liveByTier) {
   return want;
 }
 
+// What earlier runs did with seeds, from each run's private seed-outcomes.json: seeds already turned into questions,
+// and for each seed the topics that turned it down ('*' for every topic). A seed turned down as the wrong topic may
+// suit another one; one that cannot be sourced, is off limits or quotes lyrics is out everywhere; any other reason
+// (no slot left, too close to another item) leaves it free for a later run.
+export async function seedHistory(root) {
+  const used = new Set();
+  const refused = new Map();
+  let runs = [];
+  try {
+    runs = await readdir(path.join(root, '.runs-raw'));
+  } catch (err) {
+    if (err.code !== 'ENOENT') throw err;
+  }
+  for (const run of runs) {
+    const out = await readJSON(path.join(root, '.runs-raw', run, 'seed-outcomes.json'), null);
+    if (!out) continue;
+    (out.used || []).forEach((id) => used.add(id));
+    for (const s of out.skipped || []) {
+      const scope = /wrong topic/i.test(s.why) ? s.cat : /cannot be sourced|can't be sourced|off.limits|lyric/i.test(s.why) ? '*' : null;
+      if (!scope) continue;
+      if (!refused.has(s.seedId)) refused.set(s.seedId, new Set());
+      refused.get(s.seedId).add(scope);
+    }
+  }
+  return { used, refused };
+}
+
+// The seeds offered to one task: a seed's own topic decides (older seed files list several possible targets instead);
+// used seeds, seeds this topic turned down and seeds already given to another task in this run are left out.
+export function pickSeeds(seeds, catId, history, taken, limit) {
+  const fits = (s) => (s.topic ? s.topic === catId : (s.targets || []).includes(catId));
+  const open = (s) => {
+    const no = history.refused.get(s.seedId);
+    return !history.used.has(s.seedId) && !taken.has(s.seedId) && !(no && (no.has('*') || no.has(catId)));
+  };
+  const picked = seeds.filter((s) => fits(s) && open(s)).slice(0, limit);
+  picked.forEach((s) => taken.add(s.seedId));
+  return picked;
+}
+
 // taskSpecs: [{ cat: 'cricket', mode: 'new' | 'rework', n: 10 }]. fresh: add pointers to recent films and trending pages.
 export async function planRun({ root, runId, taskSpecs, concurrency = 3, today, seedsPath, fresh = false }) {
   const categories = await loadCategories(root);
   const byId = Object.fromEntries(categories.map((c) => [c.id, c]));
   const seeds = seedsPath ? (await readJSON(seedsPath)).seeds : [];
+  const history = await seedHistory(root);
+  const taken = new Set();
   const canaries = (await readJSON(path.join(root, 'pipeline/canaries.json'))).canaries;
   const tasks = [];
   for (const [index, spec] of taskSpecs.entries()) {
@@ -63,7 +105,7 @@ export async function planRun({ root, runId, taskSpecs, concurrency = 3, today, 
     const liveByTier = {};
     for (const q of live) liveByTier[q.tier] = (liveByTier[q.tier] || 0) + 1;
     const taskSeeds = spec.mode === 'rework'
-      ? seeds.filter((s) => s.targets.includes(cat.id) && !s.used).slice(0, spec.n + 4)
+      ? pickSeeds(seeds, cat.id, history, taken, spec.n + 4)
           .map((s) => ({ seedId: s.seedId, prompt: s.prompt, answer: s.answer, note: s.note, hint: s.hint, level: s.level }))
       : [];
     tasks.push({
@@ -171,6 +213,7 @@ export async function ingestRun({ root, runId, result, journalText, today }) {
   const accepted = [];
   const problems = [];
   const outcome = { runId, tasks: [] };
+  const seedOutcomes = { runId, used: [], skipped: [] };
   for (const task of result.tasks || []) {
     const taskOut = { id: task.id, cat: task.cat, accepted: [], rejected: [], dropped: task.dropped || [], skipped: task.skipped || [], canaries: task.canaries };
     for (const a of task.accepted || []) {
@@ -189,6 +232,7 @@ export async function ingestRun({ root, runId, result, journalText, today }) {
       }
       const record = toRecord(item, { cat: task.cat, tier: a.tier, runId, today, stage: a.stage });
       accepted.push(record);
+      if (item.seedId) seedOutcomes.used.push(item.seedId);
       taskOut.accepted.push({ key: a.key, q: item.q, a: item.a });
     }
     for (const r of task.rejected || []) {
@@ -196,12 +240,16 @@ export async function ingestRun({ root, runId, result, journalText, today }) {
       const item = findItem(byLabel, label, r.key) || findItem(byLabel, `write ${task.id}`, r.key);
       taskOut.rejected.push({ key: r.key, reasons: r.reasons, q: item ? item.q : '', a: item ? item.a : '' });
     }
+    for (const s of task.skipped || []) {
+      if (s.ref || s.seedId) seedOutcomes.skipped.push({ seedId: s.ref || s.seedId, cat: task.cat, why: s.why || '' });
+    }
     outcome.tasks.push(taskOut);
   }
   const dir = rawDir(root, runId);
   await mkdir(dir, { recursive: true });
   await writeFile(path.join(dir, 'accepted.json'), stableJSON({ runId, records: accepted }));
   await writeFile(path.join(dir, 'outcome.json'), stableJSON(outcome));
+  await writeFile(path.join(dir, 'seed-outcomes.json'), stableJSON(seedOutcomes));
   return { accepted: accepted.length, problems };
 }
 

@@ -4,7 +4,7 @@ import { mkdtemp, mkdir, copyFile, readFile, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { precheck, judge, checksum, leaks, answersMatch, hostOf, normText } from '../tools/lib/checks.mjs';
-import { readJournal, ingestRun, spreadTiers } from '../tools/lib/runs.mjs';
+import { readJournal, ingestRun, spreadTiers, seedHistory, pickSeeds } from '../tools/lib/runs.mjs';
 import { quoteIn, htmlToText } from '../tools/quotes.mjs';
 import { passages, outline } from '../tools/snip.mjs';
 import { ROOT } from '../tools/bank.mjs';
@@ -171,4 +171,31 @@ test('snip outline lists section headings and the opening', () => {
   const o = outline('Opening line of the test page.\n\n== History ==\nOld days.\n=== Early years ===\nMore.\n');
   assert.deepEqual(o.heads, ['== History ==', '=== Early years ===']);
   assert.match(o.opening, /^Opening line/);
+});
+
+test('seeds: used ones and ones a topic turned down are not offered again, and no seed goes to two tasks', async () => {
+  const root = await mkdtemp(path.join(tmpdir(), 'wot-seeds-'));
+  await mkdir(path.join(root, '.runs-raw/r1'), { recursive: true });
+  await writeFile(path.join(root, '.runs-raw/r1/seed-outcomes.json'), JSON.stringify({
+    used: ['c'],
+    skipped: [
+      { seedId: 'b', cat: 'x', why: 'Wrong topic for this task: a test slogan, not test sport.' },
+      { seedId: 'e', cat: 'y', why: 'Cannot be sourced as written.' },
+      { seedId: 'f', cat: 'x', why: 'The seed is sound but there was no slot for it.' },
+    ],
+  }));
+  const history = await seedHistory(root);
+  const seeds = [
+    { seedId: 'a', topic: 'x' },
+    { seedId: 'b', targets: ['x', 'y'] },
+    { seedId: 'c', topic: 'x' },
+    { seedId: 'd', topic: 'y' },
+    { seedId: 'e', topic: 'x' },
+    { seedId: 'f', topic: 'x' },
+  ];
+  const taken = new Set();
+  assert.deepEqual(pickSeeds(seeds, 'x', history, taken, 10).map((s) => s.seedId), ['a', 'f']);
+  assert.deepEqual(pickSeeds(seeds, 'y', history, taken, 10).map((s) => s.seedId), ['b', 'd']);
+  assert.deepEqual(pickSeeds(seeds, 'x', history, taken, 10).map((s) => s.seedId), []);
+  assert.equal((await seedHistory(path.join(root, 'missing'))).used.size, 0);
 });
