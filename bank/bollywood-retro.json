@@ -1,0 +1,980 @@
+{
+  "category": "bollywood-retro",
+  "next": 11,
+  "questions": [
+    {
+      "id": "bre-0001",
+      "cat": "bollywood-retro",
+      "tier": 1,
+      "format": "qa",
+      "q": "In Sholay, what is the name of the dacoit played by Amjad Khan?",
+      "a": "Gabbar Singh",
+      "alt": [
+        "Gabbar"
+      ],
+      "options": [],
+      "hint": "He terrorises the village of Ramgarh.",
+      "note": "Much of Ramesh Sippy's 1975 film was shot around Ramanagara, a town near Bangalore.",
+      "subjects": [
+        "wd:Q949228",
+        "wd:Q5515286"
+      ],
+      "angle": "villain",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The cast and characters of a released 1975 film are fixed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Sholay is an Indian Hindi-language film (topic fit)",
+          "url": "https://en.wikipedia.org/wiki/Sholay",
+          "rev": 1389126947,
+          "quote": "is a 1975 Indian Hindi-language action-adventure film directed by Ramesh Sippy"
+        },
+        {
+          "field": "q",
+          "claim": "Gabbar Singh is the dacoit leader in Sholay",
+          "url": "https://en.wikipedia.org/wiki/Sholay",
+          "rev": 1389126947,
+          "quote": "to capture the notorious dacoit leader Gabbar Singh"
+        },
+        {
+          "field": "a",
+          "claim": "Amjad Khan plays the bandit Gabbar Singh",
+          "url": "https://en.wikipedia.org/wiki/Sholay",
+          "rev": 1389126947,
+          "quote": "to capture the ruthless bandit Gabbar Singh (Amjad Khan)"
+        },
+        {
+          "field": "hint",
+          "claim": "Gabbar terrorises the village of Ramgarh",
+          "url": "https://en.wikipedia.org/wiki/Sholay",
+          "rev": 1389126947,
+          "quote": "Gabbar has been terrorising the rural village of Ramgarh"
+        },
+        {
+          "field": "note",
+          "claim": "Ramesh Sippy directed Sholay, a 1975 film (year source 1)",
+          "url": "https://en.wikipedia.org/wiki/Sholay",
+          "rev": 1389126947,
+          "quote": "is a 1975 Indian Hindi-language action-adventure film directed by Ramesh Sippy"
+        },
+        {
+          "field": "note",
+          "claim": "Sholay's theatrical release was in 1975 (year source 1, release date)",
+          "url": "https://en.wikipedia.org/wiki/Sholay",
+          "rev": 1389126947,
+          "quote": "Sholay was theatrically released on 15 August 1975."
+        },
+        {
+          "field": "note",
+          "claim": "Sholay reached theatres in 1975 (year source 2)",
+          "url": "https://www.thehindu.com/entertainment/ramesh-sippys-techno-marketing-genius-for-sholay-redefined-indian-cinema/article69978079.ece",
+          "quote": "When Sholay hit theatres on August 15, 1975, it wasn’t just another film"
+        },
+        {
+          "field": "note",
+          "claim": "Much of Sholay was shot at Ramanagara, a town near Bangalore",
+          "url": "https://en.wikipedia.org/wiki/Sholay",
+          "rev": 1389126947,
+          "quote": "Much of Sholay was shot in the rocky terrain of Ramanagara, a town near Bangalore, Karnataka."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "af38b91731f8a66b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "bre-0002",
+      "cat": "bollywood-retro",
+      "tier": 1,
+      "format": "plot",
+      "q": "In this 1987 film, a street violinist who looks after a houseful of orphans finds a device that makes him invisible. He uses it to fight crime and to take on a villain who wants to conquer the country. Name the film.",
+      "a": "Mr. India",
+      "alt": [
+        "Mr India",
+        "Mister India"
+      ],
+      "options": [],
+      "hint": "The villain's catchphrase is 'Mogambo khush hua'.",
+      "note": "Shekhar Kapur directed it, with Anil Kapoor and Sridevi in the lead roles and Amrish Puri as the villain.",
+      "subjects": [
+        "wd:Q4296485"
+      ],
+      "angle": "plot",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The plot, cast and release year of a 1987 film are fixed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The hero is a street violinist who looks after orphaned children in an old house",
+          "url": "https://en.wikipedia.org/wiki/Mr._India_(1987_film)",
+          "rev": 1389126581,
+          "quote": "Arun Verma(the protagonist) is a street violinist and philanthropist who rents an old house that he calls a \"hostel\" to take care of orphaned children"
+        },
+        {
+          "field": "q",
+          "claim": "He finds a device that makes him invisible",
+          "url": "https://en.wikipedia.org/wiki/Mr._India_(1987_film)",
+          "rev": 1389126581,
+          "quote": "Arun enters his father's old laboratory, where he finds the device. He then wears the device and when he activates it, he becomes invisible."
+        },
+        {
+          "field": "q",
+          "claim": "He uses the invisibility to fight crime",
+          "url": "https://en.wikipedia.org/wiki/Mr._India_(1987_film)",
+          "rev": 1389126581,
+          "quote": "Arun decides to use the invisibility to fight crime with another identity and calls himself \"Mr. India\"."
+        },
+        {
+          "field": "q",
+          "claim": "The villain plans to conquer India",
+          "url": "https://en.wikipedia.org/wiki/Mr._India_(1987_film)",
+          "rev": 1389126581,
+          "quote": "Meanwhile, criminal Mogambo (Puri) has plans to conquer India."
+        },
+        {
+          "field": "q",
+          "claim": "Mr. India was released in 1987 (year source 1; a 1961 film shares the title)",
+          "url": "https://en.wikipedia.org/wiki/Mr._India_(1987_film)",
+          "rev": 1389126581,
+          "quote": "Mr. India was released on 29 May 1987."
+        },
+        {
+          "field": "q",
+          "claim": "Mr. India is a 1987 film (year source 2)",
+          "url": "https://www.thehindu.com/entertainment/mr-india-team-relives-gags-and-thrills/article7852001.ece",
+          "quote": "The 1987 film had special effects that were completely captured on camera and no post-production work was done on them."
+        },
+        {
+          "field": "a",
+          "claim": "The film is Mr. India, a Hindi-language film",
+          "url": "https://en.wikipedia.org/wiki/Mr._India_(1987_film)",
+          "rev": 1389126581,
+          "quote": "Mr. India is a 1987 Indian Hindi-language science fiction superhero film directed by Shekhar Kapur"
+        },
+        {
+          "field": "hint",
+          "claim": "The villain Mogambo says 'Mogambo khush hua'",
+          "url": "https://en.wikipedia.org/wiki/Mr._India_(1987_film)",
+          "rev": 1389126581,
+          "quote": "his entire staff is mostly relieved when he says \"Mogambo khush hua\" (Hindi for \"Mogambo is happy\")"
+        },
+        {
+          "field": "note",
+          "claim": "Shekhar Kapur directed the film",
+          "url": "https://en.wikipedia.org/wiki/Mr._India_(1987_film)",
+          "rev": 1389126581,
+          "quote": "Mr. India is a 1987 Indian Hindi-language science fiction superhero film directed by Shekhar Kapur"
+        },
+        {
+          "field": "note",
+          "claim": "Anil Kapoor and Sridevi play the leads and Amrish Puri the villain",
+          "url": "https://en.wikipedia.org/wiki/Mr._India_(1987_film)",
+          "rev": 1389126581,
+          "quote": "Anil Kapoor and Sridevi were cast as the main protagonists, Amrish Puri as the principal antagonist."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "41abed7a1a7bf479"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "bre-0003",
+      "cat": "bollywood-retro",
+      "tier": 2,
+      "format": "qa",
+      "q": "In K. Asif's epic Mughal-e-Azam, which actress played the court dancer Anarkali?",
+      "a": "Madhubala",
+      "alt": [],
+      "options": [],
+      "hint": "She also starred in Howrah Bridge and the comedy Chalti Ka Naam Gaadi.",
+      "note": "Real chains were placed on her for the scenes of Anarkali in prison.",
+      "subjects": [
+        "wd:Q1367294",
+        "wd:Q36881"
+      ],
+      "angle": "cast",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The casting of a released 1960 film is fixed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "K. Asif produced and directed the epic Mughal-e-Azam",
+          "url": "https://en.wikipedia.org/wiki/Mughal-e-Azam",
+          "rev": 1388528381,
+          "quote": "is a 1960 Indian epic historical drama film produced and directed by K. Asif"
+        },
+        {
+          "field": "q",
+          "claim": "Anarkali is a court dancer in the film",
+          "url": "https://en.wikipedia.org/wiki/Mughal-e-Azam",
+          "rev": 1388528381,
+          "quote": "it follows the love affair between Mughal Prince Salim (who went on to become Emperor Jahangir) and Anarkali, a court dancer."
+        },
+        {
+          "field": "q",
+          "claim": "Mughal-e-Azam is a Hindi film (topic fit)",
+          "url": "https://en.wikipedia.org/wiki/Mughal-e-Azam",
+          "rev": 1388528381,
+          "quote": "Mughal-e-Azam was the first black-and-white Hindi film to be fully digitally coloured"
+        },
+        {
+          "field": "a",
+          "claim": "The part of Anarkali went to Madhubala",
+          "url": "https://en.wikipedia.org/wiki/Mughal-e-Azam",
+          "rev": 1388528381,
+          "quote": "The part of Anarkali had first been offered to Nutan, who declined it; Suraiya was considered for the role but eventually it went to Madhubala"
+        },
+        {
+          "field": "hint",
+          "claim": "Madhubala starred in Howrah Bridge and the comedy Chalti Ka Naam Gaadi",
+          "url": "https://en.wikipedia.org/wiki/Madhubala",
+          "rev": 1389516448,
+          "quote": "In 1958, she played a diverse range of roles in the thrillers Kala Pani and Howrah Bridge and the comedy Chalti Ka Naam Gaadi."
+        },
+        {
+          "field": "note",
+          "claim": "Real chains were placed on Madhubala for the imprisoned-Anarkali scenes",
+          "url": "https://en.wikipedia.org/wiki/Mughal-e-Azam",
+          "rev": 1388528381,
+          "quote": "In the scenes involving an imprisoned Anarkali, real chains were placed on Madhubala."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e8e50b98edef18e3"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "bre-0004",
+      "cat": "bollywood-retro",
+      "tier": 2,
+      "format": "qa",
+      "q": "In Deewaar (1975), which actor delivers the line 'Mere paas maa hai'?",
+      "a": "Shashi Kapoor",
+      "alt": [],
+      "options": [],
+      "hint": "His character, Ravi, trains as a policeman and rises to sub-inspector.",
+      "note": "Yash Chopra directed it, and Amitabh Bachchan plays Ravi's brother, Vijay.",
+      "subjects": [
+        "wd:Q787034",
+        "wd:Q379171"
+      ],
+      "angle": "dialogue",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Dialogue and cast of a released 1975 film are fixed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Deewaar is a 1975 Hindi-language film (year source 1; a 2004 film shares the title)",
+          "url": "https://en.wikipedia.org/wiki/Deewaar",
+          "rev": 1389125768,
+          "quote": "is a 1975 Indian Hindi-language action crime film directed by Yash Chopra"
+        },
+        {
+          "field": "q",
+          "claim": "Deewaar was released in 1975 (year source 1, release date)",
+          "url": "https://en.wikipedia.org/wiki/Deewaar",
+          "rev": 1389125768,
+          "quote": "Deewaar was released worldwide on 24 January 1975"
+        },
+        {
+          "field": "q",
+          "claim": "Deewaar is a 1975 film (year source 2)",
+          "url": "https://www.thehindu.com/entertainment/movies/deewaar-at-50-the-stories-behind-the-wall/article69218361.ece",
+          "quote": "Yash Chopra’s 1975 classic is a cultural touchstone that refuses to fade"
+        },
+        {
+          "field": "a",
+          "claim": "Shashi Kapoor delivers the line 'Mere paas maa hai' in Deewaar",
+          "url": "https://en.wikipedia.org/wiki/Deewaar",
+          "rev": 1389125768,
+          "quote": "The most famous example is when Shashi Kapoor delivers the line, \"Mere paas maa hai\" (\"I have mother\")"
+        },
+        {
+          "field": "hint",
+          "claim": "Shashi Kapoor plays Ravi",
+          "url": "https://en.wikipedia.org/wiki/Deewaar",
+          "rev": 1389125768,
+          "quote": "their two young sons Vijay Verma (Amitabh Bachchan) and Ravi Verma (Shashi Kapoor)"
+        },
+        {
+          "field": "hint",
+          "claim": "Ravi goes for police training and becomes a sub-inspector",
+          "url": "https://en.wikipedia.org/wiki/Deewaar",
+          "rev": 1389125768,
+          "quote": "Ravi romances Veera, the daughter of DCP Narang, by whom he is sent for police training and soon earns the rank of Sub-Inspector."
+        },
+        {
+          "field": "note",
+          "claim": "Yash Chopra directed Deewaar",
+          "url": "https://en.wikipedia.org/wiki/Deewaar",
+          "rev": 1389125768,
+          "quote": "is a 1975 Indian Hindi-language action crime film directed by Yash Chopra"
+        },
+        {
+          "field": "note",
+          "claim": "Amitabh Bachchan plays Ravi's brother Vijay",
+          "url": "https://en.wikipedia.org/wiki/Deewaar",
+          "rev": 1389125768,
+          "quote": "their two young sons Vijay Verma (Amitabh Bachchan) and Ravi Verma (Shashi Kapoor)"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "d6e8f48dcc117474"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "bre-0005",
+      "cat": "bollywood-retro",
+      "tier": 3,
+      "format": "qa",
+      "q": "Dev Anand and Waheeda Rehman's film Guide is based on a novel by which Indian author?",
+      "a": "R. K. Narayan",
+      "alt": [
+        "R.K. Narayan",
+        "RK Narayan",
+        "Narayan"
+      ],
+      "options": [],
+      "hint": "His stories are set in the fictional South Indian town of Malgudi.",
+      "note": "Vijay Anand directed it, and Dev Anand plays Raju, a freelance tour guide.",
+      "subjects": [
+        "wd:Q848664",
+        "wd:Q334252"
+      ],
+      "angle": "source novel",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A film's source novel and cast are fixed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Dev Anand co-starred in Guide with Waheeda Rehman",
+          "url": "https://en.wikipedia.org/wiki/Guide_(film)",
+          "rev": 1389538331,
+          "quote": "directed by Vijay Anand and produced by Dev Anand, who co-starred in the film with Waheeda Rehman"
+        },
+        {
+          "field": "q",
+          "claim": "Guide was made in a Hindi version (bilingual film; topic fit)",
+          "url": "https://en.wikipedia.org/wiki/Guide_(film)",
+          "rev": 1389538331,
+          "quote": "Raj Khosla was set to direct the Hindi version, with Waheeda Rehman being the first choice to play the role of Rosie."
+        },
+        {
+          "field": "a",
+          "claim": "Guide is based on R. K. Narayan's novel The Guide",
+          "url": "https://en.wikipedia.org/wiki/Guide_(film)",
+          "rev": 1389538331,
+          "quote": "Based on R. K. Narayan's 1958 novel The Guide, the film narrates the story of Raju (Anand), a freelance tour guide"
+        },
+        {
+          "field": "a",
+          "claim": "R. K. Narayan was an Indian writer",
+          "url": "https://en.wikipedia.org/wiki/R._K._Narayan",
+          "rev": 1388059196,
+          "quote": "was an Indian writer and novelist known for his work set in the fictional South Indian town of Malgudi."
+        },
+        {
+          "field": "hint",
+          "claim": "Narayan's work is set in the fictional South Indian town of Malgudi",
+          "url": "https://en.wikipedia.org/wiki/R._K._Narayan",
+          "rev": 1388059196,
+          "quote": "was an Indian writer and novelist known for his work set in the fictional South Indian town of Malgudi."
+        },
+        {
+          "field": "note",
+          "claim": "Vijay Anand directed Guide",
+          "url": "https://en.wikipedia.org/wiki/Guide_(film)",
+          "rev": 1389538331,
+          "quote": "directed by Vijay Anand and produced by Dev Anand, who co-starred in the film with Waheeda Rehman"
+        },
+        {
+          "field": "note",
+          "claim": "Dev Anand plays Raju, a freelance tour guide",
+          "url": "https://en.wikipedia.org/wiki/Guide_(film)",
+          "rev": 1389538331,
+          "quote": "Based on R. K. Narayan's 1958 novel The Guide, the film narrates the story of Raju (Anand), a freelance tour guide"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "91bceac347293c32"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "bre-0006",
+      "cat": "bollywood-retro",
+      "tier": 4,
+      "format": "plot",
+      "q": "In this 1957 film, a village tonga driver takes up a challenge to race his horse cart against a new bus that is taking away the tonga drivers' livelihood. In time, the villagers help him build a shortcut road for the race. Name the film.",
+      "a": "Naya Daur",
+      "alt": [
+        "Naya Daur (1957)",
+        "Naya Dour"
+      ],
+      "options": [],
+      "hint": "Dilip Kumar and Vyjayanthimala play the leads.",
+      "note": "B. R. Chopra directed and produced it, and O. P. Nayyar composed the songs.",
+      "subjects": [
+        "wd:Q1972481"
+      ],
+      "angle": "plot",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The plot, cast and release year of a 1957 film are fixed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The hero is a tongawala in a poor village",
+          "url": "https://en.wikipedia.org/wiki/Naya_Daur_(1957_film)",
+          "rev": 1388323458,
+          "quote": "The tongawala Shankar and the woodcutter Krishna are best friends in a poor village."
+        },
+        {
+          "field": "q",
+          "claim": "A new bus takes away the tongawalas' livelihood",
+          "url": "https://en.wikipedia.org/wiki/Naya_Daur_(1957_film)",
+          "rev": 1388323458,
+          "quote": "Kundan introduces a bus in the village thus taking away the tongawalas' livelihood."
+        },
+        {
+          "field": "q",
+          "claim": "He is challenged to drive his tonga faster than the bus",
+          "url": "https://en.wikipedia.org/wiki/Naya_Daur_(1957_film)",
+          "rev": 1388323458,
+          "quote": "Kundan, however, tells Shankar that if he can drive his tonga faster than the bus then he will remove the latter."
+        },
+        {
+          "field": "q",
+          "claim": "He plans a shorter road for the race",
+          "url": "https://en.wikipedia.org/wiki/Naya_Daur_(1957_film)",
+          "rev": 1388323458,
+          "quote": "He makes a plan to build a road, which is six miles shorter than the road which leads to the temple."
+        },
+        {
+          "field": "q",
+          "claim": "The villagers together finish building the road",
+          "url": "https://en.wikipedia.org/wiki/Naya_Daur_(1957_film)",
+          "rev": 1388323458,
+          "quote": "The villagers, all together, overcome difficulties along the way and finally finish the building."
+        },
+        {
+          "field": "q",
+          "claim": "The film's highlight is the race between the bus and the tonga (second source)",
+          "url": "https://www.filmfare.com/features/100-filmfare-days-18-naya-daur-6090.html",
+          "quote": "The highlight of the film was the race between the bus and the tonga"
+        },
+        {
+          "field": "q",
+          "claim": "Naya Daur is a 1957 Hindi-language film (year source 1; a 1978 film shares the title)",
+          "url": "https://en.wikipedia.org/wiki/Naya_Daur_(1957_film)",
+          "rev": 1388323458,
+          "quote": "is a 1957 Indian Hindi-language social drama film directed and produced by B. R. Chopra"
+        },
+        {
+          "field": "q",
+          "claim": "Naya Daur's year is 1957 (year source 2)",
+          "url": "https://www.filmfare.com/features/100-filmfare-days-18-naya-daur-6090.html",
+          "quote": "Naya Daur Year: 1957 Director: B R Chopra"
+        },
+        {
+          "field": "q",
+          "claim": "Naya Daur was released in 1957 (year source 3)",
+          "url": "https://www.hindustantimes.com/entertainment/naya-daur-is-a-timeless-masterpiece-vyjanthimala/story-szaTvgfGSAlLM7sYM125WL.html",
+          "quote": "Chopra was known for making progressive films on social issues and this film, released in 1957, focused on the war between the haves and have nots."
+        },
+        {
+          "field": "a",
+          "claim": "The film is Naya Daur",
+          "url": "https://en.wikipedia.org/wiki/Naya_Daur_(1957_film)",
+          "rev": 1388323458,
+          "quote": "is a 1957 Indian Hindi-language social drama film directed and produced by B. R. Chopra"
+        },
+        {
+          "field": "hint",
+          "claim": "Dilip Kumar and Vyjayanthimala play the leads",
+          "url": "https://en.wikipedia.org/wiki/Naya_Daur_(1957_film)",
+          "rev": 1388323458,
+          "quote": "It stars Dilip Kumar, Vyjayanthimala in lead roles"
+        },
+        {
+          "field": "note",
+          "claim": "B. R. Chopra directed and produced the film",
+          "url": "https://en.wikipedia.org/wiki/Naya_Daur_(1957_film)",
+          "rev": 1388323458,
+          "quote": "is a 1957 Indian Hindi-language social drama film directed and produced by B. R. Chopra"
+        },
+        {
+          "field": "note",
+          "claim": "O. P. Nayyar composed the songs",
+          "url": "https://en.wikipedia.org/wiki/Naya_Daur_(1957_film)",
+          "rev": 1388323458,
+          "quote": "All the songs were composed by O. P. Nayyar and the lyrics were penned by Sahir Ludhianvi"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "83c23fdd6e1622ed"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "bre-0007",
+      "cat": "bollywood-retro",
+      "tier": 4,
+      "format": "qa",
+      "q": "As a boy, Aamir Khan appears in the title song of which 1973 Nasir Hussain film?",
+      "a": "Yaadon Ki Baaraat",
+      "alt": [
+        "Yaadon Ki Baarat",
+        "Yadon Ki Baraat",
+        "Yaadon Ki Barat"
+      ],
+      "options": [],
+      "hint": "Brothers separated as children are reunited through a family song.",
+      "note": "Dharmendra, Zeenat Aman and Vijay Arora star, with music by R. D. Burman.",
+      "subjects": [
+        "wd:Q3292224",
+        "wd:Q9557"
+      ],
+      "angle": "child actor",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A past screen appearance and a 1973 release are fixed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Aamir appeared in the title song as a child artist",
+          "url": "https://en.wikipedia.org/wiki/Yaadon_Ki_Baaraat",
+          "rev": 1389127141,
+          "quote": "Aamir, who later went on to become a successful star appeared in the title song as a child artist"
+        },
+        {
+          "field": "a",
+          "claim": "Aamir Khan appeared as a child actor in Nasir Hussain's Yaadon Ki Baaraat",
+          "url": "https://en.wikipedia.org/wiki/Aamir_Khan",
+          "rev": 1389607335,
+          "quote": "Aamir Khan first appeared on screen as a child actor in his uncle Nasir Hussain's film Yaadon Ki Baaraat (1973)."
+        },
+        {
+          "field": "q",
+          "claim": "Nasir Hussain directed the 1973 Hindi-language film (year source 1)",
+          "url": "https://en.wikipedia.org/wiki/Yaadon_Ki_Baaraat",
+          "rev": 1389127141,
+          "quote": "is a 1973 Indian Hindi-language masala film, directed by Nasir Hussain"
+        },
+        {
+          "field": "q",
+          "claim": "The film was released in 1973 (year source 1, release date)",
+          "url": "https://en.wikipedia.org/wiki/Yaadon_Ki_Baaraat",
+          "rev": 1389127141,
+          "quote": "Released on November 09, 1973."
+        },
+        {
+          "field": "q",
+          "claim": "Yaadon Ki Baaraat is a 1973 film (year source 2)",
+          "url": "https://www.thehindu.com/entertainment/movies/with-a-dash-of-masala/article23413336.ece",
+          "quote": "From Yaadon Ki Baaraat (1973) complete with family song and the lovely Zeenat Aman stealing our hearts"
+        },
+        {
+          "field": "hint",
+          "claim": "The boys are separated as children",
+          "url": "https://en.wikipedia.org/wiki/Yaadon_Ki_Baaraat",
+          "rev": 1389127141,
+          "quote": "Shankar manages to catch a train and tries to take Vijay with him but they are separated."
+        },
+        {
+          "field": "hint",
+          "claim": "Singing the family song reunites them",
+          "url": "https://en.wikipedia.org/wiki/Yaadon_Ki_Baaraat",
+          "rev": 1389127141,
+          "quote": "One night Ratan sings 'Yaadon ki Baarat' with his hotel band. Vijay joins him and are reunited."
+        },
+        {
+          "field": "hint",
+          "claim": "They are brothers",
+          "url": "https://en.wikipedia.org/wiki/Yaadon_Ki_Baaraat",
+          "rev": 1389127141,
+          "quote": "Shankar who was also at the hotel recognizes his brothers."
+        },
+        {
+          "field": "hint",
+          "claim": "The film is known for its family song",
+          "url": "https://www.thehindu.com/entertainment/movies/with-a-dash-of-masala/article23413336.ece",
+          "quote": "From Yaadon Ki Baaraat (1973) complete with family song and the lovely Zeenat Aman stealing our hearts"
+        },
+        {
+          "field": "note",
+          "claim": "Dharmendra, Zeenat Aman and Vijay Arora star",
+          "url": "https://en.wikipedia.org/wiki/Yaadon_Ki_Baaraat",
+          "rev": 1389127141,
+          "quote": "starring Dharmendra, Zeenat Aman, Vijay Arora, Tariq Khan, Neetu Singh and Ajit"
+        },
+        {
+          "field": "note",
+          "claim": "R. D. Burman composed the music",
+          "url": "https://en.wikipedia.org/wiki/Yaadon_Ki_Baaraat",
+          "rev": 1389127141,
+          "quote": "The music and soundtrack were composed by R. D. Burman with lyrics by Majrooh Sultanpuri."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "7ebe6eeae0cade1d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "bre-0008",
+      "cat": "bollywood-retro",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Bengali filmmaker wrote the story of Bimal Roy's film Madhumati?",
+      "a": "Ritwik Ghatak",
+      "alt": [
+        "Ghatak"
+      ],
+      "options": [],
+      "hint": "His own films include Meghe Dhaka Tara and Subarnarekha.",
+      "note": "Salil Chowdhury composed the songs, with lyrics by Shailendra.",
+      "subjects": [
+        "wd:Q3764866",
+        "wd:Q55404"
+      ],
+      "angle": "writer",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Writing credits of a released 1958 film are fixed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Madhumati is a Hindi-language film directed by Bimal Roy, story by Ritwik Ghatak",
+          "url": "https://en.wikipedia.org/wiki/Madhumati",
+          "rev": 1389538166,
+          "quote": "is a 1958 Indian Hindi-language paranormal romance film directed and produced by Bimal Roy, with a story and screenplay written by Ritwik Ghatak"
+        },
+        {
+          "field": "a",
+          "claim": "The Bengali filmmaker Ritwik Ghatak wrote Madhumati's story",
+          "url": "https://en.wikipedia.org/wiki/Madhumati",
+          "rev": 1389538166,
+          "quote": "The story of Madhumati was written by the Bengali filmmaker Ritwik Ghatak."
+        },
+        {
+          "field": "hint",
+          "claim": "Ghatak's films include Meghe Dhaka Tara and Subarnarekha",
+          "url": "https://en.wikipedia.org/wiki/Ritwik_Ghatak",
+          "rev": 1385603365,
+          "quote": "He was renowned for his partition trilogy Meghe Dhaka Tara (The Cloud-capped Star), 1960; Komal Gandhar (E Flat), 1961; and Subarnarekha (The Golden Thread), 1962."
+        },
+        {
+          "field": "note",
+          "claim": "Salil Chowdhury composed the songs and Shailendra wrote the lyrics",
+          "url": "https://en.wikipedia.org/wiki/Madhumati",
+          "rev": 1389538166,
+          "quote": "The soundtrack album was composed by Salil Chowdhury and the lyrics were written by Shailendra."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "465b2d71f70e6eb3"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "bre-0009",
+      "cat": "bollywood-retro",
+      "tier": 5,
+      "format": "qa",
+      "q": "K. Balachander's Hindi film Ek Duuje Ke Liye is a remake of which of his own Telugu films?",
+      "a": "Maro Charitra",
+      "alt": [
+        "Maro Charithra"
+      ],
+      "options": [],
+      "hint": "Kamal Haasan and Saritha played the leads in it.",
+      "note": "Rati Agnihotri co-starred in the Hindi film, and S. P. Balasubrahmanyam sang 'Tere Mere Beech Mein'.",
+      "subjects": [
+        "wd:Q1311425",
+        "wd:Q6772265"
+      ],
+      "angle": "remake source",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's source and cast are fixed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Ek Duuje Ke Liye is a Hindi film directed by K. Balachander",
+          "url": "https://en.wikipedia.org/wiki/Ek_Duuje_Ke_Liye",
+          "rev": 1389478451,
+          "quote": "is a 1981 Indian Hindi romantic tragedy film directed by K. Balachander"
+        },
+        {
+          "field": "a",
+          "claim": "It is a remake of Balachander's Telugu film Maro Charitra",
+          "url": "https://en.wikipedia.org/wiki/Ek_Duuje_Ke_Liye",
+          "rev": 1389478451,
+          "quote": "A remake of Balachander's Telugu film Maro Charitra"
+        },
+        {
+          "field": "a",
+          "claim": "Maro Charitra is a Telugu film written and directed by K. Balachander",
+          "url": "https://en.wikipedia.org/wiki/Maro_Charitra",
+          "rev": 1389124216,
+          "quote": "is a 1978 Indian Telugu-language romantic tragedy film written and directed by K. Balachander"
+        },
+        {
+          "field": "hint",
+          "claim": "Maro Charitra stars Kamal Haasan and Saritha in the lead",
+          "url": "https://en.wikipedia.org/wiki/Maro_Charitra",
+          "rev": 1389124216,
+          "quote": "It stars Kamal Haasan and Saritha in the lead with Madhavi appearing in prominent roles."
+        },
+        {
+          "field": "note",
+          "claim": "Rati Agnihotri co-stars in Ek Duuje Ke Liye",
+          "url": "https://en.wikipedia.org/wiki/Ek_Duuje_Ke_Liye",
+          "rev": 1389478451,
+          "quote": "it stars Kamal Haasan, in his Bollywood debut and Rati Agnihotri as a pair of lovers"
+        },
+        {
+          "field": "note",
+          "claim": "S. P. Balasubrahmanyam sang 'Tere Mere Beech Mein'",
+          "url": "https://en.wikipedia.org/wiki/Ek_Duuje_Ke_Liye",
+          "rev": 1389478451,
+          "quote": "particularly the single \"Tere Mere Beech Mein\" sung by S. P. Balasubrahmanyam and penned by Anand Bakshi"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e5ea15a743f097fd"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "bre-0010",
+      "cat": "bollywood-retro",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Subhash Ghai film, starring Rishi Kapoor, features the song 'Om Shanti Om'?",
+      "a": "Karz",
+      "alt": [
+        "Karz (1980)"
+      ],
+      "options": [],
+      "hint": "Himesh Reshammiya starred in a remake of it.",
+      "note": "Kishore Kumar sang 'Om Shanti Om', with music by Laxmikant-Pyarelal and lyrics by Anand Bakshi.",
+      "subjects": [
+        "wd:Q3413565"
+      ],
+      "angle": "song",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's songs, director and cast are fixed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Karz is a Hindi-language film directed by Subhash Ghai starring Rishi Kapoor",
+          "url": "https://en.wikipedia.org/wiki/Karz_(film)",
+          "rev": 1389126304,
+          "quote": "is a 1980 Indian Hindi-language fantasy psychological thriller film directed by Subhash Ghai, starring Rishi Kapoor and Tina Munim in the lead"
+        },
+        {
+          "field": "a",
+          "claim": "'Om Shanti Om' is on the Karz soundtrack",
+          "url": "https://en.wikipedia.org/wiki/Karz_(film)",
+          "rev": 1389126304,
+          "quote": "The soundtrack of the film includes tracks composed by Laxmikant-Pyarelal, with lyrics by Anand Bakshi, who received two Filmfare nominations for the songs, \"Om Shanti Om\" and \"Dard-E-Dil\"."
+        },
+        {
+          "field": "hint",
+          "claim": "Karzzzz, a remake of Karz, stars Himesh Reshammiya",
+          "url": "https://en.wikipedia.org/wiki/Karzzzz",
+          "rev": 1376601564,
+          "quote": "It stars Urmila Matondkar and Himesh Reshammiya. It is a remake of Karz (1980)"
+        },
+        {
+          "field": "note",
+          "claim": "The Karz track list names Kishore Kumar as the singer of 'Om Shanti Om'",
+          "url": "https://en.wikipedia.org/wiki/Karz_(film)",
+          "rev": 1389126304,
+          "quote": "Song Singer 1 \"Om Shanti Om\" Kishore Kumar"
+        },
+        {
+          "field": "note",
+          "claim": "Kishore Kumar sang every Karz song for the hero except Dard-E-Dil, so he sang 'Om Shanti Om'",
+          "url": "https://en.wikipedia.org/wiki/Karz_(film)",
+          "rev": 1389126304,
+          "quote": "Kishore Kumar supplied Monty's singing voice in all of the songs, except \"Dard-E-Dil\" (performed by Mohammed Rafi)."
+        },
+        {
+          "field": "note",
+          "claim": "Laxmikant-Pyarelal composed the Karz songs and Anand Bakshi wrote the lyrics, including those of 'Om Shanti Om'",
+          "url": "https://en.wikipedia.org/wiki/Karz_(film)",
+          "rev": 1389126304,
+          "quote": "The soundtrack of the film includes tracks composed by Laxmikant-Pyarelal, with lyrics by Anand Bakshi, who received two Filmfare nominations for the songs, \"Om Shanti Om\" and \"Dard-E-Dil\"."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "88be8997a20198a3"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    }
+  ]
+}

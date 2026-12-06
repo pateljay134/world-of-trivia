@@ -1,0 +1,1065 @@
+{
+  "category": "myths-epics",
+  "next": 11,
+  "questions": [
+    {
+      "id": "myt-0001",
+      "cat": "myths-epics",
+      "tier": 1,
+      "format": "qa",
+      "q": "In the Mahabharata, Arjuna hears the Bhagavad Gita just before the Kurukshetra war. Who speaks it to him?",
+      "a": "Krishna",
+      "alt": [
+        "Shri Krishna",
+        "Sri Krishna",
+        "Lord Krishna"
+      ],
+      "options": [],
+      "hint": "He is also Arjuna's charioteer.",
+      "note": "In the epic, the counsellor Sanjaya relays this dialogue to the Kuru king Dhritarashtra.",
+      "subjects": [
+        "wd:Q42891",
+        "wd:Q46802",
+        "wd:Q8276"
+      ],
+      "angle": "speaker of the Bhagavad Gita",
+      "time": {
+        "kind": "stable",
+        "why": "A story from a classical text; it does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "In the Mahabharata, the Gita is a dialogue between Krishna and Arjuna just before the Kurukshetra war.",
+          "url": "https://en.wikipedia.org/wiki/Bhagavad_Gita",
+          "rev": 1389024511,
+          "quote": "The Gita is a dialogue between Krishna and Arjuna right before the start of the climactic Kurukshetra War in the Hindu epic Mahabharata."
+        },
+        {
+          "field": "a",
+          "claim": "Krishna is the guide who speaks with Arjuna in the Gita.",
+          "url": "https://en.wikipedia.org/wiki/Bhagavad_Gita",
+          "rev": 1389024511,
+          "quote": "the Bhagavad Gita is set in a framework of dialogue between the Pandava prince Arjuna and his charioteer guide Krishna"
+        },
+        {
+          "field": "hint",
+          "claim": "Krishna is Arjuna's charioteer.",
+          "url": "https://en.wikipedia.org/wiki/Bhagavad_Gita",
+          "rev": 1389024511,
+          "quote": "Krishna, Arjuna's charioteer and guru who was actually an incarnation of Vishnu"
+        },
+        {
+          "field": "note",
+          "claim": "Sanjaya, counsellor of the Kuru king Dhritarashtra, is the secondary narrator.",
+          "url": "https://en.wikipedia.org/wiki/Bhagavad_Gita",
+          "rev": 1389024511,
+          "quote": "Sanjaya, counselor of the Kuru king Dhritarashtra (secondary narrator)"
+        },
+        {
+          "field": "note",
+          "claim": "King Dhritarashtra is Sanjaya's audience.",
+          "url": "https://en.wikipedia.org/wiki/Bhagavad_Gita",
+          "rev": 1389024511,
+          "quote": "Dhritarashtra, Kuru king (Sanjaya's audience) and father of the Kauravas"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "3e81f4c3582b3274"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "myt-0002",
+      "cat": "myths-epics",
+      "tier": 2,
+      "format": "qa",
+      "q": "In the Ramayana, which of Ravana's brothers leaves Lanka to take Rama's side in the war?",
+      "a": "Vibhishana",
+      "alt": [
+        "Vibheeshana",
+        "Vibhishan",
+        "Bibhishan"
+      ],
+      "options": [],
+      "hint": "Rama made him king of Lanka after the war.",
+      "note": "Brahma granted him immortality, and he is counted among the Chiranjivis.",
+      "subjects": [
+        "wd:Q3285505",
+        "wd:Q37293"
+      ],
+      "angle": "brother who changed sides",
+      "time": {
+        "kind": "stable",
+        "why": "A story from a classical text; it does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Vibhishana is Ravana's younger brother in the Ramayana.",
+          "url": "https://en.wikipedia.org/wiki/Vibhishana",
+          "rev": 1387829108,
+          "quote": "is the younger brother of Ravana, the King of Lanka, in the ancient Indian epic Ramayana, and one of the eight Chiranjivis."
+        },
+        {
+          "field": "q",
+          "claim": "He fled Lanka.",
+          "url": "https://en.wikipedia.org/wiki/Vibhishana",
+          "rev": 1387829108,
+          "quote": "Due to Vibhishana's differences with Ravana, and because he was against the act of kidnapping Sita, he fled Lanka."
+        },
+        {
+          "field": "a",
+          "claim": "Vibhishana defected to Rama's side.",
+          "url": "https://en.wikipedia.org/wiki/Vibhishana",
+          "rev": 1387829108,
+          "quote": "Though a rakshasa himself, Vibhishana turned his back on Ravana, and defected to Rama's side, owing to his dharma."
+        },
+        {
+          "field": "hint",
+          "claim": "Rama anointed him king of Lanka after Ravana's death.",
+          "url": "https://en.wikipedia.org/wiki/Vibhishana",
+          "rev": 1387829108,
+          "quote": "Rama accepted Vibhishana's fealty and anointed him the King of Lanka after Ravana's death."
+        },
+        {
+          "field": "note",
+          "claim": "Brahma granted him immortality.",
+          "url": "https://en.wikipedia.org/wiki/Vibhishana",
+          "rev": 1387829108,
+          "quote": "Pleased by his righteousness Brahma gave the boon of immortality."
+        },
+        {
+          "field": "note",
+          "claim": "He is one of the Chiranjivis.",
+          "url": "https://en.wikipedia.org/wiki/Vibhishana",
+          "rev": 1387829108,
+          "quote": "is the younger brother of Ravana, the King of Lanka, in the ancient Indian epic Ramayana, and one of the eight Chiranjivis."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "c8430e8e17bca837"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "myt-0003",
+      "cat": "myths-epics",
+      "tier": 2,
+      "format": "qa",
+      "q": "In the Mahabharata, which archer surrenders his right thumb when Drona asks for it as his teacher's fee?",
+      "a": "Ekalavya",
+      "alt": [
+        "Eklavya"
+      ],
+      "options": [],
+      "hint": "He trained alone in the forest before a clay image of Drona.",
+      "note": "Drona asked for it after Ekalavya's skill alarmed Arjuna; the tale is told in the Adi Parva.",
+      "subjects": [
+        "wd:Q1987473",
+        "wd:Q8276"
+      ],
+      "angle": "thumb given as a teacher's fee",
+      "time": {
+        "kind": "stable",
+        "why": "A story from a classical text; it does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Ekalavya is a character in the Mahabharata.",
+          "url": "https://en.wikipedia.org/wiki/Ekalavya",
+          "rev": 1387949999,
+          "quote": "is a character from the Hindu epic Mahābhārata"
+        },
+        {
+          "field": "q",
+          "claim": "Ekalavya is an archer.",
+          "url": "https://en.wikipedia.org/wiki/Ekalavya",
+          "rev": 1387949999,
+          "quote": "Ekalavya is known for his dedication to archery and devotion to Dronacharya."
+        },
+        {
+          "field": "a",
+          "claim": "Drona demanded Ekalavya's right thumb as his teacher's fee, and Ekalavya gave it.",
+          "url": "https://en.wikipedia.org/wiki/Ekalavya",
+          "rev": 1387949999,
+          "quote": "Dronacharya demands Ekalavya’s right-hand thumb as gurudakshina (teacher’s fee), which Ekalavya willingly gives, diminishing his abilities."
+        },
+        {
+          "field": "a",
+          "claim": "Eklavya is another spelling of the name.",
+          "url": "https://en.wikipedia.org/wiki/Ekalavya",
+          "rev": 1387949999,
+          "quote": "also spelt as Eklavya"
+        },
+        {
+          "field": "hint",
+          "claim": "He trained himself in the forest with a clay statue of Drona as his guide.",
+          "url": "https://en.wikipedia.org/wiki/Ekalavya",
+          "rev": 1387949999,
+          "quote": "Ekalavya trains himself in the forest using a clay statue of the teacher as his guide."
+        },
+        {
+          "field": "note",
+          "claim": "His skill alarmed Arjuna, who complained to Drona.",
+          "url": "https://en.wikipedia.org/wiki/Ekalavya",
+          "rev": 1387949999,
+          "quote": "His exceptional skill attracts the attention of Arjuna, who, feeling threatened, complains to Dronacharya."
+        },
+        {
+          "field": "note",
+          "claim": "The story is told in the Adi Parva of the Mahabharata.",
+          "url": "https://en.wikipedia.org/wiki/Ekalavya",
+          "rev": 1387949999,
+          "quote": "Eklavya's story is first narrated in the Adi Parva, the first book of the Mahabharata"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "7af7676c12f7b3b3"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "myt-0004",
+      "cat": "myths-epics",
+      "tier": 3,
+      "format": "qa",
+      "q": "In Valmiki's Ramayana, which king's austerities make the heavenly river Ganga descend to earth?",
+      "a": "Bhagiratha",
+      "alt": [
+        "Bhagirath",
+        "Bhageeratha"
+      ],
+      "options": [],
+      "hint": "He sought funeral rites for King Sagara's sons.",
+      "note": "In the epic, the sage Vishvamitra tells Rama this story; Ganga's headstream is called the Bhagirathi after the king.",
+      "subjects": [
+        "wd:Q2426607",
+        "wd:Q580113",
+        "wd:Q37293"
+      ],
+      "angle": "king who brought the Ganga to earth",
+      "time": {
+        "kind": "stable",
+        "why": "A story from a classical text; it does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Valmiki's Ramayana depicts Ganga's descent to earth through Bhagiratha's effort.",
+          "url": "https://www.valmikiramayan.net/utf8/baala/sarga43/bala_43_prose.htm",
+          "quote": "Ganga's descent onto earth by the extraordinary effort of Bhageeratha is depicted."
+        },
+        {
+          "field": "q",
+          "claim": "Bhagiratha is a king.",
+          "url": "https://en.wikipedia.org/wiki/Bhagiratha",
+          "rev": 1377987053,
+          "quote": "is a legendary king of the Ikshvaku dynasty in Hindu literature"
+        },
+        {
+          "field": "q",
+          "claim": "As king of Ayodhya he practised austerities to invoke the goddess Ganga.",
+          "url": "https://en.wikipedia.org/wiki/Bhagiratha",
+          "rev": 1377987053,
+          "quote": "who upon his ascension to the throne of Ayodhya, went to practice austerities in the Himalayas, to invoke the goddess Ganga"
+        },
+        {
+          "field": "a",
+          "claim": "Bhagiratha brought the Ganga from heaven to earth by penance.",
+          "url": "https://en.wikipedia.org/wiki/Bhagiratha",
+          "rev": 1377987053,
+          "quote": "He is best known for his legend of bringing the sacred river Ganges, personified as the Hindu river goddess Ganga, from heaven upon the earth, by performing a penance."
+        },
+        {
+          "field": "hint",
+          "claim": "The duty of funeral rites for Sagara's sons passed to Bhagiratha.",
+          "url": "https://en.wikipedia.org/wiki/Bhagiratha",
+          "rev": 1377987053,
+          "quote": "The responsibility of performing the funeral rites of these sons passed down from generation to generation, until it was acquired by Bhagiratha"
+        },
+        {
+          "field": "hint",
+          "claim": "The river's arrival completed the funeral rites of Sagara's sons.",
+          "url": "https://en.wikipedia.org/wiki/Bhagiratha",
+          "rev": 1377987053,
+          "quote": "For Bhagiratha, the river flowed along the plain to Patala, and performed the funeral rites of Sagara’s sons."
+        },
+        {
+          "field": "note",
+          "claim": "Vishvamitra narrates Bhagiratha's effort to bring Ganga to earth.",
+          "url": "https://www.valmikiramayan.net/utf8/baala/sarga43/bala_43_prose.htm",
+          "quote": "Thus Vishvamitra continued his narration about Bhageeratha's effort to bring Ganga to earth."
+        },
+        {
+          "field": "note",
+          "claim": "Vishvamitra tells the story to Rama.",
+          "url": "https://www.valmikiramayan.net/utf8/baala/sarga43/bala_43_prose.htm",
+          "quote": "oh, Rama, of Raghu's dynasty"
+        },
+        {
+          "field": "note",
+          "claim": "The Ganga's headstream is called the Bhagirathi to commemorate him.",
+          "url": "https://en.wikipedia.org/wiki/Bhagiratha",
+          "rev": 1377987053,
+          "quote": "To commemorate his efforts, the head stream of the river is called Bhagirathi by locals, till it meets the Alaknanda river at Devprayag."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "d45276238238d8d3"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "myt-0005",
+      "cat": "myths-epics",
+      "tier": 4,
+      "format": "qa",
+      "q": "In the Mahabharata, which son of Vinata steals the amrita from the gods to free his enslaved mother?",
+      "a": "Garuda",
+      "alt": [
+        "Garud"
+      ],
+      "options": [],
+      "hint": "Vishnu then asks him to become his vehicle.",
+      "note": "His elder brother Aruna became the Sun god's charioteer; Indonesia's national symbol is a form of Garuda.",
+      "subjects": [
+        "wd:Q188676",
+        "wd:Q56421159",
+        "wd:Q8276"
+      ],
+      "angle": "quest for the amrita",
+      "time": {
+        "kind": "stable",
+        "why": "A story from a classical text; it does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Mahabharata gives a detailed tale of Kadru, Vinata's rival co-wife.",
+          "url": "https://en.wikipedia.org/wiki/Kadru",
+          "rev": 1321409515,
+          "quote": "The Hindu epic Mahabharata, which gives a detailed tale about her, recognizes her as one of Kashyapa's many wives."
+        },
+        {
+          "field": "q",
+          "claim": "Garuda is Vinata's younger son.",
+          "url": "https://en.wikipedia.org/wiki/Vinata",
+          "rev": 1286511179,
+          "quote": "She bears him two sons, the elder being Aruna and the younger being Garuda."
+        },
+        {
+          "field": "q",
+          "claim": "Vinata lost a bet and became Kadru's slave.",
+          "url": "https://en.wikipedia.org/wiki/Vinata",
+          "rev": 1286511179,
+          "quote": "Vinatā lost the bet, and became Kadrū’s slave."
+        },
+        {
+          "field": "a",
+          "claim": "The price of his mother's freedom was amrita, which he had to steal from the realm of the gods.",
+          "url": "https://en.wikipedia.org/wiki/Vinata",
+          "rev": 1286511179,
+          "quote": "When he sought an audience with Kadru, he was informed that the price of his mother's freedom was the elixir of immortality, amrita, which he would have to steal from Devaloka."
+        },
+        {
+          "field": "a",
+          "claim": "Garuda fought and defeated the gods, including Indra.",
+          "url": "https://en.wikipedia.org/wiki/Garuda",
+          "rev": 1389747370,
+          "quote": "Garuda waged a war against gods with his extraordinary might and abilities, and defeated all of them, including Indra."
+        },
+        {
+          "field": "a",
+          "claim": "In the Mahabharata's Adi Parva, the son of Vinata takes the amrita and flies off with it.",
+          "url": "https://en.wikisource.org/wiki/The_Mahabharata/Book_1:_Adi_Parva/Section_XXXIII",
+          "quote": "taking up the amrita from the place where it was, rose on his wings with great speed"
+        },
+        {
+          "field": "a",
+          "claim": "Garuda freed Vinata by bringing the amrita.",
+          "url": "https://en.wikipedia.org/wiki/Kadru",
+          "rev": 1321409515,
+          "quote": "She would eventually be freed by Garuda, when he brought Kadru and the nagas a pot of amṛtam, in an episode called the Amṛtakalaśāpaharaṇam."
+        },
+        {
+          "field": "hint",
+          "claim": "The son of Vinata meets Vishnu on his way back.",
+          "url": "https://en.wikisource.org/wiki/The_Mahabharata/Book_1:_Adi_Parva/Section_XXXIII",
+          "quote": "And the son of Vinata then met with Vishnu in his path along the sky."
+        },
+        {
+          "field": "hint",
+          "claim": "Vishnu asks him to become his vehicle.",
+          "url": "https://en.wikisource.org/wiki/The_Mahabharata/Book_1:_Adi_Parva/Section_XXXIII",
+          "quote": "And Vishnu asked the mighty carrier of great weights to become his vehicle."
+        },
+        {
+          "field": "note",
+          "claim": "Aruna is Garuda's elder brother.",
+          "url": "https://en.wikipedia.org/wiki/Vinata",
+          "rev": 1286511179,
+          "quote": "She bears him two sons, the elder being Aruna and the younger being Garuda."
+        },
+        {
+          "field": "note",
+          "claim": "Aruna became the charioteer of the sun god Surya.",
+          "url": "https://en.wikipedia.org/wiki/Garuda",
+          "rev": 1389747370,
+          "quote": "Aruna then left to become the charioteer of Surya, the sun god."
+        },
+        {
+          "field": "note",
+          "claim": "Indonesia's national symbol is a form of Garuda.",
+          "url": "https://en.wikipedia.org/wiki/Garuda",
+          "rev": 1389747370,
+          "quote": "Indonesia uses the Garuda in a form called the Garuda Pancasila as its national symbol."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "00ab3fb45cf7ab58"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "myt-0006",
+      "cat": "myths-epics",
+      "tier": 4,
+      "format": "qa",
+      "q": "In Valmiki's Ramayana, while guarding Vishvamitra's sacrifice, Rama kills Subahu but flings which other rakshasa far into the ocean?",
+      "a": "Maricha",
+      "alt": [
+        "Mareecha",
+        "Maareecha",
+        "Marich"
+      ],
+      "options": [],
+      "hint": "His mother was Tataka.",
+      "note": "Rama's arrow spared his life; later he took the form of a golden deer to help Ravana abduct Sita.",
+      "subjects": [
+        "wd:Q2474456",
+        "wd:Q37293"
+      ],
+      "angle": "rakshasa flung into the ocean",
+      "time": {
+        "kind": "stable",
+        "why": "A story from a classical text; it does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "In Valmiki's Ramayana, Rama and Lakshmana guard Vishvamitra's ritual, which Maricha and Subahu come to disrupt.",
+          "url": "https://www.valmikiramayan.net/utf8/baala/sarga30/bala_30_prose.htm",
+          "quote": "Rama and Lakshmana while safeguarding the ritual of Sage Vishvamitra for six days and nights, on the last night demons named Maareecha and Subaahu come to hinder the ritual."
+        },
+        {
+          "field": "q",
+          "claim": "Rama kills Subahu and strikes Maricha far away.",
+          "url": "https://www.valmikiramayan.net/utf8/baala/sarga30/bala_30_prose.htm",
+          "quote": "Rama acts deftly and hits out Maareecha to a long distance, but kills the other, namely Subaahu."
+        },
+        {
+          "field": "a",
+          "claim": "Rama's Manava missile flings Maricha into the ocean.",
+          "url": "https://www.valmikiramayan.net/utf8/baala/sarga30/bala_30_prose.htm",
+          "quote": "Cleanly hit with that great missile Maanava, demon Maareecha is pitched for a hundred yojana lengths in full, and flung down into an ocean rocking with tidewaters."
+        },
+        {
+          "field": "a",
+          "claim": "Rama's arrow threw Maricha into the ocean.",
+          "url": "https://en.wikipedia.org/wiki/Maricha",
+          "rev": 1387721118,
+          "quote": "The arrow struck Maricha's chest and threw him a hundred leagues away, into the ocean."
+        },
+        {
+          "field": "hint",
+          "claim": "Maricha is a rakshasa whose mother was Tataka.",
+          "url": "https://en.wikipedia.org/wiki/Maricha",
+          "rev": 1387721118,
+          "quote": "Cursed to be a rakshasa along with his mother Tāṭakā and brother Subahu"
+        },
+        {
+          "field": "note",
+          "claim": "The arrow carried him away without taking his life.",
+          "url": "https://www.valmikiramayan.net/utf8/baala/sarga30/bala_30_prose.htm",
+          "quote": "which is taking him away on baffling, but without taking away his life"
+        },
+        {
+          "field": "note",
+          "claim": "Maricha later took the form of a golden deer and helped Ravana abduct Sita.",
+          "url": "https://en.wikipedia.org/wiki/Maricha",
+          "rev": 1387721118,
+          "quote": "Ultimately, Maricha assumed the form of a golden deer and helped Ravana kidnap Sita."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "06904e8cebed50a3"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "myt-0007",
+      "cat": "myths-epics",
+      "tier": 5,
+      "format": "qa",
+      "q": "In the Bhagavata Purana, which god is born on earth as Vidura because of the sage Mandavya's curse?",
+      "a": "Yama",
+      "alt": [
+        "Yamaraja",
+        "Yamraj",
+        "Yamadharmaraja",
+        "Dharmaraja",
+        "Dharma"
+      ],
+      "options": [],
+      "hint": "In the Mahabharata, Savitri follows him to win back her husband's life.",
+      "note": "Yama is also called Dharmaraja, lord of dharma; Vidura is the uncle of both the Pandavas and the Kauravas.",
+      "subjects": [
+        "wd:Q45097",
+        "wd:Q2002511",
+        "wd:Q682958"
+      ],
+      "angle": "god born as Vidura",
+      "time": {
+        "kind": "stable",
+        "why": "A story from a classical text; it does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Bhagavata Purana is also known as the Srimad Bhagavatam.",
+          "url": "https://en.wikipedia.org/wiki/Bhagavata_Purana",
+          "rev": 1389216410,
+          "quote": "also known as the Srimad Bhagavatam"
+        },
+        {
+          "field": "q",
+          "claim": "In the Srimad Bhagavatam, Yama is incarnated as Vidura.",
+          "url": "https://en.wikipedia.org/wiki/Yama",
+          "rev": 1387954087,
+          "quote": "In the third and fourth cantos of the Srimad Bhagavatam, Yama was incarnated as"
+        },
+        {
+          "field": "q",
+          "claim": "This birth as Vidura follows a sage's curse.",
+          "url": "https://en.wikipedia.org/wiki/Yama",
+          "rev": 1387954087,
+          "quote": "called Vidura due to being cursed by a sage for being too harsh in his punishments"
+        },
+        {
+          "field": "a",
+          "claim": "The Bhagavatam says Vidura, cursed by Mandavya, was formerly Yamaraja.",
+          "url": "https://en.wikipedia.org/wiki/Yama",
+          "rev": 1387954087,
+          "quote": "I know that you are now Vidura due to the cursing of Māṇḍavya Muni and that formerly you were King Yamarāja, the great controller of living entities after their death."
+        },
+        {
+          "field": "a",
+          "claim": "Mandavya cursed Yama to be born as a maid's son, Vidura.",
+          "url": "https://en.wikipedia.org/wiki/Vidura",
+          "rev": 1388167203,
+          "quote": "The rishi Mandavya cursed Yama so that he would be born as a maid's son for getting him impaled without a valid reason."
+        },
+        {
+          "field": "a",
+          "claim": "Yama and Dharmadeva are generally treated as the same god, so Dharma is accepted.",
+          "url": "https://en.wikipedia.org/wiki/Yama",
+          "rev": 1387954087,
+          "quote": "Yama and Dharmadeva, the god personifying the concept of Dharma, are generally considered to be one and the same person."
+        },
+        {
+          "field": "hint",
+          "claim": "The Savitri story is an episode of the Mahabharata's Vana Parva.",
+          "url": "https://en.wikipedia.org/wiki/Savitri_and_Satyavan",
+          "rev": 1387752766,
+          "quote": "is an episode from the Indian epic Mahabharata, appearing in the Vana Parva (The Book of the Forest)."
+        },
+        {
+          "field": "hint",
+          "claim": "Savitri followed Yama as he carried her husband's soul away.",
+          "url": "https://en.wikipedia.org/wiki/Savitri_and_Satyavan",
+          "rev": 1387752766,
+          "quote": "Distressed, Savitri followed Yama as he carried her husband's soul away."
+        },
+        {
+          "field": "hint",
+          "claim": "Yama restored Satyavan's life.",
+          "url": "https://en.wikipedia.org/wiki/Savitri_and_Satyavan",
+          "rev": 1387752766,
+          "quote": "Yama, realizing her wisdom and devotion, and trapped by his own promise, relented and restored Satyavan’s life"
+        },
+        {
+          "field": "note",
+          "claim": "Yama is also called Dharmaraja, lord of Dharma.",
+          "url": "https://en.wikipedia.org/wiki/Yama",
+          "rev": 1387954087,
+          "quote": "Yama is also known by many other names, including Kala ('time'), Pashi (one who carries a noose') and Dharmaraja ('lord of Dharma')."
+        },
+        {
+          "field": "note",
+          "claim": "Vidura is the paternal uncle of both the Pandavas and the Kauravas.",
+          "url": "https://en.wikipedia.org/wiki/Vidura",
+          "rev": 1388167203,
+          "quote": "He is described as the prime minister of the Kuru kingdom and is the paternal uncle of both the Pandavas and the Kauravas."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e4e6ea52d8caaf1b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "myt-0008",
+      "cat": "myths-epics",
+      "tier": 1,
+      "format": "qa",
+      "q": "In the Shiva Purana, which goddess creates Ganesha and posts him as her gatekeeper while she bathes?",
+      "a": "Parvati",
+      "alt": [
+        "Parvathi",
+        "Uma",
+        "Gauri"
+      ],
+      "options": [],
+      "hint": "She is Shiva's wife.",
+      "note": "He refused to let Shiva in, and the clash that followed ended with Ganesha getting an elephant's head.",
+      "subjects": [
+        "wd:Q170485",
+        "wd:Q1579"
+      ],
+      "angle": "Ganesha's mother (birth story)",
+      "time": {
+        "kind": "stable",
+        "why": "A story from a classical text; it does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "This chapter of the Shiva Purana (J. L. Shastri's translation) tells the birth of Ganesha.",
+          "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226133.html",
+          "quote": "This page relates “birth of ganesha” as found in the Shiva-purana"
+        },
+        {
+          "field": "q",
+          "claim": "Parvati stations the boy she made at her entrance as her gatekeeper.",
+          "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226133.html",
+          "quote": "She placed him armed with a staff at her entrance as the gatekeeper."
+        },
+        {
+          "field": "q",
+          "claim": "With her son at the doorway, Parvati goes to bathe.",
+          "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226133.html",
+          "quote": "Thus placing her son at the doorway, Pārvatī began to take bath with her friends, unworried."
+        },
+        {
+          "field": "q",
+          "claim": "The gatekeeper is Ganesha.",
+          "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226133.html",
+          "quote": "Not knowing that he was lord Śiva, the consort of Pārvatī, Gaṇeśa said"
+        },
+        {
+          "field": "a",
+          "claim": "In this chapter the goddess creates the boy herself.",
+          "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226133.html",
+          "quote": "Thinking thus the goddess created a person with all the characteristics, out of the dirt"
+        },
+        {
+          "field": "a",
+          "claim": "The goddess who posts her son at the door is Parvati.",
+          "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226133.html",
+          "quote": "Thus placing her son at the doorway, Pārvatī began to take bath with her friends, unworried."
+        },
+        {
+          "field": "a",
+          "claim": "Parvati is also known as Uma and Gauri.",
+          "url": "https://en.wikipedia.org/wiki/Parvati",
+          "rev": 1389611143,
+          "quote": "also known as Uma (Sanskrit: उमा, IAST: Umā) and Gauri"
+        },
+        {
+          "field": "hint",
+          "claim": "Parvati is Shiva's wife.",
+          "url": "https://en.wikipedia.org/wiki/Parvati",
+          "rev": 1389611143,
+          "quote": "As Shiva's wife, Parvati represents the life-affirming, creative force that complements Shiva's austere, world-denying nature"
+        },
+        {
+          "field": "note",
+          "claim": "Ganesha refuses to let Shiva in without his mother's permission.",
+          "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226133.html",
+          "quote": "O sir, without my mother’s permission you shall not go in now."
+        },
+        {
+          "field": "note",
+          "claim": "A clash follows: Ganesha strikes Shiva with his staff.",
+          "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226133.html",
+          "quote": "Thereupon Gaṇeśa beat Śiva with the staff."
+        },
+        {
+          "field": "note",
+          "claim": "The new head they find is that of a single-tusked elephant.",
+          "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226137.html",
+          "quote": "It was a single-tusked elephant that they met."
+        },
+        {
+          "field": "note",
+          "claim": "They fit that head to Ganesha's body.",
+          "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226137.html",
+          "quote": "They took the head and fitted it to the body."
+        },
+        {
+          "field": "note",
+          "claim": "Revived, Ganesha has the face of an elephant.",
+          "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226137.html",
+          "quote": "He had the face of an elephant."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "b60001ce52fbbb9f"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "myt-0009",
+      "cat": "myths-epics",
+      "tier": 2,
+      "format": "qa",
+      "q": "In Valmiki's Ramayana, which king finds the infant Sita in a furrow while ploughing a field?",
+      "a": "Janaka",
+      "alt": [
+        "Janak",
+        "Raja Janak",
+        "Siradhvaja Janaka",
+        "Siradhwaja Janaka"
+      ],
+      "options": [],
+      "hint": "He ruled Videha from its capital, Mithila.",
+      "note": "Janaka was a title of Videha's kings. Sita's father, Siradhvaja Janaka, promised her to Rama if he could string Shiva's bow; Rama strung it and broke it.",
+      "subjects": [
+        "wd:Q1500207",
+        "wd:Q191114",
+        "wd:Q37293"
+      ],
+      "angle": "Sita's father and her birth in the furrow",
+      "time": {
+        "kind": "stable",
+        "why": "A story from a classical text; it does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "In Valmiki's Ramayana, Janaka tells how Sita was born.",
+          "url": "https://www.valmikiramayan.net/utf8/baala/sarga66/bala_66_prose.htm",
+          "quote": "But here Valmiki informs through Janaka about the nature of birth of Seetha, very concisely"
+        },
+        {
+          "field": "q",
+          "claim": "A baby girl rose from the furrow while he ploughed the ritual field.",
+          "url": "https://www.valmikiramayan.net/utf8/baala/sarga66/bala_66_prose.htm",
+          "quote": "when I was ploughing the ritual field then raised by the plough from the furrow is a baby girl"
+        },
+        {
+          "field": "a",
+          "claim": "Janaka found Sita while ploughing.",
+          "url": "https://en.wikipedia.org/wiki/Janaka",
+          "rev": 1388661834,
+          "quote": "According to Ramayana, Janaka and Sunayana found Sita while ploughing as a part of the Haleshthi Yajna and adopted her."
+        },
+        {
+          "field": "a",
+          "claim": "Wikipedia's article on Sita's father spells his name Siradhwaja Janaka.",
+          "url": "https://en.wikipedia.org/wiki/Siradhwaja_Janaka",
+          "rev": 1389324976,
+          "quote": "Siradhwaja Janaka (Sanskrit: सीरध्वज जनक) refers to the father of Goddess Sita and father in law of Lord Rama in the epic Ramayana."
+        },
+        {
+          "field": "hint",
+          "claim": "The Janaka kings ruled Videha from its capital, Mithila.",
+          "url": "https://en.wikipedia.org/wiki/Janaka",
+          "rev": 1388661834,
+          "quote": "was the title adopted by the Kings of Videha, who ruled from its capital, Mithila."
+        },
+        {
+          "field": "note",
+          "claim": "Janaka was a title of the kings of Videha.",
+          "url": "https://en.wikipedia.org/wiki/Janaka",
+          "rev": 1388661834,
+          "quote": "was the title adopted by the Kings of Videha, who ruled from its capital, Mithila."
+        },
+        {
+          "field": "note",
+          "claim": "In the Ramayana, Siradhvaja Janaka is Sita's father.",
+          "url": "https://en.wikipedia.org/wiki/Janaka",
+          "rev": 1388661834,
+          "quote": "In the Hindu itihasa Ramayana, Sīradhvaja Janaka is the father of Sita and Urmila."
+        },
+        {
+          "field": "note",
+          "claim": "In Valmiki's Ramayana, Janaka offers Sita in marriage if Rama can string Shiva's bow.",
+          "url": "https://www.valmikiramayan.net/utf8/baala/sarga66/bala_66_prose.htm",
+          "quote": "Janaka, while narrating its history, makes an offer saying that his daughter Seetha will be given in marriage, if only Rama can string the bowstring of Shiva's bow."
+        },
+        {
+          "field": "note",
+          "claim": "Janaka says he will give his daughter to Rama if Rama strings the bow.",
+          "url": "https://www.valmikiramayan.net/utf8/baala/sarga66/bala_66_prose.htm",
+          "quote": "If Rama strings the bowstring of that bow, oh, sage, I will offer my daughter, whose birth is non-uterine, to Dasharatha's Rama..."
+        },
+        {
+          "field": "note",
+          "claim": "Rama strings the bow.",
+          "url": "https://www.valmikiramayan.net/utf8/baala/sarga67/bala_67_prose.htm",
+          "quote": "that right-minded Rama the legatee of Raghu stringed the bow effortlessly."
+        },
+        {
+          "field": "note",
+          "claim": "Rama breaks the bow.",
+          "url": "https://www.valmikiramayan.net/utf8/baala/sarga67/bala_67_prose.htm",
+          "quote": "that glorious one who is foremost among men, Rama, broke that bow medially."
+        },
+        {
+          "field": "note",
+          "claim": "The bow Rama breaks is Shiva's bow, which he broke while testing its bowstring.",
+          "url": "https://www.valmikiramayan.net/utf8/baala/sarga67/bala_67_prose.htm",
+          "quote": "Rama breaks Shiva's bow when he wanted to examine the tautness of its bowstring."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "13c106fe7749996b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "myt-0010",
+      "cat": "myths-epics",
+      "tier": 2,
+      "format": "qa",
+      "q": "In the Vishnu Purana, gods and demons churn the sea of milk for amrita. Which wish-fulfilling cow rises from it?",
+      "a": "Kamadhenu",
+      "alt": [
+        "Kamdhenu",
+        "Surabhi"
+      ],
+      "options": [],
+      "hint": "Hindu tradition calls her the mother of all cows.",
+      "note": "Elsewhere the Vishnu Purana names Surabhi as a daughter of Daksha; one depiction gives her a woman's head, eagle wings and a peacock's tail.",
+      "subjects": [
+        "wd:Q2361729",
+        "wd:Q606110"
+      ],
+      "angle": "treasure of the churning of the ocean",
+      "time": {
+        "kind": "stable",
+        "why": "A story from a classical text; it does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "In the Vishnu Purana, the gods ally with the demons to obtain the drink of immortality.",
+          "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc115945.html",
+          "quote": "the divinities entered into alliance with the demons, and they jointly undertook the acquirement of the beverage of immortality."
+        },
+        {
+          "field": "q",
+          "claim": "They cast herbs into the sea of milk.",
+          "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc115945.html",
+          "quote": "They collected various kinds of medicinal herbs, and cast them into the sea of milk"
+        },
+        {
+          "field": "q",
+          "claim": "They churn the ocean for amrita, with Mandara as the staff and Vasuki as the rope.",
+          "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc115945.html",
+          "quote": "They then took the mountain Mandara for the staff; the serpent Vāsuki for the cord; and commenced to churn the ocean for the Amrita."
+        },
+        {
+          "field": "q",
+          "claim": "Kamadhenu is a cow of plenty who grants her owner whatever they desire.",
+          "url": "https://en.wikipedia.org/wiki/Kamadhenu",
+          "rev": 1378839399,
+          "quote": "She is a miraculous cow of plenty who provides her owner whatever they desire"
+        },
+        {
+          "field": "a",
+          "claim": "In the Vishnu Purana, the cow Surabhi rises from the churned ocean.",
+          "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc115945.html",
+          "quote": "From the ocean, thus churned by the gods and Dānavas, first uprose the cow Surabhi"
+        },
+        {
+          "field": "a",
+          "claim": "Wilson's notes to this chapter call Surabhi the cow of plenty.",
+          "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc115945.html",
+          "quote": "Surabhi, or the cow of plenty"
+        },
+        {
+          "field": "a",
+          "claim": "Kamadhenu is also known as Surabhi.",
+          "url": "https://en.wikipedia.org/wiki/Kamadhenu",
+          "rev": 1378839399,
+          "quote": "also known as Surabhi"
+        },
+        {
+          "field": "hint",
+          "claim": "Hinduism describes her as the mother of all cows.",
+          "url": "https://en.wikipedia.org/wiki/Kamadhenu",
+          "rev": 1378839399,
+          "quote": "is a divine bovine-goddess described in Hinduism as the mother of all cows."
+        },
+        {
+          "field": "note",
+          "claim": "The Vishnu Purana describes Surabhi as a daughter of Daksha.",
+          "url": "https://en.wikipedia.org/wiki/Kamadhenu",
+          "rev": 1378839399,
+          "quote": "in the Puranas, such as Vishnu Purana and Bhagavata Purana, Surabhi is described as the daughter of Daksha and the wife of Kashyapa"
+        },
+        {
+          "field": "note",
+          "claim": "The Vishnu Purana lists Surabhi among Daksha's daughters who married Kashyapa.",
+          "url": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc115951.html",
+          "quote": "The daughters of Dakṣa who were married to Kaśyapa were Aditi , Diti , Danu , Aṛṣṭā, Surasā , Surabhi"
+        },
+        {
+          "field": "note",
+          "claim": "One depiction gives her a woman's head, eagle wings and a peacock's tail.",
+          "url": "https://en.wikipedia.org/wiki/Kamadhenu",
+          "rev": 1378839399,
+          "quote": "Another representation of Kamadhenu shows her with the body of a white Zebu cow, crowned woman's head, colourful eagle wings and a peacock's tail."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "f6696aca6f83e2f4"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    }
+  ]
+}

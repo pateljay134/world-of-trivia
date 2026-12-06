@@ -1,0 +1,794 @@
+{
+  "category": "emoji-movies",
+  "next": 8,
+  "questions": [
+    {
+      "id": "emo-0001",
+      "cat": "emoji-movies",
+      "tier": 2,
+      "format": "emoji",
+      "q": "Name the Hindi film: 🪖 👨‍👦 👮‍♂️",
+      "a": "Jawan",
+      "alt": [],
+      "options": [],
+      "hint": "It stars Shah Rukh Khan, Nayanthara and Vijay Sethupathi.",
+      "note": "Released in 2023. Jawan means soldier (🪖); Shah Rukh Khan plays an army commando and his lookalike son (👨‍👦), an IPS officer who runs a women's prison (👮‍♂️).",
+      "subjects": [
+        "wd:Q113493289"
+      ],
+      "angle": "emoji: title meaning (soldier) and the father-and-son double role",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The title meaning, cast, plot and 2023 release of a released film cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Jawan is a Hindi-language film.",
+          "url": "https://en.wikipedia.org/wiki/Jawan_(film)",
+          "rev": 1389597250,
+          "quote": "Jawan (transl. Soldier) is a 2023 Indian Hindi-language action thriller film co-written and directed by Atlee"
+        },
+        {
+          "field": "a",
+          "claim": "The title Jawan means soldier.",
+          "url": "https://en.wikipedia.org/wiki/Jawan_(film)",
+          "rev": 1389597250,
+          "quote": "Jawan (transl. Soldier) is a 2023 Indian Hindi-language action thriller film co-written and directed by Atlee"
+        },
+        {
+          "field": "a",
+          "claim": "Shah Rukh Khan plays a father and his lookalike son.",
+          "url": "https://en.wikipedia.org/wiki/Jawan_(film)",
+          "rev": 1389597250,
+          "quote": "It stars Shah Rukh Khan in a dual role as a father and his lookalike son alongside Vijay Sethupathi, Nayanthara, Priyamani, Sanya Malhotra and Sunil Grover"
+        },
+        {
+          "field": "hint",
+          "claim": "The film stars Shah Rukh Khan, Nayanthara and Vijay Sethupathi.",
+          "url": "https://en.wikipedia.org/wiki/Jawan_(film)",
+          "rev": 1389597250,
+          "quote": "It stars Shah Rukh Khan in a dual role as a father and his lookalike son alongside Vijay Sethupathi, Nayanthara, Priyamani, Sanya Malhotra and Sunil Grover"
+        },
+        {
+          "field": "note",
+          "claim": "The film is from 2023.",
+          "url": "https://en.wikipedia.org/wiki/Jawan_(film)",
+          "rev": 1389597250,
+          "quote": "Jawan (transl. Soldier) is a 2023 Indian Hindi-language action thriller film co-written and directed by Atlee"
+        },
+        {
+          "field": "note",
+          "claim": "Second source for the year: released on 7 September 2023.",
+          "url": "https://www.bollywoodhungama.com/movie/jawan/",
+          "quote": "Jawan Release date: 07 September, 2023"
+        },
+        {
+          "field": "note",
+          "claim": "The father, Vikram Rathore, is an army commando.",
+          "url": "https://en.wikipedia.org/wiki/Jawan_(film)",
+          "rev": 1389597250,
+          "quote": "Captain Vikram Rathore, a commando in the Special Ops unit of the Indian Army"
+        },
+        {
+          "field": "note",
+          "claim": "Vikram's wife is Aishwarya.",
+          "url": "https://en.wikipedia.org/wiki/Jawan_(film)",
+          "rev": 1389597250,
+          "quote": "Kalee attacked Vikram and his wife, Aishwarya"
+        },
+        {
+          "field": "note",
+          "claim": "Azad is Aishwarya's child, so Vikram's son.",
+          "url": "https://en.wikipedia.org/wiki/Jawan_(film)",
+          "rev": 1389597250,
+          "quote": "she was pregnant with Azad"
+        },
+        {
+          "field": "note",
+          "claim": "The son, Azad, is an IPS officer and the jailer of a women's prison.",
+          "url": "https://en.wikipedia.org/wiki/Jawan_(film)",
+          "rev": 1389597250,
+          "quote": "Azad, an IPS officer who is the jailer of Belamvada women's prison"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "b2dbe972b8b11bf7"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "emo-0002",
+      "cat": "emoji-movies",
+      "tier": 2,
+      "format": "emoji",
+      "q": "Name the Hindi film: 👩 👻 2️⃣",
+      "a": "Stree 2",
+      "alt": [
+        "Stree 2: Sarkate Ka Aatank"
+      ],
+      "options": [],
+      "hint": "Rajkummar Rao and Shraddha Kapoor star in it.",
+      "note": "Released in 2024. Stree means woman (👩), and in this horror comedy sequel (👻 2️⃣) friends in Chanderi fight Sarkata, a headless ghost.",
+      "subjects": [
+        "wd:Q124254266"
+      ],
+      "angle": "emoji: title meaning (woman) and sequel number",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The title meaning, cast, plot and 2024 release of a released film cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Stree 2 is a Hindi-language film.",
+          "url": "https://en.wikipedia.org/wiki/Stree_2",
+          "rev": 1387758089,
+          "quote": "Stree 2: Sarkate Ka Aatank (transl. The Woman 2: Terror of the Headless) is a 2024 Indian Hindi-language comedy horror film directed by Amar Kaushik"
+        },
+        {
+          "field": "a",
+          "claim": "Stree means woman: the title translates as The Woman 2.",
+          "url": "https://en.wikipedia.org/wiki/Stree_2",
+          "rev": 1387758089,
+          "quote": "Stree 2: Sarkate Ka Aatank (transl. The Woman 2: Terror of the Headless) is a 2024 Indian Hindi-language comedy horror film directed by Amar Kaushik"
+        },
+        {
+          "field": "a",
+          "claim": "It is the sequel to Stree.",
+          "url": "https://en.wikipedia.org/wiki/Stree_2",
+          "rev": 1387758089,
+          "quote": "A sequel to Stree (2018), which spawned the Maddock Horror Comedy Universe"
+        },
+        {
+          "field": "hint",
+          "claim": "Shraddha Kapoor and Rajkummar Rao star in the film.",
+          "url": "https://en.wikipedia.org/wiki/Stree_2",
+          "rev": 1387758089,
+          "quote": "The film stars Shraddha Kapoor, Rajkummar Rao, Pankaj Tripathi, Abhishek Banerjee, and Aparshakti Khurana"
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: Rajkummar Rao and Shraddha Kapoor play the leads.",
+          "url": "https://www.bollywoodhungama.com/movie/stree-2-2/",
+          "quote": "Vicky (Rajkummar Rao) is still waiting for his love interest (Shraddha Kapoor) to return."
+        },
+        {
+          "field": "note",
+          "claim": "It is a 2024 comedy horror film.",
+          "url": "https://en.wikipedia.org/wiki/Stree_2",
+          "rev": 1387758089,
+          "quote": "Stree 2: Sarkate Ka Aatank (transl. The Woman 2: Terror of the Headless) is a 2024 Indian Hindi-language comedy horror film directed by Amar Kaushik"
+        },
+        {
+          "field": "note",
+          "claim": "Second source for the year: released on 15 August 2024.",
+          "url": "https://www.bollywoodhungama.com/movie/stree-2-2/",
+          "quote": "Stree 2 Release date: 15 August, 2024"
+        },
+        {
+          "field": "note",
+          "claim": "Friends in Chanderi must defeat Sarkata, a headless entity.",
+          "url": "https://en.wikipedia.org/wiki/Stree_2",
+          "rev": 1387758089,
+          "quote": "a group of friends who must defeat Sarkata, a headless malevolent entity abducting the women of Chanderi"
+        },
+        {
+          "field": "note",
+          "claim": "Sarkata is a ghost.",
+          "url": "https://en.wikipedia.org/wiki/Stree_2",
+          "rev": 1387758089,
+          "quote": "Sarkata is the malevolent ghost of Chandrabhan"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "3205d7b850a8202c"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "emo-0003",
+      "cat": "emoji-movies",
+      "tier": 3,
+      "format": "emoji",
+      "q": "Name the 2026 Hindi film: 👻 🏚️ 👰",
+      "a": "Bhooth Bangla",
+      "alt": [
+        "Bhoot Bangla"
+      ],
+      "options": [],
+      "hint": "Akshay Kumar stars, and Priyadarshan directed it.",
+      "note": "Released on 17 April 2026. The title means haunted mansion (👻 🏚️), and Arjun restores the family palace for his sister Meera's wedding (👰).",
+      "subjects": [
+        "wd:Q136187174"
+      ],
+      "angle": "emoji: title meaning (haunted mansion) and the wedding plot",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The title meaning, cast, plot and 17 April 2026 release of a released film cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Bhooth Bangla is a 2026 Hindi-language film.",
+          "url": "https://en.wikipedia.org/wiki/Bhooth_Bangla",
+          "rev": 1388662985,
+          "quote": "Bhooth Bangla (transl. Haunted Mansion) is a 2026 Indian Hindi-language horror comedy film directed by Priyadarshan"
+        },
+        {
+          "field": "q",
+          "claim": "Second source for the year: released on 17 April 2026.",
+          "url": "https://www.bollywoodhungama.com/movie/bhooth-bangla/",
+          "quote": "Bhooth Bangla Release date: 17 April, 2026"
+        },
+        {
+          "field": "a",
+          "claim": "The title means Haunted Mansion.",
+          "url": "https://en.wikipedia.org/wiki/Bhooth_Bangla",
+          "rev": 1388662985,
+          "quote": "Bhooth Bangla (transl. Haunted Mansion) is a 2026 Indian Hindi-language horror comedy film directed by Priyadarshan"
+        },
+        {
+          "field": "a",
+          "claim": "Second source: the film is set in a haunted house.",
+          "url": "https://www.bollywoodhungama.com/movie/bhooth-bangla/",
+          "quote": "BHOOTH BANGLA is the story of madness in a haunted house."
+        },
+        {
+          "field": "hint",
+          "claim": "Priyadarshan directed it.",
+          "url": "https://en.wikipedia.org/wiki/Bhooth_Bangla",
+          "rev": 1388662985,
+          "quote": "Bhooth Bangla (transl. Haunted Mansion) is a 2026 Indian Hindi-language horror comedy film directed by Priyadarshan"
+        },
+        {
+          "field": "hint",
+          "claim": "Akshay Kumar heads the cast.",
+          "url": "https://en.wikipedia.org/wiki/Bhooth_Bangla",
+          "rev": 1388662985,
+          "quote": "The film stars Akshay Kumar, Paresh Rawal, Jisshu Sengupta, Mithila Palkar"
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: Akshay Kumar plays the lead, Arjun.",
+          "url": "https://www.bollywoodhungama.com/movie/bhooth-bangla/",
+          "quote": "Arjun Acharya (Akshay Kumar) lives in London with his sister, Meera (Mithila Palkar)"
+        },
+        {
+          "field": "note",
+          "claim": "It was released on 17 April 2026.",
+          "url": "https://en.wikipedia.org/wiki/Bhooth_Bangla",
+          "rev": 1388662985,
+          "quote": "Bhooth Bangla was theatrically released on 17 April 2026."
+        },
+        {
+          "field": "note",
+          "claim": "Second source for the date: 17 April 2026.",
+          "url": "https://www.bollywoodhungama.com/movie/bhooth-bangla/",
+          "quote": "Bhooth Bangla Release date: 17 April, 2026"
+        },
+        {
+          "field": "note",
+          "claim": "Arjun and Meera inherit the family estate.",
+          "url": "https://en.wikipedia.org/wiki/Bhooth_Bangla",
+          "rev": 1388662985,
+          "quote": "leaves the estate to his grandchildren Arjun and Meera"
+        },
+        {
+          "field": "note",
+          "claim": "Arjun restores the palace for Meera's wedding.",
+          "url": "https://en.wikipedia.org/wiki/Bhooth_Bangla",
+          "rev": 1388662985,
+          "quote": "Arjun decides to restore the palace for Meera's wedding."
+        },
+        {
+          "field": "note",
+          "claim": "Meera is Arjun's sister.",
+          "url": "https://www.bollywoodhungama.com/movie/bhooth-bangla/",
+          "quote": "Arjun Acharya (Akshay Kumar) lives in London with his sister, Meera (Mithila Palkar)"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "3eb0a99152178192"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "emo-0004",
+      "cat": "emoji-movies",
+      "tier": 3,
+      "format": "emoji",
+      "q": "Name the Hindi film: 🪐 🎤 ✍️ ❤️",
+      "a": "Saiyaara",
+      "alt": [
+        "Saiyara"
+      ],
+      "options": [],
+      "hint": "Ahaan Panday and Aneet Padda play the lead pair, and Mohit Suri directed it.",
+      "note": "Released in 2025. Saiyaara means planet (🪐), and the story follows a singer (🎤) and a songwriter (✍️) who fall in love (❤️).",
+      "subjects": [
+        "wd:Q135393743"
+      ],
+      "angle": "emoji: title meaning (planet) and the singer-songwriter romance",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The title meaning, cast, plot and 2025 release of a released film cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Saiyaara is a Hindi-language film.",
+          "url": "https://en.wikipedia.org/wiki/Saiyaara_(film)",
+          "rev": 1389748206,
+          "quote": "Saiyaara (transl. Planet) is a 2025 Indian Hindi-language musical romantic drama film directed by Mohit Suri."
+        },
+        {
+          "field": "a",
+          "claim": "The title means planet.",
+          "url": "https://en.wikipedia.org/wiki/Saiyaara_(film)",
+          "rev": 1389748206,
+          "quote": "Saiyaara (transl. Planet) is a 2025 Indian Hindi-language musical romantic drama film directed by Mohit Suri."
+        },
+        {
+          "field": "a",
+          "claim": "The leads play a singer-songwriter duo who fall in love.",
+          "url": "https://en.wikipedia.org/wiki/Saiyaara_(film)",
+          "rev": 1389748206,
+          "quote": "Saiyaara stars debutants Ahaan Panday and Aneet Padda in the lead roles of a singer-songwriter duo who fall in love."
+        },
+        {
+          "field": "hint",
+          "claim": "Ahaan Panday and Aneet Padda play the lead roles.",
+          "url": "https://en.wikipedia.org/wiki/Saiyaara_(film)",
+          "rev": 1389748206,
+          "quote": "Saiyaara stars debutants Ahaan Panday and Aneet Padda in the lead roles of a singer-songwriter duo who fall in love."
+        },
+        {
+          "field": "hint",
+          "claim": "Mohit Suri directed it.",
+          "url": "https://en.wikipedia.org/wiki/Saiyaara_(film)",
+          "rev": 1389748206,
+          "quote": "Saiyaara (transl. Planet) is a 2025 Indian Hindi-language musical romantic drama film directed by Mohit Suri."
+        },
+        {
+          "field": "note",
+          "claim": "The film is from 2025.",
+          "url": "https://en.wikipedia.org/wiki/Saiyaara_(film)",
+          "rev": 1389748206,
+          "quote": "Saiyaara (transl. Planet) is a 2025 Indian Hindi-language musical romantic drama film directed by Mohit Suri."
+        },
+        {
+          "field": "note",
+          "claim": "Second source for the year: released on 18 July 2025.",
+          "url": "https://www.bollywoodhungama.com/movie/saiyaara/",
+          "quote": "Saiyaara Release date: 18 July, 2025"
+        },
+        {
+          "field": "note",
+          "claim": "The hero, Krish, is a singer.",
+          "url": "https://www.bollywoodhungama.com/movie/saiyaara/",
+          "quote": "Krish Kapoor (Ahaan Panday). He's an aspiring singer"
+        },
+        {
+          "field": "note",
+          "claim": "The heroine, Vaani, writes.",
+          "url": "https://www.bollywoodhungama.com/movie/saiyaara/",
+          "quote": "Vaani Batra (Aneet Padda) is a closet poet"
+        },
+        {
+          "field": "note",
+          "claim": "The singer and the songwriter fall in love.",
+          "url": "https://en.wikipedia.org/wiki/Saiyaara_(film)",
+          "rev": 1389748206,
+          "quote": "Saiyaara stars debutants Ahaan Panday and Aneet Padda in the lead roles of a singer-songwriter duo who fall in love."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "1ecce4631a70d62b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "emo-0005",
+      "cat": "emoji-movies",
+      "tier": 3,
+      "format": "emoji",
+      "q": "Name the Hindi film: 🎸 💍 ✈️ 🇨🇿",
+      "a": "Rockstar",
+      "alt": [
+        "Rock Star"
+      ],
+      "options": [],
+      "hint": "A. R. Rahman composed the music, and Imtiaz Ali directed it.",
+      "note": "Released in 2011. Ranbir Kapoor's Janardhan dreams of being a rock star (🎸); Heer marries (💍) and moves to Prague in the Czech Republic (✈️ 🇨🇿), and he follows her there on a Europe tour.",
+      "subjects": [
+        "wd:Q3438002"
+      ],
+      "angle": "emoji: plot (a rock-star dream, Heer's wedding and Prague)",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The plot, crew and 2011 release of a released film cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Rockstar is a Hindi-language film.",
+          "url": "https://en.wikipedia.org/wiki/Rockstar_(2011_film)",
+          "rev": 1389513396,
+          "quote": "Rockstar is a 2011 Indian Hindi-language musical drama film written and directed by Imtiaz Ali"
+        },
+        {
+          "field": "a",
+          "claim": "The hero dreams of becoming a rock star.",
+          "url": "https://www.bollywoodhungama.com/movie/rockstar/",
+          "quote": "he wants to be an iconic rockstar himself"
+        },
+        {
+          "field": "a",
+          "claim": "Heer marries and moves to Prague.",
+          "url": "https://en.wikipedia.org/wiki/Rockstar_(2011_film)",
+          "rev": 1389513396,
+          "quote": "Heer marries Jai in Kashmir, after which the couple moves to Prague."
+        },
+        {
+          "field": "hint",
+          "claim": "A. R. Rahman composed the music.",
+          "url": "https://en.wikipedia.org/wiki/Rockstar_(2011_film)",
+          "rev": 1389513396,
+          "quote": "The film's soundtrack and background score was composed by A. R. Rahman"
+        },
+        {
+          "field": "hint",
+          "claim": "Imtiaz Ali directed it.",
+          "url": "https://en.wikipedia.org/wiki/Rockstar_(2011_film)",
+          "rev": 1389513396,
+          "quote": "Rockstar is a 2011 Indian Hindi-language musical drama film written and directed by Imtiaz Ali"
+        },
+        {
+          "field": "note",
+          "claim": "The film is from 2011.",
+          "url": "https://en.wikipedia.org/wiki/Rockstar_(2011_film)",
+          "rev": 1389513396,
+          "quote": "Rockstar is a 2011 Indian Hindi-language musical drama film written and directed by Imtiaz Ali"
+        },
+        {
+          "field": "note",
+          "claim": "Second source for the year: released on 11 November 2011.",
+          "url": "https://www.bollywoodhungama.com/movie/rockstar/",
+          "quote": "Rockstar Release date: 11 November, 2011"
+        },
+        {
+          "field": "note",
+          "claim": "Ranbir Kapoor plays Janardhan.",
+          "url": "https://www.bollywoodhungama.com/movie/rockstar/",
+          "quote": "Ranbir Kapoor as Janardhan Jakhar/Jordan"
+        },
+        {
+          "field": "note",
+          "claim": "Janardhan wants to be a rock star.",
+          "url": "https://www.bollywoodhungama.com/movie/rockstar/",
+          "quote": "he wants to be an iconic rockstar himself"
+        },
+        {
+          "field": "note",
+          "claim": "Heer marries and the couple moves to Prague.",
+          "url": "https://en.wikipedia.org/wiki/Rockstar_(2011_film)",
+          "rev": 1389513396,
+          "quote": "Heer marries Jai in Kashmir, after which the couple moves to Prague."
+        },
+        {
+          "field": "note",
+          "claim": "Prague is in the Czech Republic.",
+          "url": "https://en.wikipedia.org/wiki/Prague",
+          "rev": 1388963354,
+          "quote": "is the capital and largest city of the Czech Republic"
+        },
+        {
+          "field": "note",
+          "claim": "Artists are sent to Prague for a Europe tour.",
+          "url": "https://en.wikipedia.org/wiki/Rockstar_(2011_film)",
+          "rev": 1389513396,
+          "quote": "Dhingra is sending artists to Prague for a Europe tour"
+        },
+        {
+          "field": "note",
+          "claim": "Janardhan (JJ) joins the tour to reunite with Heer.",
+          "url": "https://en.wikipedia.org/wiki/Rockstar_(2011_film)",
+          "rev": 1389513396,
+          "quote": "JJ volunteers for the tour, hoping to reunite with Heer."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a3e9a8084bc12448"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "emo-0006",
+      "cat": "emoji-movies",
+      "tier": 3,
+      "format": "emoji",
+      "q": "Name the Hindi film: 👨‍👧 🚕 🚽",
+      "a": "Piku",
+      "alt": [],
+      "options": [],
+      "hint": "Deepika Padukone plays the title role, and Shoojit Sircar directed it.",
+      "note": "Released in 2015. Piku and her father Bhashkor (👨‍👧) are driven to Kolkata by taxi-company owner Rana (🚕), while Bhashkor frets about his constipation (🚽).",
+      "subjects": [
+        "wd:Q18703891"
+      ],
+      "angle": "emoji: plot (a father-daughter road trip and the father's constipation)",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The plot, cast and 2015 release of a released film cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Piku is a Hindi-language film.",
+          "url": "https://en.wikipedia.org/wiki/Piku",
+          "rev": 1389729116,
+          "quote": "Piku is a 2015 Indian Hindi-language comedy drama film directed by Shoojit Sircar"
+        },
+        {
+          "field": "a",
+          "claim": "Piku's father is Bhashkor.",
+          "url": "https://en.wikipedia.org/wiki/Piku",
+          "rev": 1389729116,
+          "quote": "her 70-year-old widowed father, Bhashkor Banerjee (Amitabh Bachchan)"
+        },
+        {
+          "field": "a",
+          "claim": "The story includes a road trip to Kolkata.",
+          "url": "https://en.wikipedia.org/wiki/Piku",
+          "rev": 1389729116,
+          "quote": "During the road trip to Kolkata, the group encounters many incidents"
+        },
+        {
+          "field": "hint",
+          "claim": "Deepika Padukone plays the title role, Piku.",
+          "url": "https://en.wikipedia.org/wiki/Piku",
+          "rev": 1389729116,
+          "quote": "The film stars Deepika Padukone in lead role as Piku Banerjee"
+        },
+        {
+          "field": "hint",
+          "claim": "Shoojit Sircar directed it.",
+          "url": "https://en.wikipedia.org/wiki/Piku",
+          "rev": 1389729116,
+          "quote": "Piku is a 2015 Indian Hindi-language comedy drama film directed by Shoojit Sircar"
+        },
+        {
+          "field": "note",
+          "claim": "The film is from 2015.",
+          "url": "https://en.wikipedia.org/wiki/Piku",
+          "rev": 1389729116,
+          "quote": "Piku is a 2015 Indian Hindi-language comedy drama film directed by Shoojit Sircar"
+        },
+        {
+          "field": "note",
+          "claim": "Second source for the year: released on 8 May 2015.",
+          "url": "https://www.bollywoodhungama.com/movie/piku/",
+          "quote": "Piku Release date: 08 May, 2015"
+        },
+        {
+          "field": "note",
+          "claim": "Piku looks after her father.",
+          "url": "https://www.bollywoodhungama.com/movie/piku/",
+          "quote": "her father, who she looks after"
+        },
+        {
+          "field": "note",
+          "claim": "Rana owns a taxi business.",
+          "url": "https://en.wikipedia.org/wiki/Piku",
+          "rev": 1389729116,
+          "quote": "taxi business owner Rana Chaudhary (Irrfan Khan)"
+        },
+        {
+          "field": "note",
+          "claim": "Rana drives the family to Kolkata himself.",
+          "url": "https://en.wikipedia.org/wiki/Piku",
+          "rev": 1389729116,
+          "quote": "Rana personally arrives at their home to take the family to Kolkata himself"
+        },
+        {
+          "field": "note",
+          "claim": "Bhashkor has chronic constipation.",
+          "url": "https://en.wikipedia.org/wiki/Piku",
+          "rev": 1389729116,
+          "quote": "The hypochondriac Bhashkor has problems with chronic constipation"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "c59d66afcb9af80d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "emo-0007",
+      "cat": "emoji-movies",
+      "tier": 5,
+      "format": "emoji",
+      "q": "Name the Hindi film: 😃 ⚠️ 🕵️ 🏖️",
+      "a": "Happy Patel: Khatarnak Jasoos",
+      "alt": [
+        "Happy Patel"
+      ],
+      "options": [],
+      "hint": "Vir Das co-directed it and plays the title role.",
+      "note": "Released in January 2026. The title means Happy Patel: Dangerous Spy (😃 ⚠️ 🕵️), and the rookie spy's mission takes him to Goa (🏖️).",
+      "subjects": [
+        "wd:Q137799437"
+      ],
+      "angle": "emoji: title translation (Happy Patel: Dangerous Spy)",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The title meaning, cast, plot and January 2026 release of a released film cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "It is a Hindi-language film.",
+          "url": "https://en.wikipedia.org/wiki/Happy_Patel:_Khatarnak_Jasoos",
+          "rev": 1387690183,
+          "quote": "Happy Patel: Khatarnak Jasoos (transl. Happy Patel: Dangerous Spy) is a 2026 Indian Hindi-language spy action comedy film directed by Vir Das and Kavi Shastri"
+        },
+        {
+          "field": "a",
+          "claim": "The title translates as Happy Patel: Dangerous Spy.",
+          "url": "https://en.wikipedia.org/wiki/Happy_Patel:_Khatarnak_Jasoos",
+          "rev": 1387690183,
+          "quote": "Happy Patel: Khatarnak Jasoos (transl. Happy Patel: Dangerous Spy) is a 2026 Indian Hindi-language spy action comedy film directed by Vir Das and Kavi Shastri"
+        },
+        {
+          "field": "hint",
+          "claim": "Vir Das co-directed it.",
+          "url": "https://en.wikipedia.org/wiki/Happy_Patel:_Khatarnak_Jasoos",
+          "rev": 1387690183,
+          "quote": "Happy Patel: Khatarnak Jasoos (transl. Happy Patel: Dangerous Spy) is a 2026 Indian Hindi-language spy action comedy film directed by Vir Das and Kavi Shastri"
+        },
+        {
+          "field": "hint",
+          "claim": "Vir Das plays the title character.",
+          "url": "https://en.wikipedia.org/wiki/Happy_Patel:_Khatarnak_Jasoos",
+          "rev": 1387690183,
+          "quote": "The film stars Das as the titular secret agent"
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: Vir Das plays Happy.",
+          "url": "https://www.bollywoodhungama.com/movie/happy-patel-khatarnak-jasoos/",
+          "quote": "Happy Smith Waisley (Vir Das), an expert cook"
+        },
+        {
+          "field": "note",
+          "claim": "It was released in January 2026.",
+          "url": "https://en.wikipedia.org/wiki/Happy_Patel:_Khatarnak_Jasoos",
+          "rev": 1387690183,
+          "quote": "Happy Patel: Khatarnak Jasoos was theatrically released on 16 January 2026."
+        },
+        {
+          "field": "note",
+          "claim": "Second source for the date: 16 January 2026.",
+          "url": "https://www.bollywoodhungama.com/movie/happy-patel-khatarnak-jasoos/",
+          "quote": "Happy Patel: Khatarnak Jasoos Release date: 16 January, 2026"
+        },
+        {
+          "field": "note",
+          "claim": "Happy is a rookie spy.",
+          "url": "https://www.bollywoodhungama.com/movie/happy-patel-khatarnak-jasoos/",
+          "quote": "HAPPY PATEL KHATARNAK JASOOS is the story of a rookie spy."
+        },
+        {
+          "field": "note",
+          "claim": "His mission takes him to Goa.",
+          "url": "https://en.wikipedia.org/wiki/Happy_Patel:_Khatarnak_Jasoos",
+          "rev": 1387690183,
+          "quote": "He is assigned to Goa, on a mission"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "51d9a5209e205720"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    }
+  ]
+}

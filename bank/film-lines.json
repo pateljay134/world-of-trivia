@@ -1,0 +1,872 @@
+{
+  "category": "film-lines",
+  "next": 10,
+  "questions": [
+    {
+      "id": "fln-0001",
+      "cat": "film-lines",
+      "tier": 1,
+      "format": "quote",
+      "q": "Which film is this line from: \"Mhaari chhoriyan chhoron se kam hain ke?\" (Are our girls any less than boys?)",
+      "a": "Dangal",
+      "alt": [],
+      "options": [],
+      "hint": "Fatima Sana Shaikh and Sanya Malhotra play two sisters who train as wrestlers.",
+      "note": "Aamir Khan says it as Mahavir Singh Phogat, a wrestler who trains his daughters, in this 2016 film.",
+      "subjects": [
+        "wd:Q20762668",
+        "wd:Q9557"
+      ],
+      "angle": "film from a line of dialogue",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's dialogue, cast and release year do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The line is a popular dialogue from Dangal",
+          "url": "https://www.wionews.com/sports/mahavir-phogats-response-to-aamirs-dangal-message-for-vinesh-phogat-is-epic-160827",
+          "quote": "Aamir used his popular dialogue – Mhaari chhoriyan chhoron se kam hai ke – from the movie Dangal"
+        },
+        {
+          "field": "a",
+          "claim": "Mahavir Singh Phogat, played by Aamir Khan, says the line in Dangal (source 1)",
+          "url": "https://www.ndtv.com/entertainment/ramayana-has-a-dangal-connection-and-it-is-all-in-one-dialogue-12291734",
+          "quote": "In 2016's Dangal, Aamir Khan's Mahavir Singh Phogat challenged the prevailing mindset around women in wrestling when he told his wife, \"Mhaari chhoriyan chhoron se kam hain ke?\""
+        },
+        {
+          "field": "a",
+          "claim": "The line is from Dangal (source 2)",
+          "url": "https://www.wionews.com/sports/mahavir-phogats-response-to-aamirs-dangal-message-for-vinesh-phogat-is-epic-160827",
+          "quote": "Aamir used his popular dialogue – Mhaari chhoriyan chhoron se kam hai ke – from the movie Dangal"
+        },
+        {
+          "field": "hint",
+          "claim": "Fatima Sana Shaikh and Sanya Malhotra play the two Phogat sisters as adults",
+          "url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+          "rev": 1389804617,
+          "quote": "Fatima Sana Shaikh and Sanya Malhotra portray the adult versions of the two Phogat sisters"
+        },
+        {
+          "field": "hint",
+          "claim": "The sisters are trained as wrestlers by their father",
+          "url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+          "rev": 1389804617,
+          "quote": "The film stars Khan as Mahavir Singh Phogat, a pehlwani amateur wrestler who trains his daughters Geeta Phogat and Babita Kumari to become India's first world-class female wrestlers."
+        },
+        {
+          "field": "note",
+          "claim": "Aamir Khan plays Mahavir Singh Phogat, a wrestler who trains his daughters",
+          "url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+          "rev": 1389804617,
+          "quote": "The film stars Khan as Mahavir Singh Phogat, a pehlwani amateur wrestler who trains his daughters Geeta Phogat and Babita Kumari to become India's first world-class female wrestlers."
+        },
+        {
+          "field": "note",
+          "claim": "Dangal is a 2016 film (source 1)",
+          "url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+          "rev": 1389804617,
+          "quote": "is a 2016 Indian Hindi-language biographical sports drama film directed by Nitesh Tiwari"
+        },
+        {
+          "field": "note",
+          "claim": "Dangal is a 2016 film and Aamir Khan plays Mahavir Singh Phogat (source 2)",
+          "url": "https://www.ndtv.com/entertainment/ramayana-has-a-dangal-connection-and-it-is-all-in-one-dialogue-12291734",
+          "quote": "In 2016's Dangal, Aamir Khan's Mahavir Singh Phogat challenged the prevailing mindset around women in wrestling when he told his wife, \"Mhaari chhoriyan chhoron se kam hain ke?\""
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "90fd9f469292fb1f"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fln-0002",
+      "cat": "film-lines",
+      "tier": 2,
+      "format": "quote",
+      "q": "Which 2010 film is this line from: \"Hum yahan ke Robin Hood hain, Robin Hood Pandey\" (Around here I am Robin Hood, Robin Hood Pandey)?",
+      "a": "Dabangg",
+      "alt": [
+        "Dabang"
+      ],
+      "options": [],
+      "hint": "Sonakshi Sinha plays Rajjo, the girl the hero falls in love with.",
+      "note": "Salman Khan says it as police inspector Chulbul Pandey, a bad cop with a heart of gold.",
+      "subjects": [
+        "wd:Q733065",
+        "wd:Q9543"
+      ],
+      "angle": "film from a line of dialogue",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's dialogue, cast and release year do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Dabangg was released in 2010 (source 1)",
+          "url": "https://www.ndtv.com/blog/salman-khan-s-dabangg-3-10-years-of-box-office-gold-2151711",
+          "quote": "When the film released on September 10, 2010"
+        },
+        {
+          "field": "q",
+          "claim": "Dabangg is a 2010 film (source 2)",
+          "url": "https://en.wikipedia.org/wiki/Dabangg",
+          "rev": 1389617784,
+          "quote": "is a 2010 Indian Hindi-language action comedy film"
+        },
+        {
+          "field": "a",
+          "claim": "The line is one of Dabangg's one-liners",
+          "url": "https://www.ndtv.com/blog/salman-khan-s-dabangg-3-10-years-of-box-office-gold-2151711",
+          "quote": "And then came Dabangg with its cheesy one-liners (\"hum yahan ke Robin Hood hain, Robin Hood Pandey\")"
+        },
+        {
+          "field": "a",
+          "claim": "In Dabangg, Chulbul calls himself Robin Hood Pandey",
+          "url": "https://en.wikipedia.org/wiki/Dabangg",
+          "rev": 1389617784,
+          "quote": "After 21 years, Chulbul becomes a cop and calls himself as Robin Hood Pandey"
+        },
+        {
+          "field": "hint",
+          "claim": "Sonakshi Sinha plays Rajjo",
+          "url": "https://en.wikipedia.org/wiki/Dabangg",
+          "rev": 1389617784,
+          "quote": "Sonakshi Sinha as Rajjo"
+        },
+        {
+          "field": "hint",
+          "claim": "The hero falls in love with Rajjo",
+          "url": "https://en.wikipedia.org/wiki/Dabangg",
+          "rev": 1389617784,
+          "quote": "Chulbul falls in love with a girl named Rajjo"
+        },
+        {
+          "field": "note",
+          "claim": "Salman Khan plays police inspector Chulbul Pandey",
+          "url": "https://en.wikipedia.org/wiki/Dabangg",
+          "rev": 1389617784,
+          "quote": "Salman Khan as Chulbul Pandey, Police Inspector aka Robinhood Pandey"
+        },
+        {
+          "field": "note",
+          "claim": "Chulbul is a bad cop with a heart of gold",
+          "url": "https://www.ndtv.com/blog/salman-khan-s-dabangg-3-10-years-of-box-office-gold-2151711",
+          "quote": "Salman's Chulbul was raw and real, a bad cop with a heart of gold"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "5d3e5d04cb319711"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fln-0003",
+      "cat": "film-lines",
+      "tier": 2,
+      "format": "quote",
+      "q": "Which film is this line from: \"Main apni favourite hoon\" (I am my own favourite)?",
+      "a": "Jab We Met",
+      "alt": [],
+      "options": [],
+      "hint": "Shahid Kapoor plays Aditya, a heartbroken businessman who boards the heroine's train.",
+      "note": "Kareena Kapoor says it as Geet Dhillon in this film written and directed by Imtiaz Ali.",
+      "subjects": [
+        "wd:Q1520721",
+        "wd:Q184885"
+      ],
+      "angle": "film from a line of dialogue",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's dialogue and cast do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "\"Main apni favourite hoon\" is Geet's well-known dialogue",
+          "url": "https://www.ndtv.com/entertainment/kareena-kapoor-doesn-t-want-you-to-forget-this-famous-jab-we-met-dialogue-11877970",
+          "quote": "Kareena Kapoor delighted fans by recreating Geet’s iconic “Main Apni Favourite Hoon” dialogue from Jab We Met"
+        },
+        {
+          "field": "a",
+          "claim": "The line is from Jab We Met (source 1)",
+          "url": "https://www.ndtv.com/entertainment/kareena-kapoor-doesn-t-want-you-to-forget-this-famous-jab-we-met-dialogue-11877970",
+          "quote": "Kareena Kapoor delighted fans by recreating Geet’s iconic “Main Apni Favourite Hoon” dialogue from Jab We Met"
+        },
+        {
+          "field": "a",
+          "claim": "The line is from Jab We Met (source 2)",
+          "url": "https://www.thehansindia.com/cinema/kareena-kapoor-channels-her-inner-geet-in-venice-says-main-apni-favourite-hoon-1105899",
+          "quote": "Kareena Kapoor Khan played the role of Geet in Imtaiz Ali's Jab We Met and her dialogue \"Main apni favourite hoon\" was one of the popular dialogues of the movie."
+        },
+        {
+          "field": "hint",
+          "claim": "Aditya is a heartbroken businessman who boards the train where he meets Geet",
+          "url": "https://en.wikipedia.org/wiki/Jab_We_Met",
+          "rev": 1389126195,
+          "quote": "the film tells the story of Aditya Kashyap, a heartbroken businessman who boards a train, where he meets a talkative Punjabi woman, Geet Dhillon."
+        },
+        {
+          "field": "hint",
+          "claim": "Shahid Kapoor plays Aditya",
+          "url": "https://en.wikipedia.org/wiki/Jab_We_Met",
+          "rev": 1389126195,
+          "quote": "Shahid Kapoor as Aditya Kashyap"
+        },
+        {
+          "field": "note",
+          "claim": "Kareena Kapoor plays Geet Dhillon",
+          "url": "https://en.wikipedia.org/wiki/Jab_We_Met",
+          "rev": 1389126195,
+          "quote": "Kareena Kapoor as Geet Dhillon"
+        },
+        {
+          "field": "note",
+          "claim": "Imtiaz Ali wrote and directed the film",
+          "url": "https://en.wikipedia.org/wiki/Jab_We_Met",
+          "rev": 1389126195,
+          "quote": "written and directed by Imtiaz Ali"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "628837ddd62720d6"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fln-0004",
+      "cat": "film-lines",
+      "tier": 3,
+      "format": "quote",
+      "q": "Which film is this line from: \"Ammi jaan kehti thi, koi dhandha chhota nahi hota\" (Mother used to say that no business is small)?",
+      "a": "Raees",
+      "alt": [],
+      "options": [],
+      "hint": "Nawazuddin Siddiqui plays a police officer, ACP Jaideep Majmudar.",
+      "note": "Shah Rukh Khan says it as Raees Alam in this 2017 film directed by Rahul Dholakia.",
+      "subjects": [
+        "wd:Q19833751",
+        "wd:Q9535"
+      ],
+      "angle": "film from a line of dialogue",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's dialogue, cast and release year do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "English meaning of the line",
+          "url": "https://www.daijiworld.com/news/newsDisplay?newsID=426609",
+          "quote": "Mother used to say that no business is small"
+        },
+        {
+          "field": "a",
+          "claim": "Shah Rukh Khan says the line in the Raees trailer (source 1)",
+          "url": "https://www.daijiworld.com/news/newsDisplay?newsID=426609",
+          "quote": "The trailer starts with Shah Rukh saying: \"Ammi jaan kehti thi koi dhandha chhota nahi hota"
+        },
+        {
+          "field": "a",
+          "claim": "The line is a viral dialogue of Raees (source 2)",
+          "url": "https://www.thequint.com/entertainment/shah-rukh-khan-meets-woman-cab-driver-harpreet-kaur-while-promoting-raees",
+          "quote": "Taking off from an already viral dialogue of the film - \"Koi dhandha chhota nahi hota\""
+        },
+        {
+          "field": "a",
+          "claim": "The film in that article is Raees",
+          "url": "https://www.thequint.com/entertainment/shah-rukh-khan-meets-woman-cab-driver-harpreet-kaur-while-promoting-raees",
+          "quote": "SRK's Red Chillies has hit upon the inspirational road to promote the superstar's upcoming film Raees"
+        },
+        {
+          "field": "hint",
+          "claim": "Nawazuddin Siddiqui plays police officer ACP Jaideep Majmudar",
+          "url": "https://en.wikipedia.org/wiki/Raees_(2017_film)",
+          "rev": 1388152868,
+          "quote": "Nawazuddin Siddiqui as ACP Jaideep Ambalal Majmudar, IPS"
+        },
+        {
+          "field": "note",
+          "claim": "Shah Rukh Khan plays Raees Alam",
+          "url": "https://en.wikipedia.org/wiki/Raees_(2017_film)",
+          "rev": 1388152868,
+          "quote": "Shah Rukh Khan as Raees Alam"
+        },
+        {
+          "field": "note",
+          "claim": "Raees is a 2017 film (source 1)",
+          "url": "https://en.wikipedia.org/wiki/Raees_(2017_film)",
+          "rev": 1388152868,
+          "quote": "is a 2017 Indian Hindi-language"
+        },
+        {
+          "field": "note",
+          "claim": "Raees released in 2017 and was directed by Rahul Dholakia (source 2, producer's page)",
+          "url": "https://www.excelmovies.com/films/raees/",
+          "quote": "25th January 2017 Raees GENRE Action, Drama DIRECTED BY Rahul Dholakia"
+        },
+        {
+          "field": "note",
+          "claim": "Rahul Dholakia directed Raees",
+          "url": "https://www.daijiworld.com/news/newsDisplay?newsID=426609",
+          "quote": "The Rahul Dholakia's directorial"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "f7e95a0e1789870d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fln-0005",
+      "cat": "film-lines",
+      "tier": 3,
+      "format": "quote",
+      "q": "Which film is this line from: \"Teja main hoon, mark idhar hai\" (I am Teja, the mark is here)?",
+      "a": "Andaz Apna Apna",
+      "alt": [
+        "Andaaz Apna Apna"
+      ],
+      "options": [],
+      "hint": "Shakti Kapoor plays Crime Master Gogo in the same film.",
+      "note": "Paresh Rawal says it as Teja, the evil twin of Ram Gopal Bajaj, and plays both brothers.",
+      "subjects": [
+        "wd:Q283481",
+        "wd:Q3123705"
+      ],
+      "angle": "film from a line of dialogue",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's dialogue and cast do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The mark is what tells Teja apart from his twin",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/swaroop-sampat-flaunts-paresh-rawals-iconic-mark-idhar-hai-dialogue-from-salman-khan-aamir-khans-andaz-apna-apna/articleshow/133994600.cms",
+          "quote": "In the scene, the mole and mark on Rawal's character is what sets him apart from his twin brother."
+        },
+        {
+          "field": "a",
+          "claim": "The line comes from Paresh Rawal as Teja in Andaz Apna Apna (source 1)",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/swaroop-sampat-flaunts-paresh-rawals-iconic-mark-idhar-hai-dialogue-from-salman-khan-aamir-khans-andaz-apna-apna/articleshow/133994600.cms",
+          "quote": "For the uninitiated, the dialogue \"Teja main hoon, mark idhar hai\", comes from Paresh Rawal's performance as Teja in the iconic movie 'Andaz Apna Apna'."
+        },
+        {
+          "field": "a",
+          "claim": "It is Teja's best-known dialogue (source 2, an article on an Andaz Apna Apna meme)",
+          "url": "https://www.ndtv.com/entertainment/mask-idhar-hai-mumbai-police-share-rofl-meme-in-andaz-apna-apna-style-2270235",
+          "quote": "Mumbai Police picked Teja's most popular dialogue \"Teja main hoon, mark idhar hai\""
+        },
+        {
+          "field": "a",
+          "claim": "Wikipedia lists the line among the film's popular dialogues",
+          "url": "https://en.wikipedia.org/wiki/Andaz_Apna_Apna",
+          "rev": 1389125429,
+          "quote": "Several dialogues from this film like \"Teja main hu. Mark Idhar hai\", \"Crime Master Gogo, Mogambo ka Bhatija\", \"Do dost ek cup me chai piyenge\" etc., are popular."
+        },
+        {
+          "field": "hint",
+          "claim": "Shakti Kapoor plays Crime Master Gogo in the film",
+          "url": "https://en.wikipedia.org/wiki/Andaz_Apna_Apna",
+          "rev": 1389125429,
+          "quote": "Shakti Kapoor as Crime Master Gogo"
+        },
+        {
+          "field": "note",
+          "claim": "Paresh Rawal plays both Ram Gopal Bajaj and his twin Teja",
+          "url": "https://en.wikipedia.org/wiki/Andaz_Apna_Apna",
+          "rev": 1389125429,
+          "quote": "Paresh Rawal as Ram Gopal Bajaj / Shyam Gopal Bajaj aka Teja (dual role)"
+        },
+        {
+          "field": "note",
+          "claim": "Teja is Ram Gopal's evil twin",
+          "url": "https://en.wikipedia.org/wiki/Andaz_Apna_Apna",
+          "rev": 1389125429,
+          "quote": "Ram Gopal has an evil twin-brother Shyam Gopal \"Teja\" Bajaj"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "afde1665c0b1402d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fln-0006",
+      "cat": "film-lines",
+      "tier": 4,
+      "format": "quote",
+      "q": "Which film is this line from: \"Prem naam hai mera, Prem Chopra\" (Prem is my name, Prem Chopra)?",
+      "a": "Bobby",
+      "alt": [],
+      "options": [],
+      "hint": "Rishi Kapoor and Dimple Kapadia play the teenage lovers.",
+      "note": "Prem Chopra plays a goon who is also named Prem Chopra in Raj Kapoor's 1973 film.",
+      "subjects": [
+        "wd:Q888434",
+        "wd:Q3401588"
+      ],
+      "angle": "film from a line of dialogue",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's dialogue, cast and release year do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Prem Chopra's line comes from Bobby (source 1)",
+          "url": "https://en.wikipedia.org/wiki/Prem_Chopra",
+          "rev": 1386630443,
+          "quote": "His famous dialogue \"Prem naam hai mera, Prem Chopra\" from Bobby became one of the most memorable lines in Hindi film history."
+        },
+        {
+          "field": "a",
+          "claim": "Raj Kapoor gave Prem Chopra the line for Bobby (source 2)",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/prem-chopra-recalls-raj-kapoor-convincing-him-to-do-bobby-over-drinks-says-he-didn-t-register-now-iconic-line-101632379957765.html",
+          "quote": "Prem Chopra recalled his hesitance in playing the villain for Raj Kapoor in the film Bobby, and how the director first relayed the iconic line, ‘Prem naam hai mera, Prem Chopra’"
+        },
+        {
+          "field": "a",
+          "claim": "The famous line is from Bobby (source 3)",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/prem-naam-hai-mera-the-legacy-of-bollywoods-iconic-villain-prem-chopra/articleshow/113595062.cms",
+          "quote": "His famous line from 'Bobby' (1973) made him a household name."
+        },
+        {
+          "field": "hint",
+          "claim": "Rishi Kapoor and Dimple Kapadia are the lead pair",
+          "url": "https://en.wikipedia.org/wiki/Bobby_(1973_film)",
+          "rev": 1389125647,
+          "quote": "The film stars Raj Kapoor's son, Rishi Kapoor, in his first leading role, opposite Dimple Kapadia in her debut role."
+        },
+        {
+          "field": "hint",
+          "claim": "The story is a love story between two teenagers",
+          "url": "https://en.wikipedia.org/wiki/Bobby_(1973_film)",
+          "rev": 1389125647,
+          "quote": "The story is about the love between two Bombay teenagers"
+        },
+        {
+          "field": "note",
+          "claim": "Prem Chopra plays a goon also named Prem Chopra",
+          "url": "https://en.wikipedia.org/wiki/Bobby_(1973_film)",
+          "rev": 1389125647,
+          "quote": "a local greedy goon named Prem Chopra (Prem Chopra)"
+        },
+        {
+          "field": "note",
+          "claim": "Bobby is a 1973 film directed by Raj Kapoor (source 1)",
+          "url": "https://en.wikipedia.org/wiki/Bobby_(1973_film)",
+          "rev": 1389125647,
+          "quote": "Bobby is a 1973 Indian Hindi-language musical romance film, produced and directed by Raj Kapoor"
+        },
+        {
+          "field": "note",
+          "claim": "Bobby is from 1973 and Raj Kapoor cast Prem Chopra (source 2)",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/prem-naam-hai-mera-the-legacy-of-bollywoods-iconic-villain-prem-chopra/articleshow/113595062.cms",
+          "quote": "In 'Bobby' (1973), where Raj Kapoor got him to play a cameo"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e7dc9375362e02f7"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fln-0007",
+      "cat": "film-lines",
+      "tier": 4,
+      "format": "quote",
+      "q": "Which film is this line from: \"Mumbai ka king kaun? Bhiku Mhatre!\" (Who is the king of Mumbai? Bhiku Mhatre!)",
+      "a": "Satya",
+      "alt": [],
+      "options": [],
+      "hint": "Ram Gopal Varma directed this film about the Mumbai underworld.",
+      "note": "Manoj Bajpayee says it as gang boss Bhiku Mhatre in this 1998 film.",
+      "subjects": [
+        "wd:Q7426859",
+        "wd:Q158533"
+      ],
+      "angle": "film from a line of dialogue",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's dialogue, cast and release year do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The line and its English meaning",
+          "url": "https://en.wikipedia.org/wiki/Satya_(1998_film)",
+          "rev": 1388001204,
+          "quote": "His performance as Bhiku Mhatre (with his line, \"Mumbai ka king kaun? Bhiku Mhatre\"; \"Who is king of Mumbai? Bhiku Mhatre\") is considered one of the most memorable in Hindi cinema."
+        },
+        {
+          "field": "a",
+          "claim": "Bhiku Mhatre's line is from Satya (source 1, the film's article)",
+          "url": "https://en.wikipedia.org/wiki/Satya_(1998_film)",
+          "rev": 1388001204,
+          "quote": "His performance as Bhiku Mhatre (with his line, \"Mumbai ka king kaun? Bhiku Mhatre\"; \"Who is king of Mumbai? Bhiku Mhatre\") is considered one of the most memorable in Hindi cinema."
+        },
+        {
+          "field": "a",
+          "claim": "Manoj Bajpayee made his name with this punchline (source 2)",
+          "url": "https://www.timesnownews.com/entertainment-news/bollywood/manoj-bajpayee-goes-mumbai-ka-king-kaun-as-he-celebrates-satya-26-years-with-new-post-article-111492629",
+          "quote": "Mumbai ka King Kaun? Bhiku Mhatre!\" Manoj stormed the scene of the Hindi film industry with this punchline."
+        },
+        {
+          "field": "a",
+          "claim": "The article is about the film Satya",
+          "url": "https://www.timesnownews.com/entertainment-news/bollywood/manoj-bajpayee-goes-mumbai-ka-king-kaun-as-he-celebrates-satya-26-years-with-new-post-article-111492629",
+          "quote": "Actor Manoj Bajpayee walks down memory lane as he celebrates 26 years of crime-drama Satya"
+        },
+        {
+          "field": "hint",
+          "claim": "Ram Gopal Varma directed Satya, a film about Mumbai crime",
+          "url": "https://www.mid-day.com/entertainment/bollywood-news/article/mumbai-ka-king-kaun-manoj-bajpayee-celebrates-25-years-of-satya-with-throwback-video-23295726",
+          "quote": "Directed by Ram Gopal Varma, Satya was a gritty, raw take on the underbelly of the Mumbai crime scene."
+        },
+        {
+          "field": "hint",
+          "claim": "The story is set in the Mumbai underworld",
+          "url": "https://en.wikipedia.org/wiki/Satya_(1998_film)",
+          "rev": 1388001204,
+          "quote": "befriends Bhiku Mhatre (Bajpayee) and is drawn into the Mumbai underworld"
+        },
+        {
+          "field": "note",
+          "claim": "Manoj Bajpayee plays Bhiku Mhatre in the 1998 film Satya (source 1)",
+          "url": "https://www.mid-day.com/entertainment/bollywood-news/article/mumbai-ka-king-kaun-manoj-bajpayee-celebrates-25-years-of-satya-with-throwback-video-23295726",
+          "quote": "One of the most iconic roles in Manoj Bajpayee's career is that of Bhiku Mhatre in the 1998 film Satya."
+        },
+        {
+          "field": "note",
+          "claim": "Bhiku Mhatre is a gang boss",
+          "url": "https://en.wikipedia.org/wiki/Satya_(1998_film)",
+          "rev": 1388001204,
+          "quote": "on the orders of their syndicate boss, Bhiku Mhatre"
+        },
+        {
+          "field": "note",
+          "claim": "Satya is a 1998 film (source 2)",
+          "url": "https://en.wikipedia.org/wiki/Satya_(1998_film)",
+          "rev": 1388001204,
+          "quote": "Satya is a 1998 Indian Hindi-language crime film"
+        },
+        {
+          "field": "note",
+          "claim": "Satya was released in 1998 (source 3)",
+          "url": "https://www.timesnownews.com/entertainment-news/bollywood/manoj-bajpayee-goes-mumbai-ka-king-kaun-as-he-celebrates-satya-26-years-with-new-post-article-111492629",
+          "quote": "the film was released in the year 1998"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "f5399a8c57d90662"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fln-0008",
+      "cat": "film-lines",
+      "tier": 5,
+      "format": "quote",
+      "q": "Which film is this line from: \"Aapke paon dekhe, bahut haseen hain. Inhein zameen par mat utariyega, maile ho jaayenge\" (I saw your feet; they are really beautiful. Do not step on the ground, or they will get dirty)?",
+      "a": "Pakeezah",
+      "alt": [
+        "Pakeeza",
+        "Pakiza"
+      ],
+      "options": [],
+      "hint": "Meena Kumari plays Sahibjaan in this film directed by Kamal Amrohi.",
+      "note": "Raaj Kumar, as Salim, leaves these words in a note at the sleeping Sahibjaan's feet on a train.",
+      "subjects": [
+        "wd:Q851395",
+        "wd:Q3763980"
+      ],
+      "angle": "film from a line of dialogue",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's dialogue and cast do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "English meaning of the line, which became popular",
+          "url": "https://en.wikipedia.org/wiki/Pakeezah",
+          "rev": 1388045391,
+          "quote": "(\"I saw your feet. They are really beautiful. Please do not step on the ground ... avoid making them dirty\") attained popularity among the audience"
+        },
+        {
+          "field": "a",
+          "claim": "Salim writes the line in Pakeezah (source 1)",
+          "url": "https://en.wikipedia.org/wiki/Pakeezah",
+          "rev": 1388045391,
+          "quote": "Salim enters her compartment and is amazed by her feet, placing a note there saying, \"Aapke paon dekhe, bahut haseen hain. Inhein zameen par mat utariyega... maile ho jaayenge\""
+        },
+        {
+          "field": "a",
+          "claim": "The music label lists the line as Raaj Kumar's track on the Pakeezah album (source 2)",
+          "url": "https://www.saregama.com/song/aapke-paon-dekhe-bahut-haseen-hai_121353",
+          "quote": "Aapke Paon Dekhe Bahut Haseen Hai Song Album : Pakeezah Singer : Raaj Kumar"
+        },
+        {
+          "field": "hint",
+          "claim": "Meena Kumari plays Sahibjaan",
+          "url": "https://en.wikipedia.org/wiki/Pakeezah",
+          "rev": 1388045391,
+          "quote": "Meena Kumari as Nargis/Sahibjaan"
+        },
+        {
+          "field": "hint",
+          "claim": "Kamal Amrohi directed the film",
+          "url": "https://en.wikipedia.org/wiki/Pakeezah",
+          "rev": 1388045391,
+          "quote": "Directed by Kamal Amrohi"
+        },
+        {
+          "field": "note",
+          "claim": "Salim leaves the note at the sleeping Sahibjaan's feet on a train",
+          "url": "https://en.wikipedia.org/wiki/Pakeezah",
+          "rev": 1388045391,
+          "quote": "Salim and Sahibjaan meet in their respective railway journeys when Sahibjaan is sleeping and Salim enters her compartment and is amazed by her feet, placing a note there saying"
+        },
+        {
+          "field": "note",
+          "claim": "Raaj Kumar plays Salim",
+          "url": "https://en.wikipedia.org/wiki/Pakeezah",
+          "rev": 1388045391,
+          "quote": "Raaj Kumar as Salim Ahmed Khan"
+        },
+        {
+          "field": "note",
+          "claim": "Raaj Kumar voices the line",
+          "url": "https://www.saregama.com/song/aapke-paon-dekhe-bahut-haseen-hai_121353",
+          "quote": "Aapke Paon Dekhe Bahut Haseen Hai Song Album : Pakeezah Singer : Raaj Kumar"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "131a113df3922c76"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fln-0009",
+      "cat": "film-lines",
+      "tier": 5,
+      "format": "quote",
+      "q": "Which film is this line from: \"Writer baap hota hai\" (The writer is the boss)?",
+      "a": "Superboys of Malegaon",
+      "alt": [
+        "Superboys"
+      ],
+      "options": [],
+      "hint": "It is based on Nasir Shaikh, who made low-budget spoofs of popular films with friends in his small town.",
+      "note": "Vineet Kumar Singh says it as Farogh, a struggling writer, and he improvised the line.",
+      "subjects": [
+        "wd:Q127506216",
+        "wd:Q16832545"
+      ],
+      "angle": "film from a line of dialogue",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's dialogue and cast do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "English meaning of the line",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/superboys-of-malegaon-is-about-the-power-of-cinema-reema-kagti-9865827/",
+          "quote": "With the line — ‘Writer baap hota hai (writer is the boss)’"
+        },
+        {
+          "field": "a",
+          "claim": "The line is a dialogue from Superboys of Malegaon (source 1)",
+          "url": "https://www.bollywoodhungama.com/news/features/varun-grover-writer-baap-hota-hai-dialogue-superboys-malegaon-not-true-yet/",
+          "quote": "Varun Grover on “Writer baap hota hai” dialogue from Superboys Of Malegaon"
+        },
+        {
+          "field": "a",
+          "claim": "Vineet's character says the line in the Superboys of Malegaon trailer (source 2)",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/superboys-of-malegaon-writer-varun-grover-addresses-the-writer-baap-hai-dialogue-from-the-trailer-salim-and-javed-redefined-industry-norms/articleshow/118185427.cms",
+          "quote": "Referring to a particular line from the trailer, where Vineet's character states, \"Writer Baap Hota Hai,\""
+        },
+        {
+          "field": "a",
+          "claim": "The scene is in Superboys of Malegaon (source 3)",
+          "url": "https://www.filmfare.com/news/bollywood/how-vineet-kumar-singh-improvised-a-key-dialogue-in-superboys-of-malegaon-71677.html",
+          "quote": "The 'writer baap hota hai' scene was already beautifully written, and it is an important one too."
+        },
+        {
+          "field": "hint",
+          "claim": "The film is based on Nasir Shaikh and other amateur filmmakers in a small town",
+          "url": "https://en.wikipedia.org/wiki/Superboys_of_Malegaon",
+          "rev": 1387772366,
+          "quote": "it is based on the life of Nasir Shaikh and other amateur filmmakers in the small town of Malegaon"
+        },
+        {
+          "field": "hint",
+          "claim": "Nasir and his friends made low-budget spoofs of popular films",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/superboys-of-malegaon-is-about-the-power-of-cinema-reema-kagti-9865827/",
+          "quote": "Nasir with his crew of cinema-loving locals, made low-budget parodies of popular films that found love and success."
+        },
+        {
+          "field": "note",
+          "claim": "Vineet Kumar Singh plays Farogh, a struggling writer",
+          "url": "https://www.filmfare.com/news/bollywood/how-vineet-kumar-singh-improvised-a-key-dialogue-in-superboys-of-malegaon-71677.html",
+          "quote": "The film will see the actor play Farogh, a struggling writer trying to make a DIY film with his friends."
+        },
+        {
+          "field": "note",
+          "claim": "Cast listing: Vineet Kumar Singh as Farogh",
+          "url": "https://en.wikipedia.org/wiki/Superboys_of_Malegaon",
+          "rev": 1387772366,
+          "quote": "Vineet Kumar Singh as Farogh"
+        },
+        {
+          "field": "note",
+          "claim": "Vineet Kumar Singh improvised the line (actor's account)",
+          "url": "https://www.filmfare.com/news/bollywood/how-vineet-kumar-singh-improvised-a-key-dialogue-in-superboys-of-malegaon-71677.html",
+          "quote": "But that particular line just flowed naturally when I delivered it."
+        },
+        {
+          "field": "note",
+          "claim": "Vineet Kumar Singh improvised the line (director's account)",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/superboys-of-malegaon-is-about-the-power-of-cinema-reema-kagti-9865827/",
+          "quote": "When we were improvising, Vineet Kumar Singh (who plays a writer in the film) said the line."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "ad9bc6f7eb8ac739"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "cat": "famous-indians",
+  "count": 8,
+  "questions": [
+    {
+      "id": "fin-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "At the 2020 Tokyo Olympics, which javelin thrower won India's first Olympic gold medal in athletics?",
+      "a": "Neeraj Chopra",
+      "alt": [
+        "Neeraj"
+      ],
+      "hint": "He followed it with a silver medal at the 2024 Olympics.",
+      "note": "His winning throw of 87.58 metres came on 7 August 2021; India marks that date as National Javelin Day.",
+      "subjects": [
+        "wd:Q24955843"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Neeraj_Chopra"
+    },
+    {
+      "id": "fin-0002",
+      "tier": 2,
+      "format": "qa",
+      "q": "In 1984, who became the first Indian to travel into space?",
+      "a": "Rakesh Sharma",
+      "alt": [
+        "Wing Commander Rakesh Sharma"
+      ],
+      "hint": "He was a pilot in the Indian Air Force.",
+      "note": "He flew aboard the Soviet spacecraft Soyuz T-11. Asked how India looked from space, he famously replied 'Saare jahan se achcha'.",
+      "subjects": [
+        "wd:Q325205"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.thehindu.com/features/metroplus/The-down-to-earth-Rakesh-Sharma/article16363952.ece"
+    },
+    {
+      "id": "fin-0003",
+      "tier": 3,
+      "format": "qa",
+      "q": "Widely regarded as India's first female teacher, which reformer opened a school for girls in Pune in 1848?",
+      "a": "Savitribai Phule",
+      "alt": [
+        "Savitribai",
+        "Savitri Bai Phule"
+      ],
+      "hint": "The University of Pune was renamed in her honour.",
+      "note": "She opened the school at Bhide Wada with her husband Jyotirao Phule and Sagunabai Kshirsagar.",
+      "subjects": [
+        "wd:Q2645692"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.hindustantimes.com/ht-school/savitribai-phule-india-s-first-female-teacher/story-uEto1oUyhgcftvyuzD8waO.html"
+    },
+    {
+      "id": "fin-0004",
+      "tier": 4,
+      "format": "qa",
+      "q": "Who became the first Indian to win an Academy Award?",
+      "a": "Bhanu Athaiya",
+      "alt": [
+        "Bhanu Rajopadhye"
+      ],
+      "hint": "She won it for designing costumes for Richard Attenborough's film Gandhi.",
+      "note": "She shared the Best Costume Design award with John Mollo, and dressed Hindi films for directors such as Guru Dutt, Yash Chopra and Raj Kapoor.",
+      "subjects": [
+        "wd:Q539765"
+      ],
+      "added": "2026-12-06",
+      "src": "https://indianexpress.com/article/entertainment/bollywood/costume-designer-bhanu-athaiya-passes-away-6740971/"
+    },
+    {
+      "id": "fin-0005",
+      "tier": 4,
+      "format": "qa",
+      "q": "India celebrates Engineers' Day on 15 September, the birthday of which engineer?",
+      "a": "M. Visvesvaraya",
+      "alt": [
+        "Mokshagundam Visvesvaraya",
+        "Sir M. Visvesvaraya",
+        "Visvesvaraya",
+        "Visvesvarayya",
+        "Visweswaraiah",
+        "Sir MV"
+      ],
+      "hint": "He was chief engineer of the Krishna Raja Sagara (KRS) dam in Karnataka.",
+      "note": "He received the Bharat Ratna in 1955 and is often called 'the maker of modern Mysore'.",
+      "subjects": [
+        "wd:Q741700"
+      ],
+      "added": "2026-12-06",
+      "src": "https://timesofindia.indiatimes.com/india/google-doodle-marks-engineer-m-visvesvarayas-157th-birth-anniversary/articleshow/65816668.cms"
+    },
+    {
+      "id": "fin-0006",
+      "tier": 5,
+      "format": "qa",
+      "q": "In 1959, which Indian swimmer became the first Asian woman to swim across the English Channel?",
+      "a": "Arati Saha",
+      "alt": [
+        "Arati Gupta"
+      ],
+      "hint": "She was born in Kolkata and swam for India at the 1952 Olympics.",
+      "note": "She swam from Cape Gris-Nez in France to Sandgate in England in 16 hours and 20 minutes, and received the Padma Shri in 1960.",
+      "subjects": [
+        "wd:Q4784426"
+      ],
+      "added": "2026-12-06",
+      "src": "https://timesofindia.indiatimes.com/india/who-was-indian-swimmer-arati-saha-faqs/articleshow/78288793.cms"
+    },
+    {
+      "id": "fin-0007",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Indian composer scored Nitesh Tiwari's film Ramayana together with Hans Zimmer?",
+      "a": "A. R. Rahman",
+      "alt": [
+        "AR Rahman",
+        "A.R. Rahman",
+        "Rahman",
+        "Allah Rakha Rahman"
+      ],
+      "hint": "He is nicknamed the 'Mozart of Madras'.",
+      "note": "Rahman has said that for the film's teaser he took a soundscape from Zimmer and added Sanskrit verse to it.",
+      "subjects": [
+        "wd:Q108560",
+        "film:ramayana-2026"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
+    },
+    {
+      "id": "fin-0008",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which industrialist, known as the 'Father of Indian civil aviation', founded the airline that became Air India?",
+      "a": "JRD Tata",
+      "alt": [
+        "J. R. D. Tata",
+        "J.R.D. Tata",
+        "Jehangir Ratanji Dadabhoy Tata",
+        "JRD"
+      ],
+      "hint": "He was born in Paris.",
+      "note": "In 1932 he flew the Karachi-to-Bombay leg of the airline's inaugural service himself, in a Puss Moth.",
+      "subjects": [
+        "wd:Q468334"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/JRD_Tata"
+    }
+  ]
+}

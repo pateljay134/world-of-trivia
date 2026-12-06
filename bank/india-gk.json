@@ -1,0 +1,1035 @@
+{
+  "category": "india-gk",
+  "next": 11,
+  "questions": [
+    {
+      "id": "igk-0001",
+      "cat": "india-gk",
+      "tier": 1,
+      "format": "qa",
+      "q": "Who wrote 'Jana Gana Mana', the national anthem of India?",
+      "a": "Rabindranath Tagore",
+      "alt": [
+        "Tagore",
+        "Rabindranath Thakur",
+        "Gurudev Tagore"
+      ],
+      "options": [],
+      "hint": "He won the Nobel Prize in Literature in 1913.",
+      "note": "He first wrote the song in Bengali. He also wrote the words of Bangladesh's national anthem, Amar Sonar Bangla.",
+      "subjects": [
+        "wd:Q83099",
+        "wd:Q7241"
+      ],
+      "angle": "author of the national anthem",
+      "time": {
+        "kind": "stable",
+        "why": "Who wrote the anthem cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Jana Gana Mana is India's national anthem.",
+          "url": "https://en.wikipedia.org/wiki/Jana_Gana_Mana",
+          "rev": 1389526968,
+          "quote": "was adopted by the Constituent Assembly of India as the National Anthem on 24 January 1950"
+        },
+        {
+          "field": "a",
+          "claim": "Rabindranath Tagore wrote Jana Gana Mana.",
+          "url": "https://en.wikipedia.org/wiki/Jana_Gana_Mana",
+          "rev": 1389526968,
+          "quote": "The song was originally composed in Bengali by India's first Nobel laureate Rabindranath Tagore on 11 December 1911."
+        },
+        {
+          "field": "hint",
+          "claim": "Tagore won the Nobel Prize in Literature in 1913.",
+          "url": "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+          "rev": 1389654546,
+          "quote": "In 1913, Tagore became the first Indian and non-European to win a Nobel Prize in any category, and also the first lyricist to win the Nobel Prize in Literature."
+        },
+        {
+          "field": "hint",
+          "claim": "Tagore won the Nobel Prize in Literature in 1913.",
+          "url": "https://www.nobelprize.org/prizes/literature/1913/tagore/facts/",
+          "quote": "Rabindranath Tagore Nobel Prize in Literature 1913 Born: 7 May 1861, Calcutta, India"
+        },
+        {
+          "field": "note",
+          "claim": "Tagore first wrote the song in Bengali.",
+          "url": "https://en.wikipedia.org/wiki/Jana_Gana_Mana",
+          "rev": 1389526968,
+          "quote": "The song was originally composed in Bengali by India's first Nobel laureate Rabindranath Tagore on 11 December 1911."
+        },
+        {
+          "field": "note",
+          "claim": "Tagore wrote the lyrics of Bangladesh's national anthem, Amar Sonar Bangla.",
+          "url": "https://en.wikipedia.org/wiki/Amar_Sonar_Bangla",
+          "rev": 1381643650,
+          "quote": "is the national anthem of the People's Republic of Bangladesh. An ode to Mother Bengal, the lyrics were written by Bengali polymath Rabindranath Tagore."
+        },
+        {
+          "field": "note",
+          "claim": "Tagore wrote the national anthems of both India and Bangladesh.",
+          "url": "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+          "rev": 1389654546,
+          "quote": "he wrote and composed the national anthems of India and Bangladesh."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "cdfecb0c8c8cf251"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "igk-0002",
+      "cat": "india-gk",
+      "tier": 1,
+      "format": "qa",
+      "q": "What is India's national animal?",
+      "a": "Bengal tiger",
+      "alt": [
+        "Tiger",
+        "Royal Bengal tiger",
+        "Indian tiger"
+      ],
+      "options": [],
+      "hint": "India launched a conservation project for it in 1973.",
+      "note": "Project Tiger began at Corbett National Park. The tiger is also the national animal of Bangladesh.",
+      "subjects": [
+        "wd:Q80952"
+      ],
+      "angle": "national animal",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-05",
+        "why": "A national designation that could in principle be changed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "The Bengal tiger is India's national animal.",
+          "url": "https://en.wikipedia.org/wiki/Bengal_tiger",
+          "rev": 1389533209,
+          "quote": "It is the national animal of India and Bangladesh."
+        },
+        {
+          "field": "hint",
+          "claim": "India launched Project Tiger to protect the tiger in 1973.",
+          "url": "https://en.wikipedia.org/wiki/Bengal_tiger",
+          "rev": 1389533209,
+          "quote": "In 1973, Project Tiger was launched aiming at ensuring a viable tiger population in the country"
+        },
+        {
+          "field": "hint",
+          "claim": "India launched Project Tiger to protect the tiger in 1973.",
+          "url": "https://indianexpress.com/article/india/50-years-of-project-tiger-india-considers-translocating-a-few-big-cats-to-cambodia-8517687/",
+          "quote": "'Project Tiger', which began in 1973 at the Corbett national park, completes 50 years on April 1 this year."
+        },
+        {
+          "field": "note",
+          "claim": "Project Tiger began at Corbett National Park.",
+          "url": "https://indianexpress.com/article/india/50-years-of-project-tiger-india-considers-translocating-a-few-big-cats-to-cambodia-8517687/",
+          "quote": "'Project Tiger', which began in 1973 at the Corbett national park, completes 50 years on April 1 this year."
+        },
+        {
+          "field": "note",
+          "claim": "Corbett was the first park to come under Project Tiger.",
+          "url": "https://en.wikipedia.org/wiki/Jim_Corbett_National_Park",
+          "rev": 1384751907,
+          "quote": "It was the first to come under the Project Tiger initiative"
+        },
+        {
+          "field": "note",
+          "claim": "The Bengal tiger is also Bangladesh's national animal.",
+          "url": "https://en.wikipedia.org/wiki/Bengal_tiger",
+          "rev": 1389533209,
+          "quote": "It is the national animal of India and Bangladesh."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "7df2ed9aab7bec5e"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "igk-0003",
+      "cat": "india-gk",
+      "tier": 2,
+      "format": "qa",
+      "q": "In 1853, India's first passenger train ran from Bombay to which town?",
+      "a": "Thane",
+      "alt": [
+        "Thana",
+        "Tana"
+      ],
+      "options": [],
+      "hint": "Today it neighbours Mumbai and gives its name to a district.",
+      "note": "Three steam locomotives, Sahib, Sindh and Sultan, hauled its 14 carriages and 400 passengers.",
+      "subjects": [
+        "wd:Q914913",
+        "wd:Q207749"
+      ],
+      "angle": "route of the first passenger train",
+      "time": {
+        "kind": "stable",
+        "why": "A historical first that cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "India's first passenger train ran in 1853 from Bombay.",
+          "url": "https://en.wikipedia.org/wiki/Rail_transport_in_India",
+          "rev": 1387743664,
+          "quote": "In 1853, the first passenger train on 1,676 mm (5 ft 6 in) broad gauge ran for 34 km (21 mi) between Bombay and Thane"
+        },
+        {
+          "field": "q",
+          "claim": "India's first passenger train ran in 1853 from Bori Bunder in Bombay.",
+          "url": "https://www.financialexpress.com/infrastructure/railways/happy-birthday-indian-railways-first-passenger-train-started-165-years-ago-unknown-facts-about-the-network/1134650/",
+          "quote": "April 16, 1853, the first passenger train of Indian Railways ran between Bori Bunder (Mumbai CSMT) and Thane in Maharashtra."
+        },
+        {
+          "field": "a",
+          "claim": "The first passenger train ran to Thane.",
+          "url": "https://en.wikipedia.org/wiki/Rail_transport_in_India",
+          "rev": 1387743664,
+          "quote": "In 1853, the first passenger train on 1,676 mm (5 ft 6 in) broad gauge ran for 34 km (21 mi) between Bombay and Thane"
+        },
+        {
+          "field": "a",
+          "claim": "The first passenger train ran to Thane.",
+          "url": "https://www.financialexpress.com/infrastructure/railways/happy-birthday-indian-railways-first-passenger-train-started-165-years-ago-unknown-facts-about-the-network/1134650/",
+          "quote": "April 16, 1853, the first passenger train of Indian Railways ran between Bori Bunder (Mumbai CSMT) and Thane in Maharashtra."
+        },
+        {
+          "field": "hint",
+          "claim": "Thane neighbours Mumbai.",
+          "url": "https://en.wikipedia.org/wiki/Thane",
+          "rev": 1383792262,
+          "quote": "It neighbours Mumbai and is part of the Mumbai Metropolitan Region."
+        },
+        {
+          "field": "hint",
+          "claim": "Thane is the headquarters of Thane district.",
+          "url": "https://en.wikipedia.org/wiki/Thane",
+          "rev": 1383792262,
+          "quote": "Thane serves as the headquarters of the Thane district"
+        },
+        {
+          "field": "note",
+          "claim": "Three locomotives, Sahib, Sindh and Sultan, hauled 14 carriages with 400 passengers.",
+          "url": "https://en.wikipedia.org/wiki/Rail_transport_in_India",
+          "rev": 1387743664,
+          "quote": "which had 14-carriages carrying 400 people, hauled by three steam locomotives: the Sahib, Sindh and Sultan."
+        },
+        {
+          "field": "note",
+          "claim": "Three locomotives, Sahib, Sindh and Sultan, hauled 14 carriages with 400 passengers.",
+          "url": "https://www.financialexpress.com/infrastructure/railways/happy-birthday-indian-railways-first-passenger-train-started-165-years-ago-unknown-facts-about-the-network/1134650/",
+          "quote": "The 14-carriage first passenger train was hauled by three steam locomotives namely, Sahib, Sindh, Sultan and carried 400 railway passengers."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "523b598f0ef3e4f7"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "igk-0004",
+      "cat": "india-gk",
+      "tier": 2,
+      "format": "qa",
+      "q": "India's National Sports Day, 29 August, is the birthday of which hockey legend?",
+      "a": "Dhyan Chand",
+      "alt": [
+        "Major Dhyan Chand",
+        "Dhyan Chand Singh"
+      ],
+      "options": [],
+      "hint": "He helped India win Olympic hockey gold in 1928, 1932 and 1936.",
+      "note": "He was nicknamed 'The Wizard' of hockey for his superb ball control.",
+      "subjects": [
+        "wd:Q381138",
+        "wd:Q6978649"
+      ],
+      "angle": "person honoured by National Sports Day",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-05",
+        "why": "An official observance that could be changed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "National Sports Day is celebrated on 29 August, Dhyan Chand's birthday.",
+          "url": "https://en.wikipedia.org/wiki/Dhyan_Chand",
+          "rev": 1379832737,
+          "quote": "His birthday, 29 August, is celebrated as National Sports Day in India every year."
+        },
+        {
+          "field": "q",
+          "claim": "National Sports Day is celebrated on 29 August, Dhyan Chand's birthday.",
+          "url": "https://indianexpress.com/article/research/national-sports-day-2017-when-sports-legend-dhyan-chand-was-offered-a-job-by-adolf-hitler/",
+          "quote": "His birthday, August 29, is celebrated as National Sports Day with the President giving away the Arjuna Awards and the other honours"
+        },
+        {
+          "field": "a",
+          "claim": "The hockey player honoured is Dhyan Chand.",
+          "url": "https://en.wikipedia.org/wiki/Dhyan_Chand",
+          "rev": 1379832737,
+          "quote": "His birthday, 29 August, is celebrated as National Sports Day in India every year."
+        },
+        {
+          "field": "hint",
+          "claim": "He won Olympic hockey gold with India in 1928, 1932 and 1936.",
+          "url": "https://en.wikipedia.org/wiki/Dhyan_Chand",
+          "rev": 1379832737,
+          "quote": "in addition to earning three Olympic gold medals, in 1928, 1932 and 1936, during an era where India dominated field hockey."
+        },
+        {
+          "field": "hint",
+          "claim": "He won Olympic hockey gold with India in 1928, 1932 and 1936.",
+          "url": "https://www.olympedia.org/athletes/19148",
+          "quote": "He led India to gold medals in 1928, 1932, and 1936."
+        },
+        {
+          "field": "hint",
+          "claim": "He won Olympic hockey gold with India in 1928, 1932 and 1936.",
+          "url": "https://indianexpress.com/article/research/national-sports-day-2017-when-sports-legend-dhyan-chand-was-offered-a-job-by-adolf-hitler/",
+          "quote": "He was the chief protagonist as India won three consecutive Olympic hockey gold medals — Amsterdam 1928, Los Angeles 1932, and Berlin 1936."
+        },
+        {
+          "field": "note",
+          "claim": "He was called The Wizard of hockey for his ball control.",
+          "url": "https://en.wikipedia.org/wiki/Dhyan_Chand",
+          "rev": 1379832737,
+          "quote": "Known as The Wizard or The Magician of hockey for his superb ball control"
+        },
+        {
+          "field": "note",
+          "claim": "He was called The Wizard of hockey.",
+          "url": "https://www.olympedia.org/athletes/19148",
+          "quote": "Nick/petnames Dadda, The Wizard of Hockey"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "0988b7f328c17e58"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "igk-0005",
+      "cat": "india-gk",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which city got India's first metro railway, opened in 1984?",
+      "a": "Kolkata",
+      "alt": [
+        "Calcutta"
+      ],
+      "options": [],
+      "hint": "The same city also has India's first metro line running under a river.",
+      "note": "Its first line, now the Blue Line, was also India's first underground railway.",
+      "subjects": [
+        "wd:Q1048849",
+        "wd:Q1348"
+      ],
+      "angle": "city of India's first metro",
+      "time": {
+        "kind": "stable",
+        "why": "A historical first that cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "India's first metro opened in Kolkata in 1984.",
+          "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+          "rev": 1388805264,
+          "quote": "On 24 October 1984, India saw its first metro system operational in Kolkata."
+        },
+        {
+          "field": "q",
+          "claim": "India's first underground railway opened in Kolkata in 1984.",
+          "url": "https://indianexpress.com/photos/india-news/kolkata-underwater-metro-city-of-joy-gets-its-second-corridor-after-36-years/",
+          "quote": "Kolkata got its second metro line after a long wait of 36 years. In 1984, then Prime Minister Indira Gandhi had inaugurated the country's first underground railway service in the city."
+        },
+        {
+          "field": "a",
+          "claim": "Kolkata has India's oldest metro.",
+          "url": "https://www.railway-technology.com/projects/kolkatametro/",
+          "quote": "India's oldest metro in Kolkata, the capital city of the state of West Bengal"
+        },
+        {
+          "field": "hint",
+          "claim": "Kolkata's Green Line is India's first metro running under a river.",
+          "url": "https://en.wikipedia.org/wiki/Green_Line_(Kolkata_Metro)",
+          "rev": 1387688807,
+          "quote": "It is India's first underwater stretch metro that passes under the Hooghly River."
+        },
+        {
+          "field": "hint",
+          "claim": "Kolkata has India's first under-river metro.",
+          "url": "https://timesofindia.indiatimes.com/city/kolkata/indias-first-under-river-metro-becomes-reality/articleshow/108250989.cms",
+          "quote": "Kolkata: India's first under-river Metro becomes reality"
+        },
+        {
+          "field": "note",
+          "claim": "The first line, the Blue Line, was India's first underground railway.",
+          "url": "https://en.wikipedia.org/wiki/Blue_Line_(Kolkata_Metro)",
+          "rev": 1388987344,
+          "quote": "This line was the first underground railway to be built in India, with the first operations commencing in October 1984"
+        },
+        {
+          "field": "note",
+          "claim": "Kolkata's 1984 line was India's first underground railway.",
+          "url": "https://indianexpress.com/photos/india-news/kolkata-underwater-metro-city-of-joy-gets-its-second-corridor-after-36-years/",
+          "quote": "Kolkata got its second metro line after a long wait of 36 years. In 1984, then Prime Minister Indira Gandhi had inaugurated the country's first underground railway service in the city."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "b0d750b694e3465e"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "igk-0006",
+      "cat": "india-gk",
+      "tier": 3,
+      "format": "qa",
+      "q": "What was the name of India's first satellite, launched in 1975?",
+      "a": "Aryabhata",
+      "alt": [
+        "Aryabhatta",
+        "Aryabhata-1",
+        "Aryabhata satellite"
+      ],
+      "options": [],
+      "hint": "It shares its name with a famous Indian astronomer and mathematician.",
+      "note": "A Soviet Kosmos-3M rocket launched it from Kapustin Yar on 19 April 1975.",
+      "subjects": [
+        "wd:Q19706"
+      ],
+      "angle": "name of India's first satellite",
+      "time": {
+        "kind": "stable",
+        "why": "A historical first that cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "India's first satellite was launched in 1975.",
+          "url": "https://en.wikipedia.org/wiki/Aryabhata_(satellite)",
+          "rev": 1358218454,
+          "quote": "Aryabhata was India's first satellite, named after the astronomer of the same name. It was launched on 19 April 1975 from Kapustin Yar"
+        },
+        {
+          "field": "q",
+          "claim": "India's first satellite was launched in 1975.",
+          "url": "https://www.isro.gov.in/aryabhata_1.html",
+          "quote": "launched by a Soviet Kosmos-3M rocket from Kapustin Yar on April 19, 1975."
+        },
+        {
+          "field": "a",
+          "claim": "India's first satellite was Aryabhata.",
+          "url": "https://en.wikipedia.org/wiki/Aryabhata_(satellite)",
+          "rev": 1358218454,
+          "quote": "Aryabhata was India's first satellite, named after the astronomer of the same name. It was launched on 19 April 1975 from Kapustin Yar"
+        },
+        {
+          "field": "a",
+          "claim": "India's first satellite was Aryabhata.",
+          "url": "https://www.isro.gov.in/aryabhata_1.html",
+          "quote": "The Aryabhata spacecraft, named after the famous Indian astronomer, was India's first satellite"
+        },
+        {
+          "field": "hint",
+          "claim": "The satellite is named after the astronomer and mathematician Aryabhata.",
+          "url": "https://en.wikipedia.org/wiki/Aryabhata_(satellite)",
+          "rev": 1358218454,
+          "quote": "It was named after the 6th-century astronomer and mathematician Aryabhata."
+        },
+        {
+          "field": "hint",
+          "claim": "The satellite is named after a famous Indian astronomer.",
+          "url": "https://www.isro.gov.in/aryabhata_1.html",
+          "quote": "The Aryabhata spacecraft, named after the famous Indian astronomer, was India's first satellite"
+        },
+        {
+          "field": "note",
+          "claim": "A Soviet Kosmos-3M rocket launched it from Kapustin Yar on 19 April 1975.",
+          "url": "https://en.wikipedia.org/wiki/Aryabhata_(satellite)",
+          "rev": 1358218454,
+          "quote": "It was launched on 19 April 1975 from Kapustin Yar, a Soviet rocket launch and development site in Astrakhan Oblast using a Kosmos-3M launch vehicle."
+        },
+        {
+          "field": "note",
+          "claim": "A Soviet Kosmos-3M rocket launched it from Kapustin Yar on 19 April 1975.",
+          "url": "https://www.isro.gov.in/aryabhata_1.html",
+          "quote": "launched by a Soviet Kosmos-3M rocket from Kapustin Yar on April 19, 1975."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "ff7248e215da5248"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "igk-0007",
+      "cat": "india-gk",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which temple appears on the back of the chocolate-brown ₹10 note issued from 2018?",
+      "a": "Konark Sun Temple",
+      "alt": [
+        "Sun Temple, Konark",
+        "Konark",
+        "Konarak Sun Temple",
+        "Sun Temple Konark"
+      ],
+      "options": [],
+      "hint": "This 13th-century Odisha temple is built like a giant stone chariot.",
+      "note": "The temple has 24 carved stone wheels pulled by seven horses. The RBI announced the new note on 5 January 2018.",
+      "subjects": [
+        "wd:Q752091",
+        "wd:Q6022874"
+      ],
+      "angle": "monument on a banknote",
+      "time": {
+        "kind": "stable",
+        "why": "The design of a note series issued in 2018 cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The RBI introduced a new ₹10 note in January 2018.",
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=42782",
+          "quote": "Date : Jan 05, 2018 RBI Introduces ₹ 10 banknote in Mahatma Gandhi (New) Series"
+        },
+        {
+          "field": "q",
+          "claim": "The RBI introduced a new ₹10 note in January 2018.",
+          "url": "https://en.wikipedia.org/wiki/Indian_10-rupee_note",
+          "rev": 1362401559,
+          "quote": "On 5 January 2018, the Reserve Bank of India announced, a new redesigned ₹10 banknote."
+        },
+        {
+          "field": "q",
+          "claim": "The new ₹10 note is chocolate brown.",
+          "url": "https://en.wikipedia.org/wiki/Indian_10-rupee_note",
+          "rev": 1362401559,
+          "quote": "The base colour of the note is Chocolate brown."
+        },
+        {
+          "field": "a",
+          "claim": "The new ₹10 note shows the Sun Temple, Konark on its reverse.",
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=42782",
+          "quote": "The new denomination has motif of Sun Temple, Konark on the reverse, depicting the country's cultural heritage. The base colour of the note is Chocolate Brown."
+        },
+        {
+          "field": "a",
+          "claim": "The new ₹10 note shows the Sun Temple, Konark on its reverse.",
+          "url": "https://en.wikipedia.org/wiki/Indian_10-rupee_note",
+          "rev": 1362401559,
+          "quote": "The Reserve Bank of India issued ₹10 denomination banknotes in the Mahatma Gandhi (New) Series with motif of Sun Temple, Konark on the reverse"
+        },
+        {
+          "field": "a",
+          "claim": "The new ₹10 note shows the Sun Temple, Konark on its reverse.",
+          "url": "https://paisaboltahai.rbi.org.in/rupees-ten.aspx",
+          "quote": "The note has motif of 'Sun Temple, Konark' on the reverse, depicting the country's cultural heritage. The base colour of the note is chocolate brown."
+        },
+        {
+          "field": "hint",
+          "claim": "Konark Sun Temple is a 13th-century temple in Odisha.",
+          "url": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+          "rev": 1388019371,
+          "quote": "Konark Sun Temple is a 13th-century CE Hindu Sun temple at Konark about 35 kilometres (22 mi) northeast from Puri city on the coastline in Puri district, Odisha, India."
+        },
+        {
+          "field": "hint",
+          "claim": "Konark Sun Temple is a 13th-century temple in Odisha (Orissa).",
+          "url": "https://whc.unesco.org/en/list/246/",
+          "quote": "The Sun Temple is an exceptional testimony, in physical form, to the 13th-century Hindu Kingdom of Orissa"
+        },
+        {
+          "field": "hint",
+          "claim": "The temple is built in the form of a giant stone chariot.",
+          "url": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+          "rev": 1388019371,
+          "quote": "from stone in the form of a giant ornamented chariot dedicated to the Sun god, Surya."
+        },
+        {
+          "field": "note",
+          "claim": "The temple has 24 carved stone wheels pulled by seven horses.",
+          "url": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+          "rev": 1388019371,
+          "quote": "It has 24 elaborately carved stone wheels which are nearly 3.7 metres (12 ft) in diameter and are pulled by a set of seven horses."
+        },
+        {
+          "field": "note",
+          "claim": "The temple has 24 carved wheels.",
+          "url": "https://whc.unesco.org/en/list/246/",
+          "quote": "On the north and south sides are 24 carved wheels, each about 3 m in diameter"
+        },
+        {
+          "field": "note",
+          "claim": "The temple-chariot is drawn by seven horses.",
+          "url": "https://whc.unesco.org/en/list/246/",
+          "quote": "the temple represents a chariot of the Sun God, with twelve pairs of wheels drawn by seven horses evoking its movement across the heavens."
+        },
+        {
+          "field": "note",
+          "claim": "The RBI announced the new ₹10 note on 5 January 2018.",
+          "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=42782",
+          "quote": "Date : Jan 05, 2018 RBI Introduces ₹ 10 banknote in Mahatma Gandhi (New) Series"
+        },
+        {
+          "field": "note",
+          "claim": "The RBI announced the new ₹10 note on 5 January 2018.",
+          "url": "https://en.wikipedia.org/wiki/Indian_10-rupee_note",
+          "rev": 1362401559,
+          "quote": "On 5 January 2018, the Reserve Bank of India announced, a new redesigned ₹10 banknote."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "5273c9656b8bc9a3"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "igk-0008",
+      "cat": "india-gk",
+      "tier": 5,
+      "format": "qa",
+      "q": "Indian banknotes usually carry the RBI Governor's signature. Whose signature is on the ₹1 note?",
+      "a": "Finance Secretary",
+      "alt": [
+        "Finance Secretary of India",
+        "Union Finance Secretary",
+        "Secretary, Ministry of Finance",
+        "Finance Secretary (India)"
+      ],
+      "options": [],
+      "hint": "The ₹1 note is printed by the Government of India.",
+      "note": "Printing of ₹1 notes stopped in 1994 and resumed in 2015, after a gap of more than 20 years.",
+      "subjects": [
+        "wd:Q48733128",
+        "wd:Q5449545"
+      ],
+      "angle": "signatory of the ₹1 note",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-05",
+        "why": "Current currency practice that could change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Indian banknotes other than the ₹1 note carry the RBI Governor's signature.",
+          "url": "https://economictimes.indiatimes.com/news/economy/finance/rupee-1-note-released-from-shrinathji-temple/articleshow/46506397.cms",
+          "quote": "Other currency notes in India bear the signature of RBI governor."
+        },
+        {
+          "field": "q",
+          "claim": "Indian banknotes other than the ₹1 note carry the RBI Governor's signature.",
+          "url": "https://en.wikipedia.org/wiki/Indian_1-rupee_note",
+          "rev": 1385194063,
+          "quote": "As a result, the one rupee note is the only note bearing the signature of the Finance Secretary and not the Governor of the RBI."
+        },
+        {
+          "field": "a",
+          "claim": "The ₹1 note bears the Finance Secretary's signature.",
+          "url": "https://en.wikipedia.org/wiki/Indian_1-rupee_note",
+          "rev": 1385194063,
+          "quote": "As a result, the one rupee note is the only note bearing the signature of the Finance Secretary and not the Governor of the RBI."
+        },
+        {
+          "field": "a",
+          "claim": "The ₹1 note bears the Finance Secretary's signature.",
+          "url": "https://economictimes.indiatimes.com/news/economy/finance/rupee-1-note-released-from-shrinathji-temple/articleshow/46506397.cms",
+          "quote": "After a gap of over 20 years, Re 1 note has been released in the country and it bears the signature of Finance Secretary Rajiv Mehrishi."
+        },
+        {
+          "field": "a",
+          "claim": "The ₹1 note carries the signature of a Secretary of the Ministry of Finance.",
+          "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=40602",
+          "quote": "with the bilingual signature of Shri Shaktikanta Das, Secretary, Ministry of finance"
+        },
+        {
+          "field": "hint",
+          "claim": "The ₹1 note is printed by the Government of India.",
+          "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=40602",
+          "quote": "The notes have been printed by the Government of India."
+        },
+        {
+          "field": "hint",
+          "claim": "The ₹1 note is issued by the Government of India.",
+          "url": "https://en.wikipedia.org/wiki/Indian_1-rupee_note",
+          "rev": 1385194063,
+          "quote": "the only one being issued by the Government of India, as all other banknotes in circulation are issued by the Reserve Bank of India."
+        },
+        {
+          "field": "note",
+          "claim": "Printing of the ₹1 note stopped in 1994.",
+          "url": "https://en.wikipedia.org/wiki/Indian_1-rupee_note",
+          "rev": 1385194063,
+          "quote": "continuing through post-independence India until 1994, when printing was halted again due to cost concerns."
+        },
+        {
+          "field": "note",
+          "claim": "Printing of the ₹1 note stopped in 1994.",
+          "url": "https://economictimes.indiatimes.com/news/economy/finance/rupee-1-note-released-from-shrinathji-temple/articleshow/46506397.cms",
+          "quote": "In November 1994, printing of Re 1 note was stopped mainly due to higher cost"
+        },
+        {
+          "field": "note",
+          "claim": "The ₹1 note returned in 2015 after more than 20 years.",
+          "url": "https://en.wikipedia.org/wiki/Indian_1-rupee_note",
+          "rev": 1385194063,
+          "quote": "After a hiatus of more than 20 years, the Government of India reintroduced the one-rupee note on 5 March 2015"
+        },
+        {
+          "field": "note",
+          "claim": "The ₹1 note returned in 2015 after more than 20 years.",
+          "url": "https://economictimes.indiatimes.com/news/economy/finance/rupee-1-note-released-from-shrinathji-temple/articleshow/46506397.cms",
+          "quote": "After a gap of over 20 years, Re 1 note has been released in the country and it bears the signature of Finance Secretary Rajiv Mehrishi."
+        },
+        {
+          "field": "note",
+          "claim": "The Economic Times report of the ₹1 note's return is dated March 2015.",
+          "url": "https://economictimes.indiatimes.com/news/economy/finance/rupee-1-note-released-from-shrinathji-temple/articleshow/46506397.cms",
+          "quote": "Last Updated: Mar 09, 2015"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "55622502719fb58f"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "igk-0009",
+      "cat": "india-gk",
+      "tier": 4,
+      "format": "qa",
+      "q": "Indian Standard Time is based on the 82.5° E longitude, which passes close to a clock tower in which Uttar Pradesh city?",
+      "a": "Mirzapur",
+      "alt": [
+        "Mirzapur district",
+        "Mirjapur"
+      ],
+      "options": [],
+      "hint": "A popular Amazon Prime Video series shares its name.",
+      "note": "IST runs five and a half hours ahead of Greenwich Mean Time (UTC+05:30).",
+      "subjects": [
+        "wd:Q604055",
+        "wd:Q888908"
+      ],
+      "angle": "reference point of Indian Standard Time",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-05",
+        "why": "India's time-zone basis could in principle be changed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Indian Standard Time is calculated from the reference longitude of 82°30'E (82.5° E).",
+          "url": "https://en.wikipedia.org/wiki/Indian_Standard_Time",
+          "rev": 1388010941,
+          "quote": "Indian Standard Time is calculated from the reference longitude of IST at 82°30'E passing near Vindhyachal of Mirzapur district in Uttar Pradesh."
+        },
+        {
+          "field": "q",
+          "claim": "IST is calculated from the 82.5° E longitude.",
+          "url": "https://www.firstpost.com/explainers/turning-the-clock-back-how-indian-standard-time-came-into-existence-75-years-ago-11158461.html",
+          "quote": "IST is calculated from the 82.5 degrees East longitude"
+        },
+        {
+          "field": "q",
+          "claim": "The IST reference longitude passes close to the clock tower in Mirzapur, within 4 angular minutes of it.",
+          "url": "https://en.wikipedia.org/wiki/Mirzapur",
+          "rev": 1382601320,
+          "quote": "the clock tower in Mirzapur nearly exactly on the reference longitude of Indian Standard Time at 82°30'E, within 4 angular minutes"
+        },
+        {
+          "field": "a",
+          "claim": "The clock tower that sits almost on the IST reference longitude is in Mirzapur.",
+          "url": "https://en.wikipedia.org/wiki/Mirzapur",
+          "rev": 1382601320,
+          "quote": "the clock tower in Mirzapur nearly exactly on the reference longitude of Indian Standard Time at 82°30'E, within 4 angular minutes"
+        },
+        {
+          "field": "a",
+          "claim": "IST is based on local time in Mirzapur, a city in Uttar Pradesh.",
+          "url": "https://news.bbc.co.uk/2/hi/south_asia/1501252.stm",
+          "quote": "Indian Standard Time (IST) is based on local time in the city of Mirzapur in the northern state of Uttar Pradesh."
+        },
+        {
+          "field": "a",
+          "claim": "The reference longitude passes near Vindhyachal in Mirzapur district, Uttar Pradesh.",
+          "url": "https://en.wikipedia.org/wiki/Indian_Standard_Time",
+          "rev": 1388010941,
+          "quote": "Indian Standard Time is calculated from the reference longitude of IST at 82°30'E passing near Vindhyachal of Mirzapur district in Uttar Pradesh."
+        },
+        {
+          "field": "hint",
+          "claim": "The web series Mirzapur is named after and set in the city.",
+          "url": "https://en.wikipedia.org/wiki/Mirzapur",
+          "rev": 1382601320,
+          "quote": "The Indian web series Mirzapur takes place in the city"
+        },
+        {
+          "field": "hint",
+          "claim": "Mirzapur is a series made for Amazon Prime Video.",
+          "url": "https://en.wikipedia.org/wiki/Mirzapur_(TV_series)",
+          "rev": 1388008509,
+          "quote": "Mirzapur is an Indian action gangster drama streaming television series created for Amazon Prime Video"
+        },
+        {
+          "field": "note",
+          "claim": "IST is five and a half hours ahead of GMT.",
+          "url": "https://www.firstpost.com/explainers/turning-the-clock-back-how-indian-standard-time-came-into-existence-75-years-ago-11158461.html",
+          "quote": "It is ahead of Greenwich Mean Time (GMT) by five and a half hours."
+        },
+        {
+          "field": "note",
+          "claim": "IST has an offset of UTC+05:30.",
+          "url": "https://en.wikipedia.org/wiki/Indian_Standard_Time",
+          "rev": 1388010941,
+          "quote": "is the time zone observed throughout the Republic of India, with a time offset of UTC+05:30."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "004de14efa459b64"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "igk-0010",
+      "cat": "india-gk",
+      "tier": 4,
+      "format": "qa",
+      "q": "India's national motto, 'Satyameva Jayate', comes from which Upanishad?",
+      "a": "Mundaka Upanishad",
+      "alt": [
+        "Mundaka",
+        "Mundakopanishad",
+        "Mundaka Upanisad"
+      ],
+      "options": [],
+      "hint": "The text is embedded in the Atharva Veda.",
+      "note": "The phrase means 'Truth alone triumphs' and is inscribed below the Lion Capital on India's national emblem.",
+      "subjects": [
+        "wd:Q680277",
+        "wd:Q962783"
+      ],
+      "angle": "source text of the national motto",
+      "time": {
+        "kind": "stable",
+        "why": "The origin of the phrase cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Satyameva Jayate is India's national motto.",
+          "url": "https://en.wikipedia.org/wiki/Satyameva_Jayate",
+          "rev": 1388152134,
+          "quote": "it was adopted as the national motto of India on 26 January 1950, the day India became a republic."
+        },
+        {
+          "field": "q",
+          "claim": "The motto is part of a mantra from an Upanishad, the Mundaka Upanishad.",
+          "url": "https://en.wikipedia.org/wiki/Satyameva_Jayate",
+          "rev": 1388152134,
+          "quote": "is a part of a mantra from the Hindu scripture Mundaka Upanishad"
+        },
+        {
+          "field": "q",
+          "claim": "The Mundaka Upanishad is one of the primary (Mukhya) Upanishads.",
+          "url": "https://en.wikipedia.org/wiki/Mundaka_Upanishad",
+          "rev": 1387726011,
+          "quote": "It is a Mukhya (primary) Upanishad"
+        },
+        {
+          "field": "a",
+          "claim": "Satyameva Jayate comes from a mantra in the Mundaka Upanishad.",
+          "url": "https://en.wikipedia.org/wiki/Satyameva_Jayate",
+          "rev": 1388152134,
+          "quote": "is a part of a mantra from the Hindu scripture Mundaka Upanishad"
+        },
+        {
+          "field": "a",
+          "claim": "The words 'satyameva jayate' open verse 3.1.6 of the Mundaka Upanishad.",
+          "url": "https://www.upanishads.iitk.ac.in/mundaka?language=dv&field_chap_value=3&field_sec_value=1&field_mantra_no_value=6&ecsiva=1&etgb=1&etsiva=1&setgb=1&choose=1",
+          "quote": "सत्यमेव जयते नानृतं सत्येन पन्था विततो देवयानः"
+        },
+        {
+          "field": "hint",
+          "claim": "The Mundaka Upanishad is embedded in the Atharva Veda.",
+          "url": "https://en.wikipedia.org/wiki/Mundaka_Upanishad",
+          "rev": 1387726011,
+          "quote": "is an ancient Sanskrit Vedic text, embedded inside Atharva Veda."
+        },
+        {
+          "field": "note",
+          "claim": "Satyameva Jayate means 'Truth alone triumphs'.",
+          "url": "https://en.wikipedia.org/wiki/Satyameva_Jayate",
+          "rev": 1388152134,
+          "quote": "Satyameva Jayate (transl. 'Truth Alone Triumphs')"
+        },
+        {
+          "field": "note",
+          "claim": "The verse is translated as 'Truth alone wins'.",
+          "url": "https://www.upanishads.iitk.ac.in/mundaka?language=dv&field_chap_value=3&field_sec_value=1&field_mantra_no_value=6&ecsiva=1&etgb=1&etsiva=1&setgb=1&choose=1",
+          "quote": "3.1.6.Truth alone wins, and not untruth."
+        },
+        {
+          "field": "note",
+          "claim": "The motto is inscribed below the Lion Capital on the national emblem.",
+          "url": "https://en.wikipedia.org/wiki/Satyameva_Jayate",
+          "rev": 1388152134,
+          "quote": "In the national emblem of India, it is inscribed in the Devanagari script below the Lion Capital of Ashoka and forms an integral part of the emblem."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "95f6ac1b0962b14e"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    }
+  ]
+}

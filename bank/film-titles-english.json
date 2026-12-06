@@ -1,0 +1,824 @@
+{
+  "category": "film-titles-english",
+  "next": 9,
+  "questions": [
+    {
+      "id": "fte-0001",
+      "cat": "film-titles-english",
+      "tier": 1,
+      "format": "translate",
+      "q": "Which Hindi film's title, translated word for word, means 'This Youth Is Crazy'?",
+      "a": "Yeh Jawaani Hai Deewani",
+      "alt": [
+        "YJHD",
+        "Yeh Jawani Hai Deewani"
+      ],
+      "options": [],
+      "hint": "Ranbir Kapoor plays Bunny, one of the old classmates who reunite on a hiking trip to Manali.",
+      "note": "Ayan Mukerji directed this 2013 film, produced by Karan Johar under Dharma Productions.",
+      "subjects": [
+        "wd:Q8051196",
+        "wd:Q1063412"
+      ],
+      "angle": "title translation",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The meaning of a released film's title, its cast and its release year cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The title translates as 'This Youth Is Crazy'",
+          "url": "https://en.wikipedia.org/wiki/Yeh_Jawaani_Hai_Deewani",
+          "rev": 1382914106,
+          "quote": "Yeh Jawaani Hai Deewani (transl. \"This Youth is Crazy\")"
+        },
+        {
+          "field": "a",
+          "claim": "Yeh Jawaani Hai Deewani is a Hindi-language film",
+          "url": "https://en.wikipedia.org/wiki/Yeh_Jawaani_Hai_Deewani",
+          "rev": 1382914106,
+          "quote": "is a 2013 Indian Hindi-language coming-of-age romantic comedy film directed by Ayan Mukerji"
+        },
+        {
+          "field": "hint",
+          "claim": "Ranbir Kapoor plays Kabir 'Bunny' Thapar",
+          "url": "https://en.wikipedia.org/wiki/Yeh_Jawaani_Hai_Deewani",
+          "rev": 1382914106,
+          "quote": "Ranbir Kapoor as Kabir \"Bunny\" Thapar"
+        },
+        {
+          "field": "hint",
+          "claim": "Former classmates, Bunny among them, reunite on a hiking trip in Manali",
+          "url": "https://en.wikipedia.org/wiki/Yeh_Jawaani_Hai_Deewani",
+          "rev": 1382914106,
+          "quote": "she joins Aditi on a hiking trip to the Himalayas in Manali. There, she reconnects with Aditi and their former classmates, the charming and ambitious Kabir \"Bunny\" Thapar"
+        },
+        {
+          "field": "note",
+          "claim": "Ayan Mukerji directed the film",
+          "url": "https://en.wikipedia.org/wiki/Yeh_Jawaani_Hai_Deewani",
+          "rev": 1382914106,
+          "quote": "is a 2013 Indian Hindi-language coming-of-age romantic comedy film directed by Ayan Mukerji"
+        },
+        {
+          "field": "note",
+          "claim": "Karan Johar produced it under Dharma Productions",
+          "url": "https://en.wikipedia.org/wiki/Yeh_Jawaani_Hai_Deewani",
+          "rev": 1382914106,
+          "quote": "produced by Karan Johar under Dharma Productions"
+        },
+        {
+          "field": "note",
+          "claim": "Theatrical release in 2013, matching the Wikipedia year (source 1)",
+          "url": "https://en.wikipedia.org/wiki/Yeh_Jawaani_Hai_Deewani",
+          "rev": 1382914106,
+          "quote": "Yeh Jawaani Hai Deewani was released theatrically on 31 May 2013"
+        },
+        {
+          "field": "note",
+          "claim": "Release year 2013 (source 2)",
+          "url": "https://www.bollywoodhungama.com/movie/yeh-jawaani-hai-deewani/",
+          "quote": "Yeh Jawaani Hai Deewani Movie: Review | Release Date (2013)"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "d355d6a76a898182"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fte-0002",
+      "cat": "film-titles-english",
+      "tier": 1,
+      "format": "translate",
+      "q": "Which 2019 Hindi romantic comedy's title translates as 'Hide and Seek'?",
+      "a": "Luka Chuppi",
+      "alt": [
+        "Luka Chhupi"
+      ],
+      "options": [],
+      "hint": "Kartik Aaryan and Kriti Sanon star, and the story is set in Mathura.",
+      "note": "The couple's families assume the two are already married; Pankaj Tripathi and Aparshakti Khurana co-star.",
+      "subjects": [
+        "wd:Q56042818",
+        "wd:Q6373552"
+      ],
+      "angle": "title translation",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The meaning of a released film's title, its cast and its release year cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The title translates as 'Hide and Seek', and it is a 2019 Hindi romantic comedy (year source 1)",
+          "url": "https://en.wikipedia.org/wiki/Luka_Chuppi",
+          "rev": 1376510343,
+          "quote": "Luka Chuppi (transl. Hide and Seek) is a 2019 Indian Hindi-language romantic comedy film"
+        },
+        {
+          "field": "q",
+          "claim": "First theatrical release was in 2019, so the year agrees",
+          "url": "https://en.wikipedia.org/wiki/Luka_Chuppi",
+          "rev": 1376510343,
+          "quote": "It released theatrically worldwide on 1 March 2019"
+        },
+        {
+          "field": "q",
+          "claim": "Release year 2019 (source 2)",
+          "url": "https://www.bollywoodhungama.com/movie/luka-chuppi/",
+          "quote": "Luka Chuppi Movie: Review | Release Date (2019)"
+        },
+        {
+          "field": "a",
+          "claim": "Luka Chuppi is the Hindi film with this title",
+          "url": "https://en.wikipedia.org/wiki/Luka_Chuppi",
+          "rev": 1376510343,
+          "quote": "Luka Chuppi (transl. Hide and Seek) is a 2019 Indian Hindi-language romantic comedy film"
+        },
+        {
+          "field": "hint",
+          "claim": "Kartik Aaryan and Kriti Sanon star, and the film is set in Mathura",
+          "url": "https://en.wikipedia.org/wiki/Luka_Chuppi",
+          "rev": 1376510343,
+          "quote": "The film stars Kartik Aaryan and Kriti Sanon with Aparshakti Khurana, Pankaj Tripathi, Vinay Pathak and Alka Amin playing supporting roles. Set in Mathura"
+        },
+        {
+          "field": "note",
+          "claim": "Their families assume the couple are married",
+          "url": "https://en.wikipedia.org/wiki/Luka_Chuppi",
+          "rev": 1376510343,
+          "quote": "chaos ensues when their traditional families assume them to be married to each other"
+        },
+        {
+          "field": "note",
+          "claim": "Pankaj Tripathi and Aparshakti Khurana play supporting roles",
+          "url": "https://en.wikipedia.org/wiki/Luka_Chuppi",
+          "rev": 1376510343,
+          "quote": "The film stars Kartik Aaryan and Kriti Sanon with Aparshakti Khurana, Pankaj Tripathi, Vinay Pathak and Alka Amin playing supporting roles. Set in Mathura"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "500e938dc306074f"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fte-0003",
+      "cat": "film-titles-english",
+      "tier": 2,
+      "format": "translate",
+      "q": "Which Hindi film's title, word for word in English, is 'Let the Heart Beat'?",
+      "a": "Dil Dhadakne Do",
+      "alt": [],
+      "options": [],
+      "hint": "The Mehra family invites friends on a cruise to celebrate the parents' wedding anniversary.",
+      "note": "Zoya Akhtar directed this 2015 film, and Aamir Khan voices Pluto, the family dog.",
+      "subjects": [
+        "wd:Q17051888",
+        "wd:Q3070885"
+      ],
+      "angle": "title translation",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The meaning of a released film's title, its cast and its release year cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The title translates as 'Let the heart beat'",
+          "url": "https://en.wikipedia.org/wiki/Dil_Dhadakne_Do",
+          "rev": 1387681155,
+          "quote": "Dil Dhadakne Do (transl. 'Let the heart beat') is a 2015 Indian Hindi-language family comedy drama film directed by Zoya Akhtar"
+        },
+        {
+          "field": "a",
+          "claim": "Dil Dhadakne Do is a Hindi-language film",
+          "url": "https://en.wikipedia.org/wiki/Dil_Dhadakne_Do",
+          "rev": 1387681155,
+          "quote": "Dil Dhadakne Do (transl. 'Let the heart beat') is a 2015 Indian Hindi-language family comedy drama film directed by Zoya Akhtar"
+        },
+        {
+          "field": "hint",
+          "claim": "The Mehra family invites family and friends on a cruise for the parents' wedding anniversary",
+          "url": "https://en.wikipedia.org/wiki/Dil_Dhadakne_Do",
+          "rev": 1387681155,
+          "quote": "The film tells the story of the Mehras, a dysfunctional family who invite their family and friends on a 10-day cruise trip to celebrate the parents' 30th wedding anniversary"
+        },
+        {
+          "field": "note",
+          "claim": "Zoya Akhtar directed it",
+          "url": "https://en.wikipedia.org/wiki/Dil_Dhadakne_Do",
+          "rev": 1387681155,
+          "quote": "Dil Dhadakne Do (transl. 'Let the heart beat') is a 2015 Indian Hindi-language family comedy drama film directed by Zoya Akhtar"
+        },
+        {
+          "field": "note",
+          "claim": "Released in 2015 (source 1)",
+          "url": "https://en.wikipedia.org/wiki/Dil_Dhadakne_Do",
+          "rev": 1387681155,
+          "quote": "The film was released worldwide on 5 June 2015"
+        },
+        {
+          "field": "note",
+          "claim": "Release year 2015 (source 2)",
+          "url": "https://www.bollywoodhungama.com/movie/dil-dhadakne-do/",
+          "quote": "Dil Dhadakne Do Movie: Review | Release Date (2015)"
+        },
+        {
+          "field": "note",
+          "claim": "Aamir Khan voices Pluto, the family dog (source 1)",
+          "url": "https://en.wikipedia.org/wiki/Dil_Dhadakne_Do",
+          "rev": 1387681155,
+          "quote": "Aamir Khan's voiceover performance as the family dog Pluto"
+        },
+        {
+          "field": "note",
+          "claim": "Aamir Khan voices Pluto, the family dog (source 2)",
+          "url": "https://www.bollywoodhungama.com/movie/dil-dhadakne-do/",
+          "quote": "their family dog cum family member named Pluto Mehra (voiceover by Aamir Khan)"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "8122627f142ab438"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fte-0004",
+      "cat": "film-titles-english",
+      "tier": 2,
+      "format": "translate",
+      "q": "Which Hindi film's title translates as 'Needle and Thread'?",
+      "a": "Sui Dhaaga",
+      "alt": [
+        "Sui Dhaaga: Made in India",
+        "Sui Dhaga"
+      ],
+      "options": [],
+      "hint": "Varun Dhawan and Anushka Sharma play a small-town couple who start their own clothing business.",
+      "note": "Sharat Katariya directed this 2018 film, whose full title is Sui Dhaaga: Made in India.",
+      "subjects": [
+        "wd:Q48965024",
+        "wd:Q7916220"
+      ],
+      "angle": "title translation",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The meaning of a released film's title, its cast and its release year cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The title translates as 'Needle & Thread'",
+          "url": "https://en.wikipedia.org/wiki/Sui_Dhaaga",
+          "rev": 1377330888,
+          "quote": "Sui Dhaaga: Made in India (transl. Needle & Thread"
+        },
+        {
+          "field": "a",
+          "claim": "Sui Dhaaga is a Hindi-language film",
+          "url": "https://en.wikipedia.org/wiki/Sui_Dhaaga",
+          "rev": 1377330888,
+          "quote": "is a 2018 Indian Hindi-language comedy-drama film directed by Sharat Katariya"
+        },
+        {
+          "field": "hint",
+          "claim": "Varun Dhawan and Anushka Sharma play a small-town married couple who start a clothing business",
+          "url": "https://en.wikipedia.org/wiki/Sui_Dhaaga",
+          "rev": 1377330888,
+          "quote": "The film stars Varun Dhawan and Anushka Sharma as a married couple in small-town India who begin their own small-scale clothing business"
+        },
+        {
+          "field": "note",
+          "claim": "Sharat Katariya directed it",
+          "url": "https://en.wikipedia.org/wiki/Sui_Dhaaga",
+          "rev": 1377330888,
+          "quote": "is a 2018 Indian Hindi-language comedy-drama film directed by Sharat Katariya"
+        },
+        {
+          "field": "note",
+          "claim": "The full title is Sui Dhaaga: Made in India",
+          "url": "https://en.wikipedia.org/wiki/Sui_Dhaaga",
+          "rev": 1377330888,
+          "quote": "Sui Dhaaga: Made in India (transl. Needle & Thread"
+        },
+        {
+          "field": "note",
+          "claim": "Released in India in 2018 (source 1)",
+          "url": "https://en.wikipedia.org/wiki/Sui_Dhaaga",
+          "rev": 1377330888,
+          "quote": "The film was released in India on 28 September 2018"
+        },
+        {
+          "field": "note",
+          "claim": "Release year 2018 (source 2)",
+          "url": "https://www.bollywoodhungama.com/movie/sui-dhaaga-made-in-india/",
+          "quote": "Sui Dhaaga – Made In India Movie: Review | Release Date (2018)"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "bdfa9f7b2f55f297"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fte-0005",
+      "cat": "film-titles-english",
+      "tier": 3,
+      "format": "translate",
+      "q": "Translated word for word, which Hindi film is called 'Give Congratulations'?",
+      "a": "Badhaai Do",
+      "alt": [
+        "Badhai Do"
+      ],
+      "options": [],
+      "hint": "Rajkummar Rao plays a policeman and Bhumi Pednekar a PE teacher who agree to marry to keep their families happy.",
+      "note": "Harshavardhan Kulkarni directed this 2022 film, a spiritual sequel to Badhaai Ho.",
+      "subjects": [
+        "wd:Q105671795",
+        "wd:Q7285367"
+      ],
+      "angle": "title translation",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The meaning of a released film's title, its cast and its release year cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The title translates as 'Give Congratulations'",
+          "url": "https://en.wikipedia.org/wiki/Badhaai_Do",
+          "rev": 1379053751,
+          "quote": "Badhaai Do (transl. Give Congratulations) is a 2022 Indian Hindi-language comedy-drama film directed by Harshavardhan Kulkarni"
+        },
+        {
+          "field": "a",
+          "claim": "Badhaai Do is a Hindi-language film",
+          "url": "https://en.wikipedia.org/wiki/Badhaai_Do",
+          "rev": 1379053751,
+          "quote": "Badhaai Do (transl. Give Congratulations) is a 2022 Indian Hindi-language comedy-drama film directed by Harshavardhan Kulkarni"
+        },
+        {
+          "field": "hint",
+          "claim": "Rajkummar Rao plays a policeman",
+          "url": "https://en.wikipedia.org/wiki/Badhaai_Do",
+          "rev": 1379053751,
+          "quote": "Rajkummar Rao as Shardul Thakur, a policeman"
+        },
+        {
+          "field": "hint",
+          "claim": "Bhumi Pednekar plays a physical education teacher",
+          "url": "https://en.wikipedia.org/wiki/Badhaai_Do",
+          "rev": 1379053751,
+          "quote": "Bhumi Pednekar as Suman ''Sumi'' Singh, a physical education teacher"
+        },
+        {
+          "field": "hint",
+          "claim": "They agree to marry to placate their families",
+          "url": "https://en.wikipedia.org/wiki/Badhaai_Do",
+          "rev": 1379053751,
+          "quote": "Shardul approaches Sumi and proposes that they marry each other to placate their families"
+        },
+        {
+          "field": "note",
+          "claim": "Harshavardhan Kulkarni directed it",
+          "url": "https://en.wikipedia.org/wiki/Badhaai_Do",
+          "rev": 1379053751,
+          "quote": "Badhaai Do (transl. Give Congratulations) is a 2022 Indian Hindi-language comedy-drama film directed by Harshavardhan Kulkarni"
+        },
+        {
+          "field": "note",
+          "claim": "It is a spiritual sequel to Badhaai Ho",
+          "url": "https://en.wikipedia.org/wiki/Badhaai_Do",
+          "rev": 1379053751,
+          "quote": "it is a spiritual sequel to Badhaai Ho (2018)"
+        },
+        {
+          "field": "note",
+          "claim": "Theatrical release in 2022 (source 1)",
+          "url": "https://en.wikipedia.org/wiki/Badhaai_Do",
+          "rev": 1379053751,
+          "quote": "The film was theatrically released on 11 February 2022"
+        },
+        {
+          "field": "note",
+          "claim": "Release year 2022 (source 2)",
+          "url": "https://www.bollywoodhungama.com/movie/badhaai-do/",
+          "quote": "Badhaai Do Movie: Review | Release Date (2022)"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "1715f4b7a39c428e"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fte-0006",
+      "cat": "film-titles-english",
+      "tier": 3,
+      "format": "translate",
+      "q": "Which 2013 Hindi film's one-word title translates as 'Robber'?",
+      "a": "Lootera",
+      "alt": [
+        "Lutera"
+      ],
+      "options": [],
+      "hint": "Ranveer Singh plays a conman posing as an archaeologist, opposite Sonakshi Sinha.",
+      "note": "Vikramaditya Motwane directed it, and its second half is based on O. Henry's short story The Last Leaf.",
+      "subjects": [
+        "wd:Q6676056",
+        "wd:Q902879"
+      ],
+      "angle": "title translation",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The meaning of a released film's title, its cast and its release year cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The title translates as 'Robber', and it is a 2013 Hindi film (year source 1)",
+          "url": "https://en.wikipedia.org/wiki/Lootera",
+          "rev": 1384883736,
+          "quote": "transl. Robber) is a 2013 Indian Hindi-language period romantic drama film directed by Vikramaditya Motwane"
+        },
+        {
+          "field": "q",
+          "claim": "First theatrical release was in July 2013, so the year agrees",
+          "url": "https://en.wikipedia.org/wiki/Lootera",
+          "rev": 1384883736,
+          "quote": "the film would release on 5 July 2013"
+        },
+        {
+          "field": "q",
+          "claim": "Release year 2013 (source 2)",
+          "url": "https://www.bollywoodhungama.com/movie/lootera/",
+          "quote": "Lootera Movie: Review | Release Date (2013)"
+        },
+        {
+          "field": "a",
+          "claim": "Lootera is the Hindi film with this title",
+          "url": "https://en.wikipedia.org/wiki/Lootera",
+          "rev": 1384883736,
+          "quote": "transl. Robber) is a 2013 Indian Hindi-language period romantic drama film directed by Vikramaditya Motwane"
+        },
+        {
+          "field": "hint",
+          "claim": "The story follows a conman posing as an archaeologist",
+          "url": "https://en.wikipedia.org/wiki/Lootera",
+          "rev": 1384883736,
+          "quote": "it tells the story of a young conman posing as an archaeologist and the daughter of a Bengali zamindar"
+        },
+        {
+          "field": "hint",
+          "claim": "Ranveer Singh plays Varun Shrivastav",
+          "url": "https://en.wikipedia.org/wiki/Lootera",
+          "rev": 1384883736,
+          "quote": "Ranveer Singh as Varun \"Vijay\" Shrivastav"
+        },
+        {
+          "field": "hint",
+          "claim": "Varun Shrivastav is the visiting 'archaeologist'",
+          "url": "https://www.bollywoodhungama.com/movie/lootera/",
+          "quote": "A visiting archaeologist called Varun Shrivastav comes to the village of Manikpur in West Bengal"
+        },
+        {
+          "field": "hint",
+          "claim": "Sonakshi Sinha is the other lead",
+          "url": "https://en.wikipedia.org/wiki/Lootera",
+          "rev": 1384883736,
+          "quote": "The film stars Sonakshi Sinha and Ranveer Singh in lead roles"
+        },
+        {
+          "field": "note",
+          "claim": "Vikramaditya Motwane directed it",
+          "url": "https://en.wikipedia.org/wiki/Lootera",
+          "rev": 1384883736,
+          "quote": "transl. Robber) is a 2013 Indian Hindi-language period romantic drama film directed by Vikramaditya Motwane"
+        },
+        {
+          "field": "note",
+          "claim": "Its second half is based on O. Henry's short story The Last Leaf",
+          "url": "https://en.wikipedia.org/wiki/Lootera",
+          "rev": 1384883736,
+          "quote": "the second half is based on author O. Henry's 1907 short story \"The Last Leaf\""
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "35d8d22f1946208b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fte-0007",
+      "cat": "film-titles-english",
+      "tier": 3,
+      "format": "translate",
+      "q": "Which 2025 Hindi film's one-word title means 'Lion Cub'?",
+      "a": "Chhaava",
+      "alt": [
+        "Chhava",
+        "Chaava"
+      ],
+      "options": [],
+      "hint": "Vicky Kaushal plays the Maratha ruler Sambhaji.",
+      "note": "In Marathi, chhaava means a young animal, most often a lion cub; the film adapts Shivaji Sawant's Marathi novel.",
+      "subjects": [
+        "wd:Q127012906",
+        "wd:Q21063646"
+      ],
+      "angle": "title translation",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The meaning of a released film's title, its cast and its release year cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The title translates as 'Lion cub', and it is a 2025 Hindi film (year source 1)",
+          "url": "https://en.wikipedia.org/wiki/Chhaava",
+          "rev": 1389296641,
+          "quote": "Chhaava (transl. Lion cub) is a 2025 Indian Hindi-language epic historical action film"
+        },
+        {
+          "field": "q",
+          "claim": "Dictionary meaning of chhava: the young of an animal, most commonly a lion cub",
+          "url": "https://en.wiktionary.org/wiki/%E0%A4%9B%E0%A4%BE%E0%A4%B5%E0%A4%BE",
+          "quote": "छावा • ( chāvā ) m the young of any animal ; most commonly used to refer to a lion cub"
+        },
+        {
+          "field": "q",
+          "claim": "First theatrical release was in 2025, so the year agrees",
+          "url": "https://en.wikipedia.org/wiki/Chhaava",
+          "rev": 1389296641,
+          "quote": "Chaava was released in theatres on 14 February 2025"
+        },
+        {
+          "field": "q",
+          "claim": "Release year 2025 (source 2)",
+          "url": "https://www.bollywoodhungama.com/movie/chhaava/",
+          "quote": "Chhaava Movie: Review | Release Date (2025)"
+        },
+        {
+          "field": "a",
+          "claim": "Chhaava is the Hindi film with this title",
+          "url": "https://en.wikipedia.org/wiki/Chhaava",
+          "rev": 1389296641,
+          "quote": "Chhaava (transl. Lion cub) is a 2025 Indian Hindi-language epic historical action film"
+        },
+        {
+          "field": "hint",
+          "claim": "Vicky Kaushal plays Sambhaji, a ruler of the Maratha Empire",
+          "url": "https://en.wikipedia.org/wiki/Chhaava",
+          "rev": 1389296641,
+          "quote": "based on the life of Sambhaji, the second ruler of the Maratha Empire, who is played by Vicky Kaushal"
+        },
+        {
+          "field": "note",
+          "claim": "The dictionary entry is for the Marathi word",
+          "url": "https://en.wiktionary.org/wiki/%E0%A4%9B%E0%A4%BE%E0%A4%B5%E0%A4%BE",
+          "quote": "Marathi [ edit ] Etymology [ edit ] Inherited from Old Marathi"
+        },
+        {
+          "field": "note",
+          "claim": "The word means a young animal, most often a lion cub",
+          "url": "https://en.wiktionary.org/wiki/%E0%A4%9B%E0%A4%BE%E0%A4%B5%E0%A4%BE",
+          "quote": "छावा • ( chāvā ) m the young of any animal ; most commonly used to refer to a lion cub"
+        },
+        {
+          "field": "note",
+          "claim": "The film adapts Shivaji Sawant's Marathi novel",
+          "url": "https://en.wikipedia.org/wiki/Chhaava",
+          "rev": 1389296641,
+          "quote": "An adaptation of the Marathi novel Chhava by Shivaji Sawant"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "204058955cd25b6d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fte-0008",
+      "cat": "film-titles-english",
+      "tier": 4,
+      "format": "translate",
+      "q": "Which 2026 Hindi survival thriller's title translates word for word as 'You or I'?",
+      "a": "Tu Yaa Main",
+      "alt": [
+        "Tu Ya Main"
+      ],
+      "options": [],
+      "hint": "Adarsh Gourav and Shanaya Kapoor play an influencer couple trapped in a pool with a crocodile.",
+      "note": "Bejoy Nambiar directed this official remake of the Thai film The Pool.",
+      "subjects": [
+        "wd:Q138018477",
+        "wd:Q105007708"
+      ],
+      "angle": "title translation",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The meaning of a released film's title, its cast and its release year cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "It is a 2026 Hindi survival thriller (year source 1). Wikipedia renders the title idiomatically as 'You or me'; the word-by-word dictionary facts below give 'You or I'",
+          "url": "https://en.wikipedia.org/wiki/Tu_Yaa_Main",
+          "rev": 1388099565,
+          "quote": "Tu Yaa Main (transl. You or me) is a 2026 Indian Hindi-language survival thriller film directed by Bejoy Nambiar"
+        },
+        {
+          "field": "q",
+          "claim": "First theatrical release was in 2026, so the year agrees",
+          "url": "https://en.wikipedia.org/wiki/Tu_Yaa_Main",
+          "rev": 1388099565,
+          "quote": "Tu Yaa Main was released theatrically on 13 February 2026"
+        },
+        {
+          "field": "q",
+          "claim": "Release year 2026 (source 2)",
+          "url": "https://www.bollywoodhungama.com/movie/tu-yaa-main/",
+          "quote": "Tu Yaa Main Movie: Review | Release Date (2026)"
+        },
+        {
+          "field": "q",
+          "claim": "The film's title in Devanagari is तू या मैं, romanized as Tu Yaa Main",
+          "url": "https://navbharattimes.indiatimes.com/entertainment/movie-review/tu-yaa-main-movie-review-in-hindi-starring-shanaya-kapoor-adarsh-gourav-directed-by-bejoy-nambiar/moviereview/128261575.cms",
+          "quote": "Tu Yaa Main Movie Review In Hindi Rating {3.0/5} |तू या मैं रिव्यू"
+        },
+        {
+          "field": "q",
+          "claim": "Word 1: तू (Tu) means 'you' in Hindi",
+          "url": "https://en.wiktionary.org/wiki/तू",
+          "quote": "तू ( tū ) is the least formal way of expressing \"you\" in Hindi"
+        },
+        {
+          "field": "q",
+          "claim": "Word 2: या (Yaa) is the Hindi conjunction 'or' (the Hindi entry, the one with an Urdu spelling)",
+          "url": "https://en.wiktionary.org/wiki/या",
+          "quote": "Conjunction [ edit ] या • ( yā ) ( Urdu spelling یا ) or Synonyms: अथवा ( athvā )"
+        },
+        {
+          "field": "q",
+          "claim": "Word 3: मैं (Main) is the Hindi first-person singular pronoun 'I'",
+          "url": "https://en.wiktionary.org/wiki/मैं",
+          "quote": "Pronoun [ edit ] मैं • ( ma͠i ) m or f ( Urdu spelling مَیں ) I ( the first person personal singular pronoun )"
+        },
+        {
+          "field": "a",
+          "claim": "Tu Yaa Main is the Hindi film with this title",
+          "url": "https://en.wikipedia.org/wiki/Tu_Yaa_Main",
+          "rev": 1388099565,
+          "quote": "Tu Yaa Main (transl. You or me) is a 2026 Indian Hindi-language survival thriller film directed by Bejoy Nambiar"
+        },
+        {
+          "field": "hint",
+          "claim": "Adarsh Gourav and Shanaya Kapoor play an influencer couple",
+          "url": "https://en.wikipedia.org/wiki/Tu_Yaa_Main",
+          "rev": 1388099565,
+          "quote": "Starring Adarsh Gourav and Shanaya Kapoor in the lead roles, it follows a Mumbai-based influencer couple"
+        },
+        {
+          "field": "hint",
+          "claim": "They are trapped in an abandoned pool with a crocodile",
+          "url": "https://en.wikipedia.org/wiki/Tu_Yaa_Main",
+          "rev": 1388099565,
+          "quote": "must navigate their way out of an abandoned pool at a secluded resort in Goa when a crocodile enters the pool"
+        },
+        {
+          "field": "note",
+          "claim": "Bejoy Nambiar directed it",
+          "url": "https://en.wikipedia.org/wiki/Tu_Yaa_Main",
+          "rev": 1388099565,
+          "quote": "Tu Yaa Main (transl. You or me) is a 2026 Indian Hindi-language survival thriller film directed by Bejoy Nambiar"
+        },
+        {
+          "field": "note",
+          "claim": "It is an official remake of the Thai film The Pool",
+          "url": "https://en.wikipedia.org/wiki/Tu_Yaa_Main",
+          "rev": 1388099565,
+          "quote": "An official remake of the 2018 Thai film The Pool"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "118bb0177b49a341"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    }
+  ]
+}

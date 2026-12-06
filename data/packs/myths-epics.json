@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "cat": "myths-epics",
+  "count": 10,
+  "questions": [
+    {
+      "id": "myt-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "In the Mahabharata, Arjuna hears the Bhagavad Gita just before the Kurukshetra war. Who speaks it to him?",
+      "a": "Krishna",
+      "alt": [
+        "Shri Krishna",
+        "Sri Krishna",
+        "Lord Krishna"
+      ],
+      "hint": "He is also Arjuna's charioteer.",
+      "note": "In the epic, the counsellor Sanjaya relays this dialogue to the Kuru king Dhritarashtra.",
+      "subjects": [
+        "wd:Q42891",
+        "wd:Q46802",
+        "wd:Q8276"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Bhagavad_Gita"
+    },
+    {
+      "id": "myt-0002",
+      "tier": 2,
+      "format": "qa",
+      "q": "In the Ramayana, which of Ravana's brothers leaves Lanka to take Rama's side in the war?",
+      "a": "Vibhishana",
+      "alt": [
+        "Vibheeshana",
+        "Vibhishan",
+        "Bibhishan"
+      ],
+      "hint": "Rama made him king of Lanka after the war.",
+      "note": "Brahma granted him immortality, and he is counted among the Chiranjivis.",
+      "subjects": [
+        "wd:Q3285505",
+        "wd:Q37293"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Vibhishana"
+    },
+    {
+      "id": "myt-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "In the Mahabharata, which archer surrenders his right thumb when Drona asks for it as his teacher's fee?",
+      "a": "Ekalavya",
+      "alt": [
+        "Eklavya"
+      ],
+      "hint": "He trained alone in the forest before a clay image of Drona.",
+      "note": "Drona asked for it after Ekalavya's skill alarmed Arjuna; the tale is told in the Adi Parva.",
+      "subjects": [
+        "wd:Q1987473",
+        "wd:Q8276"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Ekalavya"
+    },
+    {
+      "id": "myt-0004",
+      "tier": 3,
+      "format": "qa",
+      "q": "In Valmiki's Ramayana, which king's austerities make the heavenly river Ganga descend to earth?",
+      "a": "Bhagiratha",
+      "alt": [
+        "Bhagirath",
+        "Bhageeratha"
+      ],
+      "hint": "He sought funeral rites for King Sagara's sons.",
+      "note": "In the epic, the sage Vishvamitra tells Rama this story; Ganga's headstream is called the Bhagirathi after the king.",
+      "subjects": [
+        "wd:Q2426607",
+        "wd:Q580113",
+        "wd:Q37293"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Bhagiratha"
+    },
+    {
+      "id": "myt-0005",
+      "tier": 4,
+      "format": "qa",
+      "q": "In the Mahabharata, which son of Vinata steals the amrita from the gods to free his enslaved mother?",
+      "a": "Garuda",
+      "alt": [
+        "Garud"
+      ],
+      "hint": "Vishnu then asks him to become his vehicle.",
+      "note": "His elder brother Aruna became the Sun god's charioteer; Indonesia's national symbol is a form of Garuda.",
+      "subjects": [
+        "wd:Q188676",
+        "wd:Q56421159",
+        "wd:Q8276"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Vinata"
+    },
+    {
+      "id": "myt-0006",
+      "tier": 4,
+      "format": "qa",
+      "q": "In Valmiki's Ramayana, while guarding Vishvamitra's sacrifice, Rama kills Subahu but flings which other rakshasa far into the ocean?",
+      "a": "Maricha",
+      "alt": [
+        "Mareecha",
+        "Maareecha",
+        "Marich"
+      ],
+      "hint": "His mother was Tataka.",
+      "note": "Rama's arrow spared his life; later he took the form of a golden deer to help Ravana abduct Sita.",
+      "subjects": [
+        "wd:Q2474456",
+        "wd:Q37293"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.valmikiramayan.net/utf8/baala/sarga30/bala_30_prose.htm"
+    },
+    {
+      "id": "myt-0007",
+      "tier": 5,
+      "format": "qa",
+      "q": "In the Bhagavata Purana, which god is born on earth as Vidura because of the sage Mandavya's curse?",
+      "a": "Yama",
+      "alt": [
+        "Yamaraja",
+        "Yamraj",
+        "Yamadharmaraja",
+        "Dharmaraja",
+        "Dharma"
+      ],
+      "hint": "In the Mahabharata, Savitri follows him to win back her husband's life.",
+      "note": "Yama is also called Dharmaraja, lord of dharma; Vidura is the uncle of both the Pandavas and the Kauravas.",
+      "subjects": [
+        "wd:Q45097",
+        "wd:Q2002511",
+        "wd:Q682958"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Yama"
+    },
+    {
+      "id": "myt-0008",
+      "tier": 1,
+      "format": "qa",
+      "q": "In the Shiva Purana, which goddess creates Ganesha and posts him as her gatekeeper while she bathes?",
+      "a": "Parvati",
+      "alt": [
+        "Parvathi",
+        "Uma",
+        "Gauri"
+      ],
+      "hint": "She is Shiva's wife.",
+      "note": "He refused to let Shiva in, and the clash that followed ended with Ganesha getting an elephant's head.",
+      "subjects": [
+        "wd:Q170485",
+        "wd:Q1579"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226133.html"
+    },
+    {
+      "id": "myt-0009",
+      "tier": 2,
+      "format": "qa",
+      "q": "In Valmiki's Ramayana, which king finds the infant Sita in a furrow while ploughing a field?",
+      "a": "Janaka",
+      "alt": [
+        "Janak",
+        "Raja Janak",
+        "Siradhvaja Janaka",
+        "Siradhwaja Janaka"
+      ],
+      "hint": "He ruled Videha from its capital, Mithila.",
+      "note": "Janaka was a title of Videha's kings. Sita's father, Siradhvaja Janaka, promised her to Rama if he could string Shiva's bow; Rama strung it and broke it.",
+      "subjects": [
+        "wd:Q1500207",
+        "wd:Q191114",
+        "wd:Q37293"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Janaka"
+    },
+    {
+      "id": "myt-0010",
+      "tier": 2,
+      "format": "qa",
+      "q": "In the Vishnu Purana, gods and demons churn the sea of milk for amrita. Which wish-fulfilling cow rises from it?",
+      "a": "Kamadhenu",
+      "alt": [
+        "Kamdhenu",
+        "Surabhi"
+      ],
+      "hint": "Hindu tradition calls her the mother of all cows.",
+      "note": "Elsewhere the Vishnu Purana names Surabhi as a daughter of Daksha; one depiction gives her a woman's head, eagle wings and a peacock's tail.",
+      "subjects": [
+        "wd:Q2361729",
+        "wd:Q606110"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.wisdomlib.org/hinduism/book/vishnu-purana-wilson/d/doc115945.html"
+    }
+  ]
+}

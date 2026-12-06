@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "cat": "india-gk",
+  "count": 10,
+  "questions": [
+    {
+      "id": "igk-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Who wrote 'Jana Gana Mana', the national anthem of India?",
+      "a": "Rabindranath Tagore",
+      "alt": [
+        "Tagore",
+        "Rabindranath Thakur",
+        "Gurudev Tagore"
+      ],
+      "hint": "He won the Nobel Prize in Literature in 1913.",
+      "note": "He first wrote the song in Bengali. He also wrote the words of Bangladesh's national anthem, Amar Sonar Bangla.",
+      "subjects": [
+        "wd:Q83099",
+        "wd:Q7241"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Jana_Gana_Mana"
+    },
+    {
+      "id": "igk-0002",
+      "tier": 1,
+      "format": "qa",
+      "q": "What is India's national animal?",
+      "a": "Bengal tiger",
+      "alt": [
+        "Tiger",
+        "Royal Bengal tiger",
+        "Indian tiger"
+      ],
+      "hint": "India launched a conservation project for it in 1973.",
+      "note": "Project Tiger began at Corbett National Park. The tiger is also the national animal of Bangladesh.",
+      "subjects": [
+        "wd:Q80952"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-05",
+      "src": "https://en.wikipedia.org/wiki/Bengal_tiger"
+    },
+    {
+      "id": "igk-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "In 1853, India's first passenger train ran from Bombay to which town?",
+      "a": "Thane",
+      "alt": [
+        "Thana",
+        "Tana"
+      ],
+      "hint": "Today it neighbours Mumbai and gives its name to a district.",
+      "note": "Three steam locomotives, Sahib, Sindh and Sultan, hauled its 14 carriages and 400 passengers.",
+      "subjects": [
+        "wd:Q914913",
+        "wd:Q207749"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Rail_transport_in_India"
+    },
+    {
+      "id": "igk-0004",
+      "tier": 2,
+      "format": "qa",
+      "q": "India's National Sports Day, 29 August, is the birthday of which hockey legend?",
+      "a": "Dhyan Chand",
+      "alt": [
+        "Major Dhyan Chand",
+        "Dhyan Chand Singh"
+      ],
+      "hint": "He helped India win Olympic hockey gold in 1928, 1932 and 1936.",
+      "note": "He was nicknamed 'The Wizard' of hockey for his superb ball control.",
+      "subjects": [
+        "wd:Q381138",
+        "wd:Q6978649"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-05",
+      "src": "https://en.wikipedia.org/wiki/Dhyan_Chand"
+    },
+    {
+      "id": "igk-0005",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which city got India's first metro railway, opened in 1984?",
+      "a": "Kolkata",
+      "alt": [
+        "Calcutta"
+      ],
+      "hint": "The same city also has India's first metro line running under a river.",
+      "note": "Its first line, now the Blue Line, was also India's first underground railway.",
+      "subjects": [
+        "wd:Q1048849",
+        "wd:Q1348"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.railway-technology.com/projects/kolkatametro/"
+    },
+    {
+      "id": "igk-0006",
+      "tier": 3,
+      "format": "qa",
+      "q": "What was the name of India's first satellite, launched in 1975?",
+      "a": "Aryabhata",
+      "alt": [
+        "Aryabhatta",
+        "Aryabhata-1",
+        "Aryabhata satellite"
+      ],
+      "hint": "It shares its name with a famous Indian astronomer and mathematician.",
+      "note": "A Soviet Kosmos-3M rocket launched it from Kapustin Yar on 19 April 1975.",
+      "subjects": [
+        "wd:Q19706"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Aryabhata_(satellite)"
+    },
+    {
+      "id": "igk-0007",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which temple appears on the back of the chocolate-brown ₹10 note issued from 2018?",
+      "a": "Konark Sun Temple",
+      "alt": [
+        "Sun Temple, Konark",
+        "Konark",
+        "Konarak Sun Temple",
+        "Sun Temple Konark"
+      ],
+      "hint": "This 13th-century Odisha temple is built like a giant stone chariot.",
+      "note": "The temple has 24 carved stone wheels pulled by seven horses. The RBI announced the new note on 5 January 2018.",
+      "subjects": [
+        "wd:Q752091",
+        "wd:Q6022874"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=42782"
+    },
+    {
+      "id": "igk-0008",
+      "tier": 5,
+      "format": "qa",
+      "q": "Indian banknotes usually carry the RBI Governor's signature. Whose signature is on the ₹1 note?",
+      "a": "Finance Secretary",
+      "alt": [
+        "Finance Secretary of India",
+        "Union Finance Secretary",
+        "Secretary, Ministry of Finance",
+        "Finance Secretary (India)"
+      ],
+      "hint": "The ₹1 note is printed by the Government of India.",
+      "note": "Printing of ₹1 notes stopped in 1994 and resumed in 2015, after a gap of more than 20 years.",
+      "subjects": [
+        "wd:Q48733128",
+        "wd:Q5449545"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-05",
+      "src": "https://en.wikipedia.org/wiki/Indian_1-rupee_note"
+    },
+    {
+      "id": "igk-0009",
+      "tier": 4,
+      "format": "qa",
+      "q": "Indian Standard Time is based on the 82.5° E longitude, which passes close to a clock tower in which Uttar Pradesh city?",
+      "a": "Mirzapur",
+      "alt": [
+        "Mirzapur district",
+        "Mirjapur"
+      ],
+      "hint": "A popular Amazon Prime Video series shares its name.",
+      "note": "IST runs five and a half hours ahead of Greenwich Mean Time (UTC+05:30).",
+      "subjects": [
+        "wd:Q604055",
+        "wd:Q888908"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-05",
+      "src": "https://en.wikipedia.org/wiki/Mirzapur"
+    },
+    {
+      "id": "igk-0010",
+      "tier": 4,
+      "format": "qa",
+      "q": "India's national motto, 'Satyameva Jayate', comes from which Upanishad?",
+      "a": "Mundaka Upanishad",
+      "alt": [
+        "Mundaka",
+        "Mundakopanishad",
+        "Mundaka Upanisad"
+      ],
+      "hint": "The text is embedded in the Atharva Veda.",
+      "note": "The phrase means 'Truth alone triumphs' and is inscribed below the Lion Capital on India's national emblem.",
+      "subjects": [
+        "wd:Q680277",
+        "wd:Q962783"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Satyameva_Jayate"
+    }
+  ]
+}

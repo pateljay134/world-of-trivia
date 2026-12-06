@@ -1,0 +1,818 @@
+{
+  "category": "famous-indians",
+  "next": 9,
+  "questions": [
+    {
+      "id": "fin-0001",
+      "cat": "famous-indians",
+      "tier": 1,
+      "format": "qa",
+      "q": "At the 2020 Tokyo Olympics, which javelin thrower won India's first Olympic gold medal in athletics?",
+      "a": "Neeraj Chopra",
+      "alt": [
+        "Neeraj"
+      ],
+      "options": [],
+      "hint": "He followed it with a silver medal at the 2024 Olympics.",
+      "note": "His winning throw of 87.58 metres came on 7 August 2021; India marks that date as National Javelin Day.",
+      "subjects": [
+        "wd:Q24955843"
+      ],
+      "angle": "Olympic first",
+      "time": {
+        "kind": "stable",
+        "why": "A first won at past Games cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Neeraj Chopra won the men's javelin gold at the 2020 Summer Olympics",
+          "url": "https://www.olympedia.org/athletes/143754",
+          "quote": "2020 Summer Olympics Athletics IND Neeraj Chopra Javelin Throw, Men (Olympic) 1 Gold"
+        },
+        {
+          "field": "q",
+          "claim": "The 2020 Olympics were the Tokyo Olympics",
+          "url": "https://en.wikipedia.org/wiki/Neeraj_Chopra",
+          "rev": 1388040585,
+          "quote": "In preparation for the 2020 Tokyo Olympics, he trained with German coach Uwe Hohn"
+        },
+        {
+          "field": "q",
+          "claim": "He won the javelin gold medal at the Tokyo Olympics",
+          "url": "https://www.indiatoday.in/information/story/august-7-national-javelin-day-celebrating-indias-historic-javelin-success-2578270-2024-08-07",
+          "quote": "On August 7, 2021, Neeraj Chopra made history by throwing the javelin 87.58 meters in the men's Javelin Throw final at the Tokyo Olympics, securing the gold medal."
+        },
+        {
+          "field": "a",
+          "claim": "He was the first Indian to win an Olympic gold medal in athletics",
+          "url": "https://en.wikipedia.org/wiki/Neeraj_Chopra",
+          "rev": 1388040585,
+          "quote": "He became the first Indian athlete to win a gold medal in athletics, and the first post-independence Indian Olympic medalist in athletics."
+        },
+        {
+          "field": "a",
+          "claim": "India had its first Olympic gold medallist in athletics with Neeraj in Tokyo",
+          "url": "https://timesofindia.indiatimes.com/sports/tokyo-olympics/india-in-tokyo/neeraj-chopra-i-was-not-thinking-about-johannes-vetter-but-about-myself-and-my-throw/articleshow/85266620.cms",
+          "quote": "For the first time in India's Olympic history, the country has an Olympic gold medallist in athletics."
+        },
+        {
+          "field": "a",
+          "claim": "The win was India's first Olympic gold in track and field",
+          "url": "https://www.indiatoday.in/information/story/august-7-national-javelin-day-celebrating-indias-historic-javelin-success-2578270-2024-08-07",
+          "quote": "This victory marked India's first-ever gold medal in track and field events at the Olympics."
+        },
+        {
+          "field": "hint",
+          "claim": "He won silver at the 2024 Olympics",
+          "url": "https://en.wikipedia.org/wiki/Neeraj_Chopra",
+          "rev": 1388040585,
+          "quote": "After his silver at the 2024 Olympics, he became one of five individual multiple Olympic medalists for India."
+        },
+        {
+          "field": "hint",
+          "claim": "He won silver in the men's javelin at the 2024 Summer Olympics",
+          "url": "https://www.olympedia.org/athletes/143754",
+          "quote": "2024 Summer Olympics Athletics IND Neeraj Chopra Javelin Throw, Men (Olympic) 2 Silver"
+        },
+        {
+          "field": "note",
+          "claim": "He won the final on 7 August with a throw of 87.58 m",
+          "url": "https://en.wikipedia.org/wiki/Neeraj_Chopra",
+          "rev": 1388040585,
+          "quote": "In the final on 7 August, he won the gold medal with a throw of 87.58 m (287.3 ft) in his second attempt."
+        },
+        {
+          "field": "note",
+          "claim": "The 87.58 m winning throw came on 7 August 2021",
+          "url": "https://www.indiatoday.in/information/story/august-7-national-javelin-day-celebrating-indias-historic-javelin-success-2578270-2024-08-07",
+          "quote": "On August 7, 2021, Neeraj Chopra made history by throwing the javelin 87.58 meters in the men's Javelin Throw final at the Tokyo Olympics, securing the gold medal."
+        },
+        {
+          "field": "note",
+          "claim": "7 August is celebrated as National Javelin Day in India",
+          "url": "https://www.indiatoday.in/information/story/august-7-national-javelin-day-celebrating-indias-historic-javelin-success-2578270-2024-08-07",
+          "quote": "August 7 is celebrated as National Javelin Day in India."
+        },
+        {
+          "field": "note",
+          "claim": "The date of his win is celebrated as National Javelin Day",
+          "url": "https://timesofindia.indiatimes.com/sports/tokyo-olympics/india-in-tokyo/neeraj-chopra-i-was-not-thinking-about-johannes-vetter-but-about-myself-and-my-throw/articleshow/85266620.cms",
+          "quote": "Neeraj created history on August 7, a day that will now also be celebrated as National Javelin Day in India."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "f00cdf997f923d30"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fin-0002",
+      "cat": "famous-indians",
+      "tier": 2,
+      "format": "qa",
+      "q": "In 1984, who became the first Indian to travel into space?",
+      "a": "Rakesh Sharma",
+      "alt": [
+        "Wing Commander Rakesh Sharma"
+      ],
+      "options": [],
+      "hint": "He was a pilot in the Indian Air Force.",
+      "note": "He flew aboard the Soviet spacecraft Soyuz T-11. Asked how India looked from space, he famously replied 'Saare jahan se achcha'.",
+      "subjects": [
+        "wd:Q325205"
+      ],
+      "angle": "space first",
+      "time": {
+        "kind": "stable",
+        "why": "A 1984 spaceflight first is settled history."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Rakesh Sharma became the first Indian in space in April 1984",
+          "url": "https://en.wikipedia.org/wiki/Rakesh_Sharma",
+          "rev": 1389164442,
+          "quote": "He became the first Indian to travel to outer space, when he flew aboard Soyuz T-11 on 3 April 1984 as part of the Soviet Interkosmos programme."
+        },
+        {
+          "field": "q",
+          "claim": "Rakesh Sharma took off for space in 1984",
+          "url": "https://www.thehindu.com/features/metroplus/The-down-to-earth-Rakesh-Sharma/article16363952.ece",
+          "quote": "Twenty six years ago in 1984, on this day the then Squadron Leader Rakesh Sharma took off from a remote place called Baikonur"
+        },
+        {
+          "field": "a",
+          "claim": "Rakesh Sharma was the first Indian to fly into space",
+          "url": "https://www.thehindu.com/features/metroplus/The-down-to-earth-Rakesh-Sharma/article16363952.ece",
+          "quote": "The first Indian to fly into space, Rakesh Sharma at his home in Coonoor."
+        },
+        {
+          "field": "hint",
+          "claim": "He was a pilot of the Indian Air Force",
+          "url": "https://en.wikipedia.org/wiki/Rakesh_Sharma",
+          "rev": 1389164442,
+          "quote": "is an Indian cosmonaut and a pilot of the Indian Air Force."
+        },
+        {
+          "field": "note",
+          "claim": "He flew aboard the Soviet spacecraft Soyuz T-11",
+          "url": "https://en.wikipedia.org/wiki/Rakesh_Sharma",
+          "rev": 1389164442,
+          "quote": "Sharma became the first Indian to travel to outer space when he flew aboard the Soviet Soyuz T-11 mission"
+        },
+        {
+          "field": "note",
+          "claim": "Asked how India looked from space, he replied 'saare jahan se achcha'",
+          "url": "https://www.thehindu.com/features/metroplus/The-down-to-earth-Rakesh-Sharma/article16363952.ece",
+          "quote": "his famous line to Mrs Indira Gandhi when she asked him how India looked from up there and he said ‘ saare jahan se achcha '"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "0a75c1f2f3b8aa3d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fin-0003",
+      "cat": "famous-indians",
+      "tier": 3,
+      "format": "qa",
+      "q": "Widely regarded as India's first female teacher, which reformer opened a school for girls in Pune in 1848?",
+      "a": "Savitribai Phule",
+      "alt": [
+        "Savitribai",
+        "Savitri Bai Phule"
+      ],
+      "options": [],
+      "hint": "The University of Pune was renamed in her honour.",
+      "note": "She opened the school at Bhide Wada with her husband Jyotirao Phule and Sagunabai Kshirsagar.",
+      "subjects": [
+        "wd:Q2645692"
+      ],
+      "angle": "girls' education",
+      "time": {
+        "kind": "stable",
+        "why": "An 1848 school founding is settled history."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "She is widely regarded as the first Indian female teacher",
+          "url": "https://en.wikipedia.org/wiki/Savitribai_Phule",
+          "rev": 1388978215,
+          "quote": "was an Indian educator, social reformer, and poet, widely regarded as the first Indian female teacher."
+        },
+        {
+          "field": "q",
+          "claim": "Savitribai Phule is called India's first female teacher",
+          "url": "https://www.hindustantimes.com/ht-school/savitribai-phule-india-s-first-female-teacher/story-uEto1oUyhgcftvyuzD8waO.html",
+          "quote": "Savitribai Phule: India’s first female teacher"
+        },
+        {
+          "field": "q",
+          "claim": "In 1848 she established a school for girls at Bhide Wada in Pune",
+          "url": "https://en.wikipedia.org/wiki/Savitribai_Phule",
+          "rev": 1388978215,
+          "quote": "In 1848, together with Jyotirao and Sagunabai Kshirsagar, she established the first school for girls at the residence of Tatyasaheb Bhide, known as Bhide Wada in Pune"
+        },
+        {
+          "field": "q",
+          "claim": "The Phules opened a school for girls in Pune in 1848",
+          "url": "https://indianexpress.com/article/explained/explained-culture/who-was-savitribai-phule-192nd-birth-anniversary-8357861/",
+          "quote": "the couple went on to open a school for girls in Bhidewada, Pune, in 1848."
+        },
+        {
+          "field": "a",
+          "claim": "Savitribai Phule founded a girls' school at Bhide Wada, Pune, in 1848",
+          "url": "https://www.hindustantimes.com/ht-school/savitribai-phule-india-s-first-female-teacher/story-uEto1oUyhgcftvyuzD8waO.html",
+          "quote": "She founded a school for girls at Bhide Wada, Pune, in 1848, and several others."
+        },
+        {
+          "field": "hint",
+          "claim": "The University of Pune was renamed in her honour",
+          "url": "https://en.wikipedia.org/wiki/Savitribai_Phule",
+          "rev": 1388978215,
+          "quote": "In 2015, the University of Pune was renamed as Savitribai Phule Pune University in her honour."
+        },
+        {
+          "field": "note",
+          "claim": "Jyotirao Phule was her husband",
+          "url": "https://en.wikipedia.org/wiki/Savitribai_Phule",
+          "rev": 1388978215,
+          "quote": "Along with her husband, Jyotirao Phule, she took a pivotal role in advancing women's rights and education in Maharashtra"
+        },
+        {
+          "field": "note",
+          "claim": "She opened the Bhide Wada school with Jyotirao and Sagunabai Kshirsagar",
+          "url": "https://en.wikipedia.org/wiki/Savitribai_Phule",
+          "rev": 1388978215,
+          "quote": "In 1848, together with Jyotirao and Sagunabai Kshirsagar, she established the first school for girls at the residence of Tatyasaheb Bhide, known as Bhide Wada in Pune"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "be6344522b06c11f"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fin-0004",
+      "cat": "famous-indians",
+      "tier": 4,
+      "format": "qa",
+      "q": "Who became the first Indian to win an Academy Award?",
+      "a": "Bhanu Athaiya",
+      "alt": [
+        "Bhanu Rajopadhye"
+      ],
+      "options": [],
+      "hint": "She won it for designing costumes for Richard Attenborough's film Gandhi.",
+      "note": "She shared the Best Costume Design award with John Mollo, and dressed Hindi films for directors such as Guru Dutt, Yash Chopra and Raj Kapoor.",
+      "subjects": [
+        "wd:Q539765"
+      ],
+      "angle": "Oscar first",
+      "time": {
+        "kind": "stable",
+        "why": "A past first cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Bhanu Athaiya was the first Indian to win an Academy Award",
+          "url": "https://en.wikipedia.org/wiki/Bhanu_Athaiya",
+          "rev": 1387210402,
+          "quote": "She was the first Indian to win an Academy Award."
+        },
+        {
+          "field": "a",
+          "claim": "Bhanu Athaiya was India's first Oscar winner",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/costume-designer-bhanu-athaiya-passes-away-6740971/",
+          "quote": "Costume designer Bhanu Athaiya, India’s first Oscar winner"
+        },
+        {
+          "field": "hint",
+          "claim": "She worked with Richard Attenborough on Gandhi",
+          "url": "https://en.wikipedia.org/wiki/Bhanu_Athaiya",
+          "rev": 1387210402,
+          "quote": "She also worked on international projects with directors such Conrad Rooks in Siddhartha (1972) and Richard Attenborough in Gandhi (1982)."
+        },
+        {
+          "field": "hint",
+          "claim": "Her Oscar was for Best Costume Design on Gandhi",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/costume-designer-bhanu-athaiya-passes-away-6740971/",
+          "quote": "Bhanu Athaiya won the Best Costume Design Oscar for her work in the 1982 film Gandhi."
+        },
+        {
+          "field": "hint",
+          "claim": "Gandhi won the Costume Design Oscar for John Mollo and Bhanu Athaiya",
+          "url": "https://www.oscars.org/oscars/ceremonies/1983",
+          "quote": "Costume Design Winner Gandhi John Mollo, Bhanu Athaiya"
+        },
+        {
+          "field": "note",
+          "claim": "She shared the Best Costume Design award with John Mollo",
+          "url": "https://en.wikipedia.org/wiki/Bhanu_Athaiya",
+          "rev": 1387210402,
+          "quote": "She won the Academy Award for Best Costume Design (shared with John Mollo) for her work in the 1982 film, Gandhi"
+        },
+        {
+          "field": "note",
+          "claim": "The Costume Design winners were John Mollo and Bhanu Athaiya",
+          "url": "https://www.oscars.org/oscars/ceremonies/1983",
+          "quote": "Costume Design Winner Gandhi John Mollo, Bhanu Athaiya"
+        },
+        {
+          "field": "note",
+          "claim": "She worked with filmmakers including Guru Dutt, Yash Chopra and Raj Kapoor",
+          "url": "https://en.wikipedia.org/wiki/Bhanu_Athaiya",
+          "rev": 1387210402,
+          "quote": "She worked on over 100 films, with Indian filmmakers such as Guru Dutt, Yash Chopra, B.R. Chopra, Raj Kapoor"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "3f112b5ed03da4f7"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fin-0005",
+      "cat": "famous-indians",
+      "tier": 4,
+      "format": "qa",
+      "q": "India celebrates Engineers' Day on 15 September, the birthday of which engineer?",
+      "a": "M. Visvesvaraya",
+      "alt": [
+        "Mokshagundam Visvesvaraya",
+        "Sir M. Visvesvaraya",
+        "Visvesvaraya",
+        "Visvesvarayya",
+        "Visweswaraiah",
+        "Sir MV"
+      ],
+      "options": [],
+      "hint": "He was chief engineer of the Krishna Raja Sagara (KRS) dam in Karnataka.",
+      "note": "He received the Bharat Ratna in 1955 and is often called 'the maker of modern Mysore'.",
+      "subjects": [
+        "wd:Q741700"
+      ],
+      "angle": "national day",
+      "time": {
+        "kind": "stable",
+        "why": "An annual observance tied to his birth date."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "His birthday, 15 September, is celebrated as Engineer's Day in India",
+          "url": "https://en.wikipedia.org/wiki/M._Visvesvaraya",
+          "rev": 1388144802,
+          "quote": "Visvesvaraya is regarded in India as one of the foremost civil engineers whose birthday, 15 September, is celebrated every year as Engineer's Day in India, Sri Lanka, and Tanzania."
+        },
+        {
+          "field": "a",
+          "claim": "India marks 15 September as Engineer's Day in commemoration of M. Visvesvaraya",
+          "url": "https://timesofindia.indiatimes.com/india/google-doodle-marks-engineer-m-visvesvarayas-157th-birth-anniversary/articleshow/65816668.cms",
+          "quote": "Every year, the country marks September 15 as Engineer's Day in commemoration of M Visvesvaraya"
+        },
+        {
+          "field": "hint",
+          "claim": "He was chief engineer of the KRS Dam",
+          "url": "https://en.wikipedia.org/wiki/M._Visvesvaraya",
+          "rev": 1388144802,
+          "quote": "He was the Chief Engineer of the KRS Dam at Mysore."
+        },
+        {
+          "field": "hint",
+          "claim": "He is known for building the Krishna Raja Sagara dam in Karnataka",
+          "url": "https://timesofindia.indiatimes.com/india/google-doodle-marks-engineer-m-visvesvarayas-157th-birth-anniversary/articleshow/65816668.cms",
+          "quote": "he is known for the construction of Krishna Raja Sagara dam in Mandya district of Karnataka"
+        },
+        {
+          "field": "note",
+          "claim": "He received the Bharat Ratna in 1955",
+          "url": "https://en.wikipedia.org/wiki/M._Visvesvaraya",
+          "rev": 1388144802,
+          "quote": "Visvesvaraya received the Bharat Ratna, India's highest civilian honour, in 1955."
+        },
+        {
+          "field": "note",
+          "claim": "He was awarded the Bharat Ratna in 1955",
+          "url": "https://timesofindia.indiatimes.com/india/google-doodle-marks-engineer-m-visvesvarayas-157th-birth-anniversary/articleshow/65816668.cms",
+          "quote": "He was awarded India's highest honour, Bharat Ratna in 1955"
+        },
+        {
+          "field": "note",
+          "claim": "He is often called the maker of modern Mysore",
+          "url": "https://en.wikipedia.org/wiki/M._Visvesvaraya",
+          "rev": 1388144802,
+          "quote": "He is also often regarded as \"the maker of modern Mysore\"."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "1dcc4caa11eff6cf"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fin-0006",
+      "cat": "famous-indians",
+      "tier": 5,
+      "format": "qa",
+      "q": "In 1959, which Indian swimmer became the first Asian woman to swim across the English Channel?",
+      "a": "Arati Saha",
+      "alt": [
+        "Arati Gupta"
+      ],
+      "options": [],
+      "hint": "She was born in Kolkata and swam for India at the 1952 Olympics.",
+      "note": "She swam from Cape Gris-Nez in France to Sandgate in England in 16 hours and 20 minutes, and received the Padma Shri in 1960.",
+      "subjects": [
+        "wd:Q4784426"
+      ],
+      "angle": "Channel swim first",
+      "time": {
+        "kind": "stable",
+        "why": "A 1959 first is settled history."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "An Indian swimmer became the first Asian woman to swim the English Channel in 1959",
+          "url": "https://en.wikipedia.org/wiki/Arati_Saha",
+          "rev": 1383871707,
+          "quote": "was an Indian long-distance swimmer who became the first Asian woman to swim across the English Channel on 29 September 1959, at the age of 19."
+        },
+        {
+          "field": "q",
+          "claim": "In September 1959 she became the first Asian woman to swim the English Channel",
+          "url": "https://www.olympedia.org/athletes/48275",
+          "quote": "She later achieved fame in September 1959 when she became the first Asian woman to swim the English Channel, crossing from France-to-England in 16 hours, 20 minutes."
+        },
+        {
+          "field": "a",
+          "claim": "Arati Saha was the first Asian woman to swim the English Channel, in 1959",
+          "url": "https://timesofindia.indiatimes.com/india/who-was-indian-swimmer-arati-saha-faqs/articleshow/78288793.cms",
+          "quote": "Arati Saha was an Indian swimmer who became the first Asian woman to swim across the English Channel on September 29, 1959."
+        },
+        {
+          "field": "hint",
+          "claim": "She was born in Kolkata",
+          "url": "https://en.wikipedia.org/wiki/Arati_Saha",
+          "rev": 1383871707,
+          "quote": "Arati Gupta was born in Kolkata, India"
+        },
+        {
+          "field": "hint",
+          "claim": "She was born in Kolkata",
+          "url": "https://www.olympedia.org/athletes/48275",
+          "quote": "Born 24 September 1940 in Kolkata (Calcutta), West Bengal IND"
+        },
+        {
+          "field": "hint",
+          "claim": "She represented India at the 1952 Olympics",
+          "url": "https://en.wikipedia.org/wiki/Arati_Saha",
+          "rev": 1383871707,
+          "quote": "Saha represented India at the 1952 Summer Olympics alongside Dolly Nazir."
+        },
+        {
+          "field": "hint",
+          "claim": "She competed at the 1952 Helsinki Olympics",
+          "url": "https://www.olympedia.org/athletes/48275",
+          "quote": "Arati Saha was a distance swimmer who competed at the 1952 Helsinki Olympics."
+        },
+        {
+          "field": "note",
+          "claim": "She swam from Cape Gris-Nez, France, to Sandgate, England, in 16 hours and 20 minutes",
+          "url": "https://en.wikipedia.org/wiki/Arati_Saha",
+          "rev": 1383871707,
+          "quote": "Starting from Cape Gris-Nez, France, she swam for 16 hours and 20 minutes and covered 42 miles to reach Sandgate, England."
+        },
+        {
+          "field": "note",
+          "claim": "Her France-to-England crossing took 16 hours 20 minutes",
+          "url": "https://www.olympedia.org/athletes/48275",
+          "quote": "She later achieved fame in September 1959 when she became the first Asian woman to swim the English Channel, crossing from France-to-England in 16 hours, 20 minutes."
+        },
+        {
+          "field": "note",
+          "claim": "She received the Padma Shri in 1960",
+          "url": "https://en.wikipedia.org/wiki/Arati_Saha",
+          "rev": 1383871707,
+          "quote": "In 1960, she became the first Indian sportswoman to be awarded the Padma Shri"
+        },
+        {
+          "field": "note",
+          "claim": "She was awarded the Padma Shri in 1960",
+          "url": "https://timesofindia.indiatimes.com/india/who-was-indian-swimmer-arati-saha-faqs/articleshow/78288793.cms",
+          "quote": "Following her success, she was awarded Padma Shri in 1960."
+        },
+        {
+          "field": "note",
+          "claim": "She was awarded the Padma Shri in 1960",
+          "url": "https://www.olympedia.org/athletes/48275",
+          "quote": "She was awarded the Padma Shri, one of India’s highest civilian honors, in 1960."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "efa0951427109486"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fin-0007",
+      "cat": "famous-indians",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Indian composer scored Nitesh Tiwari's film Ramayana together with Hans Zimmer?",
+      "a": "A. R. Rahman",
+      "alt": [
+        "AR Rahman",
+        "A.R. Rahman",
+        "Rahman",
+        "Allah Rakha Rahman"
+      ],
+      "options": [],
+      "hint": "He is nicknamed the 'Mozart of Madras'.",
+      "note": "Rahman has said that for the film's teaser he took a soundscape from Zimmer and added Sanskrit verse to it.",
+      "subjects": [
+        "wd:Q108560",
+        "film:ramayana-2026"
+      ],
+      "angle": "film score",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The composers of a released film do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Ramayana is a Hindi-language film directed by Nitesh Tiwari",
+          "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+          "rev": 1389867859,
+          "quote": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari"
+        },
+        {
+          "field": "q",
+          "claim": "The Ramayana film is directed by Nitesh Tiwari",
+          "url": "https://thewire.in/ptiprnews/kumar-vishwas-pens-lyrics-for-a-r-rahman-and-hans-zimmers-soundtrack-in-nitesh-tiwaris-ramayana",
+          "quote": "cinematic adaptation of the epic directed by Nitesh Tiwari"
+        },
+        {
+          "field": "a",
+          "claim": "Hans Zimmer and A. R. Rahman composed the score",
+          "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+          "rev": 1389867859,
+          "quote": "Hans Zimmer and A. R. Rahman collaborated to compose the score, marking Zimmer's debut work in the Indian film industry."
+        },
+        {
+          "field": "a",
+          "claim": "The film's music is a collaboration between A. R. Rahman and Hans Zimmer",
+          "url": "https://thewire.in/ptiprnews/kumar-vishwas-pens-lyrics-for-a-r-rahman-and-hans-zimmers-soundtrack-in-nitesh-tiwaris-ramayana",
+          "quote": "The film features an unprecedented musical collaboration between two Academy Award-winning legends—A.R. Rahman and Hans Zimmer"
+        },
+        {
+          "field": "hint",
+          "claim": "Rahman is nicknamed 'Mozart of Madras'",
+          "url": "https://en.wikipedia.org/wiki/A._R._Rahman",
+          "rev": 1389092008,
+          "quote": "He is nicknamed \"Isai Puyal\" (transl. Musical Storm) and \"Mozart of Madras\"."
+        },
+        {
+          "field": "note",
+          "claim": "Rahman said that in the teaser Zimmer had a soundscape, which Rahman took and added the Sanskrit verse to",
+          "url": "https://www.hollywoodreporterindia.com/features/insight/ar-rahman-on-collaborating-with-hans-zimmer-for-ramayana-it-is-terrifying",
+          "quote": "When asked how the two of them create, Rahman explained, \"In the teaser, he had a soundscape, then I took that and added the Sanskrit verse and everything."
+        },
+        {
+          "field": "note",
+          "claim": "The two composers in that interview are Rahman and Zimmer, making the sound of Nitesh Tiwari's Ramayana",
+          "url": "https://www.hollywoodreporterindia.com/features/insight/ar-rahman-on-collaborating-with-hans-zimmer-for-ramayana-it-is-terrifying",
+          "quote": "Academy Award-winning composers AR Rahman and Hans Zimmer have come together to create the sound behind Nitesh Tiwari’s two-part epic Ramayana"
+        },
+        {
+          "field": "note",
+          "claim": "The teaser is the film's teaser, which showed their partnership",
+          "url": "https://www.hollywoodreporterindia.com/features/insight/ar-rahman-on-collaborating-with-hans-zimmer-for-ramayana-it-is-terrifying",
+          "quote": "Fans got a glimpse of their creative partnership in a teaser that was released last year."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "c8c88ae5322274dc"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fin-0008",
+      "cat": "famous-indians",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which industrialist, known as the 'Father of Indian civil aviation', founded the airline that became Air India?",
+      "a": "JRD Tata",
+      "alt": [
+        "J. R. D. Tata",
+        "J.R.D. Tata",
+        "Jehangir Ratanji Dadabhoy Tata",
+        "JRD"
+      ],
+      "options": [],
+      "hint": "He was born in Paris.",
+      "note": "In 1932 he flew the Karachi-to-Bombay leg of the airline's inaugural service himself, in a Puss Moth.",
+      "subjects": [
+        "wd:Q468334"
+      ],
+      "angle": "airline founder",
+      "time": {
+        "kind": "stable",
+        "why": "The airline's founding in 1932 is settled history."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "He came to be known as the Father of Indian civil aviation",
+          "url": "https://en.wikipedia.org/wiki/JRD_Tata",
+          "rev": 1387699767,
+          "quote": "He later came to be known as the \"Father of Indian civil aviation\"."
+        },
+        {
+          "field": "q",
+          "claim": "JRD Tata pioneered civil aviation in India by launching Tata Airlines",
+          "url": "https://www.tata.com/about-us/tata-group-our-heritage/tata-titans/jrd-tata",
+          "quote": "JRD Tata pioneered civil aviation in the subcontinent in 1932 when he launched Tata Airlines."
+        },
+        {
+          "field": "q",
+          "claim": "The Tata Central Archives call him widely recognised as the founder of civil aviation in India",
+          "url": "https://web.archive.org/web/20131029202535/http://www.tatacentralarchives.com/history/biographies/15%20jrdtata.htm",
+          "quote": "Widely recognised as the founder of civil aviation in India, J.R.D."
+        },
+        {
+          "field": "a",
+          "claim": "He founded Tata Airlines, which became Air India",
+          "url": "https://en.wikipedia.org/wiki/JRD_Tata",
+          "rev": 1387699767,
+          "quote": "He founded India's first commercial airline, Tata Airlines in 1932, which became Air India in 1946, now India's national airline."
+        },
+        {
+          "field": "a",
+          "claim": "Tata Aviation Service was the forerunner of Tata Airlines and Air India",
+          "url": "https://www.tata.com/about-us/tata-group-our-heritage/tata-titans/jrd-tata",
+          "quote": "In 1932 Tata Aviation Service, the forerunner to Tata Airlines and Air India, took to the skies."
+        },
+        {
+          "field": "hint",
+          "claim": "JRD was born in Paris",
+          "url": "https://www.tata.com/about-us/tata-group-our-heritage/tata-titans/jrd-tata",
+          "quote": "when JRD was born, in Paris in 1904"
+        },
+        {
+          "field": "hint",
+          "claim": "He was French-born",
+          "url": "https://en.wikipedia.org/wiki/JRD_Tata",
+          "rev": 1387699767,
+          "quote": "was a French-born Indian industrialist, and aviator"
+        },
+        {
+          "field": "note",
+          "claim": "In 1932 JRD himself flew a Puss Moth from Karachi with the first load of mail on the inaugural flight to Bombay",
+          "url": "https://www.thehindubusinessline.com/news/air-india-needs-jrd-tatas-legacy-once-again-to-get-back-in-shape/article36904875.ece",
+          "quote": "“On an exciting October dawn in 1932, a Puss Moth and I soared joyfully from Karachi with our first precious load of mail, on an inaugural flight to Bombay,” JRD Tata later recalled."
+        },
+        {
+          "field": "note",
+          "claim": "The Tata flight went from Karachi to Juhu in Bombay in a Puss Moth",
+          "url": "https://www.thehindubusinessline.com/news/air-india-needs-jrd-tatas-legacy-once-again-to-get-back-in-shape/article36904875.ece",
+          "quote": "The Tata Air Services flight took off from Karachi's Drigh Road Aerodrome and flew to Mumbai's Juhu Airstrip. The aircraft was a single-engined De Havilland Puss Moth."
+        },
+        {
+          "field": "note",
+          "claim": "He personally flew the Karachi-Bombay leg of the airline's inaugural Karachi-Madras service",
+          "url": "https://web.archive.org/web/20131029202535/http://www.tatacentralarchives.com/history/biographies/15%20jrdtata.htm",
+          "quote": "personally piloted the Karachi-Bombay sector of its inaugural Karachi-Madras service on October 15"
+        },
+        {
+          "field": "note",
+          "claim": "JRD was at the controls of the Puss Moth",
+          "url": "https://www.tata.com/about-us/tata-group-our-heritage/tata-titans/jrd-tata",
+          "quote": "with JRD at the controls of a Puss Moth"
+        },
+        {
+          "field": "note",
+          "claim": "JRD was at the controls on 15 October 1932",
+          "url": "https://en.wikipedia.org/wiki/JRD_Tata",
+          "rev": 1387699767,
+          "quote": "with JRD at the controls of a Puss on 15 October 1932"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "62546c16faa690a2"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    }
+  ]
+}

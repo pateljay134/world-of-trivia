@@ -9,6 +9,54 @@
         "fact-unsupported",
         "ambiguous-or-wrong"
       ]
+    },
+    {
+      "fp": "0e30d0acba080c",
+      "cat": "indian-food",
+      "run": "2026-12-05-wave1",
+      "codes": [
+        "quote-missing"
+      ]
+    },
+    {
+      "fp": "142c3b84719163",
+      "cat": "indian-food",
+      "run": "2026-12-05-wave1",
+      "codes": [
+        "tier"
+      ]
+    },
+    {
+      "fp": "0a35b5bfb1aec2",
+      "cat": "famous-indians",
+      "run": "2026-12-05-wave1",
+      "codes": [
+        "tier"
+      ]
+    },
+    {
+      "fp": "0e30d0acba080c",
+      "cat": "indian-food",
+      "run": "2026-12-05-wave1",
+      "codes": [
+        "quote-missing"
+      ]
+    },
+    {
+      "fp": "142c3b84719163",
+      "cat": "indian-food",
+      "run": "2026-12-05-wave1",
+      "codes": [
+        "tier"
+      ]
+    },
+    {
+      "fp": "0a35b5bfb1aec2",
+      "cat": "famous-indians",
+      "run": "2026-12-05-wave1",
+      "codes": [
+        "tier"
+      ]
     }
   ]
 }

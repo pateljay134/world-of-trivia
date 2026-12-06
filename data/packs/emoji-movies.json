@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "cat": "emoji-movies",
+  "count": 7,
+  "questions": [
+    {
+      "id": "emo-0001",
+      "tier": 2,
+      "format": "emoji",
+      "q": "Name the Hindi film: 🪖 👨‍👦 👮‍♂️",
+      "a": "Jawan",
+      "alt": [],
+      "hint": "It stars Shah Rukh Khan, Nayanthara and Vijay Sethupathi.",
+      "note": "Released in 2023. Jawan means soldier (🪖); Shah Rukh Khan plays an army commando and his lookalike son (👨‍👦), an IPS officer who runs a women's prison (👮‍♂️).",
+      "subjects": [
+        "wd:Q113493289"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Jawan_(film)"
+    },
+    {
+      "id": "emo-0002",
+      "tier": 2,
+      "format": "emoji",
+      "q": "Name the Hindi film: 👩 👻 2️⃣",
+      "a": "Stree 2",
+      "alt": [
+        "Stree 2: Sarkate Ka Aatank"
+      ],
+      "hint": "Rajkummar Rao and Shraddha Kapoor star in it.",
+      "note": "Released in 2024. Stree means woman (👩), and in this horror comedy sequel (👻 2️⃣) friends in Chanderi fight Sarkata, a headless ghost.",
+      "subjects": [
+        "wd:Q124254266"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Stree_2"
+    },
+    {
+      "id": "emo-0003",
+      "tier": 3,
+      "format": "emoji",
+      "q": "Name the 2026 Hindi film: 👻 🏚️ 👰",
+      "a": "Bhooth Bangla",
+      "alt": [
+        "Bhoot Bangla"
+      ],
+      "hint": "Akshay Kumar stars, and Priyadarshan directed it.",
+      "note": "Released on 17 April 2026. The title means haunted mansion (👻 🏚️), and Arjun restores the family palace for his sister Meera's wedding (👰).",
+      "subjects": [
+        "wd:Q136187174"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Bhooth_Bangla"
+    },
+    {
+      "id": "emo-0004",
+      "tier": 3,
+      "format": "emoji",
+      "q": "Name the Hindi film: 🪐 🎤 ✍️ ❤️",
+      "a": "Saiyaara",
+      "alt": [
+        "Saiyara"
+      ],
+      "hint": "Ahaan Panday and Aneet Padda play the lead pair, and Mohit Suri directed it.",
+      "note": "Released in 2025. Saiyaara means planet (🪐), and the story follows a singer (🎤) and a songwriter (✍️) who fall in love (❤️).",
+      "subjects": [
+        "wd:Q135393743"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Saiyaara_(film)"
+    },
+    {
+      "id": "emo-0005",
+      "tier": 3,
+      "format": "emoji",
+      "q": "Name the Hindi film: 🎸 💍 ✈️ 🇨🇿",
+      "a": "Rockstar",
+      "alt": [
+        "Rock Star"
+      ],
+      "hint": "A. R. Rahman composed the music, and Imtiaz Ali directed it.",
+      "note": "Released in 2011. Ranbir Kapoor's Janardhan dreams of being a rock star (🎸); Heer marries (💍) and moves to Prague in the Czech Republic (✈️ 🇨🇿), and he follows her there on a Europe tour.",
+      "subjects": [
+        "wd:Q3438002"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.bollywoodhungama.com/movie/rockstar/"
+    },
+    {
+      "id": "emo-0006",
+      "tier": 3,
+      "format": "emoji",
+      "q": "Name the Hindi film: 👨‍👧 🚕 🚽",
+      "a": "Piku",
+      "alt": [],
+      "hint": "Deepika Padukone plays the title role, and Shoojit Sircar directed it.",
+      "note": "Released in 2015. Piku and her father Bhashkor (👨‍👧) are driven to Kolkata by taxi-company owner Rana (🚕), while Bhashkor frets about his constipation (🚽).",
+      "subjects": [
+        "wd:Q18703891"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Piku"
+    },
+    {
+      "id": "emo-0007",
+      "tier": 5,
+      "format": "emoji",
+      "q": "Name the Hindi film: 😃 ⚠️ 🕵️ 🏖️",
+      "a": "Happy Patel: Khatarnak Jasoos",
+      "alt": [
+        "Happy Patel"
+      ],
+      "hint": "Vir Das co-directed it and plays the title role.",
+      "note": "Released in January 2026. The title means Happy Patel: Dangerous Spy (😃 ⚠️ 🕵️), and the rookie spy's mission takes him to Goa (🏖️).",
+      "subjects": [
+        "wd:Q137799437"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Happy_Patel:_Khatarnak_Jasoos"
+    }
+  ]
+}

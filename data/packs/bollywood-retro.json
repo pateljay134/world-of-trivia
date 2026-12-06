@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "cat": "bollywood-retro",
+  "count": 10,
+  "questions": [
+    {
+      "id": "bre-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "In Sholay, what is the name of the dacoit played by Amjad Khan?",
+      "a": "Gabbar Singh",
+      "alt": [
+        "Gabbar"
+      ],
+      "hint": "He terrorises the village of Ramgarh.",
+      "note": "Much of Ramesh Sippy's 1975 film was shot around Ramanagara, a town near Bangalore.",
+      "subjects": [
+        "wd:Q949228",
+        "wd:Q5515286"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Sholay"
+    },
+    {
+      "id": "bre-0002",
+      "tier": 1,
+      "format": "plot",
+      "q": "In this 1987 film, a street violinist who looks after a houseful of orphans finds a device that makes him invisible. He uses it to fight crime and to take on a villain who wants to conquer the country. Name the film.",
+      "a": "Mr. India",
+      "alt": [
+        "Mr India",
+        "Mister India"
+      ],
+      "hint": "The villain's catchphrase is 'Mogambo khush hua'.",
+      "note": "Shekhar Kapur directed it, with Anil Kapoor and Sridevi in the lead roles and Amrish Puri as the villain.",
+      "subjects": [
+        "wd:Q4296485"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Mr._India_(1987_film)"
+    },
+    {
+      "id": "bre-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "In K. Asif's epic Mughal-e-Azam, which actress played the court dancer Anarkali?",
+      "a": "Madhubala",
+      "alt": [],
+      "hint": "She also starred in Howrah Bridge and the comedy Chalti Ka Naam Gaadi.",
+      "note": "Real chains were placed on her for the scenes of Anarkali in prison.",
+      "subjects": [
+        "wd:Q1367294",
+        "wd:Q36881"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Mughal-e-Azam"
+    },
+    {
+      "id": "bre-0004",
+      "tier": 2,
+      "format": "qa",
+      "q": "In Deewaar (1975), which actor delivers the line 'Mere paas maa hai'?",
+      "a": "Shashi Kapoor",
+      "alt": [],
+      "hint": "His character, Ravi, trains as a policeman and rises to sub-inspector.",
+      "note": "Yash Chopra directed it, and Amitabh Bachchan plays Ravi's brother, Vijay.",
+      "subjects": [
+        "wd:Q787034",
+        "wd:Q379171"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Deewaar"
+    },
+    {
+      "id": "bre-0005",
+      "tier": 3,
+      "format": "qa",
+      "q": "Dev Anand and Waheeda Rehman's film Guide is based on a novel by which Indian author?",
+      "a": "R. K. Narayan",
+      "alt": [
+        "R.K. Narayan",
+        "RK Narayan",
+        "Narayan"
+      ],
+      "hint": "His stories are set in the fictional South Indian town of Malgudi.",
+      "note": "Vijay Anand directed it, and Dev Anand plays Raju, a freelance tour guide.",
+      "subjects": [
+        "wd:Q848664",
+        "wd:Q334252"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Guide_(film)"
+    },
+    {
+      "id": "bre-0006",
+      "tier": 4,
+      "format": "plot",
+      "q": "In this 1957 film, a village tonga driver takes up a challenge to race his horse cart against a new bus that is taking away the tonga drivers' livelihood. In time, the villagers help him build a shortcut road for the race. Name the film.",
+      "a": "Naya Daur",
+      "alt": [
+        "Naya Daur (1957)",
+        "Naya Dour"
+      ],
+      "hint": "Dilip Kumar and Vyjayanthimala play the leads.",
+      "note": "B. R. Chopra directed and produced it, and O. P. Nayyar composed the songs.",
+      "subjects": [
+        "wd:Q1972481"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Naya_Daur_(1957_film)"
+    },
+    {
+      "id": "bre-0007",
+      "tier": 4,
+      "format": "qa",
+      "q": "As a boy, Aamir Khan appears in the title song of which 1973 Nasir Hussain film?",
+      "a": "Yaadon Ki Baaraat",
+      "alt": [
+        "Yaadon Ki Baarat",
+        "Yadon Ki Baraat",
+        "Yaadon Ki Barat"
+      ],
+      "hint": "Brothers separated as children are reunited through a family song.",
+      "note": "Dharmendra, Zeenat Aman and Vijay Arora star, with music by R. D. Burman.",
+      "subjects": [
+        "wd:Q3292224",
+        "wd:Q9557"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Aamir_Khan"
+    },
+    {
+      "id": "bre-0008",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Bengali filmmaker wrote the story of Bimal Roy's film Madhumati?",
+      "a": "Ritwik Ghatak",
+      "alt": [
+        "Ghatak"
+      ],
+      "hint": "His own films include Meghe Dhaka Tara and Subarnarekha.",
+      "note": "Salil Chowdhury composed the songs, with lyrics by Shailendra.",
+      "subjects": [
+        "wd:Q3764866",
+        "wd:Q55404"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Madhumati"
+    },
+    {
+      "id": "bre-0009",
+      "tier": 5,
+      "format": "qa",
+      "q": "K. Balachander's Hindi film Ek Duuje Ke Liye is a remake of which of his own Telugu films?",
+      "a": "Maro Charitra",
+      "alt": [
+        "Maro Charithra"
+      ],
+      "hint": "Kamal Haasan and Saritha played the leads in it.",
+      "note": "Rati Agnihotri co-starred in the Hindi film, and S. P. Balasubrahmanyam sang 'Tere Mere Beech Mein'.",
+      "subjects": [
+        "wd:Q1311425",
+        "wd:Q6772265"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Ek_Duuje_Ke_Liye"
+    },
+    {
+      "id": "bre-0010",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Subhash Ghai film, starring Rishi Kapoor, features the song 'Om Shanti Om'?",
+      "a": "Karz",
+      "alt": [
+        "Karz (1980)"
+      ],
+      "hint": "Himesh Reshammiya starred in a remake of it.",
+      "note": "Kishore Kumar sang 'Om Shanti Om', with music by Laxmikant-Pyarelal and lyrics by Anand Bakshi.",
+      "subjects": [
+        "wd:Q3413565"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Karz_(film)"
+    }
+  ]
+}

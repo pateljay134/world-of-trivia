@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "cat": "tennis",
+  "count": 10,
+  "questions": [
+    {
+      "id": "ten-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "In tennis scoring, what word is used for a score of zero?",
+      "a": "Love",
+      "alt": [],
+      "hint": "One theory traces it to the French word for 'egg'.",
+      "note": "After love, the point scores in a game run 15, 30 and 40.",
+      "subjects": [
+        "wd:Q17017857"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Tennis_scoring_system"
+    },
+    {
+      "id": "ten-0002",
+      "tier": 1,
+      "format": "qa",
+      "q": "In April 2015, which player became the first Indian to be ranked world No. 1 in women's doubles?",
+      "a": "Sania Mirza",
+      "alt": [
+        "Sania",
+        "Mirza"
+      ],
+      "hint": "She grew up in Hyderabad.",
+      "note": "The ranking followed her Family Circle Cup title in Charleston with Martina Hingis.",
+      "subjects": [
+        "wd:Q132147"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Sania_Mirza"
+    },
+    {
+      "id": "ten-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Indian won the men's singles tennis bronze medal at the 1996 Atlanta Olympics?",
+      "a": "Leander Paes",
+      "alt": [
+        "Paes"
+      ],
+      "hint": "He played at seven consecutive Olympic Games, from 1992 to 2016.",
+      "note": "Better known as a doubles player, he beat Brazil's Fernando Meligeni in the bronze medal match.",
+      "subjects": [
+        "wd:Q296282",
+        "wd:Q927660"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Tennis_at_the_1996_Summer_Olympics_%E2%80%93_Men's_singles"
+    },
+    {
+      "id": "ten-0004",
+      "tier": 2,
+      "format": "qa",
+      "q": "Who won the men's singles tennis gold medal at the Paris 2024 Olympics?",
+      "a": "Novak Djokovic",
+      "alt": [
+        "Djokovic",
+        "Novak Đoković",
+        "Novak Djoković"
+      ],
+      "hint": "He beat Carlos Alcaraz in the final.",
+      "note": "It was his first Olympic gold; he had won bronze in 2008.",
+      "subjects": [
+        "wd:Q5812",
+        "wd:Q117156618"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Tennis_at_the_2024_Summer_Olympics_%E2%80%93_Men's_singles"
+    },
+    {
+      "id": "ten-0005",
+      "tier": 3,
+      "format": "qa",
+      "q": "In 2024, which 43-year-old Indian won the Australian Open men's doubles title?",
+      "a": "Rohan Bopanna",
+      "alt": [
+        "Bopanna"
+      ],
+      "hint": "His partner was Australia's Matthew Ebden.",
+      "note": "In 2024 he became the oldest men's doubles Grand Slam champion of the Open Era, and he then rose to world No. 1.",
+      "subjects": [
+        "wd:Q511986",
+        "wd:Q116785209"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-06-05",
+      "src": "https://www.bbc.com/sport/tennis/68117965"
+    },
+    {
+      "id": "ten-0006",
+      "tier": 3,
+      "format": "qa",
+      "q": "In 1988, which German won all four Grand Slam singles titles plus Olympic gold, the so-called Golden Slam?",
+      "a": "Steffi Graf",
+      "alt": [
+        "Graf",
+        "Stefanie Graf"
+      ],
+      "hint": "Her powerful forehand earned her the nickname 'Fräulein Forehand'.",
+      "note": "Her Olympic gold came at the Seoul Games, and she won 22 Grand Slam singles titles in all.",
+      "subjects": [
+        "wd:Q11662"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Steffi_Graf"
+    },
+    {
+      "id": "ten-0007",
+      "tier": 4,
+      "format": "qa",
+      "q": "In 1997, who became the first Indian to win a Grand Slam title, taking the French Open mixed doubles?",
+      "a": "Mahesh Bhupathi",
+      "alt": [
+        "Bhupathi"
+      ],
+      "hint": "He had a long doubles partnership with Leander Paes.",
+      "note": "His partner was Japan's Rika Hiraki; they beat Lisa Raymond and Patrick Galbraith in the final.",
+      "subjects": [
+        "wd:Q312554",
+        "wd:Q3037713"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/1997_French_Open_%E2%80%93_Mixed_doubles"
+    },
+    {
+      "id": "ten-0008",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Swede won five Wimbledon men's singles titles in a row, from 1976 to 1980?",
+      "a": "Björn Borg",
+      "alt": [
+        "Bjorn Borg",
+        "Borg"
+      ],
+      "hint": "He also won the French Open six times.",
+      "note": "The fifth came in 1980, when he beat John McEnroe in a five-set final rated among the greatest ever played.",
+      "subjects": [
+        "wd:Q104506"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.tennisfame.com/hall-of-famers/inductees/bjorn-borg"
+    },
+    {
+      "id": "ten-0009",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Indian reached the Wimbledon men's singles semi-finals in both 1960 and 1961?",
+      "a": "Ramanathan Krishnan",
+      "alt": [
+        "R. Krishnan"
+      ],
+      "hint": "In 1954 he became the first Asian to win the Wimbledon boys' singles title.",
+      "note": "Both times he lost to the eventual champion: Neale Fraser in 1960 and Rod Laver in 1961.",
+      "subjects": [
+        "wd:Q1559952"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Ramanathan_Krishnan"
+    },
+    {
+      "id": "ten-0010",
+      "tier": 5,
+      "format": "qa",
+      "q": "What is the silver salver presented to the Wimbledon women's singles champion commonly called?",
+      "a": "Venus Rosewater Dish",
+      "alt": [
+        "Rosewater Dish",
+        "Venus Rosewater"
+      ],
+      "hint": "Its decoration is drawn from mythology.",
+      "note": "The champion takes home a replica; the original stays in the All England Club's museum.",
+      "subjects": [
+        "wd:Q7920608"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Wimbledon_Championships"
+    }
+  ]
+}

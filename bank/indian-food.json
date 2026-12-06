@@ -1,0 +1,773 @@
+{
+  "category": "indian-food",
+  "next": 9,
+  "questions": [
+    {
+      "id": "fod-0001",
+      "cat": "indian-food",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which curry takes its name from a Portuguese Goan dish of pork marinated in vinegar and garlic?",
+      "a": "Vindaloo",
+      "alt": [
+        "Vindalho",
+        "Vindalu"
+      ],
+      "options": [],
+      "hint": "In postwar Britain its name came to mean simply an extremely hot curry.",
+      "note": "The Portuguese original is carne de vinha d'alhos. Potatoes sometimes creep in through confusion with the Hindi word aloo.",
+      "subjects": [
+        "wd:Q1339633"
+      ],
+      "angle": "name origin",
+      "time": {
+        "kind": "stable",
+        "why": "Name origin and past British usage do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Vindaloo's name derives from a Portuguese Goan dish made with pork.",
+          "url": "https://en.wikipedia.org/wiki/Vindaloo",
+          "rev": 1389721897,
+          "quote": "Vindaloo's name derives from the famous Portuguese Goan dish carne de vinha d'alhos (meat with garlic vinegar) or vindalho, made with pork."
+        },
+        {
+          "field": "q",
+          "claim": "Vindalho is pork marinated in vinegar and garlic.",
+          "url": "https://en.wikipedia.org/wiki/Vindaloo",
+          "rev": 1389721897,
+          "quote": "vindalho is a dish of pork marinated in vinegar and garlic."
+        },
+        {
+          "field": "a",
+          "claim": "The curry named after that dish is vindaloo.",
+          "url": "https://en.wikipedia.org/wiki/Vindaloo",
+          "rev": 1389721897,
+          "quote": "Vindaloo's name derives from the famous Portuguese Goan dish carne de vinha d'alhos (meat with garlic vinegar) or vindalho, made with pork."
+        },
+        {
+          "field": "hint",
+          "claim": "In postwar British usage, vindaloo came to mean an extremely hot curry.",
+          "url": "https://en.wikipedia.org/wiki/Vindaloo",
+          "rev": 1389721897,
+          "quote": "The name \"vindaloo\" was effectively redefined in postwar British usage to mean simply an extremely hot curry, contrasting with a mild korma."
+        },
+        {
+          "field": "note",
+          "claim": "The Portuguese original is carne de vinha d'alhos.",
+          "url": "https://en.wikipedia.org/wiki/Vindaloo",
+          "rev": 1389721897,
+          "quote": "Vindaloo's name derives from the famous Portuguese Goan dish carne de vinha d'alhos (meat with garlic vinegar) or vindalho, made with pork."
+        },
+        {
+          "field": "note",
+          "claim": "Potatoes are sometimes added through confusion with the Hindi word aloo.",
+          "url": "https://en.wikipedia.org/wiki/Vindaloo",
+          "rev": 1389721897,
+          "quote": "Potatoes are sometimes added through confusion with Hindi aloo."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "c7c13d2a8f05971e"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fod-0002",
+      "cat": "indian-food",
+      "tier": 5,
+      "format": "qa",
+      "q": "According to tradition, which palace cook first made Mysore pak for Maharaja Krishna Raja Wadiyar IV?",
+      "a": "Kakasura Madappa",
+      "alt": [
+        "Madappa",
+        "Kakasura"
+      ],
+      "options": [],
+      "hint": "Mysuru's Guru Sweets is said to have begun as a shop he opened outside the palace.",
+      "note": "Asked by the Maharaja what it was called, he reportedly just named it after the city.",
+      "subjects": [
+        "wd:Q3129728",
+        "wd:Q2429324",
+        "person:kakasura-madappa"
+      ],
+      "angle": "creator",
+      "time": {
+        "kind": "stable",
+        "why": "An early 20th-century origin story; the past does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "By tradition, palace chef Kakasura Madappa created Mysore pak.",
+          "url": "https://en.wikipedia.org/wiki/Mysore_pak",
+          "rev": 1378439264,
+          "quote": "According to tradition, a palace chef named Kakasura Madappa experimented with a simple mixture of gram flour, sugar, and ghee to create a new variant of mithai."
+        },
+        {
+          "field": "q",
+          "claim": "Mysore pak was first prepared in the reign of Maharaja Krishna Raja Wadiyar IV.",
+          "url": "https://en.wikipedia.org/wiki/Mysore_pak",
+          "rev": 1378439264,
+          "quote": "Mysore pak was first prepared during the reign of Krishna Raja Wadiyar IV, the Maharaja of Mysore, in the early 20th century."
+        },
+        {
+          "field": "a",
+          "claim": "Second source: palace cook Kakasura Madappa first prepared Mysore pak under Krishna Raja Wadiyar IV.",
+          "url": "https://bengalurusouth.nic.in/en/culinary-delight/mysore-pak/",
+          "quote": "Mysore pak was first prepared in the kitchens of the Mysore Palace during the regime of Krishna Raja Wadiyar IV, by a palace cook named Kakasura Madappa."
+        },
+        {
+          "field": "hint",
+          "claim": "The king had Madappa open a shop outside the palace, the beginning of Guru Sweets in Mysuru.",
+          "url": "https://www.karnataka.com/recipe-and-food/guru-sweets-mysore-the-history-of-mysore-pak/",
+          "quote": "Hence, he instrumentalized the idea of opening a shop by Madappa outside the palace premises for the people to relish the sweet. This was the beginning of Guru Sweets in Mysore."
+        },
+        {
+          "field": "hint",
+          "claim": "Madappa was the ancestor of the Guru Sweets owners.",
+          "url": "https://www.karnataka.com/recipe-and-food/guru-sweets-mysore-the-history-of-mysore-pak/",
+          "quote": "The royal chef Kakasura Madappa was the ancestor of the existing shop owners of Guru Sweets in Mysore."
+        },
+        {
+          "field": "note",
+          "claim": "Asked the dish's name by the Maharaja, Madappa reportedly named it after the city.",
+          "url": "https://en.wikipedia.org/wiki/Mysore_pak",
+          "rev": 1378439264,
+          "quote": "When asked by the Maharaja for the name of the dish, Madappa reportedly called it Mysorepak, simply referring to the city Mysore"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: asked its name, Madappa simply called it Mysuru paka.",
+          "url": "https://bengalurusouth.nic.in/en/culinary-delight/mysore-pak/",
+          "quote": "When asked its name, Madappa had nothing in mind, simply called it the Mysuru paka"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "951ae8370cdbcf7e"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fod-0003",
+      "cat": "indian-food",
+      "tier": 5,
+      "format": "qa",
+      "q": "At a Kashmiri wazwan feast, which large meatball dish in a spiced yoghurt gravy signals the end of the main course?",
+      "a": "Goshtaab",
+      "alt": [
+        "Gushtaba",
+        "Goshtaba",
+        "Goshtab",
+        "Gushtab"
+      ],
+      "options": [],
+      "hint": "Its red-gravy cousin at the feast is called rista.",
+      "note": "Often called the 'king of Kashmiri wazwan', it is made from minced mutton pounded to a smooth paste.",
+      "subjects": [
+        "wd:Q16573500",
+        "wd:Q4102393"
+      ],
+      "angle": "feast course",
+      "time": {
+        "kind": "stable",
+        "why": "The traditional order of a feast does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Wazwan is a multi-course meal in Kashmiri cuisine.",
+          "url": "https://en.wikipedia.org/wiki/Wazwan",
+          "rev": 1388088510,
+          "quote": "is a multi-course meal in Kashmiri cuisine, originating from Kashmir."
+        },
+        {
+          "field": "q",
+          "claim": "The main course of a wazwan usually ends with gushtaba, a large meatball.",
+          "url": "https://en.wikipedia.org/wiki/Wazwan",
+          "rev": 1388088510,
+          "quote": "The main course usually ends with gushtaba. The gushtaba is a large meatball which signals the end of the main course."
+        },
+        {
+          "field": "q",
+          "claim": "Gushtaba is cooked in a spicy yoghurt gravy.",
+          "url": "https://en.wikipedia.org/wiki/Wazwan",
+          "rev": 1388088510,
+          "quote": "gushtaba (meatballs cooked in a spicy yoghurt gravy)"
+        },
+        {
+          "field": "a",
+          "claim": "Goshtaab, also spelled goshtaba, is a Kashmiri dish.",
+          "url": "https://en.wikipedia.org/wiki/Goshtaab",
+          "rev": 1388005736,
+          "quote": "also spelled goshtaba, is a traditional Kashmiri dish"
+        },
+        {
+          "field": "a",
+          "claim": "Goshtaab is served as a final course of the wazwan.",
+          "url": "https://en.wikipedia.org/wiki/Goshtaab",
+          "rev": 1388005736,
+          "quote": "It is typically served as a final course in the traditional multi-course Kashmiri feast known as wazwan."
+        },
+        {
+          "field": "hint",
+          "claim": "Rista is a wazwan meatball dish in a red gravy.",
+          "url": "https://en.wikipedia.org/wiki/Wazwan",
+          "rev": 1388088510,
+          "quote": "rista (meatballs in a red, paprika-saffron-fennel spice gravy colored with dyer's alkanet)"
+        },
+        {
+          "field": "note",
+          "claim": "Goshtaab is often called the king of Kashmiri wazwan.",
+          "url": "https://en.wikipedia.org/wiki/Goshtaab",
+          "rev": 1388005736,
+          "quote": "Often referred to as the \"king of Kashmiri wazwan,\" goshtab is a rich and aromatic meatball curry"
+        },
+        {
+          "field": "note",
+          "claim": "Goshtaab is made from minced mutton pounded to a smooth paste.",
+          "url": "https://en.wikipedia.org/wiki/Goshtaab",
+          "rev": 1388005736,
+          "quote": "Goshtaab is made from finely minced mutton, which is pounded to achieve a smooth, paste-like consistency."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "f4541b90eaf64dad"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fod-0004",
+      "cat": "indian-food",
+      "tier": 1,
+      "format": "qa",
+      "q": "Sarson ka saag, the winter dish of mustard greens, is classically eaten with which flatbread?",
+      "a": "Makki ki roti",
+      "alt": [
+        "Makki di roti",
+        "Makki roti",
+        "Makke di roti",
+        "Makai ki roti",
+        "Maize roti",
+        "Corn roti",
+        "Bajra ki roti"
+      ],
+      "options": [],
+      "hint": "Its dough is made from a flour other than wheat.",
+      "note": "Sarson comes from the Sanskrit word sarṣapa, meaning mustard.",
+      "subjects": [
+        "wd:Q5408968",
+        "wd:Q7424615"
+      ],
+      "angle": "classic accompaniment",
+      "time": {
+        "kind": "stable",
+        "why": "A traditional pairing and a word origin; neither changes."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Sarson ka saag is a dish of mustard greens.",
+          "url": "https://en.wikipedia.org/wiki/Sarson_ka_saag",
+          "rev": 1381898568,
+          "quote": "Sarson ka saag, also known as sarsa da saag and saron da saag, is a dish of mustard greens cooked with spices."
+        },
+        {
+          "field": "q",
+          "claim": "Sarson ka saag is a warming dish of the cooler months because mustard is harvested in winter.",
+          "url": "https://en.wikipedia.org/wiki/Sarson_ka_saag",
+          "rev": 1381898568,
+          "quote": "It is harvested in winter and spring, making sarson ka saag a frequently served warming dish in the cooler months."
+        },
+        {
+          "field": "a",
+          "claim": "Sarson ka saag is often served with makki ki roti (bajra ki roti is also listed, so it is in alt).",
+          "url": "https://en.wikipedia.org/wiki/Sarson_ka_saag",
+          "rev": 1381898568,
+          "quote": "The dish is often served with bread such as makki ki roti or bajra ki roti."
+        },
+        {
+          "field": "a",
+          "claim": "Makki ki roti is often served with sarson ka saag.",
+          "url": "https://en.wikipedia.org/wiki/Makki_ki_roti",
+          "rev": 1367656428,
+          "quote": "Makki ki roti is often served with warming winter dishes based on greens (saag), such as sarson ka saag and channa ka saag."
+        },
+        {
+          "field": "hint",
+          "claim": "Makki ki roti is made from corn meal (maize flour), a flour other than wheat.",
+          "url": "https://en.wikipedia.org/wiki/Makki_ki_roti",
+          "rev": 1367656428,
+          "quote": "Makki ki roti is a flat unleavened bread made from corn meal (maize flour)."
+        },
+        {
+          "field": "note",
+          "claim": "Sarson comes from the Sanskrit word sarṣapa, meaning mustard.",
+          "url": "https://en.wikipedia.org/wiki/Sarson_ka_saag",
+          "rev": 1381898568,
+          "quote": "Sarson, sarhon, sareyan, and other names are derived from the Sanskrit word sarṣapa, 'mustard'."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "ae4dd23e4baafd0f"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fod-0005",
+      "cat": "indian-food",
+      "tier": 2,
+      "format": "qa",
+      "q": "Name the Bihari meal of sattu-stuffed wheat-dough balls served with a mash of roasted aubergine, tomato and potato.",
+      "a": "Litti chokha",
+      "alt": [
+        "Litti",
+        "Litti-chokha",
+        "Litti choka",
+        "Baati chokha",
+        "Bati chokha"
+      ],
+      "options": [],
+      "hint": "Its dough balls are traditionally cooked over a coal fire, which gives them a smoky flavour.",
+      "note": "Litti is also called baati; on the last day of the Panchkosi pilgrimage in Buxar, it is offered as prasad.",
+      "subjects": [
+        "wd:Q6648792"
+      ],
+      "angle": "dish from its description (regional meal)",
+      "time": {
+        "kind": "stable",
+        "why": "A traditional recipe, its other name and a pilgrimage custom do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Litti is a whole-wheat dough ball stuffed with sattu.",
+          "url": "https://en.wikipedia.org/wiki/Litti_(dish)",
+          "rev": 1389541181,
+          "quote": "Litti is a dough ball made from whole wheat flour, stuffed with sattu (roasted gram flour) mixed with garlic, ginger, onions"
+        },
+        {
+          "field": "q",
+          "claim": "Chokha is a mash of roasted aubergine (eggplant), tomato and potato.",
+          "url": "https://en.wikipedia.org/wiki/Litti_(dish)",
+          "rev": 1389541181,
+          "quote": "A mashed vegetable relish made with roasted or grilled eggplant, tomato, and potato."
+        },
+        {
+          "field": "q",
+          "claim": "The dish has its roots in the cuisine of Bihar.",
+          "url": "https://en.wikipedia.org/wiki/Litti_(dish)",
+          "rev": 1389541181,
+          "quote": "The dish has its roots in the cuisine of Bihar, Jharkhand, eastern Uttar Pradesh, and southern Nepal."
+        },
+        {
+          "field": "a",
+          "claim": "Litti with chokha is a complete meal popular in Bihar.",
+          "url": "https://en.wikipedia.org/wiki/Litti_(dish)",
+          "rev": 1389541181,
+          "quote": "Litti, along with chokha, is a complete meal that is popular in the Indian states of Bihar especially western Bihar, and eastern Uttar Pradesh"
+        },
+        {
+          "field": "a",
+          "claim": "Litti is also called baati, so 'baati chokha' names the same meal and is accepted.",
+          "url": "https://en.wikipedia.org/wiki/Litti_(dish)",
+          "rev": 1389541181,
+          "quote": "is another major festival linked to Litti (also called Baati)"
+        },
+        {
+          "field": "hint",
+          "claim": "Litti is traditionally cooked over a coal fire, which gives it a smoky flavour.",
+          "url": "https://en.wikipedia.org/wiki/Litti_(dish)",
+          "rev": 1389541181,
+          "quote": "Traditionally, it is cooked over a coal fire, giving it a distinct smoky flavour."
+        },
+        {
+          "field": "note",
+          "claim": "Litti is also called baati.",
+          "url": "https://en.wikipedia.org/wiki/Litti_(dish)",
+          "rev": 1389541181,
+          "quote": "is another major festival linked to Litti (also called Baati)"
+        },
+        {
+          "field": "note",
+          "claim": "The Panchkosi Jatra is a pilgrimage held in Buxar.",
+          "url": "https://en.wikipedia.org/wiki/Litti_(dish)",
+          "rev": 1389541181,
+          "quote": "The Panchkosi Jatra, an annual pilgrimage held in Buxar, involves the circumambulation of five sacred sites."
+        },
+        {
+          "field": "note",
+          "claim": "On the final day of the Panchkosi Jatra, litti is offered as prasad.",
+          "url": "https://en.wikipedia.org/wiki/Litti_(dish)",
+          "rev": 1389541181,
+          "quote": "As part of the Panchkosi Jatra, Litti is prepared and offered to Lord Ram as prasad at Charitravan on the final day of the journey"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "93e8aaec8cd37a2b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fod-0006",
+      "cat": "indian-food",
+      "tier": 2,
+      "format": "qa",
+      "q": "The rasgulla's birthplace is disputed. Which state received a geographical indication (GI) tag for its own version in 2019, two years after West Bengal?",
+      "a": "Odisha",
+      "alt": [
+        "Orissa"
+      ],
+      "options": [],
+      "hint": "In that state, the sweet is offered during Niladri Bije, a ritual marking the homecoming of the gods.",
+      "note": "West Bengal's tag is for 'Banglar Rasogolla' and Odisha's for 'Odisha Rasagola'.",
+      "subjects": [
+        "wd:Q3349224"
+      ],
+      "angle": "GI tags",
+      "time": {
+        "kind": "stable",
+        "why": "GI grants made in 2017 and 2019 are past events."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Where the rasgulla originated is disputed between West Bengal and Odisha.",
+          "url": "https://en.wikipedia.org/wiki/Rasgulla",
+          "rev": 1388108471,
+          "quote": "the exact locus of origin is disputed between locations such as West Bengal and Odisha, where it is offered at the Puri Jagannath Temple."
+        },
+        {
+          "field": "q",
+          "claim": "West Bengal was granted GI status for Banglar Rasogolla in 2017.",
+          "url": "https://en.wikipedia.org/wiki/Rasgulla",
+          "rev": 1388108471,
+          "quote": "On 14 November 2017, the GI Registry of India granted West Bengal the GI status for Banglar Rasogolla."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: West Bengal got the GI tag for its own variant in 2017.",
+          "url": "https://indianexpress.com/article/lifestyle/food-wine/odisha-receives-gi-tag-for-rasagola-5860795/",
+          "quote": "after West Bengal was awarded the GI tag for its own variant in 2017"
+        },
+        {
+          "field": "a",
+          "claim": "Odisha was granted GI status for Odisha Rasagola, its own version, in 2019.",
+          "url": "https://en.wikipedia.org/wiki/Rasgulla",
+          "rev": 1388108471,
+          "quote": "On 29 July 2019, the GI Registry of India granted Odisha the GI status for \"Odisha Rasagola\", the Odia version of Rasgulla."
+        },
+        {
+          "field": "a",
+          "claim": "Second source: Odisha received its rasagola GI tag in July 2019.",
+          "url": "https://indianexpress.com/article/lifestyle/food-wine/odisha-receives-gi-tag-for-rasagola-5860795/",
+          "quote": "This is an archive article published on July 30, 2019 Sweet success: Odisha receives GI tag for ‘Rasagola’"
+        },
+        {
+          "field": "a",
+          "claim": "Bengal and Odisha each hold a GI tag for their own variant of the sweet.",
+          "url": "https://indianexpress.com/article/lifestyle/food-wine/odisha-receives-gi-tag-for-rasagola-5860795/",
+          "quote": "Both GI tags can subsist without contradiction. Rasagulla is the generic name of a sweet. It has variants from Bengal and Odisha for unique properties in each"
+        },
+        {
+          "field": "hint",
+          "claim": "In Odisha, rasagollas are offered in Niladri Bije, a ritual for the homecoming of the gods.",
+          "url": "https://en.wikipedia.org/wiki/Rasgulla",
+          "rev": 1388108471,
+          "quote": "In Odisha, rasagollas are ceremonially offered in Niladri Bije, a ritual commemorating the homecoming of the gods Jagannath, Balaram, and Subhadra."
+        },
+        {
+          "field": "note",
+          "claim": "West Bengal's GI tag is for Banglar Rasogolla.",
+          "url": "https://en.wikipedia.org/wiki/Rasgulla",
+          "rev": 1388108471,
+          "quote": "On 14 November 2017, the GI Registry of India granted West Bengal the GI status for Banglar Rasogolla."
+        },
+        {
+          "field": "note",
+          "claim": "Odisha's GI tag is for Odisha Rasagola.",
+          "url": "https://en.wikipedia.org/wiki/Rasgulla",
+          "rev": 1388108471,
+          "quote": "On 29 July 2019, the GI Registry of India granted Odisha the GI status for \"Odisha Rasagola\", the Odia version of Rasgulla."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "602705a45b445c63"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fod-0007",
+      "cat": "indian-food",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which snack from Gujarat's Kutch region has a name meaning 'pressed' in Gujarati?",
+      "a": "Dabeli",
+      "alt": [
+        "Kutchi dabeli",
+        "Kachchhi dabeli"
+      ],
+      "options": [],
+      "hint": "Spiced potato is packed into a ladi pav and topped with pomegranate and roasted peanuts.",
+      "note": "It is also called double roti; besides Mandvi, where it began, the Kutch towns of Bhuj and Nakhatrana are known for it.",
+      "subjects": [
+        "wd:Q5207457"
+      ],
+      "angle": "name meaning",
+      "time": {
+        "kind": "stable",
+        "why": "Name meaning, recipe and regional roots do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Dabeli comes from the Kutch region of Gujarat.",
+          "url": "https://en.wikipedia.org/wiki/Dabeli",
+          "rev": 1383142117,
+          "quote": "is a popular snack food of India, originating in Mandvi, in the Kutch region of Gujarat."
+        },
+        {
+          "field": "q",
+          "claim": "Dabeli literally means 'pressed' in Gujarati.",
+          "url": "https://en.wikipedia.org/wiki/Dabeli",
+          "rev": 1383142117,
+          "quote": "Dabeli literally means \"pressed\" in Gujarati language."
+        },
+        {
+          "field": "a",
+          "claim": "The snack is dabeli, also called Kutchi dabeli.",
+          "url": "https://en.wikipedia.org/wiki/Dabeli",
+          "rev": 1383142117,
+          "quote": "Dabeli, Kutchi Dabeli or Double Roti"
+        },
+        {
+          "field": "hint",
+          "claim": "Dabeli is spiced boiled potato put into a ladi pav.",
+          "url": "https://en.wikipedia.org/wiki/Dabeli",
+          "rev": 1383142117,
+          "quote": "It is a spicy, sweet snack made by mixing boiled potatoes with a special dabeli masala, putting the mixture in a ladi pav (similar to a burger bun)"
+        },
+        {
+          "field": "hint",
+          "claim": "Dabeli is garnished with pomegranate and roasted peanuts.",
+          "url": "https://en.wikipedia.org/wiki/Dabeli",
+          "rev": 1383142117,
+          "quote": "It is garnished with pomegranate and roasted peanuts."
+        },
+        {
+          "field": "note",
+          "claim": "Dabeli is also called double roti.",
+          "url": "https://en.wikipedia.org/wiki/Dabeli",
+          "rev": 1383142117,
+          "quote": "Dabeli, Kutchi Dabeli or Double Roti"
+        },
+        {
+          "field": "note",
+          "claim": "Dabeli originated in Mandvi, in the Kutch region.",
+          "url": "https://en.wikipedia.org/wiki/Dabeli",
+          "rev": 1383142117,
+          "quote": "is a popular snack food of India, originating in Mandvi, in the Kutch region of Gujarat."
+        },
+        {
+          "field": "note",
+          "claim": "Besides Mandvi, the Kutch towns of Bhuj and Nakhatrana are known for authentic dabeli.",
+          "url": "https://en.wikipedia.org/wiki/Dabeli",
+          "rev": 1383142117,
+          "quote": "Aside from Mandvi, the towns of Bhuj and Nakhatrana in the Kutch region are also known for authentic dabeli."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "16200355a831002e"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fod-0008",
+      "cat": "indian-food",
+      "tier": 4,
+      "format": "qa",
+      "q": "In Tamil, what does 'pongal', the name of the harvest-festival dish of rice cooked in milk, literally mean?",
+      "a": "To boil over",
+      "alt": [
+        "Boil over",
+        "Boiling over",
+        "Overflow",
+        "To overflow",
+        "Overflowing",
+        "Spilling over",
+        "Spill over"
+      ],
+      "options": [],
+      "hint": "At the festival, people blow a conch or shout when the clay cooking pot reaches this stage.",
+      "note": "Venn ('white') pongal is a rice-and-lentil version like khichdi; sakkarai pongal is sweetened with jaggery.",
+      "subjects": [
+        "wd:Q2723706"
+      ],
+      "angle": "word meaning",
+      "time": {
+        "kind": "stable",
+        "why": "A word's meaning and a festival custom do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Pongal is a Tamil dish of rice cooked in boiling milk.",
+          "url": "https://en.wikipedia.org/wiki/Pongal_(dish)",
+          "rev": 1369498463,
+          "quote": "Pongal (lit. 'to boil over') is a dish of rice cooked in boiling milk. It is a popular dish cooked by the Tamil people in South India and Sri Lanka."
+        },
+        {
+          "field": "q",
+          "claim": "The dish is tied to the Pongal harvest festival of the Tamils.",
+          "url": "https://en.wikipedia.org/wiki/Pongal_(dish)",
+          "rev": 1369498463,
+          "quote": "The dish is associated with the Pongal festival, a major harvest festival of the Tamils."
+        },
+        {
+          "field": "a",
+          "claim": "Pongal literally means 'boil over' or 'overflow' in Tamil.",
+          "url": "https://en.wikipedia.org/wiki/Pongal_(dish)",
+          "rev": 1369498463,
+          "quote": "The name literally translates to \"boil over\" or \"overflow\" in Tamil language."
+        },
+        {
+          "field": "hint",
+          "claim": "When the pongal starts to boil and overflow out of the vessel, people blow a conch or shout.",
+          "url": "https://en.wikipedia.org/wiki/Pongal_(festival)",
+          "rev": 1389356870,
+          "quote": "when the pongal starts to boil and overflow out of the vessel, participants blow a conch or make sounds while shouting"
+        },
+        {
+          "field": "hint",
+          "claim": "The festival dish is cooked in a clay pot.",
+          "url": "https://en.wikipedia.org/wiki/Pongal_(festival)",
+          "rev": 1389356870,
+          "quote": "The cooking is done in a clay pot that is often garlanded with leaves or flowers"
+        },
+        {
+          "field": "note",
+          "claim": "Venn ('white') pongal is a rice and lentil porridge similar to khichdi.",
+          "url": "https://en.wikipedia.org/wiki/Pongal_(dish)",
+          "rev": 1369498463,
+          "quote": "Venn pongal (\"Venn\" means white) is made up of rice and lentil porridge similar to another South Asian staple khichdi."
+        },
+        {
+          "field": "note",
+          "claim": "Sakkarai pongal is made with jaggery.",
+          "url": "https://en.wikipedia.org/wiki/Pongal_(dish)",
+          "rev": 1369498463,
+          "quote": "Sakkarai pongal (\"Sakkarai\" meaning sweet or sugar) is made with jaggery"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "43ac939dc346b548"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    }
+  ]
+}

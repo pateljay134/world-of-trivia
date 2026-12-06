@@ -268,7 +268,13 @@ function reasonCode(reason) {
   return 'other';
 }
 
-// Moves verified records into bank/, writes the public run report and the tracking row.
+// Two records are the same question when their full text (emoji and symbols included) and answer match. normText
+// alone drops emoji, which made every emoji puzzle look like "name the hindi film".
+export function sameQuestion(rec) {
+  return String(rec.q || '').normalize('NFC').toLowerCase().replace(/\s+/g, ' ').trim() + '|' + normText(rec.a);
+}
+
+// Moves verified records into bank/, writes the run report and the run log row.
 export async function mergeRun({ root, runId, today }) {
   const dir = rawDir(root, runId);
   const { records } = await readJSON(path.join(dir, 'accepted.json'));
@@ -286,8 +292,8 @@ export async function mergeRun({ root, runId, today }) {
     const cat = byId[rec.cat];
     if (!banks[cat.id]) banks[cat.id] = await loadBankFile(root, cat);
     const bank = banks[cat.id];
-    const known = new Set(bank.questions.map((q) => normText(q.q)));
-    if (known.has(normText(rec.q))) continue;
+    const known = new Set(bank.questions.map(sameQuestion));
+    if (known.has(sameQuestion(rec))) continue;
     const id = `${cat.code}-${String(bank.next).padStart(4, '0')}`;
     bank.next += 1;
     const question = Object.assign({ id }, rec, { added: today, batch: runId });

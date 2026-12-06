@@ -1,0 +1,1182 @@
+{
+  "category": "bollywood-90s-00s",
+  "next": 11,
+  "questions": [
+    {
+      "id": "b90-0001",
+      "cat": "bollywood-90s-00s",
+      "tier": 1,
+      "format": "qa",
+      "q": "In which 1995 film do Raj and Simran fall in love on a holiday across Europe?",
+      "a": "Dilwale Dulhania Le Jayenge",
+      "alt": [
+        "DDLJ",
+        "Dilwale Dulhaniya Le Jayenge",
+        "Dilwale Dulhania Le Jaayenge"
+      ],
+      "options": [],
+      "hint": "Aditya Chopra wrote and directed it.",
+      "note": "Shah Rukh Khan and Kajol played the couple, and the film opened on 20 October 1995.",
+      "subjects": [
+        "wd:Q849343"
+      ],
+      "angle": "characters",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The characters, cast, director and release date of a 1995 film do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Raj and Simran fall in love during a holiday through Europe.",
+          "url": "https://en.wikipedia.org/wiki/Dilwale_Dulhania_Le_Jayenge",
+          "rev": 1389125850,
+          "quote": "The film stars Shah Rukh Khan and Kajol as Raj and Simran, two young non-resident Indians, who fall in love during a vacation through Europe with their friends."
+        },
+        {
+          "field": "q",
+          "claim": "It is a 1995 Hindi film (source 1).",
+          "url": "https://en.wikipedia.org/wiki/Dilwale_Dulhania_Le_Jayenge",
+          "rev": 1389125850,
+          "quote": "Dilwale Dulhania Le Jayenge (transl. The Brave-Hearted Will Take the Bride), also known by the initialism DDLJ, is a 1995 Indian Hindi-language romantic musical film"
+        },
+        {
+          "field": "q",
+          "claim": "It was released in 1995 (source 2).",
+          "url": "https://www.bollywoodhungama.com/movie/dilwale-dulhania-le-jayenge/",
+          "quote": "Dilwale Dulhania Le Jayenge Release date: 20 October, 1995"
+        },
+        {
+          "field": "a",
+          "claim": "The film is Dilwale Dulhania Le Jayenge, also known as DDLJ.",
+          "url": "https://en.wikipedia.org/wiki/Dilwale_Dulhania_Le_Jayenge",
+          "rev": 1389125850,
+          "quote": "Dilwale Dulhania Le Jayenge (transl. The Brave-Hearted Will Take the Bride), also known by the initialism DDLJ, is a 1995 Indian Hindi-language romantic musical film"
+        },
+        {
+          "field": "hint",
+          "claim": "Aditya Chopra wrote and directed it.",
+          "url": "https://en.wikipedia.org/wiki/Dilwale_Dulhania_Le_Jayenge",
+          "rev": 1389125850,
+          "quote": "written and directed by Aditya Chopra"
+        },
+        {
+          "field": "note",
+          "claim": "Shah Rukh Khan and Kajol play Raj and Simran.",
+          "url": "https://en.wikipedia.org/wiki/Dilwale_Dulhania_Le_Jayenge",
+          "rev": 1389125850,
+          "quote": "The film stars Shah Rukh Khan and Kajol as Raj and Simran, two young non-resident Indians, who fall in love during a vacation through Europe with their friends."
+        },
+        {
+          "field": "note",
+          "claim": "It was released on 20 October 1995 (source 1).",
+          "url": "https://en.wikipedia.org/wiki/Dilwale_Dulhania_Le_Jayenge",
+          "rev": 1389125850,
+          "quote": "Dilwale Dulhania Le Jayenge was released on 20 October 1995"
+        },
+        {
+          "field": "note",
+          "claim": "It was released on 20 October 1995 (source 2).",
+          "url": "https://www.bollywoodhungama.com/movie/dilwale-dulhania-le-jayenge/",
+          "quote": "Dilwale Dulhania Le Jayenge Release date: 20 October, 1995"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "5dc82b3ef55dcec1"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "b90-0002",
+      "cat": "bollywood-90s-00s",
+      "tier": 2,
+      "format": "plot",
+      "q": "A national hockey captain is disgraced after missing a penalty stroke in a World Cup defeat. Years later he coaches India's quarrelling women's team and leads them to World Cup victory in Australia.",
+      "a": "Chak De! India",
+      "alt": [
+        "Chak De India",
+        "Chak De"
+      ],
+      "options": [],
+      "hint": "Shah Rukh Khan plays the coach.",
+      "note": "Shimit Amin directed it, and it was released on 10 August 2007.",
+      "subjects": [
+        "wd:Q1029548"
+      ],
+      "angle": "plot",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The plot, cast, director and release date of a 2007 film do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The opening match is a Hockey World Cup game.",
+          "url": "https://en.wikipedia.org/wiki/Chak_De!_India",
+          "rev": 1388483807,
+          "quote": "During the final minutes of a Hockey World Cup match in Delhi"
+        },
+        {
+          "field": "q",
+          "claim": "The captain misses a penalty stroke and India lose.",
+          "url": "https://en.wikipedia.org/wiki/Chak_De!_India",
+          "rev": 1388483807,
+          "quote": "Indian team captain Kabir Khan misses a crucial penalty stroke, costing India the match."
+        },
+        {
+          "field": "q",
+          "claim": "He is disgraced afterwards.",
+          "url": "https://en.wikipedia.org/wiki/Chak_De!_India",
+          "rev": 1388483807,
+          "quote": "forces a disgraced Khan and his mother to flee their ancestral home in exile"
+        },
+        {
+          "field": "q",
+          "claim": "Years later he becomes coach of India's women's hockey team.",
+          "url": "https://en.wikipedia.org/wiki/Chak_De!_India",
+          "rev": 1388483807,
+          "quote": "7 years later in an attempt to redeem himself, he becomes the coach of the India women's national field hockey team"
+        },
+        {
+          "field": "q",
+          "claim": "The players are quarrelsome.",
+          "url": "https://en.wikipedia.org/wiki/Chak_De!_India",
+          "rev": 1388483807,
+          "quote": "with the goal of turning its 16 contentious players into an award-winning team"
+        },
+        {
+          "field": "q",
+          "claim": "The World Cup is held in Australia.",
+          "url": "https://en.wikipedia.org/wiki/Chak_De!_India",
+          "rev": 1388483807,
+          "quote": "Tripathi refuses to fund their trip to the World Cup in Australia."
+        },
+        {
+          "field": "q",
+          "claim": "The team wins the World Cup.",
+          "url": "https://en.wikipedia.org/wiki/Chak_De!_India",
+          "rev": 1388483807,
+          "quote": "the Indian team mounts a spectacular comeback to win 3–2, claiming the World Cup against all odds"
+        },
+        {
+          "field": "a",
+          "claim": "The film is Chak De! India.",
+          "url": "https://en.wikipedia.org/wiki/Chak_De!_India",
+          "rev": 1388483807,
+          "quote": "Chak De! India (transl. Let's go! India) is a 2007 Indian sports film directed by Shimit Amin"
+        },
+        {
+          "field": "hint",
+          "claim": "Shah Rukh Khan plays the former captain who becomes coach.",
+          "url": "https://en.wikipedia.org/wiki/Chak_De!_India",
+          "rev": 1388483807,
+          "quote": "The film stars Shah Rukh Khan as Kabir Khan, the former captain of the India men's national field hockey team."
+        },
+        {
+          "field": "note",
+          "claim": "Shimit Amin directed it.",
+          "url": "https://en.wikipedia.org/wiki/Chak_De!_India",
+          "rev": 1388483807,
+          "quote": "Chak De! India (transl. Let's go! India) is a 2007 Indian sports film directed by Shimit Amin"
+        },
+        {
+          "field": "note",
+          "claim": "It was released on 10 August 2007 (source 1).",
+          "url": "https://en.wikipedia.org/wiki/Chak_De!_India",
+          "rev": 1388483807,
+          "quote": "Chak De! India was released worldwide on 10 August 2007"
+        },
+        {
+          "field": "note",
+          "claim": "It was released on 10 August 2007 (source 2).",
+          "url": "https://www.bollywoodhungama.com/movie/chak-de-india/",
+          "quote": "Chak De India Release date: 10 August, 2007"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "70b0833b4d8325eb"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "b90-0003",
+      "cat": "bollywood-90s-00s",
+      "tier": 3,
+      "format": "qa",
+      "q": "Who wrote and directed Dil Chahta Hai (2001), starring Aamir Khan, Saif Ali Khan and Akshaye Khanna as close friends?",
+      "a": "Farhan Akhtar",
+      "alt": [],
+      "options": [],
+      "hint": "He later played the athlete Milkha Singh in a biopic.",
+      "note": "Released on 10 August 2001, the film has songs by Shankar-Ehsaan-Loy.",
+      "subjects": [
+        "wd:Q590853",
+        "wd:Q370313"
+      ],
+      "angle": "director",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Who wrote and directed a 2001 film, its cast and release date do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Farhan Akhtar wrote and directed Dil Chahta Hai, a 2001 Hindi film.",
+          "url": "https://en.wikipedia.org/wiki/Dil_Chahta_Hai",
+          "rev": 1388091866,
+          "quote": "is a 2001 Indian Hindi-language coming of age comedy drama film written and directed by Farhan Akhtar in his directorial debut"
+        },
+        {
+          "field": "q",
+          "claim": "Aamir Khan, Saif Ali Khan and Akshaye Khanna star.",
+          "url": "https://en.wikipedia.org/wiki/Dil_Chahta_Hai",
+          "rev": 1388091866,
+          "quote": "It stars Aamir Khan, Saif Ali Khan, Akshaye Khanna, Preity Zinta, Sonali Kulkarni, and Dimple Kapadia."
+        },
+        {
+          "field": "q",
+          "claim": "The three play close friends.",
+          "url": "https://en.wikipedia.org/wiki/Dil_Chahta_Hai",
+          "rev": 1388091866,
+          "quote": "the film follows three close friends, Akash (Aamir Khan), Sameer (Saif Ali Khan), and Siddharth (Khanna)"
+        },
+        {
+          "field": "q",
+          "claim": "The film was released in 2001 (source 1).",
+          "url": "https://en.wikipedia.org/wiki/Dil_Chahta_Hai",
+          "rev": 1388091866,
+          "quote": "Dil Chahta Hai was released theatrically on 10 August 2001"
+        },
+        {
+          "field": "q",
+          "claim": "The film was released in 2001 (source 2).",
+          "url": "https://www.bollywoodhungama.com/movie/dil-chahta-hai/",
+          "quote": "Dil Chahta Hai Release date: 10 August, 2001"
+        },
+        {
+          "field": "hint",
+          "claim": "Farhan Akhtar played Milkha Singh in a biopic.",
+          "url": "https://en.wikipedia.org/wiki/Farhan_Akhtar",
+          "rev": 1389637335,
+          "quote": "Akhtar then portrayed athlete Milkha Singh in the biopic Bhaag Milkha Bhaag (2013)"
+        },
+        {
+          "field": "note",
+          "claim": "It was released on 10 August 2001 (source 1).",
+          "url": "https://en.wikipedia.org/wiki/Dil_Chahta_Hai",
+          "rev": 1388091866,
+          "quote": "Dil Chahta Hai was released theatrically on 10 August 2001"
+        },
+        {
+          "field": "note",
+          "claim": "It was released on 10 August 2001 (source 2).",
+          "url": "https://www.bollywoodhungama.com/movie/dil-chahta-hai/",
+          "quote": "Dil Chahta Hai Release date: 10 August, 2001"
+        },
+        {
+          "field": "note",
+          "claim": "Shankar-Ehsaan-Loy composed the songs.",
+          "url": "https://en.wikipedia.org/wiki/Dil_Chahta_Hai",
+          "rev": 1388091866,
+          "quote": "The soundtrack was composed by the trio Shankar–Ehsaan–Loy, with lyrics written by Javed Akhtar."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "7e71779bb873adc1"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "b90-0004",
+      "cat": "bollywood-90s-00s",
+      "tier": 3,
+      "format": "plot",
+      "q": "An Indo-Italian musician comes to learn from a maestro of Indian classical music and falls for his daughter. Banished, he returns to Italy, and she is married to a lawyer, who later takes her there to find him.",
+      "a": "Hum Dil De Chuke Sanam",
+      "alt": [
+        "HDDCS",
+        "Straight From the Heart"
+      ],
+      "options": [],
+      "hint": "Salman Khan, Ajay Devgn and Aishwarya Rai star.",
+      "note": "Sanjay Leela Bhansali directed it, and it was released on 18 June 1999.",
+      "subjects": [
+        "wd:Q1326725"
+      ],
+      "angle": "plot",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The plot, cast, director and release date of a 1999 film do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "An Indo-Italian musician comes to train under the maestro.",
+          "url": "https://en.wikipedia.org/wiki/Hum_Dil_De_Chuke_Sanam",
+          "rev": 1389126093,
+          "quote": "Sameer, an eccentric Indo-Italian musician, arrives at the household seeking an apprenticeship under the Pundit to master classical vocal intricacies."
+        },
+        {
+          "field": "q",
+          "claim": "The heroine is the daughter of a maestro of Indian classical music.",
+          "url": "https://en.wikipedia.org/wiki/Hum_Dil_De_Chuke_Sanam",
+          "rev": 1389126093,
+          "quote": "Nandini is the spirited daughter of Pundit Darbar, a revered maestro of Indian classical music"
+        },
+        {
+          "field": "q",
+          "claim": "The musician and the daughter fall in love.",
+          "url": "https://en.wikipedia.org/wiki/Hum_Dil_De_Chuke_Sanam",
+          "rev": 1389126093,
+          "quote": "the two fall deeply in love"
+        },
+        {
+          "field": "q",
+          "claim": "The maestro banishes the musician.",
+          "url": "https://en.wikipedia.org/wiki/Hum_Dil_De_Chuke_Sanam",
+          "rev": 1389126093,
+          "quote": "the Pundit enters a vow of musical silence and summarily banishes Sameer from the estate"
+        },
+        {
+          "field": "q",
+          "claim": "The musician goes back to Italy.",
+          "url": "https://en.wikipedia.org/wiki/Hum_Dil_De_Chuke_Sanam",
+          "rev": 1389126093,
+          "quote": "Devastated, Sameer relents and repatriates to Italy"
+        },
+        {
+          "field": "q",
+          "claim": "Her marriage is arranged to a lawyer.",
+          "url": "https://en.wikipedia.org/wiki/Hum_Dil_De_Chuke_Sanam",
+          "rev": 1389126093,
+          "quote": "having already arranged her marriage to Vanraj, a stoic and deeply principled lawyer"
+        },
+        {
+          "field": "q",
+          "claim": "Her husband takes her to Italy to find the musician.",
+          "url": "https://en.wikipedia.org/wiki/Hum_Dil_De_Chuke_Sanam",
+          "rev": 1389126093,
+          "quote": "Vanraj takes Nandini to Italy to locate Sameer."
+        },
+        {
+          "field": "a",
+          "claim": "The film is Hum Dil De Chuke Sanam, a 1999 Hindi film.",
+          "url": "https://en.wikipedia.org/wiki/Hum_Dil_De_Chuke_Sanam",
+          "rev": 1389126093,
+          "quote": "is a 1999 Indian Hindi-language romantic drama musical film directed, co-written, and produced by Sanjay Leela Bhansali"
+        },
+        {
+          "field": "a",
+          "claim": "Its international title is Straight From the Heart.",
+          "url": "https://en.wikipedia.org/wiki/Hum_Dil_De_Chuke_Sanam",
+          "rev": 1389126093,
+          "quote": "Hum Dil De Chuke Sanam, released internationally as Straight From the Heart"
+        },
+        {
+          "field": "hint",
+          "claim": "Salman Khan, Ajay Devgn and Aishwarya Rai star.",
+          "url": "https://en.wikipedia.org/wiki/Hum_Dil_De_Chuke_Sanam",
+          "rev": 1389126093,
+          "quote": "The film stars Salman Khan, Ajay Devgn, and Aishwarya Rai."
+        },
+        {
+          "field": "note",
+          "claim": "Sanjay Leela Bhansali directed it.",
+          "url": "https://en.wikipedia.org/wiki/Hum_Dil_De_Chuke_Sanam",
+          "rev": 1389126093,
+          "quote": "is a 1999 Indian Hindi-language romantic drama musical film directed, co-written, and produced by Sanjay Leela Bhansali"
+        },
+        {
+          "field": "note",
+          "claim": "It was released on 18 June 1999 (source 1).",
+          "url": "https://en.wikipedia.org/wiki/Hum_Dil_De_Chuke_Sanam",
+          "rev": 1389126093,
+          "quote": "Release date 18 June 1999"
+        },
+        {
+          "field": "note",
+          "claim": "It was released on 18 June 1999 (source 2).",
+          "url": "https://www.bollywoodhungama.com/movie/hum-dil-de-chuke-sanam/",
+          "quote": "Hum Dil De Chuke Sanam Release date: 18 June, 1999"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a17109bcf1579251"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "b90-0005",
+      "cat": "bollywood-90s-00s",
+      "tier": 3,
+      "format": "qa",
+      "q": "The 2002 film Devdas, starring Shah Rukh Khan, Aishwarya Rai and Madhuri Dixit, adapts a Bengali novel by which writer?",
+      "a": "Sarat Chandra Chattopadhyay",
+      "alt": [
+        "Sarat Chandra Chatterjee",
+        "Saratchandra Chattopadhyay",
+        "Sarat Chandra",
+        "Sharat Chandra Chattopadhyay"
+      ],
+      "options": [],
+      "hint": "He also wrote Parineeta, filmed in Hindi with Vidya Balan.",
+      "note": "Sanjay Leela Bhansali directed it, and it played at the Cannes Film Festival before its release on 12 July 2002.",
+      "subjects": [
+        "wd:Q404622",
+        "wd:Q247854"
+      ],
+      "angle": "source novel",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The source novel, cast, director and release date of a 2002 film do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Devdas is a 2002 Hindi film (source 1).",
+          "url": "https://en.wikipedia.org/wiki/Devdas_(2002_Hindi_film)",
+          "rev": 1389707128,
+          "quote": "Devdas is a 2002 Indian Hindi-language epic historical romance drama directed by Sanjay Leela Bhansali"
+        },
+        {
+          "field": "q",
+          "claim": "This Devdas was released in 2002 (source 2).",
+          "url": "https://www.bollywoodhungama.com/movie/devdas-3/",
+          "quote": "Devdas Sanjay Leela Bhansali Rate it Add to Favorites Devdas Release date: 12 July, 2002"
+        },
+        {
+          "field": "q",
+          "claim": "Shah Rukh Khan, Aishwarya Rai and Madhuri Dixit star.",
+          "url": "https://en.wikipedia.org/wiki/Devdas_(2002_Hindi_film)",
+          "rev": 1389707128,
+          "quote": "It stars Shah Rukh Khan, Aishwarya Rai and Madhuri Dixit in lead roles"
+        },
+        {
+          "field": "a",
+          "claim": "It is adapted from a Bengali novel by Sarat Chandra Chattopadhyay.",
+          "url": "https://en.wikipedia.org/wiki/Devdas_(2002_Hindi_film)",
+          "rev": 1389707128,
+          "quote": "adapted from the Bengali-language 1917 novel by Sarat Chandra Chattopadhyay"
+        },
+        {
+          "field": "a",
+          "claim": "He is also called Sarat Chandra Chatterjee.",
+          "url": "https://en.wikipedia.org/wiki/Sarat_Chandra_Chattopadhyay",
+          "rev": 1387751975,
+          "quote": "Sarat Chandra Chatterjee being unable to pay for college education"
+        },
+        {
+          "field": "hint",
+          "claim": "He wrote the novel Parineeta, adapted as a Hindi film.",
+          "url": "https://en.wikipedia.org/wiki/Parineeta_(2005_film)",
+          "rev": 1389691336,
+          "quote": "is a 2005 Indian Hindi-language musical romance film adaptation of Sarat Chandra Chattopadhyay's 1914 Bengali novel of the same name"
+        },
+        {
+          "field": "hint",
+          "claim": "Vidya Balan stars in the Parineeta film.",
+          "url": "https://en.wikipedia.org/wiki/Parineeta_(2005_film)",
+          "rev": 1389691336,
+          "quote": "The film stars Sanjay Dutt, Saif Ali Khan, and Vidya Balan"
+        },
+        {
+          "field": "note",
+          "claim": "Sanjay Leela Bhansali directed it.",
+          "url": "https://en.wikipedia.org/wiki/Devdas_(2002_Hindi_film)",
+          "rev": 1389707128,
+          "quote": "Devdas is a 2002 Indian Hindi-language epic historical romance drama directed by Sanjay Leela Bhansali"
+        },
+        {
+          "field": "note",
+          "claim": "It played at Cannes and was released on 12 July 2002 (source 1).",
+          "url": "https://en.wikipedia.org/wiki/Devdas_(2002_Hindi_film)",
+          "rev": 1389707128,
+          "quote": "Devdas is featured in Out of Competition section at the 2002 Cannes Film Festival on 23 May 2002 and was released worldwide on 12 July that year."
+        },
+        {
+          "field": "note",
+          "claim": "It was released on 12 July 2002 (source 2).",
+          "url": "https://www.bollywoodhungama.com/movie/devdas-3/",
+          "quote": "Devdas Sanjay Leela Bhansali Rate it Add to Favorites Devdas Release date: 12 July, 2002"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "42813cfb3fe70ef7"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "b90-0006",
+      "cat": "bollywood-90s-00s",
+      "tier": 4,
+      "format": "qa",
+      "q": "In Lagaan (2001), what is the name of the drought-hit village whose farmers are challenged to a cricket match by a British officer?",
+      "a": "Champaner",
+      "alt": [],
+      "options": [],
+      "hint": "A historic city of the same name lies at the heart of a UNESCO World Heritage Site in Gujarat.",
+      "note": "Ashutosh Gowariker directed it, and it was released on 15 June 2001.",
+      "subjects": [
+        "wd:Q843949"
+      ],
+      "angle": "setting",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The setting, director and release date of a 2001 film, and a site's World Heritage listing, do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Lagaan is a 2001 Hindi film (source 1).",
+          "url": "https://en.wikipedia.org/wiki/Lagaan",
+          "rev": 1388281162,
+          "quote": "is a 2001 Indian Hindi-language sports drama film written and directed by Ashutosh Gowariker"
+        },
+        {
+          "field": "q",
+          "claim": "Lagaan was released in 2001 (source 2).",
+          "url": "https://www.bollywoodhungama.com/movie/lagaan/",
+          "quote": "Lagaan: Once Upon a Time in India Release date: 15 June, 2001"
+        },
+        {
+          "field": "q",
+          "claim": "A British officer challenges the villagers to a cricket match.",
+          "url": "https://en.wikipedia.org/wiki/Lagaan",
+          "rev": 1388281162,
+          "quote": "are challenged by an arrogant British Indian Army officer to a game of cricket as a wager to avoid paying the taxes they owe"
+        },
+        {
+          "field": "q",
+          "claim": "The village suffers a drought.",
+          "url": "https://en.wikipedia.org/wiki/Lagaan",
+          "rev": 1388281162,
+          "quote": "Despite a devastating drought and a failed harvest"
+        },
+        {
+          "field": "a",
+          "claim": "The farmers' village is Champaner.",
+          "url": "https://en.wikipedia.org/wiki/Lagaan",
+          "rev": 1388281162,
+          "quote": "In 1893, the farmers of the village of Champaner, located within the British Central India Agency, endure an oppressive colonial administration."
+        },
+        {
+          "field": "hint",
+          "claim": "A UNESCO World Heritage Site in Gujarat centres on the historic city of Champaner.",
+          "url": "https://en.wikipedia.org/wiki/Champaner-Pavagadh_Archaeological_Park",
+          "rev": 1383158741,
+          "quote": "Champaner-Pavagadh Archaeological Park, a UNESCO World Heritage Site, is located in Panchmahal district in Gujarat, India. It is centered around the historic city of Champaner"
+        },
+        {
+          "field": "hint",
+          "claim": "UNESCO lists Champaner-Pavagadh Archaeological Park in Gujarat.",
+          "url": "https://whc.unesco.org/en/list/1101/",
+          "quote": "Champaner-Pavagadh Archaeological Park, located in the Panchmahal District of Gujarat State in north-western India"
+        },
+        {
+          "field": "hint",
+          "claim": "The listed site includes the living village of Champaner.",
+          "url": "https://whc.unesco.org/en/list/1101/",
+          "quote": "as well as the living village of Champaner"
+        },
+        {
+          "field": "note",
+          "claim": "Ashutosh Gowariker directed it.",
+          "url": "https://en.wikipedia.org/wiki/Lagaan",
+          "rev": 1388281162,
+          "quote": "is a 2001 Indian Hindi-language sports drama film written and directed by Ashutosh Gowariker"
+        },
+        {
+          "field": "note",
+          "claim": "It was released in India on 15 June 2001 (source 1).",
+          "url": "https://en.wikipedia.org/wiki/Lagaan",
+          "rev": 1388281162,
+          "quote": "Lagaan was theatrically released in India on 15 June 2001"
+        },
+        {
+          "field": "note",
+          "claim": "It was released on 15 June 2001 (source 2).",
+          "url": "https://www.bollywoodhungama.com/movie/lagaan/",
+          "quote": "Lagaan: Once Upon a Time in India Release date: 15 June, 2001"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "188182a144efc9c2"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "b90-0007",
+      "cat": "bollywood-90s-00s",
+      "tier": 1,
+      "format": "plot",
+      "q": "In this 2009 Hindi film, two old college friends set out to find a classmate who disappeared after graduation. Flashbacks show how this free-thinking student feuded with their college director, and the search reveals he studied under another man's name.",
+      "a": "3 Idiots",
+      "alt": [
+        "Three Idiots"
+      ],
+      "options": [],
+      "hint": "It is loosely based on Chetan Bhagat's novel Five Point Someone.",
+      "note": "Rajkumar Hirani directed it, and it was released on 25 December 2009.",
+      "subjects": [
+        "wd:Q229633"
+      ],
+      "angle": "plot",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The plot, source novel, director and release date of a 2009 film do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The film is a 2009 Hindi-language film.",
+          "url": "https://en.wikipedia.org/wiki/3_Idiots",
+          "rev": 1389692680,
+          "quote": "3 Idiots is a 2009 Indian Hindi-language coming-of-age comedy-drama film written, edited and directed by Rajkumar Hirani"
+        },
+        {
+          "field": "q",
+          "claim": "Its first theatrical release in India was on 25 December 2009, so the 2009 year agrees with Wikipedia (source 1).",
+          "url": "https://en.wikipedia.org/wiki/3_Idiots",
+          "rev": 1389692680,
+          "quote": "3 Idiots released on 25 December 2009 over 1550 prints and 1760 screens in India"
+        },
+        {
+          "field": "q",
+          "claim": "It was released on 25 December 2009 (source 2).",
+          "url": "https://www.bollywoodhungama.com/movie/3-idiots/",
+          "quote": "3 Idiots Release date: 25 December, 2009"
+        },
+        {
+          "field": "q",
+          "claim": "Two friends search for a long-lost college companion.",
+          "url": "https://www.bollywoodhungama.com/movie/3-idiots/",
+          "quote": "Two friends are searching for their long lost companion. They revisit their college days and recall the memories of their friend who inspired them to think differently"
+        },
+        {
+          "field": "q",
+          "claim": "The friends go looking for Rancho, who vanished after graduation.",
+          "url": "https://en.wikipedia.org/wiki/3_Idiots",
+          "rev": 1389692680,
+          "quote": "He reunites with Farhan and Raju and the three embark on a journey to find Rancho, who vanished after graduation."
+        },
+        {
+          "field": "q",
+          "claim": "The story runs in the present and in a past timeline (flashbacks).",
+          "url": "https://en.wikipedia.org/wiki/3_Idiots",
+          "rev": 1389692680,
+          "quote": "Narrated through two parallel timelines, one in the present and the other set ten years earlier"
+        },
+        {
+          "field": "q",
+          "claim": "The student is a free thinker who challenges his professors.",
+          "url": "https://en.wikipedia.org/wiki/3_Idiots",
+          "rev": 1389692680,
+          "quote": "challenging professors with his unconventional beliefs"
+        },
+        {
+          "field": "q",
+          "claim": "Virus is the college director.",
+          "url": "https://en.wikipedia.org/wiki/3_Idiots",
+          "rev": 1389692680,
+          "quote": "a student whose project was rejected by the director, Dr. Viru \"Virus\" Sahastrabuddhe"
+        },
+        {
+          "field": "q",
+          "claim": "Rancho and the director have a long feud.",
+          "url": "https://en.wikipedia.org/wiki/3_Idiots",
+          "rev": 1389692680,
+          "quote": "Rancho holds Virus responsible, leading to a prolonged rivalry between them"
+        },
+        {
+          "field": "q",
+          "claim": "The search reveals the student they knew as Rancho was really someone else.",
+          "url": "https://en.wikipedia.org/wiki/3_Idiots",
+          "rev": 1389692680,
+          "quote": "the trio learn that the student they knew as Rancho was Chhote"
+        },
+        {
+          "field": "q",
+          "claim": "He studied under the real Ranchoddas Chanchad's name, to get that family a degree.",
+          "url": "https://en.wikipedia.org/wiki/3_Idiots",
+          "rev": 1389692680,
+          "quote": "The real Ranchoddas Chanchad's father had sponsored Chhote's education, to obtain a degree for the family"
+        },
+        {
+          "field": "a",
+          "claim": "The film is 3 Idiots, a 2009 Hindi film.",
+          "url": "https://en.wikipedia.org/wiki/3_Idiots",
+          "rev": 1389692680,
+          "quote": "3 Idiots is a 2009 Indian Hindi-language coming-of-age comedy-drama film written, edited and directed by Rajkumar Hirani"
+        },
+        {
+          "field": "hint",
+          "claim": "It is loosely adapted from Chetan Bhagat's novel Five Point Someone.",
+          "url": "https://en.wikipedia.org/wiki/3_Idiots",
+          "rev": 1389692680,
+          "quote": "Adapted loosely from Chetan Bhagat's novel Five Point Someone"
+        },
+        {
+          "field": "note",
+          "claim": "Rajkumar Hirani directed it.",
+          "url": "https://en.wikipedia.org/wiki/3_Idiots",
+          "rev": 1389692680,
+          "quote": "3 Idiots is a 2009 Indian Hindi-language coming-of-age comedy-drama film written, edited and directed by Rajkumar Hirani"
+        },
+        {
+          "field": "note",
+          "claim": "It was released in India on 25 December 2009 (source 1).",
+          "url": "https://en.wikipedia.org/wiki/3_Idiots",
+          "rev": 1389692680,
+          "quote": "3 Idiots released on 25 December 2009 over 1550 prints and 1760 screens in India"
+        },
+        {
+          "field": "note",
+          "claim": "It was released on 25 December 2009 (source 2).",
+          "url": "https://www.bollywoodhungama.com/movie/3-idiots/",
+          "quote": "3 Idiots Release date: 25 December, 2009"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "65157e79352d27c9"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "b90-0008",
+      "cat": "bollywood-90s-00s",
+      "tier": 2,
+      "format": "qa",
+      "q": "What do Rohit and his friends name the alien left behind on Earth in Koi... Mil Gaya (2003)?",
+      "a": "Jadoo",
+      "alt": [
+        "Jaadu",
+        "Jadu",
+        "Jaadoo"
+      ],
+      "options": [],
+      "hint": "His powers come from sunlight.",
+      "note": "Rakesh Roshan directed the film, and the alien later got his own spin-off series on Nickelodeon India.",
+      "subjects": [
+        "wd:Q1094839"
+      ],
+      "angle": "character name",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A character name, director and release year of a 2003 film do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The visiting aliens accidentally leave one of their own behind.",
+          "url": "https://en.wikipedia.org/wiki/Krrish_(franchise)",
+          "rev": 1379561670,
+          "quote": "The visiting aliens leave in haste, leaving one behind by accident."
+        },
+        {
+          "field": "a",
+          "claim": "Rohit and his friends name the alien Jadoo.",
+          "url": "https://en.wikipedia.org/wiki/Krrish_(franchise)",
+          "rev": 1379561670,
+          "quote": "Rohit, Nisha and Rohit's friends find and befriend the alien, naming him Jadoo (\"Magic\")"
+        },
+        {
+          "field": "a",
+          "claim": "The extraterrestrial in Koi... Mil Gaya is named Jadoo.",
+          "url": "https://en.wikipedia.org/wiki/Koi..._Mil_Gaya",
+          "rev": 1389126416,
+          "quote": "contacts an extraterrestrial being later named Jadoo"
+        },
+        {
+          "field": "q",
+          "claim": "The film was released in 2003 (source 1).",
+          "url": "https://en.wikipedia.org/wiki/Koi..._Mil_Gaya",
+          "rev": 1389126416,
+          "quote": "Koi... Mil Gaya was released on 8 August 2003"
+        },
+        {
+          "field": "q",
+          "claim": "The film was released in 2003 (source 2).",
+          "url": "https://www.bollywoodhungama.com/movie/koi-mil-gaya/",
+          "quote": "Koi Mil Gaya Release date: 08 August, 2003"
+        },
+        {
+          "field": "hint",
+          "claim": "The alien's powers are derived from sunlight.",
+          "url": "https://en.wikipedia.org/wiki/Koi..._Mil_Gaya",
+          "rev": 1389126416,
+          "quote": "Jadoo discovers that Rohit is disabled and uses his powers, derived from sunlight, to enhance Rohit's mental and intellectual abilities."
+        },
+        {
+          "field": "note",
+          "claim": "Rakesh Roshan directed the film.",
+          "url": "https://en.wikipedia.org/wiki/Koi..._Mil_Gaya",
+          "rev": 1389126416,
+          "quote": "is a 2003 Indian science fiction-drama film directed and produced by Rakesh Roshan"
+        },
+        {
+          "field": "note",
+          "claim": "The character inspired a spin-off series.",
+          "url": "https://en.wikipedia.org/wiki/Koi..._Mil_Gaya",
+          "rev": 1389126416,
+          "quote": "The character of Jadoo became popular and inspired a spin-off series entitled J Bole Toh Jadoo (2004)."
+        },
+        {
+          "field": "note",
+          "claim": "The spin-off aired on Nickelodeon India.",
+          "url": "https://en.wikipedia.org/wiki/J_Bole_Toh_Jadoo",
+          "rev": 1365833975,
+          "quote": "It was co-produced and aired on Nickelodeon India. It is based on the movie Koi... Mil Gaya"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "4080ce3de3b02639"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "b90-0009",
+      "cat": "bollywood-90s-00s",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which 1990 Mahesh Bhatt romance starring Rahul Roy and Anu Aggarwal established the careers of composers Nadeem-Shravan?",
+      "a": "Aashiqui",
+      "alt": [
+        "Ashiqui",
+        "Aashiqui (1990)"
+      ],
+      "options": [],
+      "hint": "Its songs include \"Dheere Dheere Se\", which Yo Yo Honey Singh later covered.",
+      "note": "Gulshan Kumar produced it, and its songs also established singer Kumar Sanu.",
+      "subjects": [
+        "wd:Q2820108"
+      ],
+      "angle": "soundtrack",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The cast, music, producer and release year of a 1990 film do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Aashiqui is a 1990 romantic film directed by Mahesh Bhatt.",
+          "url": "https://en.wikipedia.org/wiki/Aashiqui",
+          "rev": 1389125327,
+          "quote": "is a 1990 Indian musical romantic drama film directed by Mahesh Bhatt"
+        },
+        {
+          "field": "a",
+          "claim": "The film is in Hindi.",
+          "url": "https://en.wikipedia.org/wiki/Aashiqui",
+          "rev": 1389125327,
+          "quote": "Language Hindi"
+        },
+        {
+          "field": "q",
+          "claim": "It was released in 1990 (source 1).",
+          "url": "https://en.wikipedia.org/wiki/Aashiqui",
+          "rev": 1389125327,
+          "quote": "Release date 23 July 1990"
+        },
+        {
+          "field": "q",
+          "claim": "It was released in 1990 (source 2).",
+          "url": "https://www.bollywoodhungama.com/movie/aashiqui/",
+          "quote": "Aashiqui Mahesh Bhatt Rate it Add to Favorites Aashiqui Release date: 23 July, 1990"
+        },
+        {
+          "field": "q",
+          "claim": "Rahul Roy and Anu Aggarwal star.",
+          "url": "https://en.wikipedia.org/wiki/Aashiqui",
+          "rev": 1389125327,
+          "quote": "The film stars Rahul Roy and Anu Aggarwal in pivotal roles."
+        },
+        {
+          "field": "q",
+          "claim": "The film established the careers of composers Nadeem-Shravan.",
+          "url": "https://en.wikipedia.org/wiki/Aashiqui",
+          "rev": 1389125327,
+          "quote": "with composer duo Nadeem–Shravan establishing their careers along with that of singer Kumar Sanu"
+        },
+        {
+          "field": "hint",
+          "claim": "Dheere Dheere Se is a song from the film's soundtrack, composed by Nadeem-Shravan and sung by Kumar Sanu and Anuradha Paudwal.",
+          "url": "https://en.wikipedia.org/wiki/Aashiqui",
+          "rev": 1389125327,
+          "quote": "\" Dheere Dheere Se \", a filmi-ghazal song composed by Nadeem–Shravan , and sung by Kumar Sanu and Anuradha Paudwal"
+        },
+        {
+          "field": "hint",
+          "claim": "Yo Yo Honey Singh later performed a cover of one of the film's songs.",
+          "url": "https://en.wikipedia.org/wiki/Aashiqui",
+          "rev": 1389125327,
+          "quote": "A cover version of one of its songs, \" Dheere Dheere \" was later performed by Yo Yo Honey Singh and released in 2015."
+        },
+        {
+          "field": "hint",
+          "claim": "The song Yo Yo Honey Singh covered is Dheere Dheere Se.",
+          "url": "https://en.wikipedia.org/wiki/Aashiqui",
+          "rev": 1389125327,
+          "quote": "A cover version of the song \"Dheere Dheere Se\" was later performed by Indi-pop artist Yo Yo Honey Singh"
+        },
+        {
+          "field": "note",
+          "claim": "Gulshan Kumar produced it.",
+          "url": "https://en.wikipedia.org/wiki/Aashiqui",
+          "rev": 1389125327,
+          "quote": "produced by Gulshan Kumar under Super Cassettes Industries Limited"
+        },
+        {
+          "field": "note",
+          "claim": "Its music also established singer Kumar Sanu's career.",
+          "url": "https://en.wikipedia.org/wiki/Aashiqui",
+          "rev": 1389125327,
+          "quote": "with composer duo Nadeem–Shravan establishing their careers along with that of singer Kumar Sanu"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "19044d25485d2013"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "b90-0010",
+      "cat": "bollywood-90s-00s",
+      "tier": 5,
+      "format": "qa",
+      "q": "Sooraj Barjatya's Hum Aapke Hain Koun..! reworked the story of which earlier film from the same studio, Rajshri Productions?",
+      "a": "Nadiya Ke Paar",
+      "alt": [
+        "Nadiya Ke Par",
+        "Nadiya Ke Paar (1982)"
+      ],
+      "options": [],
+      "hint": "Its songs include \"Kaun Disaa Mein Le Ke Chalaa Re Batohiyaa\".",
+      "note": "That film starred Sachin and Sadhana Singh, and both films draw on Keshav Prasad Mishra's novel Kohbar Ki Shart.",
+      "subjects": [
+        "wd:Q1497594",
+        "wd:Q1963343"
+      ],
+      "angle": "source film",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Which earlier film a 1994 film was based on does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Hum Aapke Hain Koun..! is a 1994 Hindi film by Sooraj Barjatya.",
+          "url": "https://en.wikipedia.org/wiki/Hum_Aapke_Hain_Koun..!",
+          "rev": 1389296278,
+          "quote": "is a 1994 Indian Hindi-language musical romantic drama film written and directed by Sooraj Barjatya"
+        },
+        {
+          "field": "q",
+          "claim": "It was produced by Rajshri Productions.",
+          "url": "https://en.wikipedia.org/wiki/Hum_Aapke_Hain_Koun..!",
+          "rev": 1389296278,
+          "quote": "written and directed by Sooraj Barjatya and produced by Rajshri Productions"
+        },
+        {
+          "field": "a",
+          "claim": "Its plot is based on the studio's earlier film Nadiya Ke Paar.",
+          "url": "https://en.wikipedia.org/wiki/Hum_Aapke_Hain_Koun..!",
+          "rev": 1389296278,
+          "quote": "The basic plot is based on the studio's earlier film Nadiya Ke Paar (1982)"
+        },
+        {
+          "field": "a",
+          "claim": "It is a loose adaptation of Rajshri's Nadiya Ke Paar.",
+          "url": "https://en.wikipedia.org/wiki/Hum_Aapke_Hain_Koun..!",
+          "rev": 1389296278,
+          "quote": "Hum Aapke Hain Koun..! then became a loose adaptation of their 1982 production Nadiya Ke Paar."
+        },
+        {
+          "field": "a",
+          "claim": "Rajshri remade Nadiya Ke Paar as Hum Aapke Hain Koun..!.",
+          "url": "https://en.wikipedia.org/wiki/Nadiya_Ke_Paar_(1982_film)",
+          "rev": 1389296306,
+          "quote": "Rajshri later remade the film in 1994 as Hum Aapke Hain Koun..!"
+        },
+        {
+          "field": "hint",
+          "claim": "The Nadiya Ke Paar article carries the film's soundtrack track listing.",
+          "url": "https://en.wikipedia.org/wiki/Nadiya_Ke_Paar_(1982_film)",
+          "rev": 1389296306,
+          "quote": "Nadiya Ke Paar track listing No. Title Singer(s) Length"
+        },
+        {
+          "field": "hint",
+          "claim": "The track listing includes Kaun Disaa Mein Le Ke Chalaa Re Batohiyaa, sung by Hemlata and Jaspal Singh.",
+          "url": "https://en.wikipedia.org/wiki/Nadiya_Ke_Paar_(1982_film)",
+          "rev": 1389296306,
+          "quote": "\"Kaun Disaa Mein Le Ke Chalaa Re Batohiyaa\" Hemlata and Jaspal Singh"
+        },
+        {
+          "field": "note",
+          "claim": "Nadiya Ke Paar starred Sachin and Sadhana Singh.",
+          "url": "https://en.wikipedia.org/wiki/Nadiya_Ke_Paar_(1982_film)",
+          "rev": 1389296306,
+          "quote": "It featured an ensemble cast comprising Sachin, Sadhana Singh"
+        },
+        {
+          "field": "note",
+          "claim": "Nadiya Ke Paar is based on Kohbar Ki Shart by Keshav Prasad Mishra.",
+          "url": "https://en.wikipedia.org/wiki/Nadiya_Ke_Paar_(1982_film)",
+          "rev": 1389296306,
+          "quote": "Based on the first half of the novel Kohbar Ki Shart by Keshav Prasad Mishra."
+        },
+        {
+          "field": "note",
+          "claim": "Hum Aapke Hain Koun..! also traces back to Kohbar Ki Shart.",
+          "url": "https://en.wikipedia.org/wiki/Hum_Aapke_Hain_Koun..!",
+          "rev": 1389296278,
+          "quote": "which was based on Keshav Prasad Mishra's Hindi novel Kohbar Ki Shart"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "522d65d8eba4b318"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    }
+  ]
+}

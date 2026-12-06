@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "cat": "film-lines",
+  "count": 9,
+  "questions": [
+    {
+      "id": "fln-0001",
+      "tier": 1,
+      "format": "quote",
+      "q": "Which film is this line from: \"Mhaari chhoriyan chhoron se kam hain ke?\" (Are our girls any less than boys?)",
+      "a": "Dangal",
+      "alt": [],
+      "hint": "Fatima Sana Shaikh and Sanya Malhotra play two sisters who train as wrestlers.",
+      "note": "Aamir Khan says it as Mahavir Singh Phogat, a wrestler who trains his daughters, in this 2016 film.",
+      "subjects": [
+        "wd:Q20762668",
+        "wd:Q9557"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.ndtv.com/entertainment/ramayana-has-a-dangal-connection-and-it-is-all-in-one-dialogue-12291734"
+    },
+    {
+      "id": "fln-0002",
+      "tier": 2,
+      "format": "quote",
+      "q": "Which 2010 film is this line from: \"Hum yahan ke Robin Hood hain, Robin Hood Pandey\" (Around here I am Robin Hood, Robin Hood Pandey)?",
+      "a": "Dabangg",
+      "alt": [
+        "Dabang"
+      ],
+      "hint": "Sonakshi Sinha plays Rajjo, the girl the hero falls in love with.",
+      "note": "Salman Khan says it as police inspector Chulbul Pandey, a bad cop with a heart of gold.",
+      "subjects": [
+        "wd:Q733065",
+        "wd:Q9543"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.ndtv.com/blog/salman-khan-s-dabangg-3-10-years-of-box-office-gold-2151711"
+    },
+    {
+      "id": "fln-0003",
+      "tier": 2,
+      "format": "quote",
+      "q": "Which film is this line from: \"Main apni favourite hoon\" (I am my own favourite)?",
+      "a": "Jab We Met",
+      "alt": [],
+      "hint": "Shahid Kapoor plays Aditya, a heartbroken businessman who boards the heroine's train.",
+      "note": "Kareena Kapoor says it as Geet Dhillon in this film written and directed by Imtiaz Ali.",
+      "subjects": [
+        "wd:Q1520721",
+        "wd:Q184885"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.ndtv.com/entertainment/kareena-kapoor-doesn-t-want-you-to-forget-this-famous-jab-we-met-dialogue-11877970"
+    },
+    {
+      "id": "fln-0004",
+      "tier": 3,
+      "format": "quote",
+      "q": "Which film is this line from: \"Ammi jaan kehti thi, koi dhandha chhota nahi hota\" (Mother used to say that no business is small)?",
+      "a": "Raees",
+      "alt": [],
+      "hint": "Nawazuddin Siddiqui plays a police officer, ACP Jaideep Majmudar.",
+      "note": "Shah Rukh Khan says it as Raees Alam in this 2017 film directed by Rahul Dholakia.",
+      "subjects": [
+        "wd:Q19833751",
+        "wd:Q9535"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.daijiworld.com/news/newsDisplay?newsID=426609"
+    },
+    {
+      "id": "fln-0005",
+      "tier": 3,
+      "format": "quote",
+      "q": "Which film is this line from: \"Teja main hoon, mark idhar hai\" (I am Teja, the mark is here)?",
+      "a": "Andaz Apna Apna",
+      "alt": [
+        "Andaaz Apna Apna"
+      ],
+      "hint": "Shakti Kapoor plays Crime Master Gogo in the same film.",
+      "note": "Paresh Rawal says it as Teja, the evil twin of Ram Gopal Bajaj, and plays both brothers.",
+      "subjects": [
+        "wd:Q283481",
+        "wd:Q3123705"
+      ],
+      "added": "2026-12-06",
+      "src": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/swaroop-sampat-flaunts-paresh-rawals-iconic-mark-idhar-hai-dialogue-from-salman-khan-aamir-khans-andaz-apna-apna/articleshow/133994600.cms"
+    },
+    {
+      "id": "fln-0006",
+      "tier": 4,
+      "format": "quote",
+      "q": "Which film is this line from: \"Prem naam hai mera, Prem Chopra\" (Prem is my name, Prem Chopra)?",
+      "a": "Bobby",
+      "alt": [],
+      "hint": "Rishi Kapoor and Dimple Kapadia play the teenage lovers.",
+      "note": "Prem Chopra plays a goon who is also named Prem Chopra in Raj Kapoor's 1973 film.",
+      "subjects": [
+        "wd:Q888434",
+        "wd:Q3401588"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Prem_Chopra"
+    },
+    {
+      "id": "fln-0007",
+      "tier": 4,
+      "format": "quote",
+      "q": "Which film is this line from: \"Mumbai ka king kaun? Bhiku Mhatre!\" (Who is the king of Mumbai? Bhiku Mhatre!)",
+      "a": "Satya",
+      "alt": [],
+      "hint": "Ram Gopal Varma directed this film about the Mumbai underworld.",
+      "note": "Manoj Bajpayee says it as gang boss Bhiku Mhatre in this 1998 film.",
+      "subjects": [
+        "wd:Q7426859",
+        "wd:Q158533"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Satya_(1998_film)"
+    },
+    {
+      "id": "fln-0008",
+      "tier": 5,
+      "format": "quote",
+      "q": "Which film is this line from: \"Aapke paon dekhe, bahut haseen hain. Inhein zameen par mat utariyega, maile ho jaayenge\" (I saw your feet; they are really beautiful. Do not step on the ground, or they will get dirty)?",
+      "a": "Pakeezah",
+      "alt": [
+        "Pakeeza",
+        "Pakiza"
+      ],
+      "hint": "Meena Kumari plays Sahibjaan in this film directed by Kamal Amrohi.",
+      "note": "Raaj Kumar, as Salim, leaves these words in a note at the sleeping Sahibjaan's feet on a train.",
+      "subjects": [
+        "wd:Q851395",
+        "wd:Q3763980"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Pakeezah"
+    },
+    {
+      "id": "fln-0009",
+      "tier": 5,
+      "format": "quote",
+      "q": "Which film is this line from: \"Writer baap hota hai\" (The writer is the boss)?",
+      "a": "Superboys of Malegaon",
+      "alt": [
+        "Superboys"
+      ],
+      "hint": "It is based on Nasir Shaikh, who made low-budget spoofs of popular films with friends in his small town.",
+      "note": "Vineet Kumar Singh says it as Farogh, a struggling writer, and he improvised the line.",
+      "subjects": [
+        "wd:Q127506216",
+        "wd:Q16832545"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.bollywoodhungama.com/news/features/varun-grover-writer-baap-hota-hai-dialogue-superboys-malegaon-not-true-yet/"
+    }
+  ]
+}

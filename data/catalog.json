@@ -1,33 +1,37 @@
 {
   "schema": 1,
   "preview": false,
-  "total": 26,
+  "total": 116,
   "cats": {
     "bollywood-retro": {
-      "count": 0,
+      "count": 10,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/bollywood-retro.json"
+      ],
+      "hash": "8438baa8ba0b",
+      "newest": "2026-12-06"
     },
     "bollywood-90s-00s": {
-      "count": 0,
+      "count": 10,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 2,
+        "3": 4,
+        "4": 1,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/bollywood-90s-00s.json"
+      ],
+      "hash": "24cdbe35ea82",
+      "newest": "2026-12-06"
     },
     "bollywood-new": {
       "count": 10,
@@ -45,43 +49,49 @@
       "newest": "2026-12-05"
     },
     "film-lines": {
-      "count": 0,
+      "count": 9,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 1,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/film-lines.json"
+      ],
+      "hash": "2f57aa679315",
+      "newest": "2026-12-06"
     },
     "emoji-movies": {
-      "count": 0,
+      "count": 7,
       "tiers": {
         "1": 0,
-        "2": 0,
-        "3": 0,
+        "2": 2,
+        "3": 4,
         "4": 0,
-        "5": 0
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/emoji-movies.json"
+      ],
+      "hash": "4eb60b0c7c09",
+      "newest": "2026-12-06"
     },
     "film-titles-english": {
-      "count": 0,
+      "count": 8,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
+        "1": 2,
+        "2": 2,
+        "3": 3,
+        "4": 1,
         "5": 0
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/film-titles-english.json"
+      ],
+      "hash": "91cc01c9d6ab",
+      "newest": "2026-12-06"
     },
     "festivals-india": {
       "count": 8,
@@ -99,30 +109,34 @@
       "newest": "2026-12-05"
     },
     "myths-epics": {
-      "count": 0,
+      "count": 10,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 4,
+        "3": 1,
+        "4": 2,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/myths-epics.json"
+      ],
+      "hash": "0351ebd342c6",
+      "newest": "2026-12-06"
     },
     "indian-food": {
-      "count": 0,
+      "count": 8,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 1,
+        "2": 2,
+        "3": 2,
+        "4": 1,
+        "5": 2
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/indian-food.json"
+      ],
+      "hash": "e93dcb114be3",
+      "newest": "2026-12-06"
     },
     "cricket": {
       "count": 8,
@@ -140,17 +154,19 @@
       "newest": "2026-12-05"
     },
     "india-gk": {
-      "count": 0,
+      "count": 10,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 3,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/india-gk.json"
+      ],
+      "hash": "3093f36897eb",
+      "newest": "2026-12-06"
     },
     "telugu-cinema": {
       "count": 0,
@@ -309,17 +325,19 @@
       "newest": null
     },
     "tennis": {
-      "count": 0,
+      "count": 10,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 2,
+        "3": 3,
+        "4": 1,
+        "5": 2
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/tennis.json"
+      ],
+      "hash": "5761968f9f10",
+      "newest": "2026-12-06"
     },
     "badminton": {
       "count": 0,
@@ -426,17 +444,19 @@
       "newest": null
     },
     "famous-indians": {
-      "count": 0,
+      "count": 8,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 1,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/famous-indians.json"
+      ],
+      "hash": "947aa4a95992",
+      "newest": "2026-12-06"
     },
     "indian-scientists": {
       "count": 0,

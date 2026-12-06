@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "cat": "film-titles-english",
+  "count": 8,
+  "questions": [
+    {
+      "id": "fte-0001",
+      "tier": 1,
+      "format": "translate",
+      "q": "Which Hindi film's title, translated word for word, means 'This Youth Is Crazy'?",
+      "a": "Yeh Jawaani Hai Deewani",
+      "alt": [
+        "YJHD",
+        "Yeh Jawani Hai Deewani"
+      ],
+      "hint": "Ranbir Kapoor plays Bunny, one of the old classmates who reunite on a hiking trip to Manali.",
+      "note": "Ayan Mukerji directed this 2013 film, produced by Karan Johar under Dharma Productions.",
+      "subjects": [
+        "wd:Q8051196",
+        "wd:Q1063412"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Yeh_Jawaani_Hai_Deewani"
+    },
+    {
+      "id": "fte-0002",
+      "tier": 1,
+      "format": "translate",
+      "q": "Which 2019 Hindi romantic comedy's title translates as 'Hide and Seek'?",
+      "a": "Luka Chuppi",
+      "alt": [
+        "Luka Chhupi"
+      ],
+      "hint": "Kartik Aaryan and Kriti Sanon star, and the story is set in Mathura.",
+      "note": "The couple's families assume the two are already married; Pankaj Tripathi and Aparshakti Khurana co-star.",
+      "subjects": [
+        "wd:Q56042818",
+        "wd:Q6373552"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Luka_Chuppi"
+    },
+    {
+      "id": "fte-0003",
+      "tier": 2,
+      "format": "translate",
+      "q": "Which Hindi film's title, word for word in English, is 'Let the Heart Beat'?",
+      "a": "Dil Dhadakne Do",
+      "alt": [],
+      "hint": "The Mehra family invites friends on a cruise to celebrate the parents' wedding anniversary.",
+      "note": "Zoya Akhtar directed this 2015 film, and Aamir Khan voices Pluto, the family dog.",
+      "subjects": [
+        "wd:Q17051888",
+        "wd:Q3070885"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Dil_Dhadakne_Do"
+    },
+    {
+      "id": "fte-0004",
+      "tier": 2,
+      "format": "translate",
+      "q": "Which Hindi film's title translates as 'Needle and Thread'?",
+      "a": "Sui Dhaaga",
+      "alt": [
+        "Sui Dhaaga: Made in India",
+        "Sui Dhaga"
+      ],
+      "hint": "Varun Dhawan and Anushka Sharma play a small-town couple who start their own clothing business.",
+      "note": "Sharat Katariya directed this 2018 film, whose full title is Sui Dhaaga: Made in India.",
+      "subjects": [
+        "wd:Q48965024",
+        "wd:Q7916220"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Sui_Dhaaga"
+    },
+    {
+      "id": "fte-0005",
+      "tier": 3,
+      "format": "translate",
+      "q": "Translated word for word, which Hindi film is called 'Give Congratulations'?",
+      "a": "Badhaai Do",
+      "alt": [
+        "Badhai Do"
+      ],
+      "hint": "Rajkummar Rao plays a policeman and Bhumi Pednekar a PE teacher who agree to marry to keep their families happy.",
+      "note": "Harshavardhan Kulkarni directed this 2022 film, a spiritual sequel to Badhaai Ho.",
+      "subjects": [
+        "wd:Q105671795",
+        "wd:Q7285367"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Badhaai_Do"
+    },
+    {
+      "id": "fte-0006",
+      "tier": 3,
+      "format": "translate",
+      "q": "Which 2013 Hindi film's one-word title translates as 'Robber'?",
+      "a": "Lootera",
+      "alt": [
+        "Lutera"
+      ],
+      "hint": "Ranveer Singh plays a conman posing as an archaeologist, opposite Sonakshi Sinha.",
+      "note": "Vikramaditya Motwane directed it, and its second half is based on O. Henry's short story The Last Leaf.",
+      "subjects": [
+        "wd:Q6676056",
+        "wd:Q902879"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Lootera"
+    },
+    {
+      "id": "fte-0007",
+      "tier": 3,
+      "format": "translate",
+      "q": "Which 2025 Hindi film's one-word title means 'Lion Cub'?",
+      "a": "Chhaava",
+      "alt": [
+        "Chhava",
+        "Chaava"
+      ],
+      "hint": "Vicky Kaushal plays the Maratha ruler Sambhaji.",
+      "note": "In Marathi, chhaava means a young animal, most often a lion cub; the film adapts Shivaji Sawant's Marathi novel.",
+      "subjects": [
+        "wd:Q127012906",
+        "wd:Q21063646"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Chhaava"
+    },
+    {
+      "id": "fte-0008",
+      "tier": 4,
+      "format": "translate",
+      "q": "Which 2026 Hindi survival thriller's title translates word for word as 'You or I'?",
+      "a": "Tu Yaa Main",
+      "alt": [
+        "Tu Ya Main"
+      ],
+      "hint": "Adarsh Gourav and Shanaya Kapoor play an influencer couple trapped in a pool with a crocodile.",
+      "note": "Bejoy Nambiar directed this official remake of the Thai film The Pool.",
+      "subjects": [
+        "wd:Q138018477",
+        "wd:Q105007708"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Tu_Yaa_Main"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "cat": "bollywood-90s-00s",
+  "count": 10,
+  "questions": [
+    {
+      "id": "b90-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "In which 1995 film do Raj and Simran fall in love on a holiday across Europe?",
+      "a": "Dilwale Dulhania Le Jayenge",
+      "alt": [
+        "DDLJ",
+        "Dilwale Dulhaniya Le Jayenge",
+        "Dilwale Dulhania Le Jaayenge"
+      ],
+      "hint": "Aditya Chopra wrote and directed it.",
+      "note": "Shah Rukh Khan and Kajol played the couple, and the film opened on 20 October 1995.",
+      "subjects": [
+        "wd:Q849343"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Dilwale_Dulhania_Le_Jayenge"
+    },
+    {
+      "id": "b90-0002",
+      "tier": 2,
+      "format": "plot",
+      "q": "A national hockey captain is disgraced after missing a penalty stroke in a World Cup defeat. Years later he coaches India's quarrelling women's team and leads them to World Cup victory in Australia.",
+      "a": "Chak De! India",
+      "alt": [
+        "Chak De India",
+        "Chak De"
+      ],
+      "hint": "Shah Rukh Khan plays the coach.",
+      "note": "Shimit Amin directed it, and it was released on 10 August 2007.",
+      "subjects": [
+        "wd:Q1029548"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Chak_De!_India"
+    },
+    {
+      "id": "b90-0003",
+      "tier": 3,
+      "format": "qa",
+      "q": "Who wrote and directed Dil Chahta Hai (2001), starring Aamir Khan, Saif Ali Khan and Akshaye Khanna as close friends?",
+      "a": "Farhan Akhtar",
+      "alt": [],
+      "hint": "He later played the athlete Milkha Singh in a biopic.",
+      "note": "Released on 10 August 2001, the film has songs by Shankar-Ehsaan-Loy.",
+      "subjects": [
+        "wd:Q590853",
+        "wd:Q370313"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Dil_Chahta_Hai"
+    },
+    {
+      "id": "b90-0004",
+      "tier": 3,
+      "format": "plot",
+      "q": "An Indo-Italian musician comes to learn from a maestro of Indian classical music and falls for his daughter. Banished, he returns to Italy, and she is married to a lawyer, who later takes her there to find him.",
+      "a": "Hum Dil De Chuke Sanam",
+      "alt": [
+        "HDDCS",
+        "Straight From the Heart"
+      ],
+      "hint": "Salman Khan, Ajay Devgn and Aishwarya Rai star.",
+      "note": "Sanjay Leela Bhansali directed it, and it was released on 18 June 1999.",
+      "subjects": [
+        "wd:Q1326725"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Hum_Dil_De_Chuke_Sanam"
+    },
+    {
+      "id": "b90-0005",
+      "tier": 3,
+      "format": "qa",
+      "q": "The 2002 film Devdas, starring Shah Rukh Khan, Aishwarya Rai and Madhuri Dixit, adapts a Bengali novel by which writer?",
+      "a": "Sarat Chandra Chattopadhyay",
+      "alt": [
+        "Sarat Chandra Chatterjee",
+        "Saratchandra Chattopadhyay",
+        "Sarat Chandra",
+        "Sharat Chandra Chattopadhyay"
+      ],
+      "hint": "He also wrote Parineeta, filmed in Hindi with Vidya Balan.",
+      "note": "Sanjay Leela Bhansali directed it, and it played at the Cannes Film Festival before its release on 12 July 2002.",
+      "subjects": [
+        "wd:Q404622",
+        "wd:Q247854"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Devdas_(2002_Hindi_film)"
+    },
+    {
+      "id": "b90-0006",
+      "tier": 4,
+      "format": "qa",
+      "q": "In Lagaan (2001), what is the name of the drought-hit village whose farmers are challenged to a cricket match by a British officer?",
+      "a": "Champaner",
+      "alt": [],
+      "hint": "A historic city of the same name lies at the heart of a UNESCO World Heritage Site in Gujarat.",
+      "note": "Ashutosh Gowariker directed it, and it was released on 15 June 2001.",
+      "subjects": [
+        "wd:Q843949"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Lagaan"
+    },
+    {
+      "id": "b90-0007",
+      "tier": 1,
+      "format": "plot",
+      "q": "In this 2009 Hindi film, two old college friends set out to find a classmate who disappeared after graduation. Flashbacks show how this free-thinking student feuded with their college director, and the search reveals he studied under another man's name.",
+      "a": "3 Idiots",
+      "alt": [
+        "Three Idiots"
+      ],
+      "hint": "It is loosely based on Chetan Bhagat's novel Five Point Someone.",
+      "note": "Rajkumar Hirani directed it, and it was released on 25 December 2009.",
+      "subjects": [
+        "wd:Q229633"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/3_Idiots"
+    },
+    {
+      "id": "b90-0008",
+      "tier": 2,
+      "format": "qa",
+      "q": "What do Rohit and his friends name the alien left behind on Earth in Koi... Mil Gaya (2003)?",
+      "a": "Jadoo",
+      "alt": [
+        "Jaadu",
+        "Jadu",
+        "Jaadoo"
+      ],
+      "hint": "His powers come from sunlight.",
+      "note": "Rakesh Roshan directed the film, and the alien later got his own spin-off series on Nickelodeon India.",
+      "subjects": [
+        "wd:Q1094839"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Krrish_(franchise)"
+    },
+    {
+      "id": "b90-0009",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which 1990 Mahesh Bhatt romance starring Rahul Roy and Anu Aggarwal established the careers of composers Nadeem-Shravan?",
+      "a": "Aashiqui",
+      "alt": [
+        "Ashiqui",
+        "Aashiqui (1990)"
+      ],
+      "hint": "Its songs include \"Dheere Dheere Se\", which Yo Yo Honey Singh later covered.",
+      "note": "Gulshan Kumar produced it, and its songs also established singer Kumar Sanu.",
+      "subjects": [
+        "wd:Q2820108"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Aashiqui"
+    },
+    {
+      "id": "b90-0010",
+      "tier": 5,
+      "format": "qa",
+      "q": "Sooraj Barjatya's Hum Aapke Hain Koun..! reworked the story of which earlier film from the same studio, Rajshri Productions?",
+      "a": "Nadiya Ke Paar",
+      "alt": [
+        "Nadiya Ke Par",
+        "Nadiya Ke Paar (1982)"
+      ],
+      "hint": "Its songs include \"Kaun Disaa Mein Le Ke Chalaa Re Batohiyaa\".",
+      "note": "That film starred Sachin and Sadhana Singh, and both films draw on Keshav Prasad Mishra's novel Kohbar Ki Shart.",
+      "subjects": [
+        "wd:Q1497594",
+        "wd:Q1963343"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Hum_Aapke_Hain_Koun..!"
+    }
+  ]
+}

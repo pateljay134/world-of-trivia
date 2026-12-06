@@ -1,0 +1,1002 @@
+{
+  "category": "tennis",
+  "next": 11,
+  "questions": [
+    {
+      "id": "ten-0001",
+      "cat": "tennis",
+      "tier": 1,
+      "format": "qa",
+      "q": "In tennis scoring, what word is used for a score of zero?",
+      "a": "Love",
+      "alt": [],
+      "options": [],
+      "hint": "One theory traces it to the French word for 'egg'.",
+      "note": "After love, the point scores in a game run 15, 30 and 40.",
+      "subjects": [
+        "wd:Q17017857"
+      ],
+      "angle": "scoring term",
+      "time": {
+        "kind": "stable",
+        "why": "A long-established scoring term in tennis."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Tennis scoring has a special word for zero",
+          "url": "https://en.wikipedia.org/wiki/Tennis_scoring_system",
+          "rev": 1388683085,
+          "quote": "except that the state of having won zero games is called \"love\""
+        },
+        {
+          "field": "a",
+          "claim": "In tennis scoring, love means zero",
+          "url": "https://en.wikipedia.org/wiki/Tennis_scoring_system",
+          "rev": 1388683085,
+          "quote": "'Zero', 'one', 'two', and 'three' may be substituted for 'Love', '15', '30', and '40'."
+        },
+        {
+          "field": "a",
+          "claim": "In tennis scoring, love means zero",
+          "url": "https://www.baltimoresun.com/1998/08/31/a-scoring-system-you-have-to-love-tennis-the-quirky-method-of-calling-out-whos-ahead-and-by-how-many-points-is-part-of-the-games-charm/",
+          "quote": "How can you take seriously anything in which love means nothing?"
+        },
+        {
+          "field": "hint",
+          "claim": "One theory derives 'love' from the French for 'the egg' (l'oeuf)",
+          "url": "https://en.wikipedia.org/wiki/Tennis_scoring_system",
+          "rev": 1388683085,
+          "quote": "One explanation is that it derives from the French expression for \"the egg\" (l'œuf) because an egg looks like the number zero."
+        },
+        {
+          "field": "hint",
+          "claim": "One theory derives 'love' from the French for 'the egg' (l'oeuf)",
+          "url": "https://www.baltimoresun.com/1998/08/31/a-scoring-system-you-have-to-love-tennis-the-quirky-method-of-calling-out-whos-ahead-and-by-how-many-points-is-part-of-the-games-charm/",
+          "quote": "Probably it derives from the French, l’oeuf: the old goose egg."
+        },
+        {
+          "field": "note",
+          "claim": "After love, the point scores are 15, 30 and 40",
+          "url": "https://en.wikipedia.org/wiki/Tennis_scoring_system",
+          "rev": 1388683085,
+          "quote": "'Zero', 'one', 'two', and 'three' may be substituted for 'Love', '15', '30', and '40'."
+        },
+        {
+          "field": "note",
+          "claim": "After love, the point scores are 15, 30 and 40",
+          "url": "https://www.baltimoresun.com/1998/08/31/a-scoring-system-you-have-to-love-tennis-the-quirky-method-of-calling-out-whos-ahead-and-by-how-many-points-is-part-of-the-games-charm/",
+          "quote": "Love. 15-30-40-Game."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "86e103741d5cea0c"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "ten-0002",
+      "cat": "tennis",
+      "tier": 1,
+      "format": "qa",
+      "q": "In April 2015, which player became the first Indian to be ranked world No. 1 in women's doubles?",
+      "a": "Sania Mirza",
+      "alt": [
+        "Sania",
+        "Mirza"
+      ],
+      "options": [],
+      "hint": "She grew up in Hyderabad.",
+      "note": "The ranking followed her Family Circle Cup title in Charleston with Martina Hingis.",
+      "subjects": [
+        "wd:Q132147"
+      ],
+      "angle": "ranking first",
+      "time": {
+        "kind": "stable",
+        "why": "A first achieved in April 2015 cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Sania Mirza reached world No. 1 in women's doubles in April 2015",
+          "url": "https://en.wikipedia.org/wiki/Sania_Mirza",
+          "rev": 1388750775,
+          "quote": "double title in April 2015 defeating Casey Dellacqua and Darija Jurak"
+        },
+        {
+          "field": "q",
+          "claim": "Sania Mirza reached world No. 1 in women's doubles in April 2015",
+          "url": "https://www.indiatoday.in/education-today/gk-current-affairs/story/sania-mirza-ranks-world-no.-1-248322-2015-04-13",
+          "quote": "On April 12, 2015, Sania Mirza made history as she became the first female tennis player from India to rank World no. 1 in women's doubles."
+        },
+        {
+          "field": "a",
+          "claim": "Sania Mirza was the first Indian ranked world No. 1 in WTA doubles",
+          "url": "https://en.wikipedia.org/wiki/Sania_Mirza",
+          "rev": 1388750775,
+          "quote": "with the title win Mirza became the first Indian to be ranked world No. 1 in WTA's doubles rankings"
+        },
+        {
+          "field": "a",
+          "claim": "Sania Mirza was the first Indian ranked world No. 1 in WTA doubles",
+          "url": "https://www.indiatoday.in/education-today/gk-current-affairs/story/sania-mirza-ranks-world-no.-1-248322-2015-04-13",
+          "quote": "Sania Mirza is the first Indian to rank at the top of the WTA doubles ranking"
+        },
+        {
+          "field": "hint",
+          "claim": "Sania Mirza was raised in Hyderabad",
+          "url": "https://en.wikipedia.org/wiki/Sania_Mirza",
+          "rev": 1388750775,
+          "quote": "her family moved to Hyderabad where she and younger sister Anam were raised"
+        },
+        {
+          "field": "note",
+          "claim": "The No. 1 ranking followed her Family Circle Cup doubles title in Charleston with Martina Hingis",
+          "url": "https://www.indiatoday.in/education-today/gk-current-affairs/story/sania-mirza-ranks-world-no.-1-248322-2015-04-13",
+          "quote": "Sania Mirza won her title along with her partner, Martina Hingis at Women's Tennis Association (WTA) Family Circle Cup, in Charleston."
+        },
+        {
+          "field": "note",
+          "claim": "The No. 1 ranking followed her Family Circle Cup doubles title in Charleston with Martina Hingis",
+          "url": "https://en.wikipedia.org/wiki/Sania_Mirza",
+          "rev": 1388750775,
+          "quote": "Mirza and Hingis won Family Circle Cup's double title in April 2015"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "adfff379eaf379f7"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "ten-0003",
+      "cat": "tennis",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Indian won the men's singles tennis bronze medal at the 1996 Atlanta Olympics?",
+      "a": "Leander Paes",
+      "alt": [
+        "Paes"
+      ],
+      "options": [],
+      "hint": "He played at seven consecutive Olympic Games, from 1992 to 2016.",
+      "note": "Better known as a doubles player, he beat Brazil's Fernando Meligeni in the bronze medal match.",
+      "subjects": [
+        "wd:Q296282",
+        "wd:Q927660"
+      ],
+      "angle": "Olympic medal",
+      "time": {
+        "kind": "stable",
+        "why": "A 1996 medal won by a player who has retired."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Leander Paes won the men's singles bronze at the 1996 Atlanta Olympics",
+          "url": "https://en.wikipedia.org/wiki/Leander_Paes",
+          "rev": 1388785689,
+          "quote": "Paes won a bronze medal for India in men's singles at the 1996 Atlanta Olympics"
+        },
+        {
+          "field": "q",
+          "claim": "Leander Paes won the men's singles bronze at the 1996 Atlanta Olympics",
+          "url": "https://www.olympedia.org/athletes/287",
+          "quote": "Paes had his best Olympic result in the singles, when he won the bronze medal at the 1996 Atlanta Olympics with victory against Fino Meligeni"
+        },
+        {
+          "field": "a",
+          "claim": "The 1996 Olympic men's singles bronze went to India's Leander Paes",
+          "url": "https://en.wikipedia.org/wiki/Tennis_at_the_1996_Summer_Olympics_%E2%80%93_Men's_singles",
+          "rev": 1388740319,
+          "quote": "In the bronze medal match, India's Leander Paes defeated Brazil's Fernando Meligeni"
+        },
+        {
+          "field": "hint",
+          "claim": "Paes competed at seven consecutive Olympic Games from 1992 to 2016",
+          "url": "https://en.wikipedia.org/wiki/Leander_Paes",
+          "rev": 1388785689,
+          "quote": "He competed in every Olympics from 1992 to 2016"
+        },
+        {
+          "field": "hint",
+          "claim": "Paes competed at seven consecutive Olympic Games from 1992 to 2016",
+          "url": "https://en.wikipedia.org/wiki/Leander_Paes",
+          "rev": 1388785689,
+          "quote": "making him the only tennis player to compete in seven Olympic Games"
+        },
+        {
+          "field": "hint",
+          "claim": "Paes competed at seven consecutive Olympic Games from 1992 to 2016",
+          "url": "https://www.olympedia.org/athletes/287",
+          "quote": "Between 1992 and 2016 Paes competed at seven consecutive Olympic Games."
+        },
+        {
+          "field": "note",
+          "claim": "Known mainly as a doubles player, Paes beat Brazil's Fernando Meligeni in the bronze medal match",
+          "url": "https://en.wikipedia.org/wiki/Tennis_at_the_1996_Summer_Olympics_%E2%80%93_Men's_singles",
+          "rev": 1388740319,
+          "quote": "In the bronze medal match, India's Leander Paes defeated Brazil's Fernando Meligeni"
+        },
+        {
+          "field": "note",
+          "claim": "Known mainly as a doubles player, Paes beat Brazil's Fernando Meligeni in the bronze medal match",
+          "url": "https://www.olympedia.org/athletes/287",
+          "quote": "Despite being known as a doubles player"
+        },
+        {
+          "field": "note",
+          "claim": "Known mainly as a doubles player, Paes beat Brazil's Fernando Meligeni in the bronze medal match",
+          "url": "https://www.olympedia.org/athletes/287",
+          "quote": "Paes had his best Olympic result in the singles, when he won the bronze medal at the 1996 Atlanta Olympics with victory against Fino Meligeni"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a3dc2dffaa0bb7ea"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "ten-0004",
+      "cat": "tennis",
+      "tier": 2,
+      "format": "qa",
+      "q": "Who won the men's singles tennis gold medal at the Paris 2024 Olympics?",
+      "a": "Novak Djokovic",
+      "alt": [
+        "Djokovic",
+        "Novak Đoković",
+        "Novak Djoković"
+      ],
+      "options": [],
+      "hint": "He beat Carlos Alcaraz in the final.",
+      "note": "It was his first Olympic gold; he had won bronze in 2008.",
+      "subjects": [
+        "wd:Q5812",
+        "wd:Q117156618"
+      ],
+      "angle": "Olympic gold",
+      "time": {
+        "kind": "stable",
+        "why": "A finished 2024 Olympic event."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The 2024 Olympic men's singles tennis event was held in Paris",
+          "url": "https://en.wikipedia.org/wiki/Tennis_at_the_2024_Summer_Olympics_%E2%80%93_Men's_singles",
+          "rev": 1356420257,
+          "quote": "at the Stade Roland Garros, in Paris, France"
+        },
+        {
+          "field": "a",
+          "claim": "Novak Djokovic won the men's singles gold at the 2024 Olympics",
+          "url": "https://en.wikipedia.org/wiki/Tennis_at_the_2024_Summer_Olympics_%E2%80%93_Men's_singles",
+          "rev": 1356420257,
+          "quote": "Serbia's Novak Djokovic defeated Spain's Carlos Alcaraz in the final, 7–6(7–3), 7–6(7–2) to win the gold medal in the men's singles tennis event at the 2024 Summer Olympics."
+        },
+        {
+          "field": "a",
+          "claim": "Novak Djokovic won the men's singles gold at the 2024 Olympics",
+          "url": "https://www.olympedia.org/athletes/117575",
+          "quote": "2024 Summer Olympics Tennis SRB Novak Đoković Singles, Men (Olympic) 1 Gold"
+        },
+        {
+          "field": "hint",
+          "claim": "Djokovic beat Carlos Alcaraz in the final",
+          "url": "https://en.wikipedia.org/wiki/Tennis_at_the_2024_Summer_Olympics_%E2%80%93_Men's_singles",
+          "rev": 1356420257,
+          "quote": "Serbia's Novak Djokovic defeated Spain's Carlos Alcaraz in the final"
+        },
+        {
+          "field": "note",
+          "claim": "Paris 2024 was Djokovic's only Olympic gold; he had won bronze in 2008",
+          "url": "https://www.olympedia.org/athletes/117575",
+          "quote": "Medals OG Gold 1 Silver 0 Bronze 1 Total 2"
+        },
+        {
+          "field": "note",
+          "claim": "Djokovic won the Olympic singles bronze in 2008",
+          "url": "https://www.olympedia.org/athletes/117575",
+          "quote": "2008 Summer Olympics Tennis SRB Novak Đoković Singles, Men (Olympic) 3 Bronze"
+        },
+        {
+          "field": "note",
+          "claim": "Djokovic won the Olympic singles bronze in 2008 and no earlier gold",
+          "url": "https://en.wikipedia.org/wiki/Tennis_at_the_2024_Summer_Olympics_%E2%80%93_Men's_singles",
+          "rev": 1356420257,
+          "quote": "after reaching the semifinals in 2008 (bronze medal), 2012 (fourth place), and 2020 (fourth place)"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "1ebcb016dbfdb8c0"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "ten-0005",
+      "cat": "tennis",
+      "tier": 3,
+      "format": "qa",
+      "q": "In 2024, which 43-year-old Indian won the Australian Open men's doubles title?",
+      "a": "Rohan Bopanna",
+      "alt": [
+        "Bopanna"
+      ],
+      "options": [],
+      "hint": "His partner was Australia's Matthew Ebden.",
+      "note": "In 2024 he became the oldest men's doubles Grand Slam champion of the Open Era, and he then rose to world No. 1.",
+      "subjects": [
+        "wd:Q511986",
+        "wd:Q116785209"
+      ],
+      "angle": "Grand Slam title",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-06-05",
+        "why": "The note names an age record that a later champion could break."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "In 2024, aged 43, Bopanna won the Australian Open men's doubles",
+          "url": "https://en.wikipedia.org/wiki/Rohan_Bopanna",
+          "rev": 1388763197,
+          "quote": "He attained the world No. 1 ranking after winning his first major men's doubles title at the 2024 Australian Open with Matthew Ebden, becoming the oldest first-time No. 1 at the age of 43."
+        },
+        {
+          "field": "q",
+          "claim": "In 2024, aged 43, Bopanna won the Australian Open men's doubles",
+          "url": "https://www.bbc.com/sport/tennis/68117965",
+          "quote": "The 43-year-old Indian, already set to become the oldest men's doubles number one, became the oldest major men's doubles winner at the Australian Open."
+        },
+        {
+          "field": "a",
+          "claim": "Rohan Bopanna and Matthew Ebden won the 2024 Australian Open men's doubles final",
+          "url": "https://www.bbc.com/sport/tennis/68117965",
+          "quote": "He and Matthew Ebden beat Italians Simone Bolelli and Andrea Vavassori 7-6 (7-0) 7-5 in Saturday's final."
+        },
+        {
+          "field": "a",
+          "claim": "Rohan Bopanna and Matthew Ebden won the 2024 Australian Open men's doubles final",
+          "url": "https://en.wikipedia.org/wiki/Rohan_Bopanna",
+          "rev": 1388763197,
+          "quote": "the 2024 Australian Open men's doubles alongside Matthew Ebden, becoming the oldest major winner in the Open Era in the latter"
+        },
+        {
+          "field": "hint",
+          "claim": "Bopanna's partner was the Australian Matthew Ebden",
+          "url": "https://www.bbc.com/sport/tennis/68117965",
+          "quote": "Since teaming up with Australian Ebden at the start of last year"
+        },
+        {
+          "field": "hint",
+          "claim": "Bopanna's partner was the Australian Matthew Ebden",
+          "url": "https://en.wikipedia.org/wiki/Rohan_Bopanna",
+          "rev": 1388763197,
+          "quote": "the 2024 Australian Open men's doubles alongside Matthew Ebden, becoming the oldest major winner in the Open Era in the latter"
+        },
+        {
+          "field": "note",
+          "claim": "In 2024 Bopanna became the oldest men's doubles major champion of the Open Era",
+          "url": "https://en.wikipedia.org/wiki/Rohan_Bopanna",
+          "rev": 1388763197,
+          "quote": "the 2024 Australian Open men's doubles alongside Matthew Ebden, becoming the oldest major winner in the Open Era in the latter"
+        },
+        {
+          "field": "note",
+          "claim": "In 2024 Bopanna became the oldest men's doubles major champion of the Open Era",
+          "url": "https://www.bbc.com/sport/tennis/68117965",
+          "quote": "The 43-year-old Indian, already set to become the oldest men's doubles number one, became the oldest major men's doubles winner at the Australian Open."
+        },
+        {
+          "field": "note",
+          "claim": "After the title Bopanna rose to world No. 1",
+          "url": "https://www.bbc.com/sport/tennis/68117965",
+          "quote": "Bopanna, who will top the world rankings for the first time on Monday"
+        },
+        {
+          "field": "note",
+          "claim": "After the title Bopanna rose to world No. 1",
+          "url": "https://en.wikipedia.org/wiki/Rohan_Bopanna",
+          "rev": 1388763197,
+          "quote": "He attained the world No. 1 ranking after winning his first major men's doubles title at the 2024 Australian Open with Matthew Ebden, becoming the oldest first-time No. 1 at the age of 43."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "efeab4ac076366af"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "ten-0006",
+      "cat": "tennis",
+      "tier": 3,
+      "format": "qa",
+      "q": "In 1988, which German won all four Grand Slam singles titles plus Olympic gold, the so-called Golden Slam?",
+      "a": "Steffi Graf",
+      "alt": [
+        "Graf",
+        "Stefanie Graf"
+      ],
+      "options": [],
+      "hint": "Her powerful forehand earned her the nickname 'Fräulein Forehand'.",
+      "note": "Her Olympic gold came at the Seoul Games, and she won 22 Grand Slam singles titles in all.",
+      "subjects": [
+        "wd:Q11662"
+      ],
+      "angle": "Golden Slam",
+      "time": {
+        "kind": "stable",
+        "why": "Results from 1988 and a career that has ended."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Steffi Graf is German",
+          "url": "https://en.wikipedia.org/wiki/Steffi_Graf",
+          "rev": 1389084362,
+          "quote": "is a German former professional tennis player"
+        },
+        {
+          "field": "q",
+          "claim": "Steffi Graf is German",
+          "url": "https://www.olympedia.org/athletes/124",
+          "quote": "German tennis player Steffi Graf ranked as one of the top female tennis players of all-time"
+        },
+        {
+          "field": "a",
+          "claim": "In 1988 Graf won all four majors and Olympic gold, the Golden Slam",
+          "url": "https://en.wikipedia.org/wiki/Steffi_Graf",
+          "rev": 1389084362,
+          "quote": "In 1988, Graf ascended to dominance, becoming the first tennis player to achieve the Golden Slam by winning all four major titles and the Olympic gold medal in the same calendar year."
+        },
+        {
+          "field": "a",
+          "claim": "In 1988 Graf won all four majors and Olympic gold, the Golden Slam",
+          "url": "https://www.olympedia.org/athletes/124",
+          "quote": "Graf’s best year was 1988 when she became the first woman in 18 years to win all Grand Slam tournaments in a single season."
+        },
+        {
+          "field": "a",
+          "claim": "In 1988 Graf won all four majors and Olympic gold, the Golden Slam",
+          "url": "https://www.olympedia.org/athletes/124",
+          "quote": "She also added the revived Olympic title, leaving the media to dub her season a “Golden Slam”."
+        },
+        {
+          "field": "hint",
+          "claim": "Graf's forehand earned her the nickname Fräulein Forehand",
+          "url": "https://en.wikipedia.org/wiki/Steffi_Graf",
+          "rev": 1389084362,
+          "quote": "her powerful inside-out forehand drive (which earned her the moniker Fräulein Forehand)"
+        },
+        {
+          "field": "note",
+          "claim": "Graf's 1988 Olympic gold came at the Seoul Games",
+          "url": "https://en.wikipedia.org/wiki/Steffi_Graf",
+          "rev": 1389084362,
+          "quote": "in the gold medal match at the Olympic Games in Seoul"
+        },
+        {
+          "field": "note",
+          "claim": "Graf's 1988 Olympic gold came at the Seoul Games",
+          "url": "https://www.olympedia.org/athletes/124",
+          "quote": "That year she also won the doubles bronze medal at the Seoul Olympics"
+        },
+        {
+          "field": "note",
+          "claim": "Graf won 22 Grand Slam singles titles",
+          "url": "https://en.wikipedia.org/wiki/Steffi_Graf",
+          "rev": 1389084362,
+          "quote": "including 22 major women's singles titles"
+        },
+        {
+          "field": "note",
+          "claim": "Graf won 22 Grand Slam singles titles",
+          "url": "https://www.olympedia.org/athletes/124",
+          "quote": "She won 22 Grand Slam singles titles"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "2e81f26143676859"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "ten-0007",
+      "cat": "tennis",
+      "tier": 4,
+      "format": "qa",
+      "q": "In 1997, who became the first Indian to win a Grand Slam title, taking the French Open mixed doubles?",
+      "a": "Mahesh Bhupathi",
+      "alt": [
+        "Bhupathi"
+      ],
+      "options": [],
+      "hint": "He had a long doubles partnership with Leander Paes.",
+      "note": "His partner was Japan's Rika Hiraki; they beat Lisa Raymond and Patrick Galbraith in the final.",
+      "subjects": [
+        "wd:Q312554",
+        "wd:Q3037713"
+      ],
+      "angle": "first Grand Slam title",
+      "time": {
+        "kind": "stable",
+        "why": "A first achieved in 1997 cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Bhupathi won the 1997 French Open mixed doubles",
+          "url": "https://en.wikipedia.org/wiki/1997_French_Open_%E2%80%93_Mixed_doubles",
+          "rev": 1340906769,
+          "quote": "Rika Hiraki and Mahesh Bhupathi won the title, defeating Lisa Raymond and Patrick Galbraith 6–4, 6–1 in the final."
+        },
+        {
+          "field": "q",
+          "claim": "Bhupathi won the 1997 French Open mixed doubles",
+          "url": "https://www.olympedia.org/athletes/279",
+          "quote": "Bhupathi and Japan’s Rika Hiraki won the mixed doubles tournament at the 1997 French Open."
+        },
+        {
+          "field": "a",
+          "claim": "Bhupathi was the first Indian to win a Grand Slam title",
+          "url": "https://en.wikipedia.org/wiki/1997_French_Open_%E2%80%93_Mixed_doubles",
+          "rev": 1340906769,
+          "quote": "Bhupathi became the first Indian player to win a Grand Slam tournament."
+        },
+        {
+          "field": "a",
+          "claim": "Bhupathi was the first Indian to win a Grand Slam title",
+          "url": "https://www.olympedia.org/athletes/279",
+          "quote": "Mahesh Bhupathi was one of the best Indian tennis players of all-time and was the first Indian to win a Grand Slam tournament."
+        },
+        {
+          "field": "a",
+          "claim": "Bhupathi was the first Indian to win a Grand Slam title",
+          "url": "https://en.wikipedia.org/wiki/Mahesh_Bhupathi",
+          "rev": 1388751109,
+          "quote": "He is the first Indian to win a major"
+        },
+        {
+          "field": "hint",
+          "claim": "Bhupathi had a long doubles partnership with Leander Paes",
+          "url": "https://www.olympedia.org/athletes/279",
+          "quote": "He was often partnered with fellow countryman Leander Paes"
+        },
+        {
+          "field": "hint",
+          "claim": "Bhupathi had a long doubles partnership with Leander Paes",
+          "url": "https://www.olympedia.org/athletes/287",
+          "quote": "He had a longstanding partnership with compatriot Mahesh Bhupathi"
+        },
+        {
+          "field": "hint",
+          "claim": "Bhupathi had a long doubles partnership with Leander Paes",
+          "url": "https://en.wikipedia.org/wiki/Mahesh_Bhupathi",
+          "rev": 1388751109,
+          "quote": "Bhupathi played at the year-end championships with Paes from 1997 to 2000 and in 2002, reaching three finals."
+        },
+        {
+          "field": "note",
+          "claim": "His partner was Japan's Rika Hiraki and they beat Lisa Raymond and Patrick Galbraith in the final",
+          "url": "https://en.wikipedia.org/wiki/1997_French_Open_%E2%80%93_Mixed_doubles",
+          "rev": 1340906769,
+          "quote": "Rika Hiraki and Mahesh Bhupathi won the title, defeating Lisa Raymond and Patrick Galbraith 6–4, 6–1 in the final."
+        },
+        {
+          "field": "note",
+          "claim": "His partner was Japan's Rika Hiraki",
+          "url": "https://www.olympedia.org/athletes/279",
+          "quote": "Bhupathi and Japan’s Rika Hiraki won the mixed doubles tournament at the 1997 French Open."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "171480f533985681"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "ten-0008",
+      "cat": "tennis",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Swede won five Wimbledon men's singles titles in a row, from 1976 to 1980?",
+      "a": "Björn Borg",
+      "alt": [
+        "Bjorn Borg",
+        "Borg"
+      ],
+      "options": [],
+      "hint": "He also won the French Open six times.",
+      "note": "The fifth came in 1980, when he beat John McEnroe in a five-set final rated among the greatest ever played.",
+      "subjects": [
+        "wd:Q104506"
+      ],
+      "angle": "consecutive titles",
+      "time": {
+        "kind": "stable",
+        "why": "Titles won from 1976 to 1980 by a player whose career has ended."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Björn Borg is Swedish",
+          "url": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg",
+          "rev": 1388750188,
+          "quote": "is a Swedish former professional tennis player"
+        },
+        {
+          "field": "a",
+          "claim": "Borg won five consecutive Wimbledon singles titles from 1976 to 1980",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/bjorn-borg",
+          "quote": "capturing five consecutive titles from 1976 to 1980, his five-set marathon victory over John McEnroe in 1980 considered one of the greatest tennis matches in history"
+        },
+        {
+          "field": "a",
+          "claim": "Borg won five consecutive Wimbledon singles titles from 1976 to 1980",
+          "url": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg",
+          "rev": 1388750188,
+          "quote": "1980 – French and fifth consecutive Wimbledon title"
+        },
+        {
+          "field": "a",
+          "claim": "Borg won five consecutive Wimbledon singles titles from 1976 to 1980",
+          "url": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg",
+          "rev": 1388750188,
+          "quote": "including eleven majors: six at the French Open and five consecutively at Wimbledon"
+        },
+        {
+          "field": "hint",
+          "claim": "Borg won the French Open six times",
+          "url": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg",
+          "rev": 1388750188,
+          "quote": "including eleven majors: six at the French Open and five consecutively at Wimbledon"
+        },
+        {
+          "field": "hint",
+          "claim": "Borg won the French Open six times",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/bjorn-borg",
+          "quote": "He won six French Open championships"
+        },
+        {
+          "field": "note",
+          "claim": "Borg's fifth Wimbledon title came in 1980 with a five-set final win over John McEnroe, rated among the greatest matches",
+          "url": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg",
+          "rev": 1388750188,
+          "quote": "Borg then won his fifth consecutive Wimbledon singles title on 5 July, defeating McEnroe in a five-set final, often cited as the best Wimbledon final ever played."
+        },
+        {
+          "field": "note",
+          "claim": "Borg's fifth Wimbledon title came in 1980 with a five-set final win over John McEnroe, rated among the greatest matches",
+          "url": "https://www.tennisfame.com/hall-of-famers/inductees/bjorn-borg",
+          "quote": "capturing five consecutive titles from 1976 to 1980, his five-set marathon victory over John McEnroe in 1980 considered one of the greatest tennis matches in history"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "9b71b5d3e8e30b1e"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "ten-0009",
+      "cat": "tennis",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Indian reached the Wimbledon men's singles semi-finals in both 1960 and 1961?",
+      "a": "Ramanathan Krishnan",
+      "alt": [
+        "R. Krishnan"
+      ],
+      "options": [],
+      "hint": "In 1954 he became the first Asian to win the Wimbledon boys' singles title.",
+      "note": "Both times he lost to the eventual champion: Neale Fraser in 1960 and Rod Laver in 1961.",
+      "subjects": [
+        "wd:Q1559952"
+      ],
+      "angle": "Wimbledon semi-finals",
+      "time": {
+        "kind": "stable",
+        "why": "Results from 1954, 1960 and 1961."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Ramanathan Krishnan is an Indian tennis player",
+          "url": "https://en.wikipedia.org/wiki/Ramanathan_Krishnan",
+          "rev": 1388752253,
+          "quote": "is a retired tennis player from India"
+        },
+        {
+          "field": "a",
+          "claim": "Krishnan reached the Wimbledon singles semi-finals in 1960 and 1961",
+          "url": "https://en.wikipedia.org/wiki/Ramanathan_Krishnan",
+          "rev": 1388752253,
+          "quote": "He was twice a semifinalist at Wimbledon in 1960 and 1961"
+        },
+        {
+          "field": "a",
+          "claim": "Krishnan reached the Wimbledon singles semi-finals in 1960 and 1961",
+          "url": "https://timesofindia.indiatimes.com/city/chennai/his-oriental-volleys-turned-heads-towards-indian-tennis/articleshow/58135993.cms",
+          "quote": "Krishnan became the first Indian to enter the men’s singles semifinal at Wimbledon in 1960."
+        },
+        {
+          "field": "a",
+          "claim": "Krishnan reached the Wimbledon singles semi-finals in 1960 and 1961",
+          "url": "https://timesofindia.indiatimes.com/city/chennai/his-oriental-volleys-turned-heads-towards-indian-tennis/articleshow/58135993.cms",
+          "quote": "The following year Krishnan again made it to the last four only to lose to another ultimate champion Laver."
+        },
+        {
+          "field": "a",
+          "claim": "Krishnan reached the Wimbledon singles semi-finals in 1960 and 1961",
+          "url": "https://indianexpress.com/article/sports/tennis/ramanathan-krishnan-1960-wimbledon-greenest-grass-6483976/",
+          "quote": "his historic run to the Wimbledon men’s singles semi-finals. It was a feat he would repeat the following year."
+        },
+        {
+          "field": "hint",
+          "claim": "In 1954 Krishnan became the first Asian to win the Wimbledon boys' singles title",
+          "url": "https://en.wikipedia.org/wiki/Ramanathan_Krishnan",
+          "rev": 1388752253,
+          "quote": "In 1954, he became the first Asian player to win the boys' singles title at Wimbledon, beating Ashley Cooper in the final."
+        },
+        {
+          "field": "hint",
+          "claim": "In 1954 Krishnan became the first Asian to win the Wimbledon boys' singles title",
+          "url": "https://timesofindia.indiatimes.com/city/chennai/his-oriental-volleys-turned-heads-towards-indian-tennis/articleshow/58135993.cms",
+          "quote": "becoming the first Asian to win the Junior Wimbledon title in 1954"
+        },
+        {
+          "field": "note",
+          "claim": "In 1960 he lost the semi-final to eventual champion Neale Fraser",
+          "url": "https://en.wikipedia.org/wiki/Ramanathan_Krishnan",
+          "rev": 1388752253,
+          "quote": "where he reached the semi-finals losing to the eventual champion Fraser"
+        },
+        {
+          "field": "note",
+          "claim": "In 1960 he lost the semi-final to eventual champion Neale Fraser",
+          "url": "https://timesofindia.indiatimes.com/city/chennai/his-oriental-volleys-turned-heads-towards-indian-tennis/articleshow/58135993.cms",
+          "quote": "He, however, lost to Neale Fraser of Australia."
+        },
+        {
+          "field": "note",
+          "claim": "In 1961 he lost the semi-final to eventual champion Rod Laver",
+          "url": "https://en.wikipedia.org/wiki/Ramanathan_Krishnan",
+          "rev": 1388752253,
+          "quote": "lost in the semis to eventual champion Laver"
+        },
+        {
+          "field": "note",
+          "claim": "In 1961 he lost the semi-final to eventual champion Rod Laver",
+          "url": "https://indianexpress.com/article/sports/tennis/ramanathan-krishnan-1960-wimbledon-greenest-grass-6483976/",
+          "quote": "Krishnan, a year later, stumbled at the same hurdle at Wimbledon 1961, this time to the great Rod Laver."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "b2bccfc0a82ac886"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "ten-0010",
+      "cat": "tennis",
+      "tier": 5,
+      "format": "qa",
+      "q": "What is the silver salver presented to the Wimbledon women's singles champion commonly called?",
+      "a": "Venus Rosewater Dish",
+      "alt": [
+        "Rosewater Dish",
+        "Venus Rosewater"
+      ],
+      "options": [],
+      "hint": "Its decoration is drawn from mythology.",
+      "note": "The champion takes home a replica; the original stays in the All England Club's museum.",
+      "subjects": [
+        "wd:Q7920608"
+      ],
+      "angle": "trophy",
+      "time": {
+        "kind": "stable",
+        "why": "A fixed fact about a trophy made in 1864 and first presented to the Ladies' Singles champion in 1886."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Wimbledon women's singles champion is presented with a silver salver",
+          "url": "https://en.wikipedia.org/wiki/Wimbledon_Championships",
+          "rev": 1386567521,
+          "quote": "The Ladies' Singles champion is presented with a sterling silver salver commonly known as the \"Venus Rosewater Dish\", or simply the \"Rosewater Dish\"."
+        },
+        {
+          "field": "q",
+          "claim": "The Wimbledon women's singles champion is presented with a silver salver",
+          "url": "https://www.wimbledon.com/en_GB/atoz/trophies.html",
+          "quote": "The Ladies' Singles Trophy is a silver salver, sometimes referred to as the Rosewater Dish or Venus Rosewater Dish"
+        },
+        {
+          "field": "a",
+          "claim": "The salver is commonly known as the Venus Rosewater Dish",
+          "url": "https://en.wikipedia.org/wiki/Wimbledon_Championships",
+          "rev": 1386567521,
+          "quote": "The Ladies' Singles champion is presented with a sterling silver salver commonly known as the \"Venus Rosewater Dish\", or simply the \"Rosewater Dish\"."
+        },
+        {
+          "field": "a",
+          "claim": "The salver is called the Venus Rosewater Dish",
+          "url": "https://en.wikipedia.org/wiki/Venus_Rosewater_Dish",
+          "rev": 1373490412,
+          "quote": "The Venus Rosewater Dish is the Ladies' Singles Trophy awarded at The Championships, Wimbledon, and was first presented in 1886."
+        },
+        {
+          "field": "a",
+          "claim": "The salver is called the Venus Rosewater Dish",
+          "url": "https://www.wimbledon.com/en_GB/atoz/trophies.html",
+          "quote": "The Ladies' Singles Trophy is a silver salver, sometimes referred to as the Rosewater Dish or Venus Rosewater Dish"
+        },
+        {
+          "field": "hint",
+          "claim": "The salver's decoration is mythological",
+          "url": "https://www.wimbledon.com/en_GB/atoz/trophies.html",
+          "quote": "The theme of the decoration is mythological."
+        },
+        {
+          "field": "hint",
+          "claim": "The salver's decoration is mythological",
+          "url": "https://en.wikipedia.org/wiki/Wimbledon_Championships",
+          "rev": 1386567521,
+          "quote": "is decorated with figures from mythology"
+        },
+        {
+          "field": "note",
+          "claim": "The original dish stays in the All England Club museum and the champion receives a replica",
+          "url": "https://en.wikipedia.org/wiki/Wimbledon_Championships",
+          "rev": 1386567521,
+          "quote": "The actual dish remains the property of the All England Club in their museum, so the champion receives a miniature replica"
+        },
+        {
+          "field": "note",
+          "claim": "The original dish stays in the All England Club museum and the champion receives a replica",
+          "url": "https://en.wikipedia.org/wiki/Venus_Rosewater_Dish",
+          "rev": 1373490412,
+          "quote": "The winner does not keep the trophy, which remains in the museum at the All-England Club."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-wave1",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "93881bada492cfe1"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-05-wave1"
+    }
+  ]
+}

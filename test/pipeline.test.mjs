@@ -4,7 +4,7 @@ import { mkdtemp, mkdir, copyFile, readFile, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { precheck, judge, checksum, leaks, answersMatch, hostOf, normText } from '../tools/lib/checks.mjs';
-import { readJournal, ingestRun, spreadTiers, seedHistory, pickSeeds } from '../tools/lib/runs.mjs';
+import { readJournal, ingestRun, spreadTiers, seedHistory, pickSeeds, sameQuestion } from '../tools/lib/runs.mjs';
 import { quoteIn, htmlToText } from '../tools/quotes.mjs';
 import { passages, outline } from '../tools/snip.mjs';
 import { fameLevel, yearlyViews, tooEasy } from '../tools/fame.mjs';
@@ -229,5 +229,12 @@ test('harvest: hooks become plain text, keep their subject, and get a topic from
   assert.deepEqual(routeSeed(['WikiProject Somewhere articles']), { topic: null, routed: false });
   assert.ok(SKIP_WORDS.test('a song that became a protest anthem'));
   assert.ok(!SKIP_WORDS.test('the national flag is called Tiranga'));
+});
+
+test('merge tells emoji puzzles apart: the emoji and the answer count, not just the words', () => {
+  const a = sameQuestion({ q: 'Name the test film: 🐯 🏏', a: 'Test Film One' });
+  const b = sameQuestion({ q: 'Name the test film: 👻 2️⃣', a: 'Test Film Two' });
+  assert.notEqual(a, b);
+  assert.equal(sameQuestion({ q: 'Name the  test film: 🐯 🏏 ', a: 'test film one' }), a);
 });
 
