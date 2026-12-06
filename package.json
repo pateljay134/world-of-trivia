@@ -1,0 +1,27 @@
+{
+  "name": "world-of-trivia",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A trivia party game for family and friends. Play at https://pateljay134.github.io/world-of-trivia/",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://pateljay134.github.io/world-of-trivia/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pateljay134/world-of-trivia.git"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "check": "node tools/build.mjs --check && node tools/bank.mjs pack --check",
+    "dev": "node tools/dev-server.mjs",
+    "pack": "node tools/bank.mjs pack",
+    "validate": "node tools/bank.mjs validate --strict",
+    "test": "node --test \"test/**/*.test.mjs\""
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

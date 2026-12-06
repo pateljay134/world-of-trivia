@@ -1,0 +1,202 @@
+/* The board, score bar and question card. */
+
+.board-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.board-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.board-title {
+  font-size: clamp(1.5rem, 3.2vw, 2.2rem);
+}
+
+.board-nav {
+  display: flex;
+  gap: 10px;
+}
+
+.scorebar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+.score {
+  --team: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--team);
+  border-radius: 14px;
+  background: var(--surface);
+}
+
+.score-name {
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.score-pts {
+  font: 800 1.6rem/1 var(--font-display);
+  font-variant-numeric: tabular-nums;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 5), minmax(0, 1fr));
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--board);
+  box-shadow: 0 24px 60px -24px var(--shadow);
+}
+
+.board-col {
+  display: grid;
+  grid-auto-rows: minmax(72px, auto);
+  align-content: start;
+  gap: 10px;
+}
+
+.col-head {
+  --c: var(--surface-hi);
+  --ink: var(--text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 140px;
+  padding: 12px 8px;
+  overflow: hidden;
+  border-radius: 14px;
+  background: var(--c);
+  color: var(--ink);
+  text-align: center;
+  box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.2);
+}
+
+/* Every header is the same height so the tile rows line up; long names wrap to two lines at most. */
+.col-head b {
+  display: -webkit-box;
+  overflow: hidden;
+  font: 800 clamp(0.9rem, 1.4vw, 1.15rem)/1.15 var(--font-display);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.tile {
+  min-height: 74px;
+  border: 1.5px solid var(--tile-line);
+  border-radius: 12px;
+  background: radial-gradient(130% 120% at 50% 0%, var(--tile) 0%, var(--tile-2) 100%);
+  color: var(--tile-text);
+  font: 800 clamp(1.35rem, 2.6vw, 2.3rem)/1 var(--font-display);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  transition: transform 0.12s, box-shadow 0.15s;
+}
+
+.tile:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px -12px var(--tile-text);
+}
+
+.tile.used {
+  border-style: dashed;
+  border-color: var(--line);
+  background: var(--tile-used);
+  cursor: default;
+}
+
+.board-note {
+  font-size: 0.92rem;
+  text-align: center;
+}
+
+.clue-card {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.clue-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.clue-cat {
+  margin-right: auto;
+  font: 800 1.15rem/1.2 var(--font-display);
+}
+
+.clue {
+  font: 800 clamp(1.4rem, 3.6vw, 2.5rem)/1.25 var(--font-display);
+}
+
+.answer {
+  padding: 16px 18px;
+  border-left: 6px solid var(--accent);
+  border-radius: 16px;
+  background: var(--surface-2);
+}
+
+.answer-text {
+  color: var(--accent);
+  font: 800 clamp(1.3rem, 3vw, 2rem)/1.2 var(--font-display);
+}
+
+.clue-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Phones: each category becomes a row with its tiles beside it. */
+@media (max-width: 760px) {
+  .board {
+    grid-template-columns: 1fr;
+    padding: 10px;
+  }
+
+  .board-col {
+    grid-template-columns: repeat(var(--rows, 5), minmax(0, 1fr));
+    grid-auto-rows: auto;
+    gap: 6px;
+  }
+
+  .col-head {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    justify-content: flex-start;
+    height: auto;
+    padding: 8px 12px;
+    text-align: left;
+  }
+
+  .col-head .icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .tile {
+    min-height: 54px;
+    font-size: 1.2rem;
+  }
+}

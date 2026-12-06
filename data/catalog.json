@@ -1,0 +1,312 @@
+{
+  "schema": 1,
+  "preview": true,
+  "total": 0,
+  "cats": {
+    "bollywood-retro": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "bollywood-90s-00s": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "bollywood-new": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "film-lines": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "emoji-movies": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "film-titles-english": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "festivals-india": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "myths-epics": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "indian-food": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "cricket": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "india-gk": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "telugu-cinema": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "tamil-cinema": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "malayalam-cinema": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "kannada-cinema": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "indian-web-series": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "netflix-world": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "sports-india": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "filmi-music": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "indian-history": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "science-space": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "indian-brands": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    },
+    "world-geography": {
+      "count": 0,
+      "tiers": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "files": [],
+      "hash": null,
+      "newest": null
+    }
+  },
+  "shared": {
+    "categories": "aeb57600e7ed",
+    "editions": "d5158e2310c0",
+    "art": "321018e2061d",
+    "themes": "9ee95b5c8de2"
+  }
+}

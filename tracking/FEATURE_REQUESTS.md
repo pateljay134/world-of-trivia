@@ -1,0 +1,137 @@
+# Feature requests
+
+Every request for World of Trivia, numbered, with the date, the requester's own words and its status. An item is
+**done** only after Jay confirms it on the live page. Statuses: open, planned, in progress, built, done, declined.
+
+Personal details (local file paths) are removed from quotes.
+
+## 1. Use the personal GitHub account
+- Asked: 2026-12-05
+- Words: "First make sure we are connected to my personal github account pateljay134"
+- Status: done (2026-12-05: `gh` is logged in with pateljay134 as the active account; this repo commits as
+  Jay Patel <pateljay134@gmail.com>)
+
+## 2. Extensible trivia site for families, friends and events
+- Asked: 2026-12-05
+- Words: "make a really extensible best website like format for trivia games to play in family/friends/festival
+  events like thing while targetting for multiple categories"
+- Status: in progress
+
+## 3. Fix the limits of the earlier Diwali game
+- Asked: 2026-12-05
+- Words: "this is very naive, small, limited questions, limited capacibilities, idea, board, question bank with
+  repeated/wrong/incorrect hint examples, ability to name/edit/select teams/players, etc."
+- Status: in progress (the bank is rebuilt with verified questions; see 9 and 18)
+
+## 4. Name, edit and choose teams and players
+- Asked: 2026-12-05
+- Words: "ability to name/edit/select teams/players"
+- Status: in progress (team names on the quick-start sheet; players, colours and saved rosters next)
+
+## 5. Keep South Indian films out of Bollywood
+- Asked: 2026-12-05
+- Words: "it is limited to bollywood (still include south indian movies incorrectly)"
+- Status: planned (categories split by a film's original language; see `data/categories.json` rules)
+
+## 6. Target by region, and mix regions and platforms
+- Asked: 2026-12-05
+- Words: "I want it to be extensible for world level trivia customizable and playable event, and you can target
+  like you want india/bollywood etc or USA/Hollywood or India/bollywood + netflix etc"
+- Status: in progress (India edition first; USA, UK and Global marked coming soon)
+
+## 7. Many categories
+- Asked: 2026-12-05
+- Words: "add categories like bollywood (new/classic movies) + south Indian (*wood) + netflix + culture +festival +
+  food + sports + science + .... or etc like things to start trivia with"
+- Status: planned (23 categories defined in three waves)
+
+## 8. Choice of boards with art, easy for anyone
+- Asked: 2026-12-05
+- Words: "we can have different extensible selection of boards selection with art/creative images for all and yet
+  intuative for anyone in the world to play it"
+- Status: in progress (quick starts and category art; art workflow to redraw icons)
+
+## 9. India first, then other countries
+- Asked: 2026-12-05
+- Words: "To start with, we can primarily target things related to Indian people to start with and then we can
+  extend that to other major countries."
+- Status: in progress
+
+## 10. A public GitHub repo that gets attention
+- Asked: 2026-12-05
+- Words: "Make sure we create very extensive github repo called "the world of Trivia" or something creative to have
+  right attension from evrryone"
+- Status: in progress (name chosen: World of Trivia)
+
+## 11. One link, served from GitHub, all data from the repo
+- Asked: 2026-12-05
+- Words: "start with single html file, directly on github, with just click of a primary html file link, which runs
+  against everything on github repo file details, and anyoen can use that file to start/play games"
+- Status: in progress (GitHub Pages; see 21)
+
+## 12. Works on any device and keeps a local copy
+- Asked: 2026-12-05
+- Words: "have local stored version wherever they are playing mobile/computer/browser whatever, but their
+  questions, data/things comes right from github repo so no one needs to store anything"
+- Status: planned (device cache in IndexedDB; offline install later)
+
+## 13. Choose rounds, categories per round and boards
+- Asked: 2026-12-05
+- Words: "While they can select number of rounds, categories in each round, boards etc they want to play with and
+  then start the game."
+- Status: in progress (quick starts done; full custom setup next)
+
+## 14. Clean, clear, generic design
+- Asked: 2026-12-05
+- Words: "Plan really well designed, extensible, generic yet clean, neat, clear site for people to interact and use
+  it."
+- Status: in progress
+
+## 15. Save, pause and resume games
+- Asked: 2026-12-05
+- Words: "save version/state of their ongoing games on their local machines and play/pause/resume from that so
+  players can pause and resume and continue playing. Plan for this and auto start with the implementation for
+  that"
+- Status: planned (event-log engine with autosave)
+
+## 16. Live page to watch while it is built
+- Asked: 2026-12-05
+- Words: "keep the main page you create for browser open, so i can constantly see it and provide feedbacks
+  continuosuly"
+- Status: in progress (live link on GitHub Pages; local preview with a Note box that writes to `inbox.md`)
+
+## 17. Track every request and piece of feedback in files
+- Asked: 2026-12-05
+- Words: "you maintain all feature request and feedbacks in separate files to track each and everything so we do
+  not miss a single thing and we can extend it over time and still implenent or make fixes based on
+  feedbacks/feature requests I provide."
+- Status: built (this file, `FEEDBACK.md`, `DECISIONS.md`, `QUESTION_RUNS.md`, `inbox.md`)
+
+## 18. Only verified questions, in the right category and points tier
+- Asked: 2026-12-05
+- Words: "make sure all of the question answer we share are verified, correct and confirmed to have right marks
+  category, do not have any unverified/wrong answer."
+- Status: planned (verification pipeline; `bank.mjs validate --strict` blocks anything unverified)
+
+## 19. New questions every run, random and rarely repeated
+- Asked: 2026-12-05
+- Words: "we want to run it over and over in future to keep on adding new and new questions on every sequence based
+  on new details so player who play often does not get bored of same repetative questions, and questions they see
+  would be random and always have something new to play with."
+- Status: planned (repeatable `grow-bank` workflow; selection prefers unseen and new questions)
+
+## 20. Themes are styles, not events
+- Asked: 2026-12-05
+- Words: "nothing related to events or festivals. trivia should be played anywhere, anytime. Just provide themes to
+  choose from if someone needs, and background and buttons should be aligned as per that. But still it should be
+  played with default themes."
+- Status: built (Classic default, Daylight, Midnight; one theme switch restyles the whole page)
+
+## 21. A GitHub Pages link that loads everything from the repo
+- Asked: 2026-12-05
+- Words: "user should be able to open html file directly from github repo without knowing it is running on github
+  repo. It should be like github pages, which can run anywhere in the world without the need of downloading entire
+  repo or any file on machine, mobile or wherever. A single html file link can be oepned anywhere which s hould be
+  served directly from github and it should be directly used by anyone and all details on that page should be
+  coming from my original repo which has all the data it needs."
+- Status: in progress (the page reads `./data/` from its own Pages site; nothing else is contacted)

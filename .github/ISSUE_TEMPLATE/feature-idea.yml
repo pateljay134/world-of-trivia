@@ -1,0 +1,12 @@
+name: Idea or request
+description: A topic, a feature, a theme or anything else you would like in the game.
+title: "Idea: "
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like, and how would you use it at a game night?
+    validations:
+      required: true

@@ -1,0 +1,40 @@
+# Question pipeline
+
+How questions get into the game. Status: being built; the first run is a three-task calibration run whose
+accepted and rejected questions are reviewed by hand before the full runs start.
+
+## Steps
+
+1. **Plan** (`node tools/bank.mjs plan --run <id>`): for each topic, how many questions each difficulty tier still
+   needs, a list of subjects and angles already covered (so nothing repeats), and fresh material to draw from:
+   recent film lists, completed tournaments, the month's most-read Wikipedia pages, and the least-covered subtopics.
+2. **Write** (Claude Code workflow `grow-bank`): agents write about 10 candidates each. Every statement in the
+   question, answer, hint and note cites a page they fetched, with a quote of 200 characters or fewer.
+3. **Precheck** (plain code): required fields, the answer not leaking into the question or hint, duplicates against
+   the bank, dated words ("still", "latest", "record") anchored to a year, rewritten wording for seeded questions.
+4. **Blind solve**: a separate agent sees only the question and hint and answers it. A confident different answer
+   means the question may have two answers.
+5. **Fact check**: a separate agent re-fetches every source, confirms each quote and claim, checks that the answer
+   is the only correct one, and checks the hint and note.
+6. **Quality check**: a separate agent checks the topic and film-language fit, the difficulty tier, the hint, the
+   wording read aloud, family safety and whether the fact can go out of date.
+7. **Repair**: a question that failed on a fixable point gets one rewrite, then fresh agents check it again.
+   Everything else is rejected with its reason.
+8. **Planted errors**: every batch carries a few deliberately wrong questions. A checker that misses one has its
+   batch re-checked; a second miss sets the batch aside. Planted questions never enter the bank.
+9. **Ingest and quote check** (`bank.mjs ingest`, `tools/quotes.mjs`): accepted questions are copied by code from
+   the agents' recorded outputs, never retyped, and every cited page is fetched again to confirm each quote is on
+   it.
+10. **Merge and pack**: questions get ids, `data/packs/` and `data/catalog.json` are rebuilt, `validate --strict`
+    passes, and the run's report goes to `runs/<id>/report.md` with a row in `tracking/QUESTION_RUNS.md`.
+
+## Sources
+
+Two independent sources for numbers, dates, records, firsts, superlatives and awards, one of them outside
+Wikipedia and Wikidata. Sites that refuse automated fetches (ESPNcricinfo, Cricbuzz, olympics.com, Britannica,
+IMDb), fan wikis, social media and listicles are never cited.
+
+## Rechecks
+
+Facts that can change carry `asOf` and `recheckBy` dates. Devices stop showing a question once its `recheckBy` date
+passes. `bank.mjs due` lists questions to recheck, together with questions reported through GitHub issues.

@@ -1,0 +1,8 @@
+node_modules/
+.build/
+.cache/
+.runs-raw/
+.claude/settings.local.json
+.claude/worktrees/
+.DS_Store
+*.log

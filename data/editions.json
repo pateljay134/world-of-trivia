@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "editions": [
+    { "id": "india", "name": "India", "status": "active", "default": true,
+      "blurb": "Bollywood and South Indian cinema, cricket, food, festivals and more" },
+    { "id": "usa", "name": "USA", "status": "soon", "blurb": "Hollywood, US sports and history" },
+    { "id": "uk", "name": "UK", "status": "soon", "blurb": "British TV, film, football and history" },
+    { "id": "global", "name": "Global", "status": "soon", "blurb": "World geography, science and pop culture" }
+  ],
+  "presets": [
+    {
+      "id": "india-mix", "edition": "india", "name": "India Mix",
+      "blurb": "Films, cricket, food, festivals and general knowledge",
+      "art": ["star", "cricket", "bowl"],
+      "rounds": [
+        { "cats": ["bollywood-new", "cricket", "indian-food", "festivals-india", "india-gk"], "rows": 5, "range": [1, 5], "mult": 1, "doubles": 1 },
+        { "cats": ["bollywood-retro", "myths-epics", "film-lines", "emoji-movies", "film-titles-english"], "rows": 5, "range": [1, 5], "mult": 2, "doubles": 2 }
+      ],
+      "final": { "on": true, "cat": "auto" }, "teams": 3
+    },
+    {
+      "id": "bollywood-blast", "edition": "india", "name": "Bollywood Blast",
+      "blurb": "Seventy years of Hindi cinema in two rounds",
+      "art": ["reel", "quote", "smile"],
+      "rounds": [
+        { "cats": ["bollywood-retro", "bollywood-90s-00s", "bollywood-new", "film-lines", "emoji-movies"], "rows": 5, "range": [1, 5], "mult": 1, "doubles": 1 },
+        { "cats": ["film-titles-english", "filmi-music", "bollywood-new", "bollywood-90s-00s", "bollywood-retro"], "rows": 5, "range": [1, 5], "mult": 2, "doubles": 2 }
+      ],
+      "final": { "on": true, "cat": "auto" }, "teams": 3
+    },
+    {
+      "id": "south-cinema", "edition": "india", "name": "South Cinema Showdown",
+      "blurb": "Telugu, Tamil, Malayalam and Kannada films",
+      "art": ["clapper", "reel", "star"],
+      "rounds": [
+        { "cats": ["telugu-cinema", "tamil-cinema", "malayalam-cinema", "kannada-cinema"], "rows": 5, "range": [1, 5], "mult": 1, "doubles": 1 },
+        { "cats": ["telugu-cinema", "tamil-cinema", "malayalam-cinema", "kannada-cinema"], "rows": 5, "range": [1, 5], "mult": 2, "doubles": 1 }
+      ],
+      "final": { "on": true, "cat": "auto" }, "teams": 3
+    },
+    {
+      "id": "cricket-crazy", "edition": "india", "name": "Cricket Crazy",
+      "blurb": "Cricket first, with sport, food and films on the side",
+      "art": ["cricket", "trophy", "compass"],
+      "rounds": [
+        { "cats": ["cricket", "sports-india", "india-gk", "indian-food", "bollywood-new"], "rows": 5, "range": [1, 5], "mult": 1, "doubles": 1 },
+        { "cats": ["cricket", "sports-india", "indian-brands", "film-lines", "festivals-india"], "rows": 5, "range": [1, 5], "mult": 2, "doubles": 2 }
+      ],
+      "final": { "on": true, "cat": "cricket" }, "teams": 3
+    },
+    {
+      "id": "streaming-night", "edition": "india", "name": "Streaming Night",
+      "blurb": "Indian web series and Netflix originals, plus new films",
+      "art": ["tv", "star", "note"],
+      "rounds": [
+        { "cats": ["indian-web-series", "netflix-world", "bollywood-new", "emoji-movies"], "rows": 5, "range": [1, 5], "mult": 1, "doubles": 1 },
+        { "cats": ["indian-web-series", "netflix-world", "film-lines", "filmi-music"], "rows": 5, "range": [1, 5], "mult": 2, "doubles": 1 }
+      ],
+      "final": { "on": true, "cat": "auto" }, "teams": 3
+    },
+    {
+      "id": "family-easy", "edition": "india", "name": "Family Easy",
+      "blurb": "Easier questions, smaller boards, no timer: good with kids",
+      "art": ["bowl", "lantern", "rocket"],
+      "rounds": [
+        { "cats": ["indian-food", "festivals-india", "bollywood-new", "india-gk"], "rows": 3, "range": [1, 3], "mult": 1, "doubles": 1 },
+        { "cats": ["myths-epics", "cricket", "emoji-movies", "science-space"], "rows": 3, "range": [1, 3], "mult": 1, "doubles": 1 }
+      ],
+      "final": { "on": false }, "teams": 2,
+      "rules": { "timer": 0 }
+    }
+  ]
+}

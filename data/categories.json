@@ -1,0 +1,270 @@
+{
+  "schema": 1,
+  "categories": [
+    {
+      "id": "bollywood-retro", "code": "bre", "wave": 1,
+      "name": "Bollywood Retro", "subtitle": "Hindi films, 1950 to 1989",
+      "blurb": "Golden-age and 70s-80s Hindi cinema: stars, songs, directors and famous moments.",
+      "domain": "film", "regions": ["IN"], "industry": "hi", "era": { "from": 1950, "to": 1989 },
+      "formats": ["qa", "plot"], "art": "reel", "color": "#b91c1c", "ink": "#ffffff",
+      "rules": [
+        "Films whose original language is Hindi, first released in India between 1950 and 1989.",
+        "Hindi remakes of films from other languages count. Hindi-dubbed versions of other-language films never count.",
+        "Give a film's year only when Wikipedia's year and its first Indian theatrical release year agree; otherwise leave the year out."
+      ]
+    },
+    {
+      "id": "bollywood-90s-00s", "code": "b90", "wave": 1,
+      "name": "Bollywood 90s & 2000s", "subtitle": "Hindi films, 1990 to 2009",
+      "blurb": "The era of big romances, family dramas and chart-topping soundtracks.",
+      "domain": "film", "regions": ["IN"], "industry": "hi", "era": { "from": 1990, "to": 2009 },
+      "formats": ["qa", "plot"], "art": "clapper", "color": "#be185d", "ink": "#ffffff",
+      "rules": [
+        "Films whose original language is Hindi, first released in India between 1990 and 2009.",
+        "Hindi remakes count. Hindi-dubbed versions of other-language films never count.",
+        "Give a film's year only when Wikipedia's year and its first Indian theatrical release year agree; otherwise leave the year out."
+      ]
+    },
+    {
+      "id": "bollywood-new", "code": "bnw", "wave": 1,
+      "name": "New Bollywood", "subtitle": "Hindi films, 2010 to today",
+      "blurb": "Recent Hindi hits, new stars, directors and award winners.",
+      "domain": "film", "regions": ["IN"], "industry": "hi", "era": { "from": 2010, "to": null },
+      "formats": ["qa", "plot"], "art": "star", "color": "#7e22ce", "ink": "#ffffff",
+      "rules": [
+        "Films whose original language is Hindi, first released in India from 2010 on, at least 14 days before the question was written.",
+        "Hindi remakes count. Hindi-dubbed versions of other-language films never count.",
+        "Give a film's year only when Wikipedia's year and its first Indian theatrical release year agree; otherwise leave the year out."
+      ]
+    },
+    {
+      "id": "film-lines", "code": "fln", "wave": 1,
+      "name": "Famous Film Lines", "subtitle": "Name the Hindi film from its line",
+      "blurb": "One well-known line of dialogue. Which film is it from?",
+      "domain": "film", "regions": ["IN"], "industry": "hi",
+      "formats": ["quote"], "art": "quote", "color": "#a16207", "ink": "#ffffff",
+      "rules": [
+        "A well-known line of dialogue from a Hindi film, 20 words or fewer, in romanized Hindi with an English meaning.",
+        "Two sources must attribute the line to that film.",
+        "The answer is the film; the note names the character and the actor."
+      ]
+    },
+    {
+      "id": "emoji-movies", "code": "emo", "wave": 1,
+      "name": "Emoji Movies", "subtitle": "Decode a Hindi film from emoji",
+      "blurb": "A few emoji tell a film's title or story. Name the film.",
+      "domain": "film", "regions": ["IN"], "industry": "hi",
+      "formats": ["emoji"], "art": "smile", "color": "#ca8a04", "ink": "#1c1400",
+      "rules": [
+        "Three to six emoji from Unicode 13.0 or older that point to a Hindi film's title or story.",
+        "The note explains what each emoji stands for.",
+        "No emoji that mocks a group of people."
+      ]
+    },
+    {
+      "id": "film-titles-english", "code": "fte", "wave": 1,
+      "name": "Film Titles in English", "subtitle": "Hindi titles, translated word for word",
+      "blurb": "A Hindi film title, translated literally into English. Name the film.",
+      "domain": "film", "regions": ["IN"], "industry": "hi",
+      "formats": ["translate"], "art": "translate", "color": "#0f766e", "ink": "#ffffff",
+      "rules": [
+        "A Hindi film title translated literally into English, word by word.",
+        "Each word's meaning must be supported by a dictionary or a source that discusses the title.",
+        "No crude or insulting translations."
+      ]
+    },
+    {
+      "id": "festivals-india", "code": "fes", "wave": 1,
+      "name": "Festivals of India", "subtitle": "Customs, foods and stories",
+      "blurb": "Festivals of every faith and region in India: what people do, eat and celebrate.",
+      "domain": "culture", "regions": ["IN"],
+      "formats": ["qa"], "art": "lantern", "color": "#c026d3", "ink": "#ffffff",
+      "rules": [
+        "Festivals of every faith and region in India: customs, foods, stories and regional names.",
+        "No year-specific dates.",
+        "Religious practice is described, never ranked or judged."
+      ]
+    },
+    {
+      "id": "myths-epics", "code": "myt", "wave": 1,
+      "name": "Myths & Epics", "subtitle": "Ramayana, Mahabharata, Puranas, folk tales",
+      "blurb": "Characters and stories from India's epics, Puranas, Panchatantra and Jataka tales.",
+      "domain": "culture", "regions": ["IN"],
+      "formats": ["qa"], "art": "book", "color": "#4338ca", "ink": "#ffffff",
+      "rules": [
+        "Stories from named texts: Ramayana, Mahabharata, Puranas, Panchatantra, Jataka tales and folk traditions.",
+        "Name the text or version when tellings differ, for example \"In Valmiki's Ramayana\".",
+        "Respectful wording, and no claims about whether events happened."
+      ]
+    },
+    {
+      "id": "indian-food", "code": "fod", "wave": 1,
+      "name": "Indian Food & Sweets", "subtitle": "Dishes, sweets, street food, spices",
+      "blurb": "From street snacks to festive sweets, across every state.",
+      "domain": "food", "regions": ["IN"],
+      "formats": ["qa"], "art": "bowl", "color": "#c2410c", "ink": "#ffffff",
+      "rules": [
+        "Dishes, sweets, street food, spices and GI-tagged foods of India.",
+        "Disputed origins are avoided or stated as disputed.",
+        "No health or medical claims."
+      ]
+    },
+    {
+      "id": "cricket", "code": "cri", "wave": 1,
+      "name": "Cricket", "subtitle": "International, domestic and IPL",
+      "blurb": "Players, matches, records and moments, men's and women's cricket.",
+      "domain": "sport", "regions": ["IN"],
+      "formats": ["qa"], "art": "cricket", "color": "#15803d", "ink": "#ffffff",
+      "rules": [
+        "International, domestic and IPL cricket, men's and women's.",
+        "Records carry an as-of date and a recheck date; finished events are preferred to ones still running.",
+        "Statistics need two sources. ESPNcricinfo and Cricbuzz refuse automated fetches, so they are not cited."
+      ]
+    },
+    {
+      "id": "india-gk", "code": "igk", "wave": 1,
+      "name": "India GK", "subtitle": "States, rivers, monuments, symbols",
+      "blurb": "Geography, landmarks, UNESCO sites, languages and national symbols.",
+      "domain": "knowledge", "regions": ["IN"],
+      "formats": ["qa"], "art": "compass", "color": "#0369a1", "ink": "#ffffff",
+      "rules": [
+        "Geography, states and capitals, rivers, monuments, UNESCO sites, national symbols and languages.",
+        "No questions about disputed borders.",
+        "Numbers such as areas or populations carry the year of their source."
+      ]
+    },
+    {
+      "id": "telugu-cinema", "code": "tel", "wave": 2,
+      "name": "Telugu Cinema", "subtitle": "Tollywood: films first made in Telugu",
+      "blurb": "Telugu films, stars, directors and music.",
+      "domain": "film", "regions": ["IN"], "industry": "te",
+      "formats": ["qa", "plot"], "art": "clapper", "color": "#dc2626", "ink": "#ffffff",
+      "rules": [
+        "Films whose original language is Telugu. A film shot in several languages at the same time counts for each language it was shot in. Dubbed versions never count.",
+        "Give a film's year only when Wikipedia's year and its first Indian theatrical release year agree; otherwise leave the year out.",
+        "\"Tollywood\" also names Bengali cinema, so the category leads with \"Telugu Cinema\"."
+      ]
+    },
+    {
+      "id": "tamil-cinema", "code": "tam", "wave": 2,
+      "name": "Tamil Cinema", "subtitle": "Kollywood: films first made in Tamil",
+      "blurb": "Tamil films, stars, directors and music.",
+      "domain": "film", "regions": ["IN"], "industry": "ta",
+      "formats": ["qa", "plot"], "art": "reel", "color": "#9333ea", "ink": "#ffffff",
+      "rules": [
+        "Films whose original language is Tamil. A film shot in several languages at the same time counts for each language it was shot in. Dubbed versions never count.",
+        "Give a film's year only when Wikipedia's year and its first Indian theatrical release year agree; otherwise leave the year out."
+      ]
+    },
+    {
+      "id": "malayalam-cinema", "code": "mal", "wave": 2,
+      "name": "Malayalam Cinema", "subtitle": "Mollywood: films first made in Malayalam",
+      "blurb": "Malayalam films, stars, directors and music.",
+      "domain": "film", "regions": ["IN"], "industry": "ml",
+      "formats": ["qa", "plot"], "art": "star", "color": "#047857", "ink": "#ffffff",
+      "rules": [
+        "Films whose original language is Malayalam. A film shot in several languages at the same time counts for each language it was shot in. Dubbed versions never count.",
+        "Give a film's year only when Wikipedia's year and its first Indian theatrical release year agree; otherwise leave the year out."
+      ]
+    },
+    {
+      "id": "kannada-cinema", "code": "kan", "wave": 2,
+      "name": "Kannada Cinema", "subtitle": "Sandalwood: films first made in Kannada",
+      "blurb": "Kannada films, stars, directors and music.",
+      "domain": "film", "regions": ["IN"], "industry": "kn",
+      "formats": ["qa", "plot"], "art": "clapper", "color": "#d97706", "ink": "#1c1000",
+      "rules": [
+        "Films whose original language is Kannada. A film shot in several languages at the same time counts for each language it was shot in. Dubbed versions never count.",
+        "Give a film's year only when Wikipedia's year and its first Indian theatrical release year agree; otherwise leave the year out."
+      ]
+    },
+    {
+      "id": "indian-web-series", "code": "iws", "wave": 2,
+      "name": "Indian Web Series", "subtitle": "Shows that premiered on streaming or YouTube",
+      "blurb": "Indian scripted series from streaming services and YouTube channels.",
+      "domain": "tv", "regions": ["IN"],
+      "formats": ["qa", "plot"], "art": "tv", "color": "#2563eb", "ink": "#ffffff",
+      "rules": [
+        "Indian scripted series that premiered on a streaming service or YouTube.",
+        "Name the platform where a show first premiered, and any later move."
+      ]
+    },
+    {
+      "id": "netflix-world", "code": "nfx", "wave": 2,
+      "name": "Netflix Around the World", "subtitle": "Netflix originals from every country",
+      "blurb": "Series and films Netflix made or launched as originals, from any country.",
+      "domain": "tv", "regions": ["GLOBAL", "IN"],
+      "formats": ["qa", "plot"], "art": "tv", "color": "#991b1b", "ink": "#ffffff",
+      "rules": [
+        "Series and films that Netflix produced or released as originals, from any country.",
+        "State exactly whether a title is a Netflix original or licensed."
+      ]
+    },
+    {
+      "id": "sports-india", "code": "spo", "wave": 2,
+      "name": "Sports Beyond Cricket", "subtitle": "Indian athletes and teams",
+      "blurb": "Olympic sports, hockey, badminton, chess, kabaddi, athletics and more.",
+      "domain": "sport", "regions": ["IN"],
+      "formats": ["qa"], "art": "trophy", "color": "#166534", "ink": "#ffffff",
+      "rules": [
+        "Indian athletes and teams in Olympic sports, hockey, badminton, chess, kabaddi, athletics, wrestling, shooting, football and tennis.",
+        "Records carry an as-of date and a recheck date."
+      ]
+    },
+    {
+      "id": "filmi-music", "code": "mus", "wave": 2,
+      "name": "Filmi Music", "subtitle": "Songs, singers and composers of Hindi films",
+      "blurb": "Which singer, which composer, which film?",
+      "domain": "music", "regions": ["IN"], "industry": "hi",
+      "formats": ["qa"], "art": "note", "color": "#db2777", "ink": "#ffffff",
+      "rules": [
+        "Hindi film songs: titles, singers, composers, lyricists and the films they come from.",
+        "No lyric lines beyond a song's title."
+      ]
+    },
+    {
+      "id": "indian-history", "code": "his", "wave": 3,
+      "name": "Indian History", "subtitle": "From ancient India to 1990",
+      "blurb": "Empires, rulers, freedom fighters, inventions and turning points.",
+      "domain": "knowledge", "regions": ["IN"],
+      "formats": ["qa"], "art": "scroll", "color": "#92400e", "ink": "#ffffff",
+      "rules": [
+        "Indian history up to 1990.",
+        "No questions on communal conflict or party politics."
+      ]
+    },
+    {
+      "id": "science-space", "code": "sci", "wave": 3,
+      "name": "Science & Space", "subtitle": "Discoveries, inventors, ISRO, the night sky",
+      "blurb": "General science, Indian scientists, Nobel laureates and space missions.",
+      "domain": "knowledge", "regions": ["GLOBAL", "IN"],
+      "formats": ["qa"], "art": "rocket", "color": "#1d4ed8", "ink": "#ffffff",
+      "rules": [
+        "General science, inventions, Indian scientists, Nobel laureates, ISRO and space exploration.",
+        "Numbers carry units and, where they change, an as-of date."
+      ]
+    },
+    {
+      "id": "indian-brands", "code": "brd", "wave": 3,
+      "name": "Indian Brands", "subtitle": "Founders, origins, mascots, taglines",
+      "blurb": "The stories behind household names.",
+      "domain": "business", "regions": ["IN"],
+      "formats": ["qa"], "art": "tag", "color": "#0e7490", "ink": "#ffffff",
+      "rules": [
+        "Indian companies and brands: founders, origins, mascots and short taglines.",
+        "Ownership and market facts carry an as-of date."
+      ]
+    },
+    {
+      "id": "world-geography", "code": "wgo", "wave": 3,
+      "name": "World Geography", "subtitle": "Countries, capitals, rivers, landmarks",
+      "blurb": "Travel the world without leaving the sofa.",
+      "domain": "knowledge", "regions": ["GLOBAL"],
+      "formats": ["qa"], "art": "globe", "color": "#115e59", "ink": "#ffffff",
+      "rules": [
+        "Countries, capitals, flags described in words, rivers, mountains and landmarks worldwide.",
+        "No questions about disputed territories."
+      ]
+    }
+  ]
+}

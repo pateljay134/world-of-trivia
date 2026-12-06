@@ -1,0 +1,26 @@
+name: Problem with a question
+description: A wrong answer, a misleading hint, a question in the wrong topic, or a points value that feels wrong.
+title: "Question problem: "
+labels: ["question-problem"]
+body:
+  - type: input
+    id: question-id
+    attributes:
+      label: Question id
+      description: Shown on the question card in the game, for example tel-0042.
+    validations:
+      required: false
+  - type: textarea
+    id: question
+    attributes:
+      label: The question
+      description: Paste or describe the question.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Tell us what is wrong and, if you can, link a source.
+    validations:
+      required: true

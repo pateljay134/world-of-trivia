@@ -1,0 +1,226 @@
+/* Base layout and type. Every colour comes from a theme token that applyTheme() writes onto <html>. */
+
+:root {
+  --font-display: "Avenir Next", Avenir, "Segoe UI", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --radius: 14px;
+  --radius-lg: 22px;
+  --pattern: none;
+  /* Classic colours for the moment before the script applies the saved theme. */
+  --bg: #07122b;
+  --bg-2: #0b1a3d;
+  --glow: rgba(255, 200, 69, 0.13);
+  --text: #f4f7ff;
+  --muted: #aebbdb;
+  --accent: #ffc845;
+  --accent-ink: #1d1400;
+  --line: rgba(255, 255, 255, 0.16);
+  --focus: #4fd1c5;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  font: 16px/1.55 var(--font-body);
+  background-color: var(--bg);
+  background-image: radial-gradient(1100px 560px at 50% -160px, var(--glow), transparent 70%), var(--pattern),
+    linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
+  background-attachment: fixed;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+}
+
+h2 {
+  font-size: clamp(1.3rem, 2.6vw, 1.7rem);
+}
+
+h3 {
+  font-size: 1.05rem;
+  letter-spacing: 0.02em;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--accent);
+}
+
+img {
+  display: block;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.small {
+  font-size: 0.88rem;
+}
+
+.page {
+  max-width: 1240px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 14px max(16px, env(safe-area-inset-right)) 32px max(16px, env(safe-area-inset-left));
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  padding-top: 18px;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.logo .logo-mark {
+  width: 40px;
+  height: 40px;
+}
+
+.wordmark {
+  font: 800 1.2rem/1 var(--font-display);
+  letter-spacing: -0.01em;
+}
+
+.topnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.logo-mark .disc {
+  fill: var(--accent);
+}
+
+.logo-mark .lines {
+  fill: none;
+  stroke: var(--accent-ink);
+  stroke-width: 2;
+  opacity: 0.28;
+}
+
+.logo-mark .q {
+  fill: none;
+  stroke: var(--accent-ink);
+  stroke-width: 5.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.logo-mark .dot {
+  fill: var(--accent-ink);
+}
+
+.footer {
+  margin-top: 40px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.footer a {
+  color: var(--muted);
+}
+
+.footer a:hover {
+  color: var(--text);
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.section-head {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* Bigger type for TVs and large screens viewed from across a room. */
+@media (min-width: 1700px) {
+  html {
+    font-size: 19px;
+  }
+}
+
+@media (min-width: 2300px) {
+  html {
+    font-size: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
