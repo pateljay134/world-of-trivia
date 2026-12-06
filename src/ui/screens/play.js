@@ -11,6 +11,7 @@ import { game, openGame, dispatch, undo, swapQuestion, subscribe, startGame } fr
 import { allowed, standings, currentQuestion } from '../../core/engine.js';
 import { rowPoints, finalFloor, maxWager, MIN_WAGER, stealValue } from '../../core/rules.js';
 import { isSample } from '../../core/samples.js';
+import { splitEmojiClue } from '../../core/text.js';
 import { createTimer } from '../components/timer.js';
 import { createSfx } from '../../sound/sfx.js';
 import { createCelebrate } from '../../fx/celebrate.js';
@@ -328,12 +329,23 @@ function boardView(s) {
   );
 }
 
-function clueClass(q) {
-  const len = (q.q || '').length;
-  if (q.format === 'emoji') return 'clue emoji';
+function clueClass(text) {
+  const len = (text || '').length;
   if (len > 220) return 'clue xlong';
   if (len > 120) return 'clue long';
   return 'clue';
+}
+
+// The question text. An emoji question keeps its sentence at the normal size and shows only its emoji row large.
+function clueNodes(q) {
+  const text = q ? q.q : '';
+  if (q && q.format === 'emoji') {
+    const parts = splitEmojiClue(text);
+    if (parts.emoji) {
+      return [parts.text ? h('p', { class: clueClass(parts.text), text: parts.text }) : null, h('p', { class: 'clue-emoji', text: parts.emoji })].filter(Boolean);
+    }
+  }
+  return [h('p', { class: clueClass(text), text })];
 }
 
 function questionOverlay(s) {
@@ -358,7 +370,7 @@ function questionOverlay(s) {
     sample ? h('span', { class: 'tag', text: t('board.sample') }) : null
   );
 
-  const body = [h('p', { class: clueClass(q), text: q.q })];
+  const body = clueNodes(q);
   if (cur.hinted && q.hint) body.push(h('p', { class: 'hint-box' }, h('b', { text: t('play.hint') + ': ' }), q.hint));
 
   let actions;
@@ -534,7 +546,7 @@ function finalView(s) {
           btn(t('play.wrong'), () => dispatch({ t: 'final.mark', team: team.id, ok: false }), { cls: 'wrong' + (f.marks[team.id] === false ? ' on' : '') }))),
       h('div', { class: 'row-actions' }, btn(t('play.finish'), () => dispatch({ t: 'final.apply' }), { primary: true, big: true })))
     : h('div', { class: 'row-actions' }, btn(t('play.reveal'), () => dispatch({ t: 'final.reveal' }), { primary: true, big: true }));
-  return h('section', { class: 'final' }, h('div', { class: 'clue-top' }, head, f.stage === 'question' && timer ? timer.el : null), h('p', { class: 'clue', text: q ? q.q : '' }), answer, judging);
+  return h('section', { class: 'final' }, h('div', { class: 'clue-top' }, head, f.stage === 'question' && timer ? timer.el : null), ...clueNodes(q), answer, judging);
 }
 
 // Podium layout: the first team in the middle, then the rest alternately to its left and right, so a winner stays

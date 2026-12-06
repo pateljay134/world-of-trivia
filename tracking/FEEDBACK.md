@@ -126,3 +126,11 @@ Feedback on what has been built, numbered, with the date, the words, what change
   emblems, flags or maps. Each icon was checked on its topic colour at 96, 46 and 26 px; table tennis (it read as a
   magnifying glass) and Charminar (it looked like the Gateway of India when small) were redrawn once.
 - Status: fixed
+
+## 13. Emoji questions show their whole sentence in the giant emoji size
+- Given: 2026-12-06, on the live page, with screenshots
+- Words: "Also all of a sudden emoji movie name question has a lot more bigger text than all others. Others have question
+  text like of this size"
+- Change: the emoji style was applied to the whole question. Now the sentence ("Name the Hindi film:") shows at the
+  normal question size and only the emoji line that ends it is large, in tiles and in the final.
+- Status: fixed

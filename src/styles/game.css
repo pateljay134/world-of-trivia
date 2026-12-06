@@ -136,7 +136,9 @@
   font: 600 clamp(1.1rem, 2.4vw, 1.6rem)/1.45 var(--font-body);
 }
 
-.clue.emoji {
+/* Only the emoji row of an emoji question is large; its sentence keeps the normal clue size (feedback #13). */
+.clue-emoji {
+  margin: 0.15em 0 0;
   font-size: clamp(2.6rem, 9vw, 5.5rem);
   letter-spacing: 0.08em;
   line-height: 1.15;

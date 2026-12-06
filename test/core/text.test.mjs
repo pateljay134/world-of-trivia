@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { norm, tokens, jaccard, containsAnswer } from '../../src/core/text.js';
+import { norm, tokens, jaccard, containsAnswer, splitEmojiClue } from '../../src/core/text.js';
 
 test('norm folds accents, case, quotes, dashes, punctuation and spaces', () => {
   const cases = [
@@ -45,4 +45,13 @@ test('containsAnswer finds answers of 4 or more characters as whole words', () =
   assert.equal(containsAnswer('Sample question about the sea', ['sea']), false);
   assert.equal(containsAnswer('Sample question about Om', ['Om']), false);
   assert.equal(containsAnswer('', ['anything']), false);
+});
+
+test('an emoji question splits into its sentence and the emoji row that ends it', () => {
+  assert.deepEqual(splitEmojiClue('Name the Hindi film: 👩 👻 2️⃣'), { text: 'Name the Hindi film:', emoji: '👩 👻 2️⃣' });
+  assert.deepEqual(splitEmojiClue('Name the 2015 Hindi thriller these emoji describe: 📺 🎬 🗓️ 🚔'), { text: 'Name the 2015 Hindi thriller these emoji describe:', emoji: '📺 🎬 🗓️ 🚔' });
+  assert.deepEqual(splitEmojiClue('Which Hindi film do these emoji spell out? 👨‍🎓 👨‍🎓 🤪 ⚙️'), { text: 'Which Hindi film do these emoji spell out?', emoji: '👨‍🎓 👨‍🎓 🤪 ⚙️' });
+  assert.deepEqual(splitEmojiClue('🎸 💍 ✈️ 🇨🇿'), { text: '', emoji: '🎸 💍 ✈️ 🇨🇿' });
+  assert.deepEqual(splitEmojiClue('A film of 2015 🎬'), { text: 'A film of 2015', emoji: '🎬' }, 'a bare year stays in the sentence');
+  assert.deepEqual(splitEmojiClue('🎬 Name this film'), { text: '🎬 Name this film', emoji: '' });
 });

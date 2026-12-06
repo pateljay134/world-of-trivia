@@ -55,3 +55,17 @@ export function containsAnswer(text, answers) {
     return needle.length >= MIN_ANSWER && hay.indexOf(' ' + needle + ' ') !== -1;
   });
 }
+
+// An emoji question is a sentence followed by a row of emoji ("Name the Hindi film: 👩 👻 2️⃣"). Splits off that row
+// so only the emoji are shown large; a keycap such as 2️⃣ counts as emoji, a bare digit does not. When the text does
+// not end in emoji, everything stays in `text`.
+const PICTOGRAPH = /\p{Extended_Pictographic}|\p{Regional_Indicator}|⃣/u;
+
+export function splitEmojiClue(q) {
+  const graphemes = Array.from(new Intl.Segmenter('en', { granularity: 'grapheme' }).segment(String(q || '')), (g) => g.segment);
+  let i = graphemes.length;
+  while (i > 0 && (/^\s+$/.test(graphemes[i - 1]) || PICTOGRAPH.test(graphemes[i - 1]))) i -= 1;
+  const emoji = graphemes.slice(i).join('').trim();
+  if (!emoji || !PICTOGRAPH.test(emoji)) return { text: String(q || ''), emoji: '' };
+  return { text: graphemes.slice(0, i).join('').trim(), emoji };
+}
