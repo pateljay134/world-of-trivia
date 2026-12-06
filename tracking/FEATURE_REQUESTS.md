@@ -138,3 +138,25 @@ Personal details (local file paths) are removed from quotes.
   coming from my original repo which has all the data it needs."
 - Status: built (the page reads `./data/` from its own Pages site and talks to no other host; checked after deploy by
   `tools/pages-check.mjs`, which compares the live files with the commit byte for byte)
+
+## 22. Cover all of India: famous people, scientists, every sport, regional sports, every field
+- Asked: 2026-12-05, after the calibration run
+- Words: "make sure not just cricket but we find famous people, scientists, other sports player famous in badminton,
+  tennis, chess, tabletennis and all other big/small sports India take parts in as well as regional sports, other
+  fields and everything we can cover about the country."
+- Status: in progress (new topics added to `data/categories.json` as wave 4 and wave 5)
+
+## 23. At least 150 questions per topic, 100 to 500 for the big ones
+- Asked: 2026-12-05, after the calibration run
+- Words: "Make sure we at least have 150+ questions per category like at least 100-500 questions for cricket, or
+  tennis, bollywood, the more the merrier"
+- Status: planned (targets in `tracking/DECISIONS.md`; question runs work towards them in the background)
+
+## 24. Every question marked easy, medium or hard, so games can be easy, medium or hard
+- Asked: 2026-12-05, after the calibration run
+- Words: "all marked through easy/medium/hard categories and level of efforts that how easily people will
+  know/recognize the answer for it so we can divide game in easy/medium/hard categories. Or do you have this,
+  `Teams take turns choosing a tile. Bigger numbers mean harder questions.` for harder questions then we are good
+  to keep it this way as long as we know which question is hard and medium vs easy to make sure game is fair"
+- Status: in progress (every question already has a level from 1 to 5 by how many people in a family room would
+  know it, and tile rows follow the levels; setup gets a Medium choice next to Easy and Hard)

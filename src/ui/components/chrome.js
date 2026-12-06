@@ -4,7 +4,7 @@ import { h, fromTrustedMarkup } from '../dom.js';
 import { href } from '../router.js';
 import { t } from '../strings.js';
 import { repoURL, newIssueURL } from '../links.js';
-import { APP_VERSION, isPreview, state } from '../state.js';
+import { APP_VERSION, questionCount, state } from '../state.js';
 
 const MARK = `<svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
 <circle class="disc" cx="32" cy="32" r="29"/>
@@ -46,9 +46,14 @@ export function page(...children) {
   return h('div', { class: 'page' }, topbar(), h('main', { id: 'main', class: 'main' }, ...children), footer());
 }
 
+// Shown while any topic still plays with sample cards.
 export function previewBanner() {
-  if (!isPreview()) return null;
-  return h('div', { class: 'banner', role: 'note' }, h('span', { class: 'tag accent', text: t('preview.label') }), h('p', { text: t('preview.banner') }));
+  if (!state.data) return null;
+  const cats = state.data.categories;
+  const live = cats.filter((c) => questionCount(c.id) > 0).length;
+  if (live === cats.length) return null;
+  const text = live ? t('preview.partial', { live, all: cats.length }) : t('preview.banner');
+  return h('div', { class: 'banner', role: 'note' }, h('span', { class: 'tag accent', text: t('preview.label') }), h('p', { text }));
 }
 
 export function loadingView() {

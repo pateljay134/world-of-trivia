@@ -1,0 +1,930 @@
+{
+  "category": "cricket",
+  "next": 9,
+  "questions": [
+    {
+      "id": "cri-0001",
+      "cat": "cricket",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Indian came in to bat at 9 for 4 against Zimbabwe at the 1983 World Cup and finished on 175 not out?",
+      "a": "Kapil Dev",
+      "alt": [
+        "Kapil",
+        "Kapil Dev Nikhanj",
+        "Kapildev Ramlal Nikhanj"
+      ],
+      "options": [],
+      "hint": "Ranveer Singh played him in the film 83.",
+      "note": "He played the innings at the Nevill Ground in Tunbridge Wells, and India won the match.",
+      "subjects": [
+        "wd:Q558189",
+        "wd:Q1139931"
+      ],
+      "angle": "innings (175 not out at the 1983 World Cup)",
+      "time": {
+        "kind": "stable",
+        "why": "A finished 1983 match; nothing in it can change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Kapil Dev came in with India at 9 for 4 against Zimbabwe at the 1983 World Cup and made 175 not out.",
+          "url": "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup",
+          "rev": 1388942332,
+          "quote": "Kapil Dev coming in to bat with India at 9/4 that soon became 17/5, went on to score 175 not out from India's score of 266/8"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: the 175 came at the 1983 World Cup.",
+          "url": "https://indianexpress.com/article/sports/cricket/1983-world-cup-what-syed-kirmani-told-kapil-dev-india-versus-zimbabwe-7685891/",
+          "quote": "Kapil Dev’s historic knock of 175 at the 1983 cricket world cup is fondly remembered even today."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: India slid to 9 for 4, then 17 for 5, in that match.",
+          "url": "https://indianexpress.com/article/sports/cricket/1983-world-cup-what-syed-kirmani-told-kapil-dev-india-versus-zimbabwe-7685891/",
+          "quote": "Quickly it was 9/4 and 17/5."
+        },
+        {
+          "field": "a",
+          "claim": "Kapil Dev finished not out on 175.",
+          "url": "https://en.wikipedia.org/wiki/Kapil_Dev",
+          "rev": 1385117089,
+          "quote": "and finished not out with 175 runs off 138 balls, an innings that included 16 boundaries and 6 sixes"
+        },
+        {
+          "field": "a",
+          "claim": "Second source: the innings was Kapil Dev's 175 not out.",
+          "url": "https://indianexpress.com/article/sports/cricket/1983-world-cup-what-syed-kirmani-told-kapil-dev-india-versus-zimbabwe-7685891/",
+          "quote": "Kapil’s 175 not out remains unarguably the greatest limited-overs innings in the history of Indian cricket."
+        },
+        {
+          "field": "hint",
+          "claim": "Ranveer Singh played Kapil Dev in the film.",
+          "url": "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup",
+          "rev": 1388942332,
+          "quote": "Indian actor Ranveer Singh played the role of India captain Kapil Dev in the film."
+        },
+        {
+          "field": "hint",
+          "claim": "The film is titled 83.",
+          "url": "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup",
+          "rev": 1388942332,
+          "quote": "The 2021 Indian biographical film 83 portrays Team India's triumph in the World Cup."
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: Ranveer Singh plays Kapil Dev in '83'.",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/83-special-screening-ranveer-singh-and-kapil-dev-walk-the-red-carpet-in-style/articleshow/88437480.cms",
+          "quote": "For the occasion, Ranveer Sing who is playing the role of Kapil Dev in the movie opted for a white 3-piece suit teamed with a black bowtie."
+        },
+        {
+          "field": "note",
+          "claim": "The match was played at the Nevill Ground, Tunbridge Wells.",
+          "url": "https://en.wikipedia.org/wiki/Kapil_Dev",
+          "rev": 1385117089,
+          "quote": "India faced Zimbabwe at Nevill Ground, Royal Tunbridge Wells on 18 June 1983."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: Tunbridge Wells was the venue.",
+          "url": "https://indianexpress.com/article/sports/cricket/1983-world-cup-what-syed-kirmani-told-kapil-dev-india-versus-zimbabwe-7685891/",
+          "quote": "Tunbridge Wells was the venue and India had been facing Zimbabwe on the heels of their back-to-back losses against the West Indies and Australia."
+        },
+        {
+          "field": "note",
+          "claim": "India won the match.",
+          "url": "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup",
+          "rev": 1388942332,
+          "quote": "which Zimbabwe narrowly failed to chase down, India winning by 31 runs"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "69f5e0d0c5fe68e9"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "cri-0002",
+      "cat": "cricket",
+      "tier": 1,
+      "format": "qa",
+      "q": "In 2014, who broke the world record for the highest one-day international score by making 264 against Sri Lanka?",
+      "a": "Rohit Sharma",
+      "alt": [
+        "Rohit"
+      ],
+      "options": [],
+      "hint": "He is widely known as the Hitman.",
+      "note": "He made his 264 off 173 balls at Eden Gardens in Kolkata.",
+      "subjects": [
+        "wd:Q3520045"
+      ],
+      "angle": "record (highest ODI score)",
+      "time": {
+        "kind": "stable",
+        "why": "The record is tied to 2014 in the question itself, so it stays true even if the record is later broken."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "In 2014 Rohit Sharma broke the world record for the highest ODI score with 264 against Sri Lanka.",
+          "url": "https://en.wikipedia.org/wiki/Rohit_Sharma",
+          "rev": 1388313672,
+          "quote": "On 13 November 2014, playing against Sri Lanka at Eden Gardens in Kolkata, Sharma broke the world record for the highest score in a one-day international innings with 264 from 173 deliveries."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: 264 was the highest ODI score.",
+          "url": "https://www.bbc.co.uk/sport/cricket/30038630",
+          "quote": "Rohit Sharma: India batsman hits 264, the highest ODI score"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: the 264 against Sri Lanka beat the previous world record.",
+          "url": "https://www.bbc.co.uk/sport/cricket/30038630",
+          "quote": "His 264 in the fourth ODI against Sri Lanka beat the previous record of 219 made by fellow Indian Virender Sehwag against West Indies in 2011."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: the innings was in 2014.",
+          "url": "https://www.bbc.co.uk/sport/cricket/30038630",
+          "quote": "264: Rohit Sharma, India v Sri Lanka, 2014"
+        },
+        {
+          "field": "a",
+          "claim": "The batter who made 264 was Rohit Sharma.",
+          "url": "https://www.bbc.co.uk/sport/cricket/30038630",
+          "quote": "Rohit Sharma: India batsman hits 264, the highest ODI score"
+        },
+        {
+          "field": "hint",
+          "claim": "He is known as the Hitman.",
+          "url": "https://en.wikipedia.org/wiki/Rohit_Sharma",
+          "rev": 1388313672,
+          "quote": "And for his attacking batting and six hitting abilities he often referred as Hitman."
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: 'Hitman' Rohit Sharma.",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/icc-world-cup/news/hitman-rohit-sharma-becomes-first-indian-batter-to-hit-50-odi-sixes-in-a-calendar-year/articleshow/104630536.cms",
+          "quote": "'Hitman' Rohit Sharma becomes first Indian batter to hit 50 ODI sixes in a calendar year"
+        },
+        {
+          "field": "note",
+          "claim": "The 264 came off 173 balls at Eden Gardens, Kolkata.",
+          "url": "https://en.wikipedia.org/wiki/Rohit_Sharma",
+          "rev": 1388313672,
+          "quote": "On 13 November 2014, playing against Sri Lanka at Eden Gardens in Kolkata, Sharma broke the world record for the highest score in a one-day international innings with 264 from 173 deliveries."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: a 173-ball innings in Kolkata.",
+          "url": "https://www.bbc.co.uk/sport/cricket/30038630",
+          "quote": "The right-handed opener's 173-ball knock included 32 fours and nine sixes as India won by 153 runs in Kolkata."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "92ea26627ab6e6f8"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "cri-0003",
+      "cat": "cricket",
+      "tier": 2,
+      "format": "qa",
+      "q": "In 2008, which team lifted the trophy in the first-ever season of the Indian Premier League?",
+      "a": "Rajasthan Royals",
+      "alt": [
+        "RR",
+        "Rajasthan"
+      ],
+      "options": [],
+      "hint": "Shane Warne was their captain.",
+      "note": "They beat Chennai Super Kings by three wickets, getting home off the last ball of the final.",
+      "subjects": [
+        "wd:Q1209990",
+        "wd:Q379566"
+      ],
+      "angle": "tournament winner (first IPL season)",
+      "time": {
+        "kind": "stable",
+        "why": "A finished 2008 tournament."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The 2008 season was the first IPL season.",
+          "url": "https://en.wikipedia.org/wiki/2008_Indian_Premier_League",
+          "rev": 1388942783,
+          "quote": "The 2008 Indian Premier League season was the inaugural season of the Indian Premier League, established by the BCCI in 2007."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: the title was won in 2008.",
+          "url": "https://www.rajasthanroyals.com/latest-news/rajasthan-royals-captains-list",
+          "quote": "Starting with the title-winning Shane Warne in 2008"
+        },
+        {
+          "field": "a",
+          "claim": "Rajasthan Royals won the 2008 final.",
+          "url": "https://en.wikipedia.org/wiki/2008_Indian_Premier_League",
+          "rev": 1388942783,
+          "quote": "In a match which went down to the last ball, Rajasthan Royals defeated Chennai Super Kings in the final to win the title"
+        },
+        {
+          "field": "a",
+          "claim": "Second source: Rajasthan Royals won the inaugural IPL.",
+          "url": "https://web.archive.org/web/20080604031604/http://ipl.timesofindia.indiatimes.com/articleshow/3091229.cms",
+          "quote": "Rajasthan Royals pipped Chennai Super Kings by three wickets in the thrilling grand finale to lift the inaugural Indian Premier League on Sunday."
+        },
+        {
+          "field": "hint",
+          "claim": "Shane Warne captained the Royals to the first IPL title.",
+          "url": "https://en.wikipedia.org/wiki/Rajasthan_Royals",
+          "rev": 1388962651,
+          "quote": "The team won the inaugural edition of the IPL under the captaincy of Shane Warne, despite being written off as a title contender by the media and fans."
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: Warne was the title-winning captain.",
+          "url": "https://www.rajasthanroyals.com/latest-news/rajasthan-royals-captains-list",
+          "quote": "Starting with the title-winning Shane Warne in 2008"
+        },
+        {
+          "field": "note",
+          "claim": "They won the final by three wickets.",
+          "url": "https://en.wikipedia.org/wiki/Rajasthan_Royals",
+          "rev": 1388962651,
+          "quote": "The Royals won by 3 wickets in the final played on 1 June 2008."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: a three-wicket win over Chennai Super Kings.",
+          "url": "https://web.archive.org/web/20080604031604/http://ipl.timesofindia.indiatimes.com/articleshow/3091229.cms",
+          "quote": "Rajasthan Royals pipped Chennai Super Kings by three wickets in the thrilling grand finale to lift the inaugural Indian Premier League on Sunday."
+        },
+        {
+          "field": "note",
+          "claim": "The target was reached off the last ball.",
+          "url": "https://web.archive.org/web/20080604031604/http://ipl.timesofindia.indiatimes.com/articleshow/3091229.cms",
+          "quote": "to overhaul the score off the last ball after needing eight from the last over"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "263d6af056c9f91f"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "cri-0004",
+      "cat": "cricket",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which bowler has taken the most wickets for India in men's Test cricket?",
+      "a": "Anil Kumble",
+      "alt": [
+        "Kumble"
+      ],
+      "options": [],
+      "hint": "In a 1999 Test in Delhi, he took all ten Pakistan wickets in one innings.",
+      "note": "Ravichandran Ashwin is next on India's list with 537 Test wickets.",
+      "subjects": [
+        "wd:Q2849991"
+      ],
+      "angle": "career record (most Test wickets for India)",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-06-05",
+        "why": "A national record and the runner-up tally can change if an active bowler passes them."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Kumble is India's most successful bowler.",
+          "url": "https://en.wikipedia.org/wiki/Anil_Kumble",
+          "rev": 1389311819,
+          "quote": "Kumble is the most successful Indian bowler and the fourth-highest wicket-taker of all time."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: no one has more Test wickets for India than Kumble.",
+          "url": "https://www.icc-cricket.com/news/retirement-shock-as-india-all-rounder-calls-time-on-international-career",
+          "quote": "Only fellow spinner Anil Kumble has more Test wickets for India than Ashwin's haul of 537"
+        },
+        {
+          "field": "a",
+          "claim": "The answer is Anil Kumble.",
+          "url": "https://www.icc-cricket.com/news/retirement-shock-as-india-all-rounder-calls-time-on-international-career",
+          "quote": "Only fellow spinner Anil Kumble has more Test wickets for India than Ashwin's haul of 537"
+        },
+        {
+          "field": "hint",
+          "claim": "In 1999 he took all ten wickets in a Test innings against Pakistan (ten dismissals, not every batter).",
+          "url": "https://en.wikipedia.org/wiki/Anil_Kumble",
+          "rev": 1389311819,
+          "quote": "In 1999, while playing against Pakistan, Kumble dismissed all ten batsmen in a Test match innings, joining England's Jim Laker as the second player to achieve the feat."
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: he took all ten wickets in an innings against Pakistan in Delhi in February 1999.",
+          "url": "https://web.archive.org/web/20131105092418/http://articles.timesofindia.indiatimes.com/2007-11-21/features/27971165_1_anil-kumble-jim-laker-pakistan",
+          "quote": "During February 4-8, 1999 in Delhi he took all ten wickets in an innings against Pakistan and helped India win by 212 runs."
+        },
+        {
+          "field": "hint",
+          "claim": "Third source: all 10 wickets in an innings, against Pakistan in Delhi.",
+          "url": "https://news.bbc.co.uk/sport2/hi/cricket/other_international/4061169.stm",
+          "quote": "He is also the only bowler after Englishman Jim Laker to take all 10 wickets in an innings, achieved against Pakistan in Delhi five years ago."
+        },
+        {
+          "field": "note",
+          "claim": "Ashwin is second for India with 537 Test wickets.",
+          "url": "https://en.wikipedia.org/wiki/Ravichandran_Ashwin",
+          "rev": 1388968542,
+          "quote": "Second highest wicket taker in tests for India (537)"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: only Kumble has more than Ashwin's 537.",
+          "url": "https://www.icc-cricket.com/news/retirement-shock-as-india-all-rounder-calls-time-on-international-career",
+          "quote": "Only fellow spinner Anil Kumble has more Test wickets for India than Ashwin's haul of 537"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "e21889c7c1541e14"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "cri-0005",
+      "cat": "cricket",
+      "tier": 4,
+      "format": "qa",
+      "q": "At the 2019 World Cup, which Indian seamer sealed victory over Afghanistan with a hat-trick in the final over?",
+      "a": "Mohammed Shami",
+      "alt": [
+        "Shami",
+        "Mohammad Shami",
+        "Mohammed Shami Ahmed"
+      ],
+      "options": [],
+      "hint": "He was the leading wicket-taker at the 2023 World Cup.",
+      "note": "In 2019 he became the second Indian to take a World Cup hat-trick, after Chetan Sharma in 1987.",
+      "subjects": [
+        "wd:Q7487531",
+        "wd:Q476709"
+      ],
+      "angle": "feat (World Cup hat-trick)",
+      "time": {
+        "kind": "stable",
+        "why": "A finished 2019 match; the note ties 'second Indian' to 2019."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "In June 2019 Shami took a World Cup hat-trick against Afghanistan.",
+          "url": "https://en.wikipedia.org/wiki/Mohammed_Shami",
+          "rev": 1389660528,
+          "quote": "On 22 June 2019, in the match against Afghanistan, Shami took a hat-trick and became the ninth cricketer and the second Indian bowler after Chetan Sharma to claim a hat-trick in a World Cup match."
+        },
+        {
+          "field": "q",
+          "claim": "The hat-trick came in the final over, with Afghanistan needing 16.",
+          "url": "https://sportstar.thehindu.com/cricket/icc-cricket-world-cup/india-afghanistan-world-cup-2019-mohammed-shami-hat-trick/article28111954.ece",
+          "quote": "With Afghanistan needing 16 runs to win in the final over, Shami produced a brilliant hat-trick, thereby becoming the second Indian after Chetan Sharma to take three in three at the World Cup."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: the hat-trick was at the 2019 World Cup.",
+          "url": "https://sportstar.thehindu.com/cricket/icc-cricket-world-cup/india-afghanistan-world-cup-2019-mohammed-shami-hat-trick/article28111954.ece",
+          "quote": "Mohammed Shami dismissed Nabi, Alam and Mujeeb to pick first hat-trick of World Cup 2019."
+        },
+        {
+          "field": "q",
+          "claim": "Shami is a right-arm fast bowler, a seamer.",
+          "url": "https://en.wikipedia.org/wiki/Mohammed_Shami",
+          "rev": 1389660528,
+          "quote": "who plays as a right-arm fast-bowler for the India national cricket team"
+        },
+        {
+          "field": "a",
+          "claim": "Shami's hat-trick won the match for India.",
+          "url": "https://sportstar.thehindu.com/cricket/icc-cricket-world-cup/india-afghanistan-world-cup-2019-mohammed-shami-hat-trick/article28111954.ece",
+          "quote": "Mohammed Shami helped India to a thrilling 11-run win as he became the second Indian after Chetan Sharma to take a hat-trick at the World Cup."
+        },
+        {
+          "field": "hint",
+          "claim": "He was the leading wicket-taker at the 2023 World Cup.",
+          "url": "https://en.wikipedia.org/wiki/Mohammed_Shami",
+          "rev": 1389660528,
+          "quote": "He was the leading wicket-taker at the 2023 Cricket World Cup, and became the fastest bowler to take 50 Cricket World Cup wickets."
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: leading wicket-taker of the 2023 World Cup.",
+          "url": "https://www.thehindu.com/sport/cricket/icc-world-cup/mohammed-shami-ends-tournament-as-leading-wicket-taker/article67552272.ece",
+          "quote": "Indian pacer Mohammed Shami ended the ICC Cricket World Cup 2023 in India as the leading wicket-taker of the tournament."
+        },
+        {
+          "field": "note",
+          "claim": "He became the second Indian to take a World Cup hat-trick, after Chetan Sharma.",
+          "url": "https://en.wikipedia.org/wiki/Mohammed_Shami",
+          "rev": 1389660528,
+          "quote": "On 22 June 2019, in the match against Afghanistan, Shami took a hat-trick and became the ninth cricketer and the second Indian bowler after Chetan Sharma to claim a hat-trick in a World Cup match."
+        },
+        {
+          "field": "note",
+          "claim": "Chetan Sharma's World Cup hat-trick came in 1987.",
+          "url": "https://sportstar.thehindu.com/cricket/icc-cricket-world-cup/india-afghanistan-world-cup-2019-mohammed-shami-hat-trick/article28111954.ece",
+          "quote": "Sharma’s hat-trick came against New Zealand in 1987, the fourth edition of World Cup, during India’s final group game in Nagpur."
+        },
+        {
+          "field": "note",
+          "claim": "Second source for the year: Chetan Sharma's World Cup hat-trick came at the 1987 World Cup, against New Zealand.",
+          "url": "https://en.wikipedia.org/wiki/Chetan_Sharma",
+          "rev": 1385125604,
+          "quote": "Sharma was the first man to take a hat-trick in a Cricket World Cup, achieving this feat in the 1987 Cricket World Cup against New Zealand."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: second Indian after Chetan Sharma.",
+          "url": "https://sportstar.thehindu.com/cricket/icc-cricket-world-cup/india-afghanistan-world-cup-2019-mohammed-shami-hat-trick/article28111954.ece",
+          "quote": "Mohammed Shami helped India to a thrilling 11-run win as he became the second Indian after Chetan Sharma to take a hat-trick at the World Cup."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "0aaa158f808a7591"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "cri-0006",
+      "cat": "cricket",
+      "tier": 3,
+      "format": "qa",
+      "q": "India's national first-class cricket championship is named after which cricketer, who played 15 Test matches for England?",
+      "a": "Ranjitsinhji",
+      "alt": [
+        "K. S. Ranjitsinhji",
+        "Kumar Shri Ranjitsinhji",
+        "Ranji"
+      ],
+      "options": [],
+      "hint": "He later ruled the princely state of Nawanagar, today's Jamnagar.",
+      "note": "Founded in 1934 as the Cricket Championship of India, it took Ranjitsinhji's name at the suggestion of the Maharaja of Patiala, Bhupinder Singh, who paid for the trophy.",
+      "subjects": [
+        "wd:Q2757835",
+        "wd:Q3051958"
+      ],
+      "angle": "eponym (Ranji Trophy name)",
+      "time": {
+        "kind": "stable",
+        "why": "The trophy's naming is historical and settled."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Ranji Trophy is India's national first-class championship.",
+          "url": "https://en.wikipedia.org/wiki/Ranjitsinhji",
+          "rev": 1388468940,
+          "quote": "The Ranji Trophy is India's national championship in first-class cricket and is contested by 38 teams representing several cities and states."
+        },
+        {
+          "field": "q",
+          "claim": "India's first-class championship was named in Ranjitsinhji's honour.",
+          "url": "https://en.wikipedia.org/wiki/Ranjitsinhji",
+          "rev": 1388468940,
+          "quote": "The annual first-class championship of India, the Ranji Trophy, was named in his honour by Bhupinder Singh of Patiala"
+        },
+        {
+          "field": "q",
+          "claim": "He played 15 Test matches for England.",
+          "url": "https://en.wikipedia.org/wiki/Ranjitsinhji",
+          "rev": 1388468940,
+          "quote": "he played for Cambridge University, Sussex, London County and, in 15 Test matches, for England"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: 15 Tests for England.",
+          "url": "https://indianexpress.com/article/explained/ranjitsinhji-birth-anniversary-ranji-trophy-cricket-explained-5983703/",
+          "quote": "He played 15 Test matches for England between 1896 and 1902."
+        },
+        {
+          "field": "a",
+          "claim": "The Ranji Trophy is named after Ranjitsinhji.",
+          "url": "https://indianexpress.com/article/explained/ranjitsinhji-birth-anniversary-ranji-trophy-cricket-explained-5983703/",
+          "quote": "The Ranji Trophy is named after him and was started by the Board of Control for Cricket in India (BCCI) in 1934 after his death in 1933."
+        },
+        {
+          "field": "a",
+          "claim": "Second source: the championship was named after Ranjitsinhji, popularly known as Ranji.",
+          "url": "https://www.theweek.in/news/sports/2019/02/05/ranji-trophy-85-years-and-counting.html",
+          "quote": "suggested that it be named after the legendary Sir Ranjitsinhji Vibhaji Jadeja, Maharaja of Nawanagar, popularly known as ‘Ranji’"
+        },
+        {
+          "field": "hint",
+          "claim": "He later ruled the princely state of Nawanagar, now Jamnagar.",
+          "url": "https://en.wikipedia.org/wiki/Ranjitsinhji",
+          "rev": 1388468940,
+          "quote": "who later became ruler of his native Indian princely state of Nawanagar, (present day Jamnagar)"
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: he ruled Nawanagar.",
+          "url": "https://indianexpress.com/article/explained/ranjitsinhji-birth-anniversary-ranji-trophy-cricket-explained-5983703/",
+          "quote": "Ranjitsinhji was also the ruler of the Nawanagar princely state in Gujarat, where he embarked upon progressive reforms."
+        },
+        {
+          "field": "note",
+          "claim": "The championship began in 1934-35.",
+          "url": "https://en.wikipedia.org/wiki/Ranji_Trophy",
+          "rev": 1389664275,
+          "quote": "The championship was first organised in 1934–35"
+        },
+        {
+          "field": "note",
+          "claim": "Its first match was played in November 1934.",
+          "url": "https://en.wikipedia.org/wiki/Ranji_Trophy",
+          "rev": 1389664275,
+          "quote": "The first match of the competition was held on 4 November 1934 between Madras and Mysore"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: the BCCI started the tournament in 1934.",
+          "url": "https://indianexpress.com/article/explained/ranjitsinhji-birth-anniversary-ranji-trophy-cricket-explained-5983703/",
+          "quote": "The Ranji Trophy is named after him and was started by the Board of Control for Cricket in India (BCCI) in 1934 after his death in 1933."
+        },
+        {
+          "field": "note",
+          "claim": "Third source: the championship was proposed and set up at a BCCI meeting in July 1934.",
+          "url": "https://www.theweek.in/news/sports/2019/02/05/ranji-trophy-85-years-and-counting.html",
+          "quote": "He proposed the idea for a national cricket championship, along with a drawing of the trophy—a Grecian urn that is in use to this day—at a meeting of the BCCI held in Shimla in July 1934."
+        },
+        {
+          "field": "note",
+          "claim": "It was first named the Cricket Championship of India.",
+          "url": "https://en.wikipedia.org/wiki/Ranji_Trophy",
+          "rev": 1389664275,
+          "quote": "When the tournament was founded, it was named as the \"Cricket Championship of India\"."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: it was initially named the Cricket Championship of India.",
+          "url": "https://www.theweek.in/news/sports/2019/02/05/ranji-trophy-85-years-and-counting.html",
+          "quote": "Initially named The Cricket Championship of India"
+        },
+        {
+          "field": "note",
+          "claim": "Bhupinder Singh, the Maharaja of Patiala, paid for the trophy and suggested naming it after Ranjitsinhji.",
+          "url": "https://en.wikipedia.org/wiki/Ranji_Trophy",
+          "rev": 1389664275,
+          "quote": "Bhupinder Singh, the Maharaja of Patiala, donated the trophy for the tournament, and suggested that it be named after Ranjitsinhji, the first Indian to play international cricket."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: the Maharaja of Patiala financed the trophy and suggested naming it after Ranjitsinhji.",
+          "url": "https://www.theweek.in/news/sports/2019/02/05/ranji-trophy-85-years-and-counting.html",
+          "quote": "the then Maharaja of Patiala, Bhupendra Singh, promptly agreed to finance the trophy and suggested that it be named after the legendary Sir Ranjitsinhji Vibhaji Jadeja"
+        },
+        {
+          "field": "note",
+          "claim": "Third source: Bhupinder Singh of Patiala donated the trophy.",
+          "url": "https://en.wikipedia.org/wiki/Ranjitsinhji",
+          "rev": 1388468940,
+          "quote": "The trophy was donated by Maharaja Bhupinder Singh of Patiala, who also inaugurated the competition."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "1e4c03b069ecc1e9"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "cri-0007",
+      "cat": "cricket",
+      "tier": 4,
+      "format": "qa",
+      "q": "Who captained India in their first-ever Test match, against England at Lord's in 1932?",
+      "a": "C. K. Nayudu",
+      "alt": [
+        "CK Nayudu",
+        "C.K. Nayudu",
+        "Cottari Kanakaiya Nayudu",
+        "Colonel Nayudu"
+      ],
+      "options": [],
+      "hint": "He was known as 'the Colonel', an honour from the Holkar State army.",
+      "note": "He got the job only after the tour's captain and vice-captain both pulled out of the Test; he then top-scored with 40 in the first innings.",
+      "subjects": [
+        "wd:Q3519856"
+      ],
+      "angle": "first Test captain",
+      "time": {
+        "kind": "stable",
+        "why": "A 1932 first; it cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Nayudu led India in their first-ever Test, on the 1932 England tour.",
+          "url": "https://en.wikipedia.org/wiki/C._K._Nayudu",
+          "rev": 1388712765,
+          "quote": "Nayudu led India in their first-ever Test match in the 1932 England tour."
+        },
+        {
+          "field": "q",
+          "claim": "India's first Test series was on a 1932 tour of England.",
+          "url": "https://en.wikipedia.org/wiki/C._K._Nayudu",
+          "rev": 1388712765,
+          "quote": "India gained Test status in 1931 and a national team representing India was set to tour England in 1932 as part of their first Test series."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: the Test was at Lord's in 1932.",
+          "url": "https://indianexpress.com/photos/sports-gallery/colonel-ck-naydu-team-indias-first-test-cricket-captain-8472760/",
+          "quote": "That was at Lord's in 1932 when, despite a painful hand injury received when fielding, Nayudu made top score, 40, in the first innings."
+        },
+        {
+          "field": "q",
+          "claim": "Third source: India's Test debut was at Lord's.",
+          "url": "https://sportstar.thehindu.com/magazine/memorable-debut/article29702607.ece",
+          "quote": "India made its Test debut 75 years ago at Lord's."
+        },
+        {
+          "field": "a",
+          "claim": "Nayudu was India's first Test captain.",
+          "url": "https://en.wikipedia.org/wiki/C._K._Nayudu",
+          "rev": 1388712765,
+          "quote": "Thus, Nayudu became the first ever captain of the Indian national team in Test cricket."
+        },
+        {
+          "field": "a",
+          "claim": "Second source: first captain of India in Test matches.",
+          "url": "https://indianexpress.com/photos/sports-gallery/colonel-ck-naydu-team-indias-first-test-cricket-captain-8472760/",
+          "quote": "Cottari Kanakaiya Nayudu, also known as CK, was the first captain of the Indian cricket team in Test matches."
+        },
+        {
+          "field": "hint",
+          "claim": "The Holkar ruler conferred on him the honour of Colonel in his army.",
+          "url": "https://indianexpress.com/photos/sports-gallery/colonel-ck-naydu-team-indias-first-test-cricket-captain-8472760/",
+          "quote": "In 1923, the ruler of Holkar invited him to Indore and made him a captain in his army, conferring on him the honour of a Colonel in Holkar's Army."
+        },
+        {
+          "field": "hint",
+          "claim": "He was called 'the Colonel'.",
+          "url": "https://www.thehindu.com/sport/cricket/ck-nayudu-indian-crickets-original-colossus/article5571881.ece",
+          "quote": "I am sure the Colonel, as he was called, had a role to play in my selection for India’s 1954-55 tour of Pakistan."
+        },
+        {
+          "field": "note",
+          "claim": "The tour captain, the Maharaja of Porbandar, gave up the captaincy, and the Prince of Limbdi, who took it over, was injured on the eve of the Test.",
+          "url": "https://en.wikipedia.org/wiki/C._K._Nayudu",
+          "rev": 1388712765,
+          "quote": "Maharaja of Porbander relinquished captaincy on the English tour and it was passed on to Prince of Limbdi, who was injured on the eve of the first Test."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: the tour's captain and vice-captain both pulled out of the Test.",
+          "url": "https://sportstar.thehindu.com/magazine/memorable-debut/article29702607.ece",
+          "quote": "who were captain and vice-captain on the tour — pulled out of the Test for various reasons"
+        },
+        {
+          "field": "note",
+          "claim": "He top-scored with 40 in the first innings.",
+          "url": "https://sportstar.thehindu.com/magazine/memorable-debut/article29702607.ece",
+          "quote": "Nayudu made 40, the top score in the first essay, though he was troubled by injury."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: top score of 40 in the first innings.",
+          "url": "https://indianexpress.com/photos/sports-gallery/colonel-ck-naydu-team-indias-first-test-cricket-captain-8472760/",
+          "quote": "That was at Lord's in 1932 when, despite a painful hand injury received when fielding, Nayudu made top score, 40, in the first innings."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "b98116ff3cdc6a9c"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "cri-0008",
+      "cat": "cricket",
+      "tier": 5,
+      "format": "qa",
+      "q": "In 2023, which former India women's captain entered the ICC Hall of Fame alongside Virender Sehwag?",
+      "a": "Diana Edulji",
+      "alt": [
+        "Edulji"
+      ],
+      "options": [],
+      "hint": "She was a left-arm spinner who played for Railways.",
+      "note": "Sri Lanka's Aravinda de Silva was inducted at the same time. Edulji also worked with Western Railways to create jobs for women cricketers.",
+      "subjects": [
+        "wd:Q3521115",
+        "wd:Q3146533"
+      ],
+      "angle": "honour (ICC Hall of Fame)",
+      "time": {
+        "kind": "stable",
+        "why": "A 2023 induction; the year is in the question."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Edulji was inducted into the ICC Hall of Fame in 2023.",
+          "url": "https://en.wikipedia.org/wiki/Diana_Edulji",
+          "rev": 1388950960,
+          "quote": "In 2023, she was inducted into the ICC Cricket Hall of Fame."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: inducted in the ICC Hall of Fame 2023.",
+          "url": "https://www.thehindu.com/sport/cricket/indias-virender-sehwag-diana-edulji-and-sri-lankas-aravind-dsilva-enter-iccs-hall-of-fame/article67528110.ece",
+          "quote": "I would like to thank the ICC and the Jury for having selected me to be inducted in the ICC Hall Of Fame 2023"
+        },
+        {
+          "field": "q",
+          "claim": "She was inducted with Virender Sehwag and is a former India women's Test captain.",
+          "url": "https://www.thehindu.com/sport/cricket/indias-virender-sehwag-diana-edulji-and-sri-lankas-aravind-dsilva-enter-iccs-hall-of-fame/article67528110.ece",
+          "quote": "legendary opener Virender Sehwag, former Indian Women Test skipper Diana Edulji and Sri Lanka's iconic star Aravinda de Silva are the latest inductees to be added to the ICC Cricket Hall of Fame"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: Sehwag was inducted into the ICC Hall of Fame in 2023.",
+          "url": "https://en.wikipedia.org/wiki/Virender_Sehwag",
+          "rev": 1389331598,
+          "quote": "In 2023, he was inducted into ICC Cricket Hall of Fame."
+        },
+        {
+          "field": "q",
+          "claim": "Third source (Mint, 13 Nov 2023): the ICC named Sehwag and Edulji as new Hall of Fame inductees together.",
+          "url": "https://www.livemint.com/sports/cricket-news/icc-hall-of-fame-virender-sehwag-diana-edulji-and-sri-lankan-de-silva-become-latest-inductees-11699860288506.html",
+          "quote": "The ICC has announced three new inductees into its Cricket Hall of Fame: Virender Sehwag, Diana Edulji, and Aravinda de Silva."
+        },
+        {
+          "field": "q",
+          "claim": "She captained India.",
+          "url": "https://en.wikipedia.org/wiki/Diana_Edulji",
+          "rev": 1388950960,
+          "quote": "In 1978 she was made the captain of the team."
+        },
+        {
+          "field": "a",
+          "claim": "Sehwag and Edulji entered the Hall of Fame together.",
+          "url": "https://www.thehindu.com/sport/cricket/indias-virender-sehwag-diana-edulji-and-sri-lankas-aravind-dsilva-enter-iccs-hall-of-fame/article67528110.ece",
+          "quote": "India's Virender Sehwag, Diana Edulji and Sri Lanka's Aravind D'Silva enter ICC's Hall of Fame"
+        },
+        {
+          "field": "hint",
+          "claim": "She was a slow left-arm bowler who played for Railways.",
+          "url": "https://en.wikipedia.org/wiki/Diana_Edulji",
+          "rev": 1388950960,
+          "quote": "Diana went on to play for the Railways and then the Indian national cricket team where she was a successful slow left-arm orthodox bowler."
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: left-arm spinner and Railways stalwart.",
+          "url": "https://www.thehindu.com/sport/cricket/in-pictures-parsi-cricketers-who-have-played-for-india/article34519324.ece",
+          "quote": "A left-arm spinner, Edulji was also a stalwart for Railways."
+        },
+        {
+          "field": "note",
+          "claim": "Aravinda de Silva was inducted at the same time.",
+          "url": "https://www.thehindu.com/sport/cricket/indias-virender-sehwag-diana-edulji-and-sri-lankas-aravind-dsilva-enter-iccs-hall-of-fame/article67528110.ece",
+          "quote": "legendary opener Virender Sehwag, former Indian Women Test skipper Diana Edulji and Sri Lanka's iconic star Aravinda de Silva are the latest inductees to be added to the ICC Cricket Hall of Fame"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: de Silva was inducted into the ICC Hall of Fame in 2023.",
+          "url": "https://en.wikipedia.org/wiki/Aravinda_de_Silva",
+          "rev": 1388115235,
+          "quote": "He was inducted into ICC Cricket Hall of Fame in 2023."
+        },
+        {
+          "field": "note",
+          "claim": "Third source (Mint, 13 Nov 2023): de Silva was announced in the same group as Sehwag and Edulji.",
+          "url": "https://www.livemint.com/sports/cricket-news/icc-hall-of-fame-virender-sehwag-diana-edulji-and-sri-lankan-de-silva-become-latest-inductees-11699860288506.html",
+          "quote": "The ICC has announced three new inductees into its Cricket Hall of Fame: Virender Sehwag, Diana Edulji, and Aravinda de Silva."
+        },
+        {
+          "field": "note",
+          "claim": "She worked with Western Railways to create jobs for women cricketers.",
+          "url": "https://www.thehindu.com/sport/cricket/indias-virender-sehwag-diana-edulji-and-sri-lankas-aravind-dsilva-enter-iccs-hall-of-fame/article67528110.ece",
+          "quote": "Edulji took up the role of administrator with Western Railways and worked hard to create opportunities for employment for women cricketers."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "454d2578be207d76"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    }
+  ]
+}

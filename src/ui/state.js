@@ -60,10 +60,6 @@ export function totalQuestions() {
   return state.data ? state.data.catalog.total || 0 : 0;
 }
 
-export function isPreview() {
-  return !state.data || state.data.catalog.preview === true;
-}
-
 export function indexData(boot) {
   const catById = {};
   for (const c of boot.categories) catById[c.id] = c;

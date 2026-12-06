@@ -1,0 +1,14 @@
+{
+  "about": "Fingerprints of rejected candidates (no text), so later runs do not retry them.",
+  "entries": [
+    {
+      "fp": "131f1fbd0d1548",
+      "cat": "festivals-india",
+      "run": "2026-12-05-calibration",
+      "codes": [
+        "fact-unsupported",
+        "ambiguous-or-wrong"
+      ]
+    }
+  ]
+}

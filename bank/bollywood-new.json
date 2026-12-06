@@ -1,0 +1,1026 @@
+{
+  "category": "bollywood-new",
+  "next": 11,
+  "questions": [
+    {
+      "id": "bnw-0001",
+      "cat": "bollywood-new",
+      "tier": 1,
+      "format": "qa",
+      "q": "Who stars as Rocky, the son of a wealthy Punjabi sweets family, in Rocky Aur Rani Kii Prem Kahaani?",
+      "a": "Ranveer Singh",
+      "alt": [
+        "Ranveer"
+      ],
+      "options": [],
+      "hint": "He played the cricketer Kapil Dev in the film 83.",
+      "note": "Karan Johar directed the film, which reached cinemas on 28 July 2023.",
+      "subjects": [
+        "wd:Q108392396",
+        "wd:Q902879"
+      ],
+      "angle": "actor (lead role)",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Casting, director and release date of a released film cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Rocky's family, the Randhawas, are a wealthy Punjabi family that runs a sweets business",
+          "url": "https://en.wikipedia.org/wiki/Rocky_Aur_Rani_Kii_Prem_Kahaani",
+          "rev": 1388059495,
+          "quote": "The Randhawas are a wealthy Punjabi family who run a successful confectionery business named Dhanlakshmi Sweets"
+        },
+        {
+          "field": "q",
+          "claim": "Rocky is a son of the Randhawa household",
+          "url": "https://en.wikipedia.org/wiki/Rocky_Aur_Rani_Kii_Prem_Kahaani",
+          "rev": 1388059495,
+          "quote": "Tijori's family includes his submissive wife Punam and their children, Rocky and Gayatri."
+        },
+        {
+          "field": "a",
+          "claim": "Ranveer Singh plays one of the two title roles",
+          "url": "https://en.wikipedia.org/wiki/Rocky_Aur_Rani_Kii_Prem_Kahaani",
+          "rev": 1388059495,
+          "quote": "The announcement confirmed Ranveer Singh and Alia Bhatt in the titular roles"
+        },
+        {
+          "field": "a",
+          "claim": "Ranveer Singh plays Rocky Randhawa",
+          "url": "https://www.bollywoodhungama.com/movie/rocky-aur-rani-ki-prem-kahani/critic-review/rocky-aur-rani-ki-prem-kahani-movie-review/rocky-aur-rani-kii-prem-kahaani-is-a-well-packaged-entertainer/",
+          "quote": "Rocky Randhawa [Ranveer Singh] and Rani Chatterjee [Alia Bhatt] are drawn towards each other"
+        },
+        {
+          "field": "hint",
+          "claim": "Ranveer Singh played cricketer Kapil Dev in the film 83",
+          "url": "https://en.wikipedia.org/wiki/Ranveer_Singh",
+          "rev": 1389038093,
+          "quote": "Singh then portrayed cricketer Kapil Dev in Kabir Khan's 83, a sports film based on the 1983 Cricket World Cup."
+        },
+        {
+          "field": "note",
+          "claim": "Karan Johar directed the film",
+          "url": "https://en.wikipedia.org/wiki/Rocky_Aur_Rani_Kii_Prem_Kahaani",
+          "rev": 1388059495,
+          "quote": "is a 2023 Indian Hindi-language romantic comedy film directed by Karan Johar"
+        },
+        {
+          "field": "note",
+          "claim": "Theatrical release on 28 July 2023 (source 1)",
+          "url": "https://en.wikipedia.org/wiki/Rocky_Aur_Rani_Kii_Prem_Kahaani",
+          "rev": 1388059495,
+          "quote": "The film was ultimately released theatrically on 28 July 2023."
+        },
+        {
+          "field": "note",
+          "claim": "Release date 28 July 2023 (source 2)",
+          "url": "https://www.bollywoodhungama.com/movie/rocky-aur-rani-ki-prem-kahani/",
+          "quote": "Rocky Aur Rani Kii Prem Kahaani Release Date (28 July 2023)"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "665cadbda6764e53"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "bnw-0002",
+      "cat": "bollywood-new",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which singer's voice carries 'Tum Hi Ho' from Aashiqui 2 and 'Channa Mereya' from Ae Dil Hai Mushkil?",
+      "a": "Arijit Singh",
+      "alt": [
+        "Arijit"
+      ],
+      "options": [],
+      "hint": "He was born in Jiaganj, West Bengal.",
+      "note": "He later won a National Film Award for singing 'Kesariya' in Brahmastra.",
+      "subjects": [
+        "wd:Q4790608",
+        "wd:Q15322556",
+        "wd:Q29349996"
+      ],
+      "angle": "playback singer",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Song credits and a 2024 award are settled past facts."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Tum Hi Ho is a song from Aashiqui 2",
+          "url": "https://en.wikipedia.org/wiki/Tum_Hi_Ho",
+          "rev": 1388304331,
+          "quote": "is an Indian Hindi-language romantic song from the 2013 Indian film Aashiqui 2, sung by Arijit Singh"
+        },
+        {
+          "field": "a",
+          "claim": "Arijit Singh sang Tum Hi Ho",
+          "url": "https://en.wikipedia.org/wiki/Tum_Hi_Ho",
+          "rev": 1388304331,
+          "quote": "is an Indian Hindi-language romantic song from the 2013 Indian film Aashiqui 2, sung by Arijit Singh"
+        },
+        {
+          "field": "q",
+          "claim": "Channa Mereya is a song from Ae Dil Hai Mushkil",
+          "url": "https://en.wikipedia.org/wiki/Channa_Mereya",
+          "rev": 1378913947,
+          "quote": "is a Bollywood song from the film Ae Dil Hai Mushkil"
+        },
+        {
+          "field": "a",
+          "claim": "Arijit Singh sang Channa Mereya",
+          "url": "https://en.wikipedia.org/wiki/Channa_Mereya",
+          "rev": 1378913947,
+          "quote": "The song is penned by Amitabh Bhattacharya, composed by Pritam and sung by Arijit Singh."
+        },
+        {
+          "field": "hint",
+          "claim": "He was born in Jiaganj, West Bengal",
+          "url": "https://en.wikipedia.org/wiki/Arijit_Singh",
+          "rev": 1388545584,
+          "quote": "Arijit Singh was born on 25 April 1987 in Jiaganj, West Bengal, India"
+        },
+        {
+          "field": "note",
+          "claim": "He won a National Film Award for Kesariya from Brahmastra (source 1)",
+          "url": "https://en.wikipedia.org/wiki/Arijit_Singh",
+          "rev": 1388545584,
+          "quote": "these being for \"Binte Dil\" (Padmaavat) at the 66th National Film Awards in 2019 and \"Kesariya\" (Brahmāstra: Part One – Shiva) at the 70th National Film Awards in 2024"
+        },
+        {
+          "field": "note",
+          "claim": "He won the National Award for playback singing for Brahmastra (source 2)",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/70th-national-film-awards-announcement-live-updates-when-and-where-to-watch-best-actor-12th-fail-vikrant-massey-101723795445961.html",
+          "quote": "70th National Film Awards announcement live updates: Arijit Singh won Best Playback Singer for Brahmastra."
+        },
+        {
+          "field": "note",
+          "claim": "Kesariya is a song from Brahmastra",
+          "url": "https://en.wikipedia.org/wiki/Kesariya_(song)",
+          "rev": 1389425575,
+          "quote": "was featured on the soundtrack album of the 2022 Indian film Brahmāstra: Part One – Shiva"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "62743c317f0e85d4"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "bnw-0003",
+      "cat": "bollywood-new",
+      "tier": 2,
+      "format": "qa",
+      "q": "In the Hindi film Mimi, a stage dancer in Rajasthan agrees to carry a baby for an American couple. Who plays her?",
+      "a": "Kriti Sanon",
+      "alt": [
+        "Kriti"
+      ],
+      "options": [],
+      "hint": "She starred opposite Tiger Shroff in Heropanti.",
+      "note": "The role won her the National Film Award for Best Actress, which she shared with Alia Bhatt.",
+      "subjects": [
+        "wd:Q85785582",
+        "wd:Q16233540"
+      ],
+      "angle": "actor (title role)",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Casting and an award given at the 69th National Film Awards cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Mimi is a Hindi-language film (another 2021 film shares the title, so the language is named)",
+          "url": "https://en.wikipedia.org/wiki/Mimi_(2021_Hindi_film)",
+          "rev": 1385327984,
+          "quote": "Mimi is a 2021 Indian Hindi-language comedy drama film directed by Laxman Utekar"
+        },
+        {
+          "field": "q",
+          "claim": "The heroine is a stage dancer in Rajasthan",
+          "url": "https://en.wikipedia.org/wiki/Mimi_(2021_Hindi_film)",
+          "rev": 1385327984,
+          "quote": "Mimi Rathore, a stage dancer in Rajasthan, is hoping to make it big as an actress in Bollywood."
+        },
+        {
+          "field": "q",
+          "claim": "An American couple is looking for a surrogate mother",
+          "url": "https://en.wikipedia.org/wiki/Mimi_(2021_Hindi_film)",
+          "rev": 1385327984,
+          "quote": "He introduces Mimi to an American couple, John and Summer, who are looking for a surrogate mother."
+        },
+        {
+          "field": "a",
+          "claim": "Kriti Sanon plays Mimi, the surrogate mother",
+          "url": "https://en.wikipedia.org/wiki/Mimi_(2021_Hindi_film)",
+          "rev": 1385327984,
+          "quote": "it stars Kriti Sanon as the eponymous lead who opts to be a surrogate mother for a foreign couple."
+        },
+        {
+          "field": "hint",
+          "claim": "Kriti Sanon starred opposite Tiger Shroff in Heropanti",
+          "url": "https://en.wikipedia.org/wiki/Kriti_Sanon",
+          "rev": 1388823072,
+          "quote": "Sanon was signed on for Heropanti, a Hindi action film opposite newcomer Tiger Shroff"
+        },
+        {
+          "field": "note",
+          "claim": "She won the National Film Award for Best Actress, shared with Alia Bhatt (source 1)",
+          "url": "https://en.wikipedia.org/wiki/Kriti_Sanon",
+          "rev": 1388823072,
+          "quote": "the National Film Award for Best Actress (shared with Alia Bhatt for Gangubai Kathiawadi)"
+        },
+        {
+          "field": "note",
+          "claim": "Best Actress at the 69th National Film Awards went to Alia Bhatt and Kriti Sanon for Mimi (source 2)",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/69th-national-film-awards-2023-winners-list-8907028/",
+          "quote": "Best Actress: Alia Bhatt, Gangubai Kathiawadi and Kriti Sanon, Mimi"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "336cf0097088d38b"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "bnw-0004",
+      "cat": "bollywood-new",
+      "tier": 2,
+      "format": "qa",
+      "q": "In Meghna Gulzar's biopic Sam Bahadur, who takes on the role of army chief Sam Manekshaw?",
+      "a": "Vicky Kaushal",
+      "alt": [
+        "Vicky"
+      ],
+      "options": [],
+      "hint": "He also played Udham Singh in the biopic Sardar Udham.",
+      "note": "The film reached cinemas on 1 December 2023. Its title is Manekshaw's nickname, meaning Sam the Brave.",
+      "subjects": [
+        "wd:Q117279779",
+        "wd:Q21063646",
+        "wd:Q558194"
+      ],
+      "angle": "actor (biopic role)",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Casting and release date of a released film are fixed."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Meghna Gulzar directed Sam Bahadur",
+          "url": "https://en.wikipedia.org/wiki/Sam_Bahadur_(film)",
+          "rev": 1389595758,
+          "quote": "It is directed by Meghna Gulzar who co-wrote the film with Bhavani Iyer and Shantanu Srivastava."
+        },
+        {
+          "field": "q",
+          "claim": "Sam Bahadur is a biopic of Sam Manekshaw",
+          "url": "https://en.wikipedia.org/wiki/Sam_Bahadur_(film)",
+          "rev": 1389595758,
+          "quote": "biographical war drama film based on the life of India's first field marshal, Sam Manekshaw"
+        },
+        {
+          "field": "q",
+          "claim": "Manekshaw was India's army chief",
+          "url": "https://en.wikipedia.org/wiki/Sam_Manekshaw",
+          "rev": 1387750748,
+          "quote": "was an Indian Army general officer who was the Chief of the army staff during the India–Pakistan war of 1971"
+        },
+        {
+          "field": "a",
+          "claim": "Vicky Kaushal plays the title role",
+          "url": "https://en.wikipedia.org/wiki/Sam_Bahadur_(film)",
+          "rev": 1389595758,
+          "quote": "It stars Vicky Kaushal in the title role"
+        },
+        {
+          "field": "a",
+          "claim": "Vicky Kaushal played Manekshaw in Sam Bahadur",
+          "url": "https://en.wikipedia.org/wiki/Sam_Manekshaw",
+          "rev": 1387750748,
+          "quote": "Vicky Kaushal played the role of Manekshaw in the 2023 biopic Sam Bahadur."
+        },
+        {
+          "field": "hint",
+          "claim": "Vicky Kaushal played Udham Singh in Sardar Udham",
+          "url": "https://en.wikipedia.org/wiki/Vicky_Kaushal",
+          "rev": 1387767340,
+          "quote": "He earned further praise for his portrayal of Udham Singh in the biopic Sardar Udham (2021)"
+        },
+        {
+          "field": "note",
+          "claim": "Released on 1 December 2023 (source 1)",
+          "url": "https://en.wikipedia.org/wiki/Sam_Bahadur_(film)",
+          "rev": 1389595758,
+          "quote": "Sam Bahadur was released on 1 December 2023 and received mixed reviews from critics."
+        },
+        {
+          "field": "note",
+          "claim": "Released on 1 December 2023 (source 2)",
+          "url": "https://www.bollywoodhungama.com/movie/sam-bahadur/",
+          "quote": "Sam Bahadur Release Date (01 December 2023)"
+        },
+        {
+          "field": "note",
+          "claim": "Sam Bahadur was Manekshaw's nickname, Bahadur meaning the Brave",
+          "url": "https://en.wikipedia.org/wiki/Sam_Manekshaw",
+          "rev": 1387750748,
+          "quote": "nicknamed as Sam Bahadur (\"the Brave\")"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "4b13dc79655dd9a6"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "bnw-0005",
+      "cat": "bollywood-new",
+      "tier": 3,
+      "format": "plot",
+      "q": "A Pune pianist pretends to be blind to sharpen his music. Hired to play at a retired actor's flat, he finds the actor's body and must keep up the act while the actor's wife and a police inspector clean up the scene. Name this thriller.",
+      "a": "Andhadhun",
+      "alt": [
+        "AndhaDhun",
+        "Andha Dhun"
+      ],
+      "options": [],
+      "hint": "Tabu plays the retired actor's wife.",
+      "note": "Released in 2018, it won the National Film Award for Best Feature Film in Hindi.",
+      "subjects": [
+        "wd:Q44612834"
+      ],
+      "angle": "plot",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Plot, release year and an award given at the 66th National Film Awards are fixed."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "A Pune pianist fakes blindness to sharpen his music",
+          "url": "https://en.wikipedia.org/wiki/Andhadhun",
+          "rev": 1389125442,
+          "quote": "Akash Saraf is a Pune-based pianist who feigns visual impairment as an artistic experiment to refine his musical focus."
+        },
+        {
+          "field": "q",
+          "claim": "A retired actor hires him to play at his apartment",
+          "url": "https://en.wikipedia.org/wiki/Andhadhun",
+          "rev": 1389125442,
+          "quote": "Pramod Sinha, a wealthy, retired actor, notices Akash's skill and hires him for a private performance at his apartment"
+        },
+        {
+          "field": "q",
+          "claim": "He finds the actor's body",
+          "url": "https://en.wikipedia.org/wiki/Andhadhun",
+          "rev": 1389125442,
+          "quote": "Upon entering, Akash immediately discovers Pramod's corpse on the floor."
+        },
+        {
+          "field": "q",
+          "claim": "He keeps pretending to be blind",
+          "url": "https://en.wikipedia.org/wiki/Andhadhun",
+          "rev": 1389125442,
+          "quote": "Forced to maintain his facade of blindness to protect his life, Akash continues to play the piano while feigning absolute ignorance."
+        },
+        {
+          "field": "q",
+          "claim": "The wife and a police inspector clean up the crime scene",
+          "url": "https://en.wikipedia.org/wiki/Andhadhun",
+          "rev": 1389125442,
+          "quote": "He watches as Simi and her hidden paramour—Manohar, a muscular police inspector—clean the crime scene and stuff the body into a suitcase."
+        },
+        {
+          "field": "a",
+          "claim": "This is the story of Andhadhun",
+          "url": "https://en.wikipedia.org/wiki/Andhadhun",
+          "rev": 1389125442,
+          "quote": "The film tells the story of a blind piano player who unwittingly becomes embroiled in the murder of a retired actor."
+        },
+        {
+          "field": "hint",
+          "claim": "Tabu plays Simi",
+          "url": "https://en.wikipedia.org/wiki/Andhadhun",
+          "rev": 1389125442,
+          "quote": "Tabu was Raghavan's first choice for Simi."
+        },
+        {
+          "field": "hint",
+          "claim": "Simi is the retired actor's wife",
+          "url": "https://en.wikipedia.org/wiki/Andhadhun",
+          "rev": 1389125442,
+          "quote": "When Akash arrives at the residence, Pramod's wife, Simi, reluctantly lets him in"
+        },
+        {
+          "field": "note",
+          "claim": "Released in Indian cinemas in 2018 (source 1)",
+          "url": "https://en.wikipedia.org/wiki/Andhadhun",
+          "rev": 1389125442,
+          "quote": "Andhadhun was released by Viacom18 Motion Pictures theatrically in India on 5 October 2018 to widespread critical acclaim."
+        },
+        {
+          "field": "note",
+          "claim": "Released in 2018 (source 2)",
+          "url": "https://www.bollywoodhungama.com/movie/andhadhun/",
+          "quote": "AndhaDhun Release Date (05 October 2018)"
+        },
+        {
+          "field": "note",
+          "claim": "Won the National Film Award for Best Feature Film in Hindi (source 1)",
+          "url": "https://en.wikipedia.org/wiki/Andhadhun",
+          "rev": 1389125442,
+          "quote": "It also won three National Film Awards: Best Feature Film in Hindi, Best Actor for Khurrana, and Best Screenplay."
+        },
+        {
+          "field": "note",
+          "claim": "Won Best Hindi Film at the National Film Awards (source 2)",
+          "url": "https://www.thehindu.com/entertainment/movies/national-film-awards-2019-the-full-list-of-winners/article61585143.ece",
+          "quote": "Best Hindi Film:Andhadhun"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "b80364c8e5aa9314"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "bnw-0006",
+      "cat": "bollywood-new",
+      "tier": 3,
+      "format": "qa",
+      "q": "Janhvi Kapoor's first film as an actress, opposite Ishaan Khatter, came out in 2018. Name it.",
+      "a": "Dhadak",
+      "alt": [],
+      "options": [],
+      "hint": "It is the Hindi remake of the Marathi hit Sairat.",
+      "note": "Shashank Khaitan wrote and directed it for Dharma Productions.",
+      "subjects": [
+        "wd:Q43302540",
+        "wd:Q22290570"
+      ],
+      "angle": "debut film",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A debut film and its release year are fixed past facts."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Janhvi Kapoor made her acting debut in 2018 with Dhadak, co-starring Ishaan Khatter (debut, source 1)",
+          "url": "https://en.wikipedia.org/wiki/Janhvi_Kapoor",
+          "rev": 1389206956,
+          "quote": "Kapoor made her acting debut in 2018 with the Shashank Khaitan-directed romance Dhadak, co-starring Ishaan Khatter and produced under Karan Johar's studio Dharma Productions."
+        },
+        {
+          "field": "a",
+          "claim": "Dhadak was Janhvi Kapoor's Bollywood debut (source 2)",
+          "url": "https://www.bollywoodhungama.com/movie/Dhadak/",
+          "quote": "3 Years of Dhadak: Janhvi Kapoor and Ishaan Khatter celebrate their Bollywood debut with unseen BTS pictures"
+        },
+        {
+          "field": "q",
+          "claim": "Dhadak was released in 2018 (source 1)",
+          "url": "https://en.wikipedia.org/wiki/Dhadak",
+          "rev": 1384988218,
+          "quote": "the film was postponed, and was instead released on 20 July 2018"
+        },
+        {
+          "field": "q",
+          "claim": "Dhadak was released in 2018 (source 2)",
+          "url": "https://www.bollywoodhungama.com/movie/Dhadak/",
+          "quote": "Dhadak Release Date (20 July 2018)"
+        },
+        {
+          "field": "hint",
+          "claim": "Dhadak is a remake of the Marathi film Sairat",
+          "url": "https://en.wikipedia.org/wiki/Dhadak",
+          "rev": 1384988218,
+          "quote": "A remake of the 2016 Marathi language film Sairat by Nagraj Manjule"
+        },
+        {
+          "field": "hint",
+          "claim": "Sairat was a commercial hit",
+          "url": "https://en.wikipedia.org/wiki/Dhadak",
+          "rev": 1384988218,
+          "quote": "Producer Karan Johar acquired the Hindi remake rights of the 2016 Marathi language film Sairat in November that year, after the film's unexpected commercial success."
+        },
+        {
+          "field": "note",
+          "claim": "Shashank Khaitan wrote and directed it under the Dharma Productions banner",
+          "url": "https://en.wikipedia.org/wiki/Dhadak",
+          "rev": 1384988218,
+          "quote": "is a 2018 Indian Hindi-language romance film written and directed by Shashank Khaitan and jointly produced by Karan Johar, Hiroo Yash Johar and Apoorva Mehta under the Dharma Productions banner"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e6d7fbca84476029"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "bnw-0007",
+      "cat": "bollywood-new",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which writer-director made Ranbir Kapoor's films Rockstar, from 2011, and Tamasha, from 2015?",
+      "a": "Imtiaz Ali",
+      "alt": [
+        "Imtiaz"
+      ],
+      "options": [],
+      "hint": "His other films include Jab We Met and Highway.",
+      "note": "A. R. Rahman composed the music for both films, with lyrics by Irshad Kamil.",
+      "subjects": [
+        "wd:Q3149575",
+        "wd:Q3438002",
+        "wd:Q18387836"
+      ],
+      "angle": "director",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Director credits and release years of released films are fixed."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Ranbir Kapoor leads Rockstar",
+          "url": "https://en.wikipedia.org/wiki/Rockstar_(2011_film)",
+          "rev": 1389513396,
+          "quote": "Ranbir Kapoor plays the male lead of Rockstar"
+        },
+        {
+          "field": "q",
+          "claim": "Rockstar was released in 2011 (source 1)",
+          "url": "https://en.wikipedia.org/wiki/Rockstar_(2011_film)",
+          "rev": 1389513396,
+          "quote": "Rockstar was released worldwide in theatres on 11 November 2011."
+        },
+        {
+          "field": "q",
+          "claim": "Rockstar was released in 2011 (source 2)",
+          "url": "https://www.bollywoodhungama.com/movie/rockstar/",
+          "quote": "Rockstar Release Date (11 November 2011)"
+        },
+        {
+          "field": "q",
+          "claim": "Ranbir Kapoor stars in Tamasha",
+          "url": "https://en.wikipedia.org/wiki/Tamasha_(2015_film)",
+          "rev": 1389519024,
+          "quote": "It stars Ranbir Kapoor and Deepika Padukone."
+        },
+        {
+          "field": "q",
+          "claim": "Tamasha was released in 2015 (source 1; a 1952 Tamasha also exists, so the year is named)",
+          "url": "https://en.wikipedia.org/wiki/Tamasha_(2015_film)",
+          "rev": 1389519024,
+          "quote": "Tamasha was released on 27 November 2015"
+        },
+        {
+          "field": "q",
+          "claim": "Tamasha was released in 2015 (source 2)",
+          "url": "https://www.bollywoodhungama.com/movie/tamasha-2/",
+          "quote": "Tamasha Release Date (27 November 2015)"
+        },
+        {
+          "field": "a",
+          "claim": "Imtiaz Ali wrote and directed Rockstar",
+          "url": "https://en.wikipedia.org/wiki/Rockstar_(2011_film)",
+          "rev": 1389513396,
+          "quote": "Rockstar is a 2011 Indian Hindi-language musical drama film written and directed by Imtiaz Ali"
+        },
+        {
+          "field": "a",
+          "claim": "Imtiaz Ali wrote and directed Tamasha",
+          "url": "https://en.wikipedia.org/wiki/Tamasha_(2015_film)",
+          "rev": 1389519024,
+          "quote": "is a 2015 Indian Hindi-language coming-of-age romantic drama film written and directed by Imtiaz Ali"
+        },
+        {
+          "field": "hint",
+          "claim": "His films include Jab We Met and Highway",
+          "url": "https://en.wikipedia.org/wiki/Imtiaz_Ali_(director)",
+          "rev": 1388010174,
+          "quote": "He is best known for writing and directing the romantic comedies Socha Na Tha (2005), Jab We Met (2007) and Love Aaj Kal (2009), and the dramas Rockstar (2011), Highway (2014)"
+        },
+        {
+          "field": "note",
+          "claim": "A. R. Rahman composed Rockstar's music, with lyrics by Irshad Kamil",
+          "url": "https://en.wikipedia.org/wiki/Rockstar_(2011_film)",
+          "rev": 1389513396,
+          "quote": "The film's soundtrack and background score was composed by A. R. Rahman, with lyrics by Irshad Kamil."
+        },
+        {
+          "field": "note",
+          "claim": "A. R. Rahman composed Tamasha's music, with lyrics by Irshad Kamil",
+          "url": "https://en.wikipedia.org/wiki/Tamasha_(2015_film)",
+          "rev": 1389519024,
+          "quote": "The film score and soundtrack album were composed by A. R. Rahman, while the lyrics for the songs were written by Irshad Kamil."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "ac212ab97957046f"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "bnw-0008",
+      "cat": "bollywood-new",
+      "tier": 4,
+      "format": "qa",
+      "q": "Name the director of Dangal, the 2016 film in which Aamir Khan plays wrestler Mahavir Singh Phogat.",
+      "a": "Nitesh Tiwari",
+      "alt": [
+        "Nitesh"
+      ],
+      "options": [],
+      "hint": "His next film as director was the coming-of-age drama Chhichhore.",
+      "note": "Tiwari also co-wrote the script, and Aamir Khan co-produced the film.",
+      "subjects": [
+        "wd:Q20762668",
+        "wd:Q16908467"
+      ],
+      "angle": "director",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Director credit and release year of a released film are fixed."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Aamir Khan plays wrestler Mahavir Singh Phogat",
+          "url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+          "rev": 1389804617,
+          "quote": "The film stars Khan as Mahavir Singh Phogat, a pehlwani amateur wrestler"
+        },
+        {
+          "field": "q",
+          "claim": "Dangal was released in 2016 (source 1)",
+          "url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+          "rev": 1389804617,
+          "quote": "After a North American premiere on 21 December 2016, Dangal was released worldwide on 23 December"
+        },
+        {
+          "field": "q",
+          "claim": "Dangal was released in 2016 (source 2)",
+          "url": "https://www.bollywoodhungama.com/movie/dangal/",
+          "quote": "Dangal Release Date (23 December 2016)"
+        },
+        {
+          "field": "a",
+          "claim": "Nitesh Tiwari directed Dangal",
+          "url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+          "rev": 1389804617,
+          "quote": "is a 2016 Indian Hindi-language biographical sports drama film directed by Nitesh Tiwari"
+        },
+        {
+          "field": "hint",
+          "claim": "His next film as director was Chhichhore",
+          "url": "https://en.wikipedia.org/wiki/Nitesh_Tiwari",
+          "rev": 1389694822,
+          "quote": "Following this, he returned to the director's chair for the 2019 coming-of-age drama Chhichhore."
+        },
+        {
+          "field": "note",
+          "claim": "Tiwari co-wrote Dangal",
+          "url": "https://en.wikipedia.org/wiki/Nitesh_Tiwari",
+          "rev": 1389694822,
+          "quote": "Also in 2016, Tiwari scripted and directed his career-defining film Dangal, once again being joined by Gupta and Jain as writers"
+        },
+        {
+          "field": "note",
+          "claim": "Aamir Khan co-produced Dangal",
+          "url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+          "rev": 1389804617,
+          "quote": "produced by Aamir Khan, Kiran Rao, and Siddharth Roy Kapur"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "63979ef55b47ed25"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "bnw-0009",
+      "cat": "bollywood-new",
+      "tier": 5,
+      "format": "qa",
+      "q": "In Piku, a Delhi architect and her fussy father head to Kolkata by road. Name the film's director.",
+      "a": "Shoojit Sircar",
+      "alt": [
+        "Shoojit",
+        "Shoojit Sarkar"
+      ],
+      "options": [],
+      "hint": "He also directed October and Gulabo Sitabo.",
+      "note": "Released in 2015, it starred Deepika Padukone, Amitabh Bachchan and Irrfan Khan.",
+      "subjects": [
+        "wd:Q18703891",
+        "wd:Q7500450"
+      ],
+      "angle": "director",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Director credit, cast and release year of a released film are fixed."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Piku is an architect living in Delhi with her father",
+          "url": "https://en.wikipedia.org/wiki/Piku",
+          "rev": 1389729116,
+          "quote": "Piku Banerjee (Deepika Padukone) is a 30-year-old Bengali architect who resides in Chittaranjan Park, Delhi along with her 70-year-old widowed father, Bhashkor Banerjee (Amitabh Bachchan)."
+        },
+        {
+          "field": "q",
+          "claim": "They take a road trip to Kolkata; the father is fussy",
+          "url": "https://en.wikipedia.org/wiki/Piku",
+          "rev": 1389729116,
+          "quote": "During the road trip to Kolkata, the group encounters many incidents, including Rana on the verge of losing patience due to Bhashkor's fussy behaviour"
+        },
+        {
+          "field": "a",
+          "claim": "Shoojit Sircar directed Piku",
+          "url": "https://en.wikipedia.org/wiki/Piku",
+          "rev": 1389729116,
+          "quote": "Piku is a 2015 Indian Hindi-language comedy drama film directed by Shoojit Sircar"
+        },
+        {
+          "field": "hint",
+          "claim": "He directed October and Gulabo Sitabo",
+          "url": "https://en.wikipedia.org/wiki/Shoojit_Sircar",
+          "rev": 1388223900,
+          "quote": "Sircar subsequently directed and produced the coming-of-age drama October (2018) and the Amazon Prime Video's comedy Gulabo Sitabo (2020)."
+        },
+        {
+          "field": "note",
+          "claim": "Released in 2015 (source 1)",
+          "url": "https://en.wikipedia.org/wiki/Piku",
+          "rev": 1389729116,
+          "quote": "The film was released on 8 May 2015"
+        },
+        {
+          "field": "note",
+          "claim": "Released in 2015 (source 2)",
+          "url": "https://www.bollywoodhungama.com/movie/piku/",
+          "quote": "Piku Release Date (08 May 2015)"
+        },
+        {
+          "field": "note",
+          "claim": "Deepika Padukone, Amitabh Bachchan and Irrfan Khan star",
+          "url": "https://en.wikipedia.org/wiki/Piku",
+          "rev": 1389729116,
+          "quote": "The cast of Deepika Padukone, Amitabh Bachchan and Irrfan Khan was finalised in mid-2014."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "368e7398c0b1d66a"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "bnw-0010",
+      "cat": "bollywood-new",
+      "tier": 5,
+      "format": "qa",
+      "q": "Sridevi's comeback film English Vinglish and Dear Zindagi, starring Shah Rukh Khan, share which writer-director?",
+      "a": "Gauri Shinde",
+      "alt": [
+        "Gauri"
+      ],
+      "options": [],
+      "hint": "She was born and raised in Pune and made advertising films before turning to features.",
+      "note": "English Vinglish, released in 2012, was her debut as a director.",
+      "subjects": [
+        "wd:Q5527787",
+        "wd:Q3054309",
+        "wd:Q24807410"
+      ],
+      "angle": "director",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Director credits and a 2012 debut are fixed past facts."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "English Vinglish marked Sridevi's comeback",
+          "url": "https://en.wikipedia.org/wiki/Gauri_Shinde",
+          "rev": 1337145291,
+          "quote": "Shinde made her directorial debut with the highly acclaimed English Vinglish (2012), which marked the comeback of actress Sridevi."
+        },
+        {
+          "field": "q",
+          "claim": "Dear Zindagi stars Shah Rukh Khan",
+          "url": "https://en.wikipedia.org/wiki/Dear_Zindagi",
+          "rev": 1386379916,
+          "quote": "The film stars Alia Bhatt and Shah Rukh Khan"
+        },
+        {
+          "field": "a",
+          "claim": "Gauri Shinde wrote and directed English Vinglish",
+          "url": "https://en.wikipedia.org/wiki/English_Vinglish",
+          "rev": 1387441651,
+          "quote": "English Vinglish is a 2012 Indian Hindi-language comedy drama film written and directed by Gauri Shinde."
+        },
+        {
+          "field": "a",
+          "claim": "Gauri Shinde wrote and directed Dear Zindagi",
+          "url": "https://en.wikipedia.org/wiki/Dear_Zindagi",
+          "rev": 1386379916,
+          "quote": "is a 2016 Indian Hindi-language coming-of-age drama film written and directed by Gauri Shinde"
+        },
+        {
+          "field": "hint",
+          "claim": "She was born and raised in Pune",
+          "url": "https://en.wikipedia.org/wiki/Gauri_Shinde",
+          "rev": 1337145291,
+          "quote": "Gauri Shinde was born and brought up in Pune"
+        },
+        {
+          "field": "hint",
+          "claim": "She worked as an advertisement filmmaker before features",
+          "url": "https://en.wikipedia.org/wiki/English_Vinglish",
+          "rev": 1387441651,
+          "quote": "English Vinglish is the directorial debut of Gauri Shinde, who previously worked as an advertisement filmmaker."
+        },
+        {
+          "field": "note",
+          "claim": "English Vinglish was released in 2012 (source 1)",
+          "url": "https://en.wikipedia.org/wiki/English_Vinglish",
+          "rev": 1387441651,
+          "quote": "The film was released theatrically on 5 October 2012."
+        },
+        {
+          "field": "note",
+          "claim": "English Vinglish was released in 2012 (source 2)",
+          "url": "https://www.bollywoodhungama.com/movie/english-vinglish/",
+          "quote": "English Vinglish Release Date (05 October 2012)"
+        },
+        {
+          "field": "note",
+          "claim": "English Vinglish was her directorial debut (source 1)",
+          "url": "https://en.wikipedia.org/wiki/Gauri_Shinde",
+          "rev": 1337145291,
+          "quote": "Shinde made her directorial debut with the highly acclaimed English Vinglish (2012), which marked the comeback of actress Sridevi."
+        },
+        {
+          "field": "note",
+          "claim": "English Vinglish was her debut film (source 2)",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/ten-years-of-sridevi-movie-english-vinglish-gauri-shinde-8190514/",
+          "quote": "filmmaker Gauri Shinde’s debut comedy drama"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "b2ae3e38eda64412"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "cat": "cricket",
+  "count": 8,
+  "questions": [
+    {
+      "id": "cri-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Indian came in to bat at 9 for 4 against Zimbabwe at the 1983 World Cup and finished on 175 not out?",
+      "a": "Kapil Dev",
+      "alt": [
+        "Kapil",
+        "Kapil Dev Nikhanj",
+        "Kapildev Ramlal Nikhanj"
+      ],
+      "hint": "Ranveer Singh played him in the film 83.",
+      "note": "He played the innings at the Nevill Ground in Tunbridge Wells, and India won the match.",
+      "subjects": [
+        "wd:Q558189",
+        "wd:Q1139931"
+      ],
+      "added": "2026-12-05",
+      "src": "https://en.wikipedia.org/wiki/Kapil_Dev"
+    },
+    {
+      "id": "cri-0002",
+      "tier": 1,
+      "format": "qa",
+      "q": "In 2014, who broke the world record for the highest one-day international score by making 264 against Sri Lanka?",
+      "a": "Rohit Sharma",
+      "alt": [
+        "Rohit"
+      ],
+      "hint": "He is widely known as the Hitman.",
+      "note": "He made his 264 off 173 balls at Eden Gardens in Kolkata.",
+      "subjects": [
+        "wd:Q3520045"
+      ],
+      "added": "2026-12-05",
+      "src": "https://www.bbc.co.uk/sport/cricket/30038630"
+    },
+    {
+      "id": "cri-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "In 2008, which team lifted the trophy in the first-ever season of the Indian Premier League?",
+      "a": "Rajasthan Royals",
+      "alt": [
+        "RR",
+        "Rajasthan"
+      ],
+      "hint": "Shane Warne was their captain.",
+      "note": "They beat Chennai Super Kings by three wickets, getting home off the last ball of the final.",
+      "subjects": [
+        "wd:Q1209990",
+        "wd:Q379566"
+      ],
+      "added": "2026-12-05",
+      "src": "https://en.wikipedia.org/wiki/2008_Indian_Premier_League"
+    },
+    {
+      "id": "cri-0004",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which bowler has taken the most wickets for India in men's Test cricket?",
+      "a": "Anil Kumble",
+      "alt": [
+        "Kumble"
+      ],
+      "hint": "In a 1999 Test in Delhi, he took all ten Pakistan wickets in one innings.",
+      "note": "Ravichandran Ashwin is next on India's list with 537 Test wickets.",
+      "subjects": [
+        "wd:Q2849991"
+      ],
+      "added": "2026-12-05",
+      "asOf": "2026-12",
+      "recheckBy": "2027-06-05",
+      "src": "https://www.icc-cricket.com/news/retirement-shock-as-india-all-rounder-calls-time-on-international-career"
+    },
+    {
+      "id": "cri-0005",
+      "tier": 4,
+      "format": "qa",
+      "q": "At the 2019 World Cup, which Indian seamer sealed victory over Afghanistan with a hat-trick in the final over?",
+      "a": "Mohammed Shami",
+      "alt": [
+        "Shami",
+        "Mohammad Shami",
+        "Mohammed Shami Ahmed"
+      ],
+      "hint": "He was the leading wicket-taker at the 2023 World Cup.",
+      "note": "In 2019 he became the second Indian to take a World Cup hat-trick, after Chetan Sharma in 1987.",
+      "subjects": [
+        "wd:Q7487531",
+        "wd:Q476709"
+      ],
+      "added": "2026-12-05",
+      "src": "https://sportstar.thehindu.com/cricket/icc-cricket-world-cup/india-afghanistan-world-cup-2019-mohammed-shami-hat-trick/article28111954.ece"
+    },
+    {
+      "id": "cri-0006",
+      "tier": 3,
+      "format": "qa",
+      "q": "India's national first-class cricket championship is named after which cricketer, who played 15 Test matches for England?",
+      "a": "Ranjitsinhji",
+      "alt": [
+        "K. S. Ranjitsinhji",
+        "Kumar Shri Ranjitsinhji",
+        "Ranji"
+      ],
+      "hint": "He later ruled the princely state of Nawanagar, today's Jamnagar.",
+      "note": "Founded in 1934 as the Cricket Championship of India, it took Ranjitsinhji's name at the suggestion of the Maharaja of Patiala, Bhupinder Singh, who paid for the trophy.",
+      "subjects": [
+        "wd:Q2757835",
+        "wd:Q3051958"
+      ],
+      "added": "2026-12-05",
+      "src": "https://indianexpress.com/article/explained/ranjitsinhji-birth-anniversary-ranji-trophy-cricket-explained-5983703/"
+    },
+    {
+      "id": "cri-0007",
+      "tier": 4,
+      "format": "qa",
+      "q": "Who captained India in their first-ever Test match, against England at Lord's in 1932?",
+      "a": "C. K. Nayudu",
+      "alt": [
+        "CK Nayudu",
+        "C.K. Nayudu",
+        "Cottari Kanakaiya Nayudu",
+        "Colonel Nayudu"
+      ],
+      "hint": "He was known as 'the Colonel', an honour from the Holkar State army.",
+      "note": "He got the job only after the tour's captain and vice-captain both pulled out of the Test; he then top-scored with 40 in the first innings.",
+      "subjects": [
+        "wd:Q3519856"
+      ],
+      "added": "2026-12-05",
+      "src": "https://en.wikipedia.org/wiki/C._K._Nayudu"
+    },
+    {
+      "id": "cri-0008",
+      "tier": 5,
+      "format": "qa",
+      "q": "In 2023, which former India women's captain entered the ICC Hall of Fame alongside Virender Sehwag?",
+      "a": "Diana Edulji",
+      "alt": [
+        "Edulji"
+      ],
+      "hint": "She was a left-arm spinner who played for Railways.",
+      "note": "Sri Lanka's Aravinda de Silva was inducted at the same time. Edulji also worked with Western Railways to create jobs for women cricketers.",
+      "subjects": [
+        "wd:Q3521115",
+        "wd:Q3146533"
+      ],
+      "added": "2026-12-05",
+      "src": "https://www.thehindu.com/sport/cricket/indias-virender-sehwag-diana-edulji-and-sri-lankas-aravind-dsilva-enter-iccs-hall-of-fame/article67528110.ece"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "cat": "bollywood-new",
+  "count": 10,
+  "questions": [
+    {
+      "id": "bnw-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Who stars as Rocky, the son of a wealthy Punjabi sweets family, in Rocky Aur Rani Kii Prem Kahaani?",
+      "a": "Ranveer Singh",
+      "alt": [
+        "Ranveer"
+      ],
+      "hint": "He played the cricketer Kapil Dev in the film 83.",
+      "note": "Karan Johar directed the film, which reached cinemas on 28 July 2023.",
+      "subjects": [
+        "wd:Q108392396",
+        "wd:Q902879"
+      ],
+      "added": "2026-12-05",
+      "src": "https://en.wikipedia.org/wiki/Rocky_Aur_Rani_Kii_Prem_Kahaani"
+    },
+    {
+      "id": "bnw-0002",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which singer's voice carries 'Tum Hi Ho' from Aashiqui 2 and 'Channa Mereya' from Ae Dil Hai Mushkil?",
+      "a": "Arijit Singh",
+      "alt": [
+        "Arijit"
+      ],
+      "hint": "He was born in Jiaganj, West Bengal.",
+      "note": "He later won a National Film Award for singing 'Kesariya' in Brahmastra.",
+      "subjects": [
+        "wd:Q4790608",
+        "wd:Q15322556",
+        "wd:Q29349996"
+      ],
+      "added": "2026-12-05",
+      "src": "https://en.wikipedia.org/wiki/Tum_Hi_Ho"
+    },
+    {
+      "id": "bnw-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "In the Hindi film Mimi, a stage dancer in Rajasthan agrees to carry a baby for an American couple. Who plays her?",
+      "a": "Kriti Sanon",
+      "alt": [
+        "Kriti"
+      ],
+      "hint": "She starred opposite Tiger Shroff in Heropanti.",
+      "note": "The role won her the National Film Award for Best Actress, which she shared with Alia Bhatt.",
+      "subjects": [
+        "wd:Q85785582",
+        "wd:Q16233540"
+      ],
+      "added": "2026-12-05",
+      "src": "https://en.wikipedia.org/wiki/Mimi_(2021_Hindi_film)"
+    },
+    {
+      "id": "bnw-0004",
+      "tier": 2,
+      "format": "qa",
+      "q": "In Meghna Gulzar's biopic Sam Bahadur, who takes on the role of army chief Sam Manekshaw?",
+      "a": "Vicky Kaushal",
+      "alt": [
+        "Vicky"
+      ],
+      "hint": "He also played Udham Singh in the biopic Sardar Udham.",
+      "note": "The film reached cinemas on 1 December 2023. Its title is Manekshaw's nickname, meaning Sam the Brave.",
+      "subjects": [
+        "wd:Q117279779",
+        "wd:Q21063646",
+        "wd:Q558194"
+      ],
+      "added": "2026-12-05",
+      "src": "https://en.wikipedia.org/wiki/Sam_Bahadur_(film)"
+    },
+    {
+      "id": "bnw-0005",
+      "tier": 3,
+      "format": "plot",
+      "q": "A Pune pianist pretends to be blind to sharpen his music. Hired to play at a retired actor's flat, he finds the actor's body and must keep up the act while the actor's wife and a police inspector clean up the scene. Name this thriller.",
+      "a": "Andhadhun",
+      "alt": [
+        "AndhaDhun",
+        "Andha Dhun"
+      ],
+      "hint": "Tabu plays the retired actor's wife.",
+      "note": "Released in 2018, it won the National Film Award for Best Feature Film in Hindi.",
+      "subjects": [
+        "wd:Q44612834"
+      ],
+      "added": "2026-12-05",
+      "src": "https://en.wikipedia.org/wiki/Andhadhun"
+    },
+    {
+      "id": "bnw-0006",
+      "tier": 3,
+      "format": "qa",
+      "q": "Janhvi Kapoor's first film as an actress, opposite Ishaan Khatter, came out in 2018. Name it.",
+      "a": "Dhadak",
+      "alt": [],
+      "hint": "It is the Hindi remake of the Marathi hit Sairat.",
+      "note": "Shashank Khaitan wrote and directed it for Dharma Productions.",
+      "subjects": [
+        "wd:Q43302540",
+        "wd:Q22290570"
+      ],
+      "added": "2026-12-05",
+      "src": "https://en.wikipedia.org/wiki/Janhvi_Kapoor"
+    },
+    {
+      "id": "bnw-0007",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which writer-director made Ranbir Kapoor's films Rockstar, from 2011, and Tamasha, from 2015?",
+      "a": "Imtiaz Ali",
+      "alt": [
+        "Imtiaz"
+      ],
+      "hint": "His other films include Jab We Met and Highway.",
+      "note": "A. R. Rahman composed the music for both films, with lyrics by Irshad Kamil.",
+      "subjects": [
+        "wd:Q3149575",
+        "wd:Q3438002",
+        "wd:Q18387836"
+      ],
+      "added": "2026-12-05",
+      "src": "https://en.wikipedia.org/wiki/Rockstar_(2011_film)"
+    },
+    {
+      "id": "bnw-0008",
+      "tier": 4,
+      "format": "qa",
+      "q": "Name the director of Dangal, the 2016 film in which Aamir Khan plays wrestler Mahavir Singh Phogat.",
+      "a": "Nitesh Tiwari",
+      "alt": [
+        "Nitesh"
+      ],
+      "hint": "His next film as director was the coming-of-age drama Chhichhore.",
+      "note": "Tiwari also co-wrote the script, and Aamir Khan co-produced the film.",
+      "subjects": [
+        "wd:Q20762668",
+        "wd:Q16908467"
+      ],
+      "added": "2026-12-05",
+      "src": "https://en.wikipedia.org/wiki/Dangal_(2016_film)"
+    },
+    {
+      "id": "bnw-0009",
+      "tier": 5,
+      "format": "qa",
+      "q": "In Piku, a Delhi architect and her fussy father head to Kolkata by road. Name the film's director.",
+      "a": "Shoojit Sircar",
+      "alt": [
+        "Shoojit",
+        "Shoojit Sarkar"
+      ],
+      "hint": "He also directed October and Gulabo Sitabo.",
+      "note": "Released in 2015, it starred Deepika Padukone, Amitabh Bachchan and Irrfan Khan.",
+      "subjects": [
+        "wd:Q18703891",
+        "wd:Q7500450"
+      ],
+      "added": "2026-12-05",
+      "src": "https://en.wikipedia.org/wiki/Piku"
+    },
+    {
+      "id": "bnw-0010",
+      "tier": 5,
+      "format": "qa",
+      "q": "Sridevi's comeback film English Vinglish and Dear Zindagi, starring Shah Rukh Khan, share which writer-director?",
+      "a": "Gauri Shinde",
+      "alt": [
+        "Gauri"
+      ],
+      "hint": "She was born and raised in Pune and made advertising films before turning to features.",
+      "note": "English Vinglish, released in 2012, was her debut as a director.",
+      "subjects": [
+        "wd:Q5527787",
+        "wd:Q3054309",
+        "wd:Q24807410"
+      ],
+      "added": "2026-12-05",
+      "src": "https://en.wikipedia.org/wiki/English_Vinglish"
+    }
+  ]
+}

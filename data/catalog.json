@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "preview": true,
-  "total": 0,
+  "preview": false,
+  "total": 26,
   "cats": {
     "bollywood-retro": {
       "count": 0,
@@ -30,17 +30,19 @@
       "newest": null
     },
     "bollywood-new": {
-      "count": 0,
+      "count": 10,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/bollywood-new.json"
+      ],
+      "hash": "94583cfed525",
+      "newest": "2026-12-05"
     },
     "film-lines": {
       "count": 0,
@@ -82,17 +84,19 @@
       "newest": null
     },
     "festivals-india": {
-      "count": 0,
+      "count": 8,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 3,
+        "2": 1,
+        "3": 2,
+        "4": 1,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/festivals-india.json"
+      ],
+      "hash": "f64d8140649d",
+      "newest": "2026-12-05"
     },
     "myths-epics": {
       "count": 0,
@@ -121,17 +125,19 @@
       "newest": null
     },
     "cricket": {
-      "count": 0,
+      "count": 8,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 1,
+        "3": 2,
+        "4": 2,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/cricket.json"
+      ],
+      "hash": "8c298fc7e9b3",
+      "newest": "2026-12-05"
     },
     "india-gk": {
       "count": 0,

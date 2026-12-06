@@ -1,0 +1,763 @@
+{
+  "category": "festivals-india",
+  "next": 9,
+  "questions": [
+    {
+      "id": "fes-0001",
+      "cat": "festivals-india",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Hindu spring festival is celebrated by throwing coloured water and powder at one another?",
+      "a": "Holi",
+      "alt": [
+        "Rangwali Holi",
+        "Dhulandi",
+        "Dhuleti",
+        "Dol Jatra",
+        "Phagwah",
+        "Phakua"
+      ],
+      "options": [],
+      "hint": "It celebrates the love between the deities Radha and Krishna.",
+      "note": "In West Bengal it is celebrated as Dol Jatra, meaning 'swing procession'. The night before, bonfires are lit for Holika Dahan.",
+      "subjects": [
+        "wd:Q10259"
+      ],
+      "angle": "festival named from its main custom",
+      "time": {
+        "kind": "stable",
+        "why": "Holi's colour-throwing custom, its legend and its regional names are long-established traditions."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Holi is a Hindu festival of spring.",
+          "url": "https://en.wikipedia.org/wiki/Holi",
+          "rev": 1388348506,
+          "quote": "is a major Hindu festival of colours, love and spring."
+        },
+        {
+          "field": "q",
+          "claim": "At Holi people throw coloured water and powder at each other.",
+          "url": "https://en.wikipedia.org/wiki/Holi",
+          "rev": 1388348506,
+          "quote": "It is a cultural celebration that gives Hindus and non-Hindus alike an opportunity to have fun and play with other people by throwing coloured water and powder at each other."
+        },
+        {
+          "field": "a",
+          "claim": "The festival of colours and spring is Holi.",
+          "url": "https://en.wikipedia.org/wiki/Holi",
+          "rev": 1388348506,
+          "quote": "Holi (IPA: ['hoːli:, hoːɭiː]) is a major Hindu festival of colours, love and spring."
+        },
+        {
+          "field": "hint",
+          "claim": "Holi celebrates the love between Radha and Krishna.",
+          "url": "https://en.wikipedia.org/wiki/Holi",
+          "rev": 1388348506,
+          "quote": "It celebrates the love between the deities Radha and Krishna."
+        },
+        {
+          "field": "note",
+          "claim": "In West Bengal Holi is celebrated as Dol Jatra, meaning swing procession.",
+          "url": "https://en.wikipedia.org/wiki/Holi",
+          "rev": 1388348506,
+          "quote": "In West Bengal, the tradition of Dol Jatra (meaning Swing procession) or Dolotsava (meaning Swing Festival) or Dol Purnima - (Swing Full Moon) is common among Gaudiya Vaishnavs"
+        },
+        {
+          "field": "note",
+          "claim": "Bonfires are lit the night before Holi for Holika Dahan.",
+          "url": "https://en.wikipedia.org/wiki/Holi",
+          "rev": 1388348506,
+          "quote": "The night before Holi, bonfires are lit in a ceremony known as Holika Dahan (burning of Holika), or Little Holi."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e5ae3750c8ddc559"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "fes-0002",
+      "cat": "festivals-india",
+      "tier": 1,
+      "format": "qa",
+      "q": "The Muslim festival of Eid al-Fitr marks the end of which month of dawn-to-dusk fasting?",
+      "a": "Ramadan",
+      "alt": [
+        "Ramzan",
+        "Ramazan",
+        "Ramadhan",
+        "Ramzaan"
+      ],
+      "options": [],
+      "hint": "The evening meal that breaks each day's fast is called iftar.",
+      "note": "In India, Eid food often includes biryani, sheer khurma and sivayyan, sweet vermicelli with milk and dried fruit. Children are given cash gifts called Eidi.",
+      "subjects": [
+        "wd:Q464458",
+        "wd:Q41662"
+      ],
+      "angle": "month whose end the festival marks",
+      "time": {
+        "kind": "stable",
+        "why": "Eid al-Fitr always marks the end of the Ramadan fast; the customs described are traditional."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Eid al-Fitr is a Muslim festival.",
+          "url": "https://en.wikipedia.org/wiki/Eid_al-Fitr",
+          "rev": 1389351160,
+          "quote": "Eid al-Fitr is the first of the two main festivals in Islam"
+        },
+        {
+          "field": "q",
+          "claim": "Eid al-Fitr marks the end of a month of dawn-to-dusk fasting.",
+          "url": "https://en.wikipedia.org/wiki/Eid_al-Fitr",
+          "rev": 1389351160,
+          "quote": "as it marks the end of the month-long, dawn-to-dusk fasting (sawm) during Ramadan."
+        },
+        {
+          "field": "a",
+          "claim": "The month of fasting that Eid al-Fitr ends is Ramadan.",
+          "url": "https://en.wikipedia.org/wiki/Eid_al-Fitr",
+          "rev": 1389351160,
+          "quote": "as it marks the end of the month-long, dawn-to-dusk fasting (sawm) during Ramadan."
+        },
+        {
+          "field": "hint",
+          "claim": "The sunset meal that breaks the Ramadan fast is called iftar.",
+          "url": "https://en.wikipedia.org/wiki/Ramadan",
+          "rev": 1388371842,
+          "quote": "The predawn meal before the fast is the suhur, while the meal at sunset that breaks the fast is iftar."
+        },
+        {
+          "field": "note",
+          "claim": "In India, traditional Eid food often includes biryani, sheer khurma and sivayyan, sweet vermicelli with milk and dried fruit (India section).",
+          "url": "https://en.wikipedia.org/wiki/Eid_al-Fitr",
+          "rev": 1389351160,
+          "quote": "Traditional Eid food often includes biriyani, sheer khurma, and sivayyan, a dish of fine, toasted sweet vermicelli noodles with milk and dried fruit, among other regionally-specific dishes."
+        },
+        {
+          "field": "note",
+          "claim": "In India, children are given cash gifts called Eidi (India section).",
+          "url": "https://en.wikipedia.org/wiki/Eid_al-Fitr",
+          "rev": 1389351160,
+          "quote": "Afterwards, children are given Eidi (cash gifts) and friends and relatives visit each other's homes to eat and celebrate."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "c966525de0145034"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "fes-0003",
+      "cat": "festivals-india",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which sweet dumpling, said to be Lord Ganesha's favourite, is offered to him during Ganesh Chaturthi?",
+      "a": "Modak",
+      "alt": [
+        "Modakam",
+        "Modaka",
+        "Modagam",
+        "Ukadiche modak",
+        "Kozhukattai",
+        "Kudumu",
+        "Kadubu"
+      ],
+      "options": [],
+      "hint": "Its sweet filling is freshly grated coconut and jaggery.",
+      "note": "The steamed version, called ukadiche modak, is often served hot with ghee. In Tamil it is known as kozhukattai.",
+      "subjects": [
+        "wd:Q2673557",
+        "wd:Q929250"
+      ],
+      "angle": "festival food offering",
+      "time": {
+        "kind": "stable",
+        "why": "A traditional festival offering and recipe; not time-bound."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "During Ganesh Chaturthi, sweets such as modak are offered because modak is believed to be a favourite of Ganesha.",
+          "url": "https://en.wikipedia.org/wiki/Ganesh_Chaturthi",
+          "rev": 1389052326,
+          "quote": "Offerings and prasada from the daily prayers, which are distributed from the pandal to the community, include sweets such as modak, as it is believed to be a favourite of Ganesha."
+        },
+        {
+          "field": "q",
+          "claim": "A modak is a dumpling.",
+          "url": "https://en.wikipedia.org/wiki/Ganesh_Chaturthi",
+          "rev": 1389052326,
+          "quote": "A modak is a dumpling made from rice or wheat flour, stuffed with grated coconut, jaggery, dried fruits and other condiments and steamed or fried."
+        },
+        {
+          "field": "a",
+          "claim": "Modak is considered Ganesha's favourite sweet.",
+          "url": "https://en.wikipedia.org/wiki/Modak",
+          "rev": 1388033550,
+          "quote": "Modak is considered to be the favourite sweet of the Hindu deity, Ganesha."
+        },
+        {
+          "field": "hint",
+          "claim": "A modak's sweet filling is freshly grated coconut and jaggery.",
+          "url": "https://en.wikipedia.org/wiki/Modak",
+          "rev": 1388033550,
+          "quote": "The sweet filling inside a modak consists of freshly grated coconut and jaggery, while the outer soft shell is made from rice flour or wheat flour mixed with khowa or maida flour."
+        },
+        {
+          "field": "note",
+          "claim": "The steamed version, ukadiche modak, is often served hot with ghee.",
+          "url": "https://en.wikipedia.org/wiki/Modak",
+          "rev": 1388033550,
+          "quote": "The steamed version (called Ukadiche Modak) is often served hot with ghee."
+        },
+        {
+          "field": "note",
+          "claim": "In Tamil the modak is called kozhukattai (from the list of regional names for modak).",
+          "url": "https://en.wikipedia.org/wiki/Ganesh_Chaturthi",
+          "rev": 1389052326,
+          "quote": "kozhukattai or modagam in Tamil"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "b2227525a29bba91"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "fes-0004",
+      "cat": "festivals-india",
+      "tier": 3,
+      "format": "qa",
+      "q": "Besides the harvest, Vaisakhi marks the founding of the Khalsa. Which Sikh Guru founded it?",
+      "a": "Guru Gobind Singh",
+      "alt": [
+        "Gobind Singh",
+        "Guru Gobind Singh Ji"
+      ],
+      "options": [],
+      "hint": "He was born in Patna, Bihar.",
+      "note": "Sikhs also call the day Khalsa Sajna Divas and mark it with nagar kirtan processions and by raising the Nishan Sahib flag.",
+      "subjects": [
+        "wd:Q2461213",
+        "wd:Q312967",
+        "wd:Q2004192"
+      ],
+      "angle": "founder commemorated by the festival",
+      "time": {
+        "kind": "stable",
+        "why": "The founding of the Khalsa and the Guru's birthplace are fixed historical facts."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Vaisakhi is a harvest festival.",
+          "url": "https://en.wikipedia.org/wiki/Vaisakhi",
+          "rev": 1388084472,
+          "quote": "It is seen as a spring harvest celebration primarily in Punjab and Northern India."
+        },
+        {
+          "field": "q",
+          "claim": "Vaisakhi marks the birth of the Khalsa.",
+          "url": "https://en.wikipedia.org/wiki/Vaisakhi",
+          "rev": 1388084472,
+          "quote": "Vaisakhi as a major Sikh festival marks the birth of the Khalsa order by Guru Gobind Singh, the tenth Guru of Sikhism, on 13 April 1699."
+        },
+        {
+          "field": "a",
+          "claim": "Guru Gobind Singh founded the Khalsa.",
+          "url": "https://en.wikipedia.org/wiki/Guru_Gobind_Singh",
+          "rev": 1384644049,
+          "quote": "Among his notable contributions to Sikhism are founding the Sikh warrior community called Khalsa in 1699"
+        },
+        {
+          "field": "hint",
+          "claim": "Guru Gobind Singh was born in Patna, Bihar.",
+          "url": "https://en.wikipedia.org/wiki/Guru_Gobind_Singh",
+          "rev": 1384644049,
+          "quote": "He was born in Patna, Bihar on 22 December 1666 while his father was visiting Bengal and Assam."
+        },
+        {
+          "field": "note",
+          "claim": "Vaisakhi is also known as Khalsa Sajna Divas.",
+          "url": "https://en.wikipedia.org/wiki/Vaisakhi",
+          "rev": 1388084472,
+          "quote": "This gave Vaisakhi the added dimension of being observed as a celebration of the formation of the Khalsa, and is also known as Khalsa Sirjana Divas or Khalsa Sajna Divas."
+        },
+        {
+          "field": "note",
+          "claim": "On Vaisakhi Sikhs hold nagar kirtan processions and raise the Nishan Sahib flag.",
+          "url": "https://en.wikipedia.org/wiki/Vaisakhi",
+          "rev": 1388084472,
+          "quote": "hold nagar kirtan processions, raise the Nishan Sahib flag"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a6f5f04f52bbd04f"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "fes-0005",
+      "cat": "festivals-india",
+      "tier": 3,
+      "format": "qa",
+      "q": "Kerala's harvest festival Onam celebrates the yearly homecoming of which legendary asura king?",
+      "a": "Mahabali",
+      "alt": [
+        "Bali",
+        "King Bali",
+        "Maveli",
+        "Maaveli"
+      ],
+      "options": [],
+      "hint": "In the Bhagavata Purana, he offers his kingdom and himself to Vishnu.",
+      "note": "In the Onam legend, Vishnu's dwarf avatar Vamana sent him to the netherworld but let him visit his kingdom once a year. The Onam sadya feast is served on plantain leaves.",
+      "subjects": [
+        "wd:Q1969250",
+        "wd:Q59178"
+      ],
+      "angle": "legendary figure behind the festival",
+      "time": {
+        "kind": "stable",
+        "why": "The Onam legend and the sadya custom are traditional and fixed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Onam is a harvest festival celebrated mostly in Kerala.",
+          "url": "https://en.wikipedia.org/wiki/Onam",
+          "rev": 1388147752,
+          "quote": "is a Hindu harvest festival mostly celebrated in the Indian state of Kerala."
+        },
+        {
+          "field": "q",
+          "claim": "Onam is associated with the legend of the asura king Mahabali.",
+          "url": "https://en.wikipedia.org/wiki/Onam",
+          "rev": 1388147752,
+          "quote": "It is traditionally associated with the Hindu mythological legend of the benevolent asura king Mahabali"
+        },
+        {
+          "field": "a",
+          "claim": "Onam celebrates the homecoming of Mahabali every year.",
+          "url": "https://en.wikipedia.org/wiki/Onam",
+          "rev": 1388147752,
+          "quote": "This homecoming of Mahabali is celebrated as Onam in Kerala every year."
+        },
+        {
+          "field": "hint",
+          "claim": "In the Bhagavata Purana, Bali offers his kingdom and himself to Vishnu.",
+          "url": "https://en.wikipedia.org/wiki/Mahabali",
+          "rev": 1387961773,
+          "quote": "In the Bhagavata Purana, King Bali is considered an exemplary devotee (Bhagvata), due to his sacrifice of offering his kingdom and his own self to Vishnu."
+        },
+        {
+          "field": "note",
+          "claim": "In the Onam legend Vishnu takes the form of the dwarf Vamana.",
+          "url": "https://en.wikipedia.org/wiki/Onam",
+          "rev": 1388147752,
+          "quote": "To do so, Vishnu incarnates as a dwarf priest called Vamana."
+        },
+        {
+          "field": "note",
+          "claim": "Mahabali is banished to the netherworld.",
+          "url": "https://en.wikipedia.org/wiki/Onam",
+          "rev": 1388147752,
+          "quote": "The three worlds are restored to Indra, and Mahabali and the asuras are banished to the netherworld (Patala)."
+        },
+        {
+          "field": "note",
+          "claim": "Vamana grants Mahabali's wish to visit his kingdom once every year.",
+          "url": "https://en.wikipedia.org/wiki/Onam",
+          "rev": 1388147752,
+          "quote": "However, witnessing Mahabali's love for his subjects, Vamana grants the king's sole wish to visit his kingdom once every year."
+        },
+        {
+          "field": "note",
+          "claim": "The Onam sadya is a feast that is part of Onam.",
+          "url": "https://en.wikipedia.org/wiki/Onam",
+          "rev": 1388147752,
+          "quote": "The Onam sadya (feast) is another indispensable part of Onam, and almost every Keralite either makes or attends one."
+        },
+        {
+          "field": "note",
+          "claim": "The sadya is served on plantain leaves.",
+          "url": "https://en.wikipedia.org/wiki/Onam",
+          "rev": 1388147752,
+          "quote": "The feast is served on plantain leaves and consists of nine courses"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "c677e2b4d556383a"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "fes-0006",
+      "cat": "festivals-india",
+      "tier": 4,
+      "format": "qa",
+      "q": "Nagaland's 'Festival of Festivals' is named after which bird?",
+      "a": "Hornbill",
+      "alt": [
+        "Indian hornbill",
+        "Great hornbill",
+        "Great Indian hornbill"
+      ],
+      "options": [],
+      "hint": "Its long, down-curved beak sometimes has a casque, a hollow structure along the top.",
+      "note": "It is called the 'Festival of Festivals' because it represents all of Nagaland's ethnic groups. The hornbill appears in the folklore of many of them.",
+      "subjects": [
+        "wd:Q17055323",
+        "wd:Q26773"
+      ],
+      "angle": "origin of the festival's name",
+      "time": {
+        "kind": "stable",
+        "why": "The festival's name origin and nickname are fixed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Hornbill Festival is held in Nagaland.",
+          "url": "https://en.wikipedia.org/wiki/Hornbill_Festival",
+          "rev": 1388090820,
+          "quote": "Hornbill Festival is an annual festival celebrated from 1 to 10 of December in the Northeastern Indian state of Nagaland."
+        },
+        {
+          "field": "q",
+          "claim": "The Hornbill Festival is also called the Festival of Festivals.",
+          "url": "https://en.wikipedia.org/wiki/Hornbill_Festival",
+          "rev": 1388090820,
+          "quote": "The festival represents all ethnic groups of Nagaland for which it is also called the Festival of Festivals."
+        },
+        {
+          "field": "q",
+          "claim": "Nagaland's tourism department calls the Hornbill Festival the Festival of Festivals.",
+          "url": "https://tourism.nagaland.gov.in/hornbill-festival/",
+          "quote": "Dubbed as the “Festival of Festivals” this event provides a unique platform for visitors to witness not only the Naga cultural diversity"
+        },
+        {
+          "field": "a",
+          "claim": "The festival is named after the hornbill.",
+          "url": "https://en.wikipedia.org/wiki/Hornbill_Festival",
+          "rev": 1388090820,
+          "quote": "The festival is named after the hornbill, the large and colourful forest bird which is displayed in the folklore of most of the state's ethnic groups."
+        },
+        {
+          "field": "hint",
+          "claim": "Hornbills have a long, down-curved bill that sometimes has a casque.",
+          "url": "https://en.wikipedia.org/wiki/Hornbill",
+          "rev": 1389269254,
+          "quote": "They are characterized by a long, down-curved bill which is frequently brightly coloured and sometimes has a horny casque on the upper mandible."
+        },
+        {
+          "field": "hint",
+          "claim": "The casque is a hollow structure along the upper part of the bill.",
+          "url": "https://en.wikipedia.org/wiki/Hornbill",
+          "rev": 1389269254,
+          "quote": "A feature unique to the hornbills is the casque, a hollow structure that runs along the upper mandible."
+        },
+        {
+          "field": "note",
+          "claim": "It is called the Festival of Festivals because it represents all of Nagaland's ethnic groups.",
+          "url": "https://en.wikipedia.org/wiki/Hornbill_Festival",
+          "rev": 1388090820,
+          "quote": "The festival represents all ethnic groups of Nagaland for which it is also called the Festival of Festivals."
+        },
+        {
+          "field": "note",
+          "claim": "The hornbill appears in the folklore of most of Nagaland's ethnic groups.",
+          "url": "https://en.wikipedia.org/wiki/Hornbill_Festival",
+          "rev": 1388090820,
+          "quote": "The festival is named after the hornbill, the large and colourful forest bird which is displayed in the folklore of most of the state's ethnic groups."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "fe6f4fd043c7a582"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "fes-0007",
+      "cat": "festivals-india",
+      "tier": 5,
+      "format": "qa",
+      "q": "Ladakh's Hemis Festival, with its masked cham dances, honours which Buddhist master?",
+      "a": "Padmasambhava",
+      "alt": [
+        "Guru Rinpoche",
+        "Guru Padmasambhava",
+        "Padmakara"
+      ],
+      "options": [],
+      "hint": "His name means 'born from a lotus'.",
+      "note": "He is also known as Guru Rinpoche, 'Precious Guru'. Hemis Monastery, where the festival is held, belongs to the Drukpa Lineage.",
+      "subjects": [
+        "wd:Q4497698",
+        "wd:Q231582"
+      ],
+      "angle": "figure the festival honours",
+      "time": {
+        "kind": "stable",
+        "why": "The festival's dedication and the master's names are fixed."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Hemis Monastery is in Ladakh.",
+          "url": "https://en.wikipedia.org/wiki/Hemis_Monastery",
+          "rev": 1367096615,
+          "quote": "Hemis Monastery is a Himalayan Buddhist monastery (gompa) of the Drukpa Lineage, in Hemis on the bank of the Indus River, Ladakh, India."
+        },
+        {
+          "field": "q",
+          "claim": "The Hemis festival includes mask dances.",
+          "url": "https://en.wikipedia.org/wiki/Hemis_Monastery",
+          "rev": 1367096615,
+          "quote": "The most esoteric festivities include the mystic mask dances."
+        },
+        {
+          "field": "q",
+          "claim": "The mask dances of Ladakh are called chams.",
+          "url": "https://en.wikipedia.org/wiki/Hemis_Monastery",
+          "rev": 1367096615,
+          "quote": "The mask dances of Ladakh are collectively referred to as chams performances."
+        },
+        {
+          "field": "q",
+          "claim": "Padmasambhava was a Buddhist master.",
+          "url": "https://en.wikipedia.org/wiki/Padmasambhava",
+          "rev": 1389631275,
+          "quote": "was a semi-legendary tantric Buddhist Vajra master from medieval India"
+        },
+        {
+          "field": "a",
+          "claim": "The Hemis Festival is dedicated to Padmasambhava.",
+          "url": "https://en.wikipedia.org/wiki/Hemis_Monastery",
+          "rev": 1367096615,
+          "quote": "The Hemis Festival, also known as Hemis tshe-bcu, is dedicated to Lord Padmasambhava (Guru Rinpoche), revered as the representative reincarnate of Buddha."
+        },
+        {
+          "field": "a",
+          "claim": "The annual Hemis festival honours Padmasambhava.",
+          "url": "https://en.wikipedia.org/wiki/Hemis_Monastery",
+          "rev": 1367096615,
+          "quote": "The annual Hemis festival honouring Padmasambhava is held there in early June."
+        },
+        {
+          "field": "hint",
+          "claim": "Padmasambhava means 'Born from a Lotus'.",
+          "url": "https://en.wikipedia.org/wiki/Padmasambhava",
+          "rev": 1389631275,
+          "quote": "Padmasambhava ('Born from a Lotus'), also known as Guru Rinpoche ('Precious Guru')"
+        },
+        {
+          "field": "note",
+          "claim": "Padmasambhava is also known as Guru Rinpoche, 'Precious Guru'.",
+          "url": "https://en.wikipedia.org/wiki/Padmasambhava",
+          "rev": 1389631275,
+          "quote": "Padmasambhava ('Born from a Lotus'), also known as Guru Rinpoche ('Precious Guru')"
+        },
+        {
+          "field": "note",
+          "claim": "Hemis Monastery belongs to the Drukpa Lineage.",
+          "url": "https://en.wikipedia.org/wiki/Hemis_Monastery",
+          "rev": 1367096615,
+          "quote": "Hemis Monastery is a Himalayan Buddhist monastery (gompa) of the Drukpa Lineage, in Hemis on the bank of the Indus River, Ladakh, India."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "d8996bfd33f48eac"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "fes-0008",
+      "cat": "festivals-india",
+      "tier": 1,
+      "format": "qa",
+      "q": "At Puri's Rath Yatra, devotees pull giant wooden chariots carrying Balabhadra, Subhadra and which deity, whose name means 'Lord of the Universe'?",
+      "a": "Jagannath",
+      "alt": [
+        "Jagannatha",
+        "Lord Jagannath"
+      ],
+      "options": [],
+      "hint": "He is worshipped as a form of Vishnu.",
+      "note": "The English word 'juggernaut' began as an early rendering of his name; its meaning comes from the huge temple chariots.",
+      "subjects": [
+        "wd:Q2826519",
+        "wd:Q1370311"
+      ],
+      "angle": "deity carried in the festival",
+      "time": {
+        "kind": "stable",
+        "why": "The festival's deities, the meaning of his name and the origin of the English word do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Puri's Ratha Yatra is associated with the deity Jagannath.",
+          "url": "https://en.wikipedia.org/wiki/Ratha_Yatra_(Puri)",
+          "rev": 1387746281,
+          "quote": "The Ratha Yatra is held at the city of Puri, in the state of Odisha, India and associated with the deity Jagannath (a form of Vishnu)."
+        },
+        {
+          "field": "q",
+          "claim": "Devotees draw massive wooden chariots carrying Jagannath, his brother Balabhadra and sister Subhadra.",
+          "url": "https://en.wikipedia.org/wiki/Ratha_Yatra_(Puri)",
+          "rev": 1387746281,
+          "quote": "During the festival, three deities (Jagannath, his brother Balabhadra and sister Subhadra) are drawn by a multitude of devotees in three massive, wooden chariots"
+        },
+        {
+          "field": "q",
+          "claim": "The name Jagannath means 'lord of the universe'.",
+          "url": "https://en.wikipedia.org/wiki/Jagannath",
+          "rev": 1389199680,
+          "quote": "Thus, Jagannath means \"lord of the universe\"."
+        },
+        {
+          "field": "a",
+          "claim": "The deity carried with his brother Balabhadra and sister Subhadra is Jagannath.",
+          "url": "https://en.wikipedia.org/wiki/Ratha_Yatra_(Puri)",
+          "rev": 1387746281,
+          "quote": "During the festival, three deities (Jagannath, his brother Balabhadra and sister Subhadra) are drawn by a multitude of devotees in three massive, wooden chariots"
+        },
+        {
+          "field": "hint",
+          "claim": "Jagannath is a form of Vishnu.",
+          "url": "https://en.wikipedia.org/wiki/Ratha_Yatra_(Puri)",
+          "rev": 1387746281,
+          "quote": "The Ratha Yatra is held at the city of Puri, in the state of Odisha, India and associated with the deity Jagannath (a form of Vishnu)."
+        },
+        {
+          "field": "note",
+          "claim": "'Juggernaut' is the early English rendering of Jagannath.",
+          "url": "https://en.wikipedia.org/wiki/Juggernaut",
+          "rev": 1378529142,
+          "quote": "Juggernaut is the early rendering in English of Jagannath, an important deity in the Hindu traditions of eastern and northeastern India."
+        },
+        {
+          "field": "note",
+          "claim": "The word's meaning comes from the huge temple chariots used in processions for Jagannath.",
+          "url": "https://en.wikipedia.org/wiki/Juggernaut",
+          "rev": 1378529142,
+          "quote": "The meaning originates from the Hindu temple cars, which are rathas (chariots), often huge, used in processions or religious parades for Jagannath and other deities"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-05-calibration",
+        "date": "2026-12-05",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "b3d3d9728f971f27"
+      },
+      "added": "2026-12-05",
+      "batch": "2026-12-05-calibration"
+    }
+  ]
+}
