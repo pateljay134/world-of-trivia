@@ -160,8 +160,11 @@ function precheck(item, ctx) {
     if (typeof f.quote !== 'string' || !f.quote.trim()) say('facts', 'every fact needs a quote');
     else if (f.quote.length > 200) say('facts', 'a quote is longer than 200 characters');
   }
-  for (const field of ['a', 'hint', 'note']) {
-    if (!facts.some((f) => f.field === field)) say('facts', `no source for the ${field === 'a' ? 'answer' : field}`);
+  // The answer's source is a fact filed under a, or any fact whose quote names the answer: writers sometimes file
+  // that quote under the question (in one run, 6 well-sourced chess questions were dropped for it).
+  if (!facts.some((f) => f.field === 'a') && !facts.some((f) => leaks(f.quote, answers))) say('facts', 'no source for the answer');
+  for (const field of ['hint', 'note']) {
+    if (!facts.some((f) => f.field === field)) say('facts', `no source for the ${field}`);
   }
 
   const text = [item.q, item.a, item.hint, item.note].join(' ');
@@ -449,7 +452,7 @@ Rules for each item:
 - subjects: Wikidata ids written as "wd:Q123" when you have them, else short slugs like "film:dangal-2016"; angle: what the question asks about (director, year, song, record ...).
 - industry: for films, the original language code (hi, te, ta, ml, kn, bn, mr).
 - time: {"kind":"stable","why":"..."} for facts that cannot change, or {"kind":"asOf","asOf":"YYYY-MM","recheckBy":"YYYY-MM-DD"} for facts that can. Today is ${RUN.today}.
-- facts: one entry per claim, covering the question premise, the answer, the hint and the note (field q, a, hint or note), each with url, rev (Wikipedia revision id from the API response) and an exact quote.
+- facts: one entry per claim, covering the question premise, the answer, the hint and the note (field q, a, hint or note), each with url, rev (Wikipedia revision id from the page reader's first line) and an exact quote. At least one fact has field a, with a quote that names the answer.
 - Prefer variety: different subjects, decades and angles; no two items about the same film, person or event.
 
 CONTENT GUIDE (follow every rule):

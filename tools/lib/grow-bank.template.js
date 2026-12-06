@@ -234,7 +234,7 @@ Rules for each item:
 - subjects: Wikidata ids written as "wd:Q123" when you have them, else short slugs like "film:dangal-2016"; angle: what the question asks about (director, year, song, record ...).
 - industry: for films, the original language code (hi, te, ta, ml, kn, bn, mr).
 - time: {"kind":"stable","why":"..."} for facts that cannot change, or {"kind":"asOf","asOf":"YYYY-MM","recheckBy":"YYYY-MM-DD"} for facts that can. Today is ${RUN.today}.
-- facts: one entry per claim, covering the question premise, the answer, the hint and the note (field q, a, hint or note), each with url, rev (Wikipedia revision id from the API response) and an exact quote.
+- facts: one entry per claim, covering the question premise, the answer, the hint and the note (field q, a, hint or note), each with url, rev (Wikipedia revision id from the page reader's first line) and an exact quote. At least one fact has field a, with a quote that names the answer.
 - Prefer variety: different subjects, decades and angles; no two items about the same film, person or event.
 
 CONTENT GUIDE (follow every rule):

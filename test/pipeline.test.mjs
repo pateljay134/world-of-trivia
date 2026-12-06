@@ -239,3 +239,11 @@ test('merge tells emoji puzzles apart: the emoji and the answer count, not just 
   assert.equal(sameQuestion({ q: 'Name the  test film: 🐯 🏏 ', a: 'test film one' }), a);
 });
 
+test('precheck: a quote that names the answer sources it, even when filed under the question', () => {
+  const base = sample();
+  const noA = base.facts.filter((f) => f.field !== 'a');
+  const named = Object.assign({}, base, { facts: noA.concat([{ field: 'q', claim: 'the fair', url: 'https://en.wikipedia.org/wiki/Test_fair', rev: 1, quote: 'The Alpha Fair is held beside the green lake.' }]) });
+  assert.ok(!precheck(named, ctx()).some((p) => /no source for the answer/.test(p.text)));
+  const unnamed = Object.assign({}, base, { facts: noA.map((f) => Object.assign({}, f, { quote: 'A test quote that names nothing in particular.' })) });
+  assert.ok(precheck(unnamed, ctx()).some((p) => /no source for the answer/.test(p.text)));
+});
