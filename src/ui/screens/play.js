@@ -17,7 +17,7 @@ import { createCelebrate } from '../../fx/celebrate.js';
 import { keepAwake, releaseAwake } from '../wake.js';
 import { canFullscreen, toggleFullscreen } from '../fullscreen.js';
 import { newIssueURL } from '../links.js';
-import { openModal, closeModal } from '../components/modal.js';
+import { openModal, closeModal, confirmDialog } from '../components/modal.js';
 import { prefs, savePrefs } from '../../data/prefs.js';
 
 const sfx = createSfx();
@@ -258,7 +258,8 @@ function gameBar(s) {
       btn(prefs.sound !== false ? t('play.soundOn') : t('play.soundOff'), toggleSound, { small: true, keys: 'M' }),
       canFullscreen() ? btn(t('play.fullscreen'), () => toggleFullscreen(), { small: true, keys: 'F' }) : null,
       s.phase === 'board' && ok.has('round.next') ? btn(t('play.endRound'), () => {
-        if (window.confirm(t('play.endRoundConfirm'))) dispatch({ t: 'round.next' });
+        confirmDialog({ title: t('play.endRoundTitle'), message: t('play.endRoundConfirm'), confirmLabel: t('play.endRound'), cancelLabel: t('dialog.keepPlaying') })
+          .then((ok) => { if (ok) dispatch({ t: 'round.next' }); });
       }, { small: true }) : null,
       h('a', { class: 'btn small', href: href('saves') }, t('play.savedGames'))
     )

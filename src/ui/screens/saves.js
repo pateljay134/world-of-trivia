@@ -4,6 +4,7 @@ import { h, clear } from '../dom.js';
 import { href } from '../router.js';
 import { t } from '../strings.js';
 import { page, notReady, loadingView } from '../components/chrome.js';
+import { confirmDialog, promptDialog } from '../components/modal.js';
 import { services } from '../services.js';
 import { derive } from '../../core/engine.js';
 import { summarize, toFile, fromFile } from '../../core/saves.js';
@@ -30,14 +31,15 @@ async function exportGame(id) {
 async function renameGame(id, box) {
   const save = await services.saves.load(id);
   if (!save) return;
-  const name = window.prompt(t('saves.renamePrompt'), save.name);
-  if (name === null || !name.trim()) return;
-  await services.saves.put(Object.assign({}, save, { name: name.trim().slice(0, 80) }));
+  const name = await promptDialog({ title: t('saves.renameTitle'), label: t('saves.renamePrompt'), value: save.name, confirmLabel: t('saves.rename') });
+  if (!name) return;
+  await services.saves.put(Object.assign({}, save, { name: name.slice(0, 80) }));
   fill(box);
 }
 
 async function deleteGame(id, name, box) {
-  if (!window.confirm(t('saves.deleteConfirm', { name }))) return;
+  const ok = await confirmDialog({ title: t('saves.deleteTitle'), message: t('saves.deleteConfirm', { name }), confirmLabel: t('saves.delete'), danger: true });
+  if (!ok) return;
   await services.saves.remove(id);
   fill(box);
 }
@@ -51,7 +53,7 @@ function importButton(box, status) {
     try {
       const save = fromFile(await file.text());
       const existing = await services.saves.load(save.id);
-      if (existing && !window.confirm(t('saves.replaceConfirm', { name: existing.name }))) return;
+      if (existing && !(await confirmDialog({ title: t('saves.replaceTitle'), message: t('saves.replaceConfirm', { name: existing.name }), confirmLabel: t('saves.replace') }))) return;
       await services.saves.put(save);
       status.textContent = t('saves.imported', { name: save.name });
       fill(box);

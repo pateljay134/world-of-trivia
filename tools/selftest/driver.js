@@ -116,6 +116,13 @@
   };
 
   // Poses play up to one screen and stop there, for screenshots (tools/shots.mjs --pose <name>).
+  // Ends the round through the game's own confirm dialog.
+  async function endRound() {
+    button('End round', '.game-bar').click();
+    await wait('the confirm dialog', function () { return one('.dialog-card'); });
+    button('End round', '.dialog-card').click();
+    await wait('the dialog closed', function () { return !one('.dialog-card'); });
+  }
   async function startIndiaMix() {
     location.hash = '#/new/india-mix';
     await wait('the ready sheet', function () { return one('.ready'); });
@@ -147,16 +154,15 @@
     await wait('the answer', function () { return one('.answer'); });
   };
   scenarios['pose-final'] = async function () {
-    window.confirm = function () { return true; };
     await startIndiaMix();
     await openTile(0, 0);
     button('Reveal answer').click();
     await wait('the answer', function () { return one('.answer'); });
     button('Right', '.mark-row').click();
     await wait('the board', function () { return !one('.game-overlay'); });
-    button('End round', '.game-bar').click();
+    await endRound();
     await wait('round 2', function () { return one('.game .board') && one('.game-title').textContent.indexOf('2 of 2') !== -1; });
-    button('End round', '.game-bar').click();
+    await endRound();
     await wait('the final', function () { return one('.final .wagers'); });
   };
   scenarios['pose-results'] = async function () {
@@ -175,11 +181,10 @@
   };
   scenarios['podium-ties'] = async function () {
     await step('play to the end without anyone scoring', async function () {
-      window.confirm = function () { return true; };
-      await startIndiaMix();
-      button('End round', '.game-bar').click();
+        await startIndiaMix();
+      await endRound();
       await wait('round 2', function () { return one('.game .board') && one('.game-title').textContent.indexOf('2 of 2') !== -1; });
-      button('End round', '.game-bar').click();
+      await endRound();
       await wait('the final', function () { return one('.final .wagers'); });
       expect('every team sits out', all('.final .wager.sitout').length === 3);
       button('Show the question').click();
@@ -209,6 +214,51 @@
       expect('winner higher', steps[1].offsetHeight > steps[0].offsetHeight);
       return steps.map(function (el) { return el.offsetHeight; }).join(',');
     });
+  };
+  scenarios['dialogs'] = async function () {
+    function roundNo() { return one('.game-title').textContent.indexOf('2 of 2') !== -1 ? 2 : 1; }
+    await step('End round asks in a game dialog; Keep playing and Esc both cancel', async function () {
+      await startIndiaMix();
+      button('End round', '.game-bar').click();
+      await wait('the dialog', function () { return one('.dialog-card'); });
+      expect('titled', one('.dialog-card h2').textContent === 'End this round now?', one('.dialog-card h2').textContent);
+      button('Keep playing', '.dialog-card').click();
+      await wait('closed', function () { return !one('.dialog-card'); });
+      expect('still round 1', roundNo() === 1);
+      button('End round', '.game-bar').click();
+      await wait('the dialog again', function () { return one('.dialog-card'); });
+      document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+      await wait('closed by Esc', function () { return !one('.dialog-card'); });
+      expect('still round 1 after Esc', roundNo() === 1);
+    });
+    await step('confirming ends the round', async function () {
+      await endRound();
+      await wait('round 2', function () { return roundNo() === 2; });
+    });
+    await step('Saved games: rename in a game dialog, Enter saves', async function () {
+      await sleep(400);
+      location.hash = '#/saves';
+      await wait('a saved game', function () { return one('.save-card'); });
+      button('Rename', '.save-card').click();
+      await wait('the rename dialog', function () { return one('.dialog-card input'); });
+      var input = one('.dialog-card input');
+      expect('starts with the current name', input.value.indexOf('India Mix') === 0, input.value);
+      input.value = 'Family night';
+      one('.dialog-card').dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
+      await wait('renamed', function () { return one('.save-name') && one('.save-name').textContent === 'Family night'; });
+    });
+    await step('Delete asks first, with Cancel focused; confirming removes the game', async function () {
+      button('Delete', '.save-card').click();
+      await wait('the delete dialog', function () { return one('.dialog-card'); });
+      expect('Cancel has focus', document.activeElement && document.activeElement.textContent === 'Cancel', document.activeElement && document.activeElement.textContent);
+      button('Delete', '.dialog-card').click();
+      await wait('no saved games', function () { return !one('.save-card'); });
+    });
+  };
+  scenarios['pose-end-round'] = async function () {
+    await startIndiaMix();
+    button('End round', '.game-bar').click();
+    await wait('the dialog', function () { return one('.dialog-card'); });
   };
   scenarios['pose-wager-error'] = async function () {
     await scenarios['pose-final']();

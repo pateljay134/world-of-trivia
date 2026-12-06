@@ -105,3 +105,12 @@ Feedback on what has been built, numbered, with the date, the words, what change
   `index.html` and `data/`: before, the deploy published the whole repo, so tools, tests, the question bank's
   sources and these tracking files were reachable on the live site too.
 - Status: fixed
+
+## 11. Game-styled dialogs instead of the browser's pop-ups
+- Given: 2026-12-05, clicking End round on the live page
+- Words: "when game we click to end like "end round", popup could have been better integrated one instead of this
+  cheap chrome default one."
+- Change: End round, and Rename, Delete and Import-replace in Saved games, now ask in the game's own dialog, in
+  the current theme: a title, one line of detail and two buttons ("End round" / "Keep playing"). Esc or a click
+  outside cancels; Delete starts on Cancel so a stray Enter cannot delete. Browser test: `dialogs`.
+- Status: fixed

@@ -37,6 +37,34 @@
   filter: brightness(1.06);
 }
 
+.btn.primary.danger {
+  background: var(--bad);
+  color: var(--bg);
+  box-shadow: 0 8px 22px -10px var(--bad);
+}
+
+/* Confirm and text-entry dialogs (components/modal.js). */
+.dialog-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: min(460px, 100%);
+}
+
+.dialog-card h2 {
+  margin: 0;
+}
+
+.dialog-card p {
+  margin: 0;
+}
+
+.dialog-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
 .btn.ghost {
   border-color: transparent;
   background: transparent;
