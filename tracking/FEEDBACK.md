@@ -123,5 +123,6 @@ Feedback on what has been built, numbered, with the date, the words, what change
 - Change: 32 new icons so every topic has its own. Each regional cinema gets a landmark of its state in a film frame
   (Charminar, a gopuram, a Kathakali face, Mysore Palace, Howrah Bridge, the Gateway of India). Each sport gets its
   own equipment, and People, Knowledge, Culture, TV and Business topics get matching icons. No deities, national
-  emblems, flags or maps.
-- Status: in progress
+  emblems, flags or maps. Each icon was checked on its topic colour at 96, 46 and 26 px; table tennis (it read as a
+  magnifying glass) and Charminar (it looked like the Gateway of India when small) were redrawn once.
+- Status: fixed
