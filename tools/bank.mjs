@@ -4,7 +4,7 @@
 //   node tools/bank.mjs validate [--strict]   check data/ and bank/ (strict also checks generated files are fresh)
 //   node tools/bank.mjs pack [--check]        write data/packs/*.json, data/art.json and data/catalog.json
 //   node tools/bank.mjs stats                 verified questions per category and tier
-//   node tools/bank.mjs plan --run <id> --task <category>:<new|rework>:<count> [--task ...] [--seeds <file>] [--concurrency 3]
+//   node tools/bank.mjs plan --run <id> --task <category>:<new|rework>:<count> [--task ...] [--seeds <file> ...] [--concurrency 3]
 //   node tools/bank.mjs ingest --run <id> --journal <journal.jsonl> --result <workflow result JSON>
 //   node tools/bank.mjs merge --run <id>    (after node tools/quotes.mjs --run <id>)
 
@@ -334,7 +334,7 @@ async function runCommand(command, rest) {
     const { summary } = await planRun({
       root: ROOT, runId, taskSpecs, today,
       concurrency: Number(option(rest, '--concurrency') || 3),
-      seedsPath: option(rest, '--seeds'),
+      seedsPaths: options(rest, '--seeds'),
       fresh: rest.includes('--fresh'),
     });
     console.log(JSON.stringify(summary, null, 2));

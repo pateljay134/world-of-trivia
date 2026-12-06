@@ -87,10 +87,12 @@ export function pickSeeds(seeds, catId, history, taken, limit) {
 }
 
 // taskSpecs: [{ cat: 'cricket', mode: 'new' | 'rework', n: 10 }]. fresh: add pointers to recent films and trending pages.
-export async function planRun({ root, runId, taskSpecs, concurrency = 3, today, seedsPath, fresh = false }) {
+export async function planRun({ root, runId, taskSpecs, concurrency = 3, today, seedsPaths = [], fresh = false }) {
   const categories = await loadCategories(root);
   const byId = Object.fromEntries(categories.map((c) => [c.id, c]));
-  const seeds = seedsPath ? (await readJSON(seedsPath)).seeds : [];
+  // Seeds from every file given, in order: earlier files are offered first.
+  const seeds = [];
+  for (const file of seedsPaths) seeds.push(...(await readJSON(file)).seeds);
   const history = await seedHistory(root);
   const taken = new Set();
   const canaries = (await readJSON(path.join(root, 'pipeline/canaries.json'))).canaries;

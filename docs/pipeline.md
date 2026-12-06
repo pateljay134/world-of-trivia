@@ -17,6 +17,7 @@ rejected questions are reviewed by hand before the full runs start.
 | `tools/snip.mjs` | How agents read pages: prints only section headings, passages around given words, or whether an exact quote is on a given revision |
 | `tools/lib/pages.mjs` | Fetching, caching (`.cache/pages/`) and text clean-up shared by `snip.mjs` and `quotes.mjs` |
 | `tools/fame.mjs` | A year of Wikipedia pageviews for each accepted answer, turned into the easiest level a question about it can fairly have; flags questions rated easier than that |
+| `tools/harvest.mjs` | Collects question ideas into the private seed pool `.runs-raw/seeds/`: `dyk` reads India-tagged Wikipedia "Did you know" hooks, leaves out off-limits subjects, and gives each a topic from its WikiProject tags |
 | `pipeline/sources.json` | Per-topic second sources that work with the page reader, and sites that refuse it; shown to writers and fact checkers |
 | `.runs-raw/<run>/` | Local only, never committed: the run's plan, arguments, accepted and rejected text, quote results, `seed-outcomes.json` (which seeds it used or skipped, and why) and its report; `.runs-raw/QUESTION_RUNS.md` has one row per run |
 

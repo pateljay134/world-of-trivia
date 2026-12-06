@@ -8,6 +8,7 @@ import { readJournal, ingestRun, spreadTiers, seedHistory, pickSeeds } from '../
 import { quoteIn, htmlToText } from '../tools/quotes.mjs';
 import { passages, outline } from '../tools/snip.mjs';
 import { fameLevel, yearlyViews, tooEasy } from '../tools/fame.mjs';
+import { plainHook, hookSubject, routeSeed, SKIP_WORDS } from '../tools/harvest.mjs';
 import { ROOT } from '../tools/bank.mjs';
 
 // Test fixtures use made-up topics and answers; they are not trivia content.
@@ -216,5 +217,17 @@ test('answer fame: yearly views map to the easiest fair level, with a Hindi lift
   assert.equal(tooEasy(2, 4, 'food'), false, 'household names get one more level of room');
   assert.equal(tooEasy(5, 1, 'sport'), false, 'a famous answer can still make a hard question');
   assert.equal(tooEasy(1, null, 'sport'), false);
+});
+
+test('harvest: hooks become plain text, keep their subject, and get a topic from their project tags', () => {
+  const hook = "...that the [[India]]n national [[flag]] (''pictured'') is called '''''[[Tiranga]]'''''?";
+  assert.equal(plainHook(hook), 'the Indian national flag is called Tiranga?');
+  assert.equal(hookSubject(hook, 'Flag of India'), 'Tiranga');
+  assert.equal(hookSubject('...that the test fair is held in spring?', 'Test fair'), 'Test fair');
+  assert.deepEqual(routeSeed(['WikiProject Cricket articles', 'WikiProject Biography articles']), { topic: 'cricket', routed: true });
+  assert.deepEqual(routeSeed(['Indian cinema task force articles']), { topic: null, routed: true });
+  assert.deepEqual(routeSeed(['WikiProject Somewhere articles']), { topic: null, routed: false });
+  assert.ok(SKIP_WORDS.test('a song that became a protest anthem'));
+  assert.ok(!SKIP_WORDS.test('the national flag is called Tiranga'));
 });
 
