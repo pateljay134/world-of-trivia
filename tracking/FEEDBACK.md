@@ -85,3 +85,13 @@ Feedback on what has been built, numbered, with the date, the words, what change
   missed would keep the board). Games saved earlier keep the rules they were made with. Replaces the one-try steal
   from #7.
 - Status: fixed
+
+## 9. Tied teams stood at different heights on the results podium
+- Given: 2026-12-05, results of a game where every team ended on 0
+- Words: "If all teams have same points, why tiles show up and down?"
+- Cause: podium heights came from each team's place in the list, not its rank, so three teams all ranked 1 stood
+  at first, second and third heights.
+- Change: a team's step follows its rank, so tied teams stand level, and every team ranked 1 to 3 is on the podium.
+  The first-ranked team stands in the middle with the rest alternating left and right, so a winner stays centred
+  when the teams behind it are tied. Browser tests: `podium-ties`, `podium-winner`.
+- Status: fixed

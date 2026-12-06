@@ -173,6 +173,43 @@
     button('Finish the game').click();
     await wait('the results', function () { return one('.results .podium'); });
   };
+  scenarios['podium-ties'] = async function () {
+    await step('play to the end without anyone scoring', async function () {
+      window.confirm = function () { return true; };
+      await startIndiaMix();
+      button('End round', '.game-bar').click();
+      await wait('round 2', function () { return one('.game .board') && one('.game-title').textContent.indexOf('2 of 2') !== -1; });
+      button('End round', '.game-bar').click();
+      await wait('the final', function () { return one('.final .wagers'); });
+      expect('every team sits out', all('.final .wager.sitout').length === 3);
+      button('Show the question').click();
+      await wait('the final question', function () { return one('.final .clue'); });
+      button('Reveal answer').click();
+      await wait('the final answer', function () { return one('.final .answer'); });
+      button('Finish the game').click();
+      await wait('the results', function () { return one('.results .podium'); });
+    });
+    await step('a three-way tie stands level on the podium', async function () {
+      var steps = all('.results .podium .step');
+      expect('three steps', steps.length === 3, String(steps.length));
+      expect('all on the top step', steps.every(function (el) { return el.classList.contains('step-1'); }), steps.map(function (el) { return el.className; }).join(' | '));
+      var heights = steps.map(function (el) { return el.offsetHeight; });
+      expect('same height', heights.every(function (x) { return x === heights[0]; }), heights.join(','));
+      expect('tie title', one('.results-title').textContent.indexOf('tie') !== -1);
+      return heights.join(',');
+    });
+  };
+  scenarios['podium-winner'] = async function () {
+    await step('a winner with two teams tied behind it stands in the middle, higher', async function () {
+      await scenarios['pose-results']();
+      var steps = all('.results .podium .step');
+      expect('three steps', steps.length === 3);
+      expect('winner in the middle', steps[1].classList.contains('step-1') && steps[1].textContent.indexOf('Tigers') !== -1, steps.map(function (el) { return el.className + ' ' + el.textContent; }).join(' | '));
+      expect('the two behind level', steps[0].classList.contains('step-2') && steps[2].classList.contains('step-2') && steps[0].offsetHeight === steps[2].offsetHeight);
+      expect('winner higher', steps[1].offsetHeight > steps[0].offsetHeight);
+      return steps.map(function (el) { return el.offsetHeight; }).join(',');
+    });
+  };
   scenarios['pose-wager-error'] = async function () {
     await scenarios['pose-final']();
     var box = one('.final .wager input');

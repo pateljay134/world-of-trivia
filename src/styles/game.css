@@ -351,17 +351,14 @@
 }
 
 .step-1 {
-  order: 2;
   min-height: 190px;
 }
 
 .step-2 {
-  order: 1;
   min-height: 150px;
 }
 
 .step-3 {
-  order: 3;
   min-height: 120px;
 }
 

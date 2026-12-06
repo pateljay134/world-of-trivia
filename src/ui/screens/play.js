@@ -536,14 +536,23 @@ function finalView(s) {
   return h('section', { class: 'final' }, h('div', { class: 'clue-top' }, head, f.stage === 'question' && timer ? timer.el : null), h('p', { class: 'clue', text: q ? q.q : '' }), answer, judging);
 }
 
+// Podium layout: the first team in the middle, then the rest alternately to its left and right, so a winner stays
+// in the centre even when the teams behind it are tied.
+function podiumOrder(rows) {
+  const out = rows.length ? [rows[0]] : [];
+  rows.slice(1).forEach((row, i) => (i % 2 === 0 ? out.unshift(row) : out.push(row)));
+  return out;
+}
+
 function resultsView(s) {
   const rows = standings(game.save, s);
-  const podium = rows.slice(0, 3);
+  // Every team ranked 1 to 3 stands on the podium, and a team's step follows its rank, so tied teams stand level.
+  const podium = rows.filter((row) => row.rank <= 3);
   return h(
     'section',
     { class: 'results' },
     h('h1', { class: 'results-title', text: rows.length && rows[0].rank === 1 && (rows.length < 2 || rows[1].rank !== 1) ? t('play.winner', { name: rows[0].name }) : t('play.tie') }),
-    h('div', { class: 'podium' }, podium.map((row, i) => h('div', { class: 'step step-' + (i + 1), style: { '--team': row.color } }, h('span', { class: 'step-rank', text: String(row.rank) }), h('b', { text: row.name }), h('span', { class: 'step-pts', text: formatScore(row.score) })))),
+    h('div', { class: 'podium' }, podiumOrder(podium).map((row) => h('div', { class: 'step step-' + row.rank, style: { '--team': row.color } }, h('span', { class: 'step-rank', text: String(row.rank) }), h('b', { text: row.name }), h('span', { class: 'step-pts', text: formatScore(row.score) })))),
     standingsList(s),
     h(
       'div',
