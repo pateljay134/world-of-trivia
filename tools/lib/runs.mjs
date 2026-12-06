@@ -75,14 +75,22 @@ export async function seedHistory(root) {
 }
 
 // The seeds offered to one task: a seed's own topic decides (older seed files list several possible targets instead);
-// used seeds, seeds this topic turned down and seeds already given to another task in this run are left out.
+// used seeds, seeds this topic turned down and seeds already given to another task in this run are left out, and so is
+// a second seed with the same text (a "Did you know" hook about several articles gives one seed per article).
 export function pickSeeds(seeds, catId, history, taken, limit) {
   const fits = (s) => (s.topic ? s.topic === catId : (s.targets || []).includes(catId));
   const open = (s) => {
     const no = history.refused.get(s.seedId);
     return !history.used.has(s.seedId) && !taken.has(s.seedId) && !(no && (no.has('*') || no.has(catId)));
   };
-  const picked = seeds.filter((s) => fits(s) && open(s)).slice(0, limit);
+  const prompts = new Set();
+  const picked = [];
+  for (const s of seeds) {
+    if (picked.length >= limit) break;
+    if (!fits(s) || !open(s) || (s.prompt && prompts.has(s.prompt))) continue;
+    if (s.prompt) prompts.add(s.prompt);
+    picked.push(s);
+  }
   picked.forEach((s) => taken.add(s.seedId));
   return picked;
 }

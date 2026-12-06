@@ -1,15 +1,16 @@
 #!/usr/bin/env node
 // Collects question ideas (seeds) into the private seed pool, .runs-raw/seeds/<source>.json. Seeds are only starting
 // points: writers rewrite each one from scratch, cite their own sources and pass every check, and seeds never reach
-// the repo. Requests go one at a time, a second apart, with the project's User-Agent and Wikimedia's maxlag.
+// the repo. Requests go one at a time, a second apart, with the project's User-Agent and, on Wikipedia, maxlag.
 //
 //   node tools/harvest.mjs dyk     India-tagged Wikipedia "Did you know" hooks (text CC BY-SA 4.0)
+//   node tools/harvest.mjs route   give film and music hooks a topic from their article's Wikidata item
 //
 // Each seed gets a topic from the WikiProject tags on its article's talk page, or none when the tags do not decide
-// it (films and music, which need their language or era); topicless seeds wait for a routing pass. Politics, crime,
-// sexual content and other off-limits subjects are left out here, before any writer sees them.
+// it (films and music, which need their language or era); `route` then settles those. Politics, crime, sexual
+// content and other off-limits subjects are left out here, before any writer sees them.
 
-import { writeFile, mkdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { get } from './lib/pages.mjs';
@@ -85,8 +86,67 @@ export function hookSubject(markup, fallback) {
   return m ? m[1].trim() : fallback;
 }
 
-async function api(params) {
-  const url = 'https://en.wikipedia.org/w/api.php?' + new URLSearchParams(Object.assign({ action: 'query', format: 'json', formatversion: '2', maxlag: '5' }, params));
+// Cinema topics by a film's original language. Hindi films are split by era instead.
+const CINEMA = { Telugu: 'telugu-cinema', Tamil: 'tamil-cinema', Malayalam: 'malayalam-cinema', Kannada: 'kannada-cinema', Bengali: 'bengali-cinema', Marathi: 'marathi-cinema' };
+const CLASSICAL = /Carnatic|Hindustani|classical|Bharatanatyam|Kathak|Odissi|Kuchipudi|Mohiniyattam|Kathakali|Manipuri dance|Sattriya/i;
+// A hook that names a raga, a gharana or a classical instrument is about classical music whatever Wikidata says.
+const CLASSICAL_HOOK = new RegExp(CLASSICAL.source + '|\\bragas?\\b|gharana|dhrupad|khayal|thumri|veena|sitar|sarod|sarangi|shehnai|santoor|mridangam|ghatam|kanjira|nadaswaram|pakhavaj|harmonium|tabla', 'i');
+
+function hindiEra(year) {
+  if (!year || year < 1950) return null;
+  return year < 1990 ? 'bollywood-retro' : year < 2010 ? 'bollywood-90s-00s' : 'bollywood-new';
+}
+
+// The first film language a hook names: a cinema topic, 'hindi', or null.
+function hookCinema(hook) {
+  const m = /\b(Telugu|Tamil|Malayalam|Kannada|Bengali|Marathi|Hindi|Bollywood)\b/.exec(hook);
+  if (!m) return null;
+  return CINEMA[m[1]] || 'hindi';
+}
+
+// A topic for a film or music seed from its article's Wikidata item, or null when it does not fit one. item: labels of
+// what it is (P31), its original languages (P364), countries of origin (P495), occupations (P106) and genres (P136),
+// and its first release year.
+export function routeByItem(item, hook) {
+  const any = (list, re) => (list || []).some((x) => re.test(x));
+  const cinema = hookCinema(hook);
+  const filmMusic = cinema && cinema !== 'hindi' ? cinema : 'filmi-music';
+  if (any(item.kinds, /\bfilm\b/i)) {
+    if (item.countries && item.countries.length && !item.countries.includes('India')) return null;
+    if (any(item.kinds, /animated/i)) return 'cartoons-comics';
+    // Wikidata's language first. Older films often have none there; then the language the hook names counts.
+    const lang = (item.languages || []).find((l) => CINEMA[l] || l === 'Hindi' || l === 'Hindustani');
+    if (lang) return CINEMA[lang] || hindiEra(item.year);
+    return cinema === 'hindi' ? hindiEra(item.year) : cinema;
+  }
+  if (any(item.kinds, /web series/i)) return 'indian-web-series';
+  if (any(item.kinds, /television (series|program)|soap opera|reality (television|show)/i)) return 'indian-tv';
+  if (any(item.kinds, /^human$/)) {
+    // A classical genre next to pop, film or folk ones is a singer who trained classically, not a classical artist.
+    const classicalGenre = any(item.genres, CLASSICAL) && !any(item.genres, /pop|rock|film|folk|fusion|ghazal/i);
+    if (CLASSICAL_HOOK.test(hook) || any(item.jobs, CLASSICAL) || classicalGenre) return 'classical-arts';
+    if (any(item.jobs, /playback singer|film score composer|music director|lyricist/i)) return filmMusic;
+    if (any(item.jobs, /singer|musician|composer|rapper|guitarist|drummer|percussionist|instrumentalist|songwriter/i)) {
+      return /\bfilms?\b|Bollywood/i.test(hook) ? filmMusic : 'indie-pop-folk';
+    }
+    if (any(item.jobs, /actor|actress|film director|filmmaker|screenwriter|film producer|cinematographer|film editor/i)) return cinema && cinema !== 'hindi' ? cinema : null;
+    return null;
+  }
+  if (any(item.kinds, /song|single|album|soundtrack/i)) {
+    if (CLASSICAL_HOOK.test(hook)) return 'classical-arts';
+    if (!/\bfilms?\b/i.test(hook)) return 'indie-pop-folk';
+    return filmMusic;
+  }
+  if (any(item.kinds, /band|musical group|musical ensemble/i)) return 'indie-pop-folk';
+  return null;
+}
+
+async function api(params, host = 'en.wikipedia.org') {
+  // maxlag makes Wikipedia refuse requests while its servers lag. Wikidata's also counts its query service's lag, which
+  // only matters to edits (and often runs for hours), so plain reads there leave it out.
+  const base = { action: 'query', format: 'json', formatversion: '2' };
+  if (host !== 'www.wikidata.org') base.maxlag = '5';
+  const url = `https://${host}/w/api.php?` + new URLSearchParams(Object.assign(base, params));
   for (let attempt = 0; attempt < 4; attempt += 1) {
     const data = JSON.parse(await get(url, 'application/json'));
     if (!data.error) return data;
@@ -164,16 +224,88 @@ function readPage(page, seeds, counts) {
   });
 }
 
+// Wikipedia titles -> { kinds, languages, countries, year, jobs, genres } from each article's Wikidata item, 50 titles
+// or items to a request.
+async function wikidataItems(titles) {
+  const idOf = {};
+  for (let i = 0; i < titles.length; i += 50) {
+    const batch = titles.slice(i, i + 50);
+    const data = await api({ prop: 'pageprops', ppprop: 'wikibase_item', redirects: '1', titles: batch.join('|') });
+    const renamed = {};
+    for (const n of (data.query.normalized || []).concat(data.query.redirects || [])) renamed[n.from] = n.to;
+    const found = {};
+    for (const page of data.query.pages || []) if (page.pageprops && page.pageprops.wikibase_item) found[page.title] = page.pageprops.wikibase_item;
+    for (const title of batch) {
+      let t = title;
+      for (let hop = 0; hop < 3 && renamed[t]; hop += 1) t = renamed[t];
+      if (found[t]) idOf[title] = found[t];
+    }
+    await sleep(1000);
+  }
+  const entities = {};
+  const ids = Array.from(new Set(Object.values(idOf)));
+  for (let i = 0; i < ids.length; i += 50) {
+    Object.assign(entities, (await api({ action: 'wbgetentities', ids: ids.slice(i, i + 50).join('|'), props: 'claims' }, 'www.wikidata.org')).entities);
+    await sleep(1000);
+  }
+  const values = (e, prop) => ((e.claims && e.claims[prop]) || []).map((c) => c.mainsnak.datavalue && c.mainsnak.datavalue.value).filter(Boolean);
+  const wanted = new Set();
+  for (const e of Object.values(entities)) {
+    for (const prop of ['P31', 'P364', 'P495', 'P106', 'P136']) values(e, prop).forEach((v) => v.id && wanted.add(v.id));
+  }
+  const label = {};
+  const valueIds = Array.from(wanted);
+  for (let i = 0; i < valueIds.length; i += 50) {
+    const data = await api({ action: 'wbgetentities', ids: valueIds.slice(i, i + 50).join('|'), props: 'labels', languages: 'en' }, 'www.wikidata.org');
+    for (const [id, e] of Object.entries(data.entities)) label[id] = e.labels && e.labels.en ? e.labels.en.value : id;
+    await sleep(1000);
+  }
+  const items = {};
+  for (const [title, id] of Object.entries(idOf)) {
+    const e = entities[id];
+    if (!e || !e.claims) continue;
+    const labels = (prop) => values(e, prop).map((v) => label[v.id] || v.id);
+    const years = values(e, 'P577').map((v) => Number((/^[+-](\d{4})/.exec(v.time) || [])[1])).filter(Boolean);
+    items[title] = { kinds: labels('P31'), languages: labels('P364'), countries: labels('P495'), year: years.length ? Math.min(...years) : null, jobs: labels('P106'), genres: labels('P136') };
+  }
+  return items;
+}
+
+const DYK_FILE = path.join(ROOT, '.runs-raw', 'seeds', 'dyk-india.json');
+
+// Film and music seeds (the ones their project tags left for later) get a topic from Wikidata; the rest of the pool is
+// untouched. Seeds that still fit no topic keep none.
+async function routeDyk() {
+  const pool = JSON.parse(await readFile(DYK_FILE, 'utf8'));
+  const waiting = pool.seeds.filter((s) => !s.topic && routeSeed(s.projects).routed);
+  const titleOf = (s) => decodeURIComponent(s.url.split('/wiki/')[1]).replace(/_/g, ' ');
+  const items = await wikidataItems(Array.from(new Set(waiting.map(titleOf))));
+  const byTopic = {};
+  for (const s of waiting) {
+    const item = items[titleOf(s)];
+    const topic = item ? routeByItem(item, s.prompt) : null;
+    if (topic) {
+      s.topic = topic;
+      s.routedBy = 'wikidata';
+    }
+    byTopic[topic || '(no topic)'] = (byTopic[topic || '(no topic)'] || 0) + 1;
+  }
+  await writeFile(DYK_FILE, JSON.stringify(pool, null, 2) + '\n');
+  console.log(`${waiting.length} film and music seeds, ${Object.keys(items).length} with a Wikidata item`);
+  console.log(Object.entries(byTopic).sort((a, b) => b[1] - a[1]).map(([t, n]) => `${t} ${n}`).join(', '));
+}
+
 async function main() {
   const what = process.argv[2];
+  if (what === 'route') return routeDyk();
   if (what !== 'dyk') {
-    console.error('Usage: node tools/harvest.mjs dyk');
+    console.error('Usage: node tools/harvest.mjs dyk | route');
     process.exit(2);
   }
   const { seeds, counts } = await harvestDyk();
   const dir = path.join(ROOT, '.runs-raw', 'seeds');
   await mkdir(dir, { recursive: true });
-  const file = path.join(dir, 'dyk-india.json');
+  const file = DYK_FILE;
   await writeFile(file, JSON.stringify({ source: 'Wikipedia "Did you know" hooks on India-tagged articles (CC BY-SA 4.0); ideas only', harvested: new Date().toISOString().slice(0, 10), count: seeds.length, seeds }, null, 2) + '\n');
   const byTopic = {};
   for (const s of seeds) byTopic[s.topic || '(route later)'] = (byTopic[s.topic || '(route later)'] || 0) + 1;

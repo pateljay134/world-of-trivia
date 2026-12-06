@@ -8,7 +8,7 @@ import { readJournal, ingestRun, spreadTiers, seedHistory, pickSeeds, sameQuesti
 import { quoteIn, htmlToText } from '../tools/quotes.mjs';
 import { passages, outline } from '../tools/snip.mjs';
 import { fameLevel, yearlyViews, tooEasy } from '../tools/fame.mjs';
-import { plainHook, hookSubject, routeSeed, SKIP_WORDS } from '../tools/harvest.mjs';
+import { plainHook, hookSubject, routeSeed, routeByItem, SKIP_WORDS } from '../tools/harvest.mjs';
 import { ROOT } from '../tools/bank.mjs';
 
 // Test fixtures use made-up topics and answers; they are not trivia content.
@@ -200,6 +200,8 @@ test('seeds: used ones and ones a topic turned down are not offered again, and n
   assert.deepEqual(pickSeeds(seeds, 'x', history, taken, 10).map((s) => s.seedId), ['a', 'f']);
   assert.deepEqual(pickSeeds(seeds, 'y', history, taken, 10).map((s) => s.seedId), ['b', 'd']);
   assert.deepEqual(pickSeeds(seeds, 'x', history, taken, 10).map((s) => s.seedId), []);
+  const twins = [{ seedId: 'p', topic: 'z', prompt: 'Did you know that A and B?' }, { seedId: 'q', topic: 'z', prompt: 'Did you know that A and B?' }, { seedId: 'r', topic: 'z', prompt: 'Did you know that C?' }];
+  assert.deepEqual(pickSeeds(twins, 'z', history, new Set(), 10).map((s) => s.seedId), ['p', 'r'], 'one hook about two articles is offered once');
   assert.equal((await seedHistory(path.join(root, 'missing'))).used.size, 0);
 });
 
@@ -230,6 +232,37 @@ test('harvest: hooks become plain text, keep their subject, and get a topic from
   assert.deepEqual(routeSeed(['WikiProject Somewhere articles']), { topic: null, routed: false });
   assert.ok(SKIP_WORDS.test('a song that became a protest anthem'));
   assert.ok(!SKIP_WORDS.test('the national flag is called Tiranga'));
+});
+
+test('harvest route: a film or music seed gets its topic from its Wikidata item', () => {
+  const film = (languages, year, more) => Object.assign({ kinds: ['film'], languages, countries: ['India'], year }, more);
+  assert.equal(routeByItem(film(['Telugu'], 2015), ''), 'telugu-cinema');
+  assert.equal(routeByItem(film(['Tamil', 'Telugu'], 2015), ''), 'tamil-cinema', 'a bilingual film takes its first language');
+  assert.equal(routeByItem(film(['Hindi'], 1975), ''), 'bollywood-retro');
+  assert.equal(routeByItem(film(['Hindi'], 1995), ''), 'bollywood-90s-00s');
+  assert.equal(routeByItem(film(['Hindi'], 2015), ''), 'bollywood-new');
+  assert.equal(routeByItem(film(['Hindi'], 1940), ''), null, 'Hindi films before 1950 have no topic');
+  assert.equal(routeByItem(film(['Bengali'], 2010, { countries: ['Bangladesh'] }), ''), null, 'only films made in India');
+  assert.equal(routeByItem(film(['Hindi'], 2010, { kinds: ['animated feature film'] }), ''), 'cartoons-comics');
+  assert.equal(routeByItem(film([], 1939), 'that the Tamil film was banned'), 'tamil-cinema', 'no language on Wikidata: the hook decides');
+  assert.equal(routeByItem(film([], 1968), 'that the Bollywood film'), 'bollywood-retro');
+  assert.equal(routeByItem(film([], 1964), 'that the silent film'), null);
+  const person = (jobs, genres) => ({ kinds: ['human'], jobs, genres: genres || [] });
+  assert.equal(routeByItem(person(['singer'], ['Carnatic music']), ''), 'classical-arts');
+  assert.equal(routeByItem(person(['musician']), 'that the rudra veena player'), 'classical-arts', 'the hook can say classical when Wikidata does not');
+  assert.equal(routeByItem(person(['singer'], ['Indian classical music', 'pop music']), 'that the singer won'), 'indie-pop-folk', 'a classically trained pop singer');
+  assert.equal(routeByItem({ kinds: ['album'] }, "that a raga in the musician's album"), 'classical-arts');
+  assert.equal(routeByItem(person(['playback singer']), 'that the Hindi singer recorded'), 'filmi-music');
+  assert.equal(routeByItem(person(['playback singer']), 'that the Tamil singer recorded'), 'tamil-cinema');
+  assert.equal(routeByItem(person(['singer']), 'that the band toured'), 'indie-pop-folk');
+  assert.equal(routeByItem(person(['composer']), 'that the composer scored the 1964 film'), 'filmi-music');
+  assert.equal(routeByItem(person(['singer']), 'that the singer sang 300 Tamil film songs'), 'tamil-cinema');
+  assert.equal(routeByItem(person(['film actor']), 'that the Malayalam actor'), 'malayalam-cinema');
+  assert.equal(routeByItem(person(['film actor']), 'that the Bollywood actor'), null, "a Hindi film actor's era is not known");
+  assert.equal(routeByItem({ kinds: ['song'] }, 'that the song from the 1970 film'), 'filmi-music');
+  assert.equal(routeByItem({ kinds: ['song'] }, 'that the folk song'), 'indie-pop-folk');
+  assert.equal(routeByItem({ kinds: ['television series'] }, ''), 'indian-tv');
+  assert.equal(routeByItem({ kinds: ['award'] }, ''), null);
 });
 
 test('merge tells emoji puzzles apart: the emoji and the answer count, not just the words', () => {
