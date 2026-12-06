@@ -335,6 +335,7 @@ async function runCommand(command, rest) {
       root: ROOT, runId, taskSpecs, today,
       concurrency: Number(option(rest, '--concurrency') || 3),
       seedsPath: option(rest, '--seeds'),
+      fresh: rest.includes('--fresh'),
     });
     console.log(JSON.stringify(summary, null, 2));
     console.log(`Workflow args: .runs-raw/${runId}/workflow-args.json`);

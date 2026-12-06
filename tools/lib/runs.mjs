@@ -6,6 +6,7 @@ import { readFile, writeFile, mkdir, appendFile } from 'node:fs/promises';
 import path from 'node:path';
 import { checksum, normText, cyrb53 } from './checks.mjs';
 import { verifyHash, isLive, TIERS } from './question.mjs';
+import { freshFor } from './fresh.mjs';
 
 const UA = 'WorldOfTriviaBot/1.0 (+https://github.com/pateljay134/world-of-trivia)';
 const stableJSON = (value) => JSON.stringify(value, null, 2) + '\n';
@@ -47,8 +48,8 @@ export function spreadTiers(n, liveByTier) {
   return want;
 }
 
-// taskSpecs: [{ cat: 'cricket', mode: 'new' | 'rework', n: 10 }]
-export async function planRun({ root, runId, taskSpecs, concurrency = 3, today, seedsPath }) {
+// taskSpecs: [{ cat: 'cricket', mode: 'new' | 'rework', n: 10 }]. fresh: add pointers to recent films and trending pages.
+export async function planRun({ root, runId, taskSpecs, concurrency = 3, today, seedsPath, fresh = false }) {
   const categories = await loadCategories(root);
   const byId = Object.fromEntries(categories.map((c) => [c.id, c]));
   const seeds = seedsPath ? (await readJSON(seedsPath)).seeds : [];
@@ -74,7 +75,7 @@ export async function planRun({ root, runId, taskSpecs, concurrency = 3, today, 
       cat: { id: cat.id, code: cat.code, name: cat.name, subtitle: cat.subtitle, blurb: cat.blurb, rules: cat.rules, formats: cat.formats },
       avoidAnswers: live.map((q) => q.a),
       avoidSubjects: live.flatMap((q) => (q.subjects || []).map((s) => `${s}|${q.angle || ''}`)),
-      fresh: spec.fresh || [],
+      fresh: fresh ? await freshFor(cat, today) : [],
       seeds: taskSeeds,
     });
   }

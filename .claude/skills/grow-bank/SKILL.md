@@ -13,9 +13,11 @@ errors to test the checkers), repairs fixable ones once, re-fetches every quote,
 
 1. Log the ask in `tracking/FEATURE_REQUESTS.md` if it is new.
 2. See what each topic needs: `node tools/bank.mjs stats`.
-3. Plan the run (12 tasks at most, 12 questions per task at most). Run ids are `YYYY-MM-DD-<word>`:
+3. Plan the run (12 tasks at most, 12 questions per task at most). Run ids are `YYYY-MM-DD-<word>`. `--fresh` adds
+   pointers to recent films (Wikipedia's yearly film lists for each language) and last month's most-read Wikipedia
+   pages, so runs keep finding new material:
    ```sh
-   node tools/bank.mjs plan --run 2026-12-06-wave1 \
+   node tools/bank.mjs plan --run 2026-12-06-wave1 --fresh \
      --task festivals-india:new:10 --task cricket:new:10 \
      [--task cricket:rework:10 --seeds ../world-of-trivia-scratch/reference-seeds.json] \
      --concurrency 3

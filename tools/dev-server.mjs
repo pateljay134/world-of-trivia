@@ -7,7 +7,7 @@
 
 import http from 'node:http';
 import { createHash } from 'node:crypto';
-import { readFile, stat, appendFile } from 'node:fs/promises';
+import { readFile, stat, appendFile, mkdir, writeFile } from 'node:fs/promises';
 import { watch } from 'node:fs';
 import path from 'node:path';
 import { buildPage, ROOT } from './build.mjs';
@@ -70,7 +70,6 @@ const DEV_SNIPPET = `(function () {
   document.body.appendChild(btn);
   document.body.appendChild(panel);
 })();`;
-const DEV_HASH = `'sha256-${createHash('sha256').update(DEV_SNIPPET).digest('base64')}'`;
 
 let page = null; // the built page plus the dev script
 let plainPage = null; // the built page exactly as Pages serves it (used for screenshots: ?shot)
@@ -80,9 +79,7 @@ const clients = new Set();
 async function rebuildPage() {
   try {
     const { html } = await buildPage();
-    const withPolicy = html.replace('script-src ', () => `script-src ${DEV_HASH} `);
-    const end = withPolicy.lastIndexOf('</body>');
-    page = `${withPolicy.slice(0, end)}<script>${DEV_SNIPPET}</script>\n${withPolicy.slice(end)}`;
+    page = withScript(html, DEV_SNIPPET);
     plainPage = html;
     buildError = null;
   } catch (err) {
@@ -218,7 +215,15 @@ function serveFrame(url, res) {
   send(res, 200, html, TYPES['.html']);
 }
 
-async function serveFile(req, res, urlPath, plain = false) {
+// The built page with one extra script (and its CSP hash).
+function withScript(html, code) {
+  const hash = `'sha256-${createHash('sha256').update(code).digest('base64')}'`;
+  const withPolicy = html.replace('script-src ', () => `script-src ${hash} `);
+  const end = withPolicy.lastIndexOf('</body>');
+  return `${withPolicy.slice(0, end)}<script>${code}</script>\n${withPolicy.slice(end)}`;
+}
+
+async function serveFile(req, res, urlPath, mode = {}) {
   let filePath = decodeURIComponent(urlPath);
   if (filePath.endsWith('/')) filePath += 'index.html';
   const segments = filePath.split('/').filter(Boolean);
@@ -228,16 +233,47 @@ async function serveFile(req, res, urlPath, plain = false) {
   if (!abs.startsWith(ROOT + path.sep)) return send(res, 404, 'not found');
   if (abs === path.join(ROOT, 'index.html')) {
     if (buildError) return send(res, 500, `Build failed:\n\n${buildError.message}`);
-    return send(res, 200, plain ? plainPage : page, TYPES['.html']);
+    if (mode.selftest) {
+      const driver = await readFile(path.join(ROOT, 'tools/selftest/driver.js'), 'utf8');
+      return send(res, 200, withScript(plainPage, driver), TYPES['.html']);
+    }
+    return send(res, 200, mode.plain ? plainPage : page, TYPES['.html']);
   }
   try {
     const info = await stat(abs);
-    if (info.isDirectory()) return serveFile(req, res, urlPath.replace(/\/?$/, '/'), plain);
+    if (info.isDirectory()) return serveFile(req, res, urlPath.replace(/\/?$/, '/'), mode);
     const type = TYPES[path.extname(abs).toLowerCase()] || 'application/octet-stream';
     res.writeHead(200, { 'content-type': type, 'cache-control': 'no-store', 'access-control-allow-origin': '*' });
     res.end(await readFile(abs));
   } catch (err) {
     send(res, 404, 'not found');
+  }
+}
+
+async function saveSelftest(req, res) {
+  if (!allowedLocal(req) || req.headers['x-wot-dev'] !== '1') return send(res, 403, 'forbidden');
+  let body = '';
+  for await (const chunk of req) {
+    body += chunk;
+    if (body.length > 200000) return send(res, 413, 'too large');
+  }
+  const report = JSON.parse(body);
+  const name = String(report.name || 'unnamed').replace(/[^a-z0-9-]/gi, '');
+  await mkdir(path.join(ROOT, '.build/selftest'), { recursive: true });
+  await writeFile(path.join(ROOT, '.build/selftest', `${name}.json`), JSON.stringify(report, null, 2));
+  console.log(`[selftest] ${name}: ${report.ok ? 'PASS' : 'FAIL'}`);
+  send(res, 200, 'ok');
+}
+
+// The screenshot gallery written by tools/shots.mjs.
+async function serveShots(urlPath, res) {
+  const name = decodeURIComponent(urlPath.slice('/__shots/'.length)) || 'index.html';
+  if (!/^[a-z0-9-]+\.(png|html)$/i.test(name)) return send(res, 404, 'not found');
+  try {
+    res.writeHead(200, { 'content-type': name.endsWith('.png') ? 'image/png' : TYPES['.html'], 'cache-control': 'no-store' });
+    res.end(await readFile(path.join(ROOT, '.build/shots', name)));
+  } catch (err) {
+    send(res, 404, 'Run node tools/shots.mjs first.');
   }
 }
 
@@ -252,13 +288,15 @@ const server = http.createServer(async (req, res) => {
     return;
   }
   if (url.pathname === '/__inbox' && req.method === 'POST') return saveNote(req, res);
+  if (url.pathname === '/__selftest' && req.method === 'POST') return saveSelftest(req, res);
   if (url.pathname === '/__frame') return serveFrame(url, res);
+  if (url.pathname.startsWith('/__shots/')) return serveShots(url.pathname, res);
   if (url.pathname.startsWith('/__review/')) {
     if (!allowedLocal(req)) return send(res, 403, 'forbidden');
     return serveReview(decodeURIComponent(url.pathname.slice('/__review/'.length)), res);
   }
   if (req.method !== 'GET' && req.method !== 'HEAD') return send(res, 405, 'method not allowed');
-  return serveFile(req, res, url.pathname, url.searchParams.has('shot'));
+  return serveFile(req, res, url.pathname, { plain: url.searchParams.has('shot'), selftest: url.searchParams.has('selftest') });
 });
 
 setInterval(() => {
