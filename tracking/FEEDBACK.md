@@ -134,3 +134,11 @@ Feedback on what has been built, numbered, with the date, the words, what change
 - Change: the emoji style was applied to the whole question. Now the sentence ("Name the Hindi film:") shows at the
   normal question size and only the emoji line that ends it is large, in tiles and in the final.
 - Status: fixed
+
+## 14. Drop the "Preview" banner
+- Given: 2026-12-06, on the home page
+- Words: "Btw why do we have this line `Preview Verified questions are live in 49 of 50 topics so far. The other topics use
+  sample cards until their questions are checked.` We might not need it at all"
+- Change: the banner is gone from the home page and the quick-start sheet; each topic card still shows its question
+  count or "Coming soon".
+- Status: fixed

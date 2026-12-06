@@ -4,7 +4,7 @@ import { h } from '../dom.js';
 import { href, go } from '../router.js';
 import { t, plural } from '../strings.js';
 import { state, category, theme, questionCount } from '../state.js';
-import { page, notReady, previewBanner } from '../components/chrome.js';
+import { page, notReady } from '../components/chrome.js';
 import { catChip, catBubble } from '../components/cats.js';
 import { openModal, closeModal } from '../components/modal.js';
 import { teamEditor, defaultTeams } from '../components/teams.js';
@@ -81,7 +81,6 @@ export function newgame(args) {
   const node = page(
     h('h1', { text: t('new.title') }),
     regionChips(),
-    previewBanner(),
     h(
       'section',
       { class: 'section' },

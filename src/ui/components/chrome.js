@@ -4,7 +4,7 @@ import { h, fromTrustedMarkup } from '../dom.js';
 import { href } from '../router.js';
 import { t } from '../strings.js';
 import { repoURL, newIssueURL } from '../links.js';
-import { APP_VERSION, questionCount, state } from '../state.js';
+import { APP_VERSION, state } from '../state.js';
 
 // The logo: a globe whose meridians turn, a question mark that wobbles now and then, and a spark in orbit. Colours come
 // from the theme; base.css animates it, and its reduced-motion rule holds it still. The orbit track and the twinkles
@@ -56,16 +56,6 @@ export function footer() {
 
 export function page(...children) {
   return h('div', { class: 'page' }, topbar(), h('main', { id: 'main', class: 'main' }, ...children), footer());
-}
-
-// Shown while any topic still plays with sample cards.
-export function previewBanner() {
-  if (!state.data) return null;
-  const cats = state.data.categories;
-  const live = cats.filter((c) => questionCount(c.id) > 0).length;
-  if (live === cats.length) return null;
-  const text = live ? t('preview.partial', { live, all: cats.length }) : t('preview.banner');
-  return h('div', { class: 'banner', role: 'note' }, h('span', { class: 'tag accent', text: t('preview.label') }), h('p', { text }));
 }
 
 export function loadingView() {

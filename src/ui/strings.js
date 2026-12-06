@@ -19,9 +19,6 @@ const EN = {
   'timer.warn': '10 seconds left',
   'timer.done': 'Time is up',
 
-  'preview.label': 'Preview',
-  'preview.banner': 'World of Trivia is being built in the open. The whole game works now with sample cards, and verified questions are on their way.',
-  'preview.partial': 'Verified questions are live in {live} of {all} topics so far. The other topics use sample cards until their questions are checked.',
 
   'home.new': 'New game',
   'home.how': 'How to play',

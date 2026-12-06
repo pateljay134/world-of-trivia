@@ -2,7 +2,7 @@ import { h } from '../dom.js';
 import { href } from '../router.js';
 import { t } from '../strings.js';
 import { state } from '../state.js';
-import { page, notReady, previewBanner, logoMark } from '../components/chrome.js';
+import { page, notReady, logoMark } from '../components/chrome.js';
 import { catCard, groupTopics } from '../components/cats.js';
 import { services } from '../services.js';
 
@@ -27,7 +27,6 @@ export function home() {
         h('a', { class: 'btn big', href: href('how') }, t('home.how'))
       )
     ),
-    previewBanner(),
     h(
       'section',
       { class: 'section' },
