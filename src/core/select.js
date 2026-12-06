@@ -1,0 +1,377 @@
+// Picks the questions for a game. Every board cell gets a question of its category and tier, questions this device
+// has not seen come first, no subject or answer repeats, and no answer turns up inside another chosen question.
+// Everything random comes from the config's seed, so the same seed and data give the same boards.
+
+import { normalizeConfig, rowTier } from './rules.js';
+import { mulberry32, hashSeed, shuffle, pick, weightedPick } from './rng.js';
+import { norm } from './text.js';
+
+const DAY_MS = 86400000;
+const NEW_DAYS = 60; // never shown and added in the last 60 days: class 1
+const OLD_DAYS = 180; // last shown more than 180 days ago: class 3
+const MIN_LEAK = 4; // the same length rule as text.containsAnswer
+const TIERS = [1, 2, 3, 4, 5];
+
+const isObject = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
+const has = (obj, key) => Object.prototype.hasOwnProperty.call(obj, key);
+const byCell = (a, b) => a[0] - b[0] || a[1] - b[1];
+
+export function dayNumber(epochMs) {
+  return Math.floor(epochMs / DAY_MS);
+}
+
+// 'YYYY-MM-DD' to a day number, or NaN when the date is missing or malformed.
+function dayOf(date) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(typeof date === 'string' ? date : '');
+  return m ? Math.floor(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3])) / DAY_MS) : NaN;
+}
+
+function usable(q, today) {
+  if (!isObject(q) || typeof q.id !== 'string' || !q.id || TIERS.indexOf(q.tier) === -1) return false;
+  if (typeof q.q !== 'string' || typeof q.a !== 'string') return false;
+  return !(dayOf(q.recheckBy) < today); // a question without recheckBy (NaN) never expires
+}
+
+// The device history keeps [timesShown, lastShownDay] per question id.
+function shownOf(history, id) {
+  const h = isObject(history) && has(history, id) && Array.isArray(history[id]) ? history[id] : null;
+  const times = h && Number(h[0]) > 0 ? Number(h[0]) : 0;
+  return { times, last: times ? Number(h[1]) || 0 : 0 };
+}
+
+// Freshness class 1-4 from docs/engine.md; lower is better.
+function classOf(q, shown, today) {
+  if (!shown.times) return today - dayOf(q.added) <= NEW_DAYS ? 1 : 2;
+  return today - shown.last > OLD_DAYS ? 3 : 4;
+}
+
+function unique(list) {
+  const out = [];
+  list.forEach((item) => {
+    if (item && out.indexOf(item) === -1) out.push(item);
+  });
+  return out;
+}
+
+// The question, hint and note in normal form, padded so that a ' word ' search only matches whole words. The line
+// breaks, which norm never produces, keep a match from running across two fields or two questions.
+function textOf(q) {
+  return ' ' + [q.q, q.hint, q.note].map(norm).join(' \n ') + ' \n';
+}
+
+function answersOf(q) {
+  return unique([q.a].concat(Array.isArray(q.alt) ? q.alt : []).map(norm));
+}
+
+// What the picker needs to know about one question, worked out once.
+function entryOf(q, cat, history, today, newest) {
+  const shown = shownOf(history, q.id);
+  const answers = answersOf(q);
+  return {
+    q,
+    id: q.id,
+    cat,
+    tier: q.tier,
+    subjects: unique((Array.isArray(q.subjects) ? q.subjects : []).map(norm)),
+    answers,
+    leaks: answers.filter((a) => a.length >= MIN_LEAK),
+    text: textOf(q),
+    cls: classOf(q, shown, today),
+    // A batch is the questions added on one date; a category's newest batch weighs twice as much as older ones.
+    weight: newest && q.added === newest ? 2 : 1,
+    times: shown.times,
+    last: shown.last,
+  };
+}
+
+// Usable questions grouped as pool[cat][tier], in pack order. An id that appears twice keeps its first copy.
+function poolOf(packs, history, today) {
+  const pool = {};
+  const ids = new Set();
+  const source = isObject(packs) ? packs : {};
+  Object.keys(source).forEach((cat) => {
+    const list = (Array.isArray(source[cat]) ? source[cat] : []).filter((q) => {
+      if (!usable(q, today) || ids.has(q.id)) return false;
+      ids.add(q.id);
+      return true;
+    });
+    const newest = list.reduce((max, q) => (typeof q.added === 'string' && q.added > max ? q.added : max), '');
+    const tiers = { 1: [], 2: [], 3: [], 4: [], 5: [] };
+    list.forEach((q) => tiers[q.tier].push(entryOf(q, cat, history, today, newest)));
+    pool[cat] = tiers;
+  });
+  return pool;
+}
+
+function candidates(pool, cat, tier) {
+  return (has(pool, cat) && pool[cat][tier]) || [];
+}
+
+// Everything chosen so far, kept in the shape the checks need.
+function tracker() {
+  return { ids: new Set(), subjects: new Set(), answers: new Set(), text: '', leaks: [] };
+}
+
+function fits(tr, e) {
+  if (tr.ids.has(e.id)) return false;
+  if (e.subjects.some((s) => tr.subjects.has(s))) return false;
+  if (e.answers.some((a) => tr.answers.has(a))) return false;
+  if (e.leaks.some((a) => tr.text.indexOf(' ' + a + ' ') !== -1)) return false;
+  return !tr.leaks.some((a) => e.text.indexOf(' ' + a + ' ') !== -1);
+}
+
+function take(tr, e) {
+  tr.ids.add(e.id);
+  e.subjects.forEach((s) => tr.subjects.add(s));
+  e.answers.forEach((a) => tr.answers.add(a));
+  tr.text += e.text;
+  e.leaks.forEach((a) => tr.leaks.push(a));
+}
+
+const weightOf = (e) => e.weight;
+
+function oldestFirst(a, b) {
+  return a.last - b.last || a.times - b.times || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
+}
+
+// Takes from the best class that has a question fitting the game: classes 1 and 2 draw by weight, class 3 draws
+// evenly, class 4 takes the question shown longest ago.
+function choose(list, tr, rnd) {
+  const classes = [[], [], [], []];
+  list.forEach((e) => {
+    if (fits(tr, e)) classes[e.cls - 1].push(e);
+  });
+  if (classes[0].length) return weightedPick(classes[0], weightOf, rnd);
+  if (classes[1].length) return weightedPick(classes[1], weightOf, rnd);
+  if (classes[2].length) return pick(classes[2], rnd);
+  if (classes[3].length) return classes[3].slice().sort(oldestFirst)[0];
+  return null;
+}
+
+// A cell's own tier first, then the next tier up, then down, moving outwards until every tier was tried.
+function tierOrder(tier) {
+  const out = [tier];
+  for (let d = 1; d < 5; d++) {
+    if (tier + d <= 5) out.push(tier + d);
+    if (tier - d >= 1) out.push(tier - d);
+  }
+  return out;
+}
+
+function fill(pool, cat, tier, tr, rnd) {
+  for (const t of tierOrder(tier)) {
+    const got = choose(candidates(pool, cat, t), tr, rnd);
+    if (got) return got;
+  }
+  return null;
+}
+
+// Doubles sit in row 2 or lower (never the top row), at most one per column, and only on a cell with a question.
+function placeDoubles(board, round, rnd) {
+  if (!round.doubles) return;
+  let left = round.doubles;
+  shuffle(board.cells.map((col, c) => c), rnd).forEach((c) => {
+    if (!left) return;
+    const rows = [];
+    for (let row = 1; row < board.cells[c].length; row++) {
+      if (board.cells[c][row]) rows.push(row);
+    }
+    if (!rows.length) return;
+    board.doubles.push([c, pick(rows, rnd)]);
+    left -= 1;
+  });
+  board.doubles.sort(byCell);
+}
+
+function gameCats(cfg) {
+  const out = [];
+  cfg.rounds.forEach((round) => {
+    round.cats.forEach((cat) => {
+      if (out.indexOf(cat) === -1) out.push(cat);
+    });
+  });
+  return out;
+}
+
+// 'auto' takes the game's category with the most never-shown tier 4-5 questions that are not on a board. Ties go to
+// the category that comes first in the rounds. Other packs are tried only when no game category has a question.
+function autoFinalCat(cfg, pool, tr) {
+  const score = (cat) => {
+    const all = TIERS.reduce((list, t) => list.concat(pool[cat][t]), []).filter((e) => !tr.ids.has(e.id));
+    const hard = all.filter((e) => e.tier >= 4);
+    return [hard.filter((e) => e.cls <= 2).length, hard.length, all.length];
+  };
+  const ahead = (a, b) => (a[0] - b[0] || a[1] - b[1] || a[2] - b[2]) > 0;
+  let best = null;
+  let bestScore = [0, 0, 0];
+  const consider = (cat) => {
+    if (!has(pool, cat)) return;
+    const s = score(cat);
+    if (ahead(s, bestScore)) {
+      best = cat;
+      bestScore = s;
+    }
+  };
+  gameCats(cfg).forEach(consider);
+  if (!best) Object.keys(pool).forEach(consider);
+  return best;
+}
+
+// The final asks a tier 4-5 question when one fits, else the hardest tier that has one.
+function chooseFinal(pool, cat, tr, rnd) {
+  const tiers = has(pool, cat) ? pool[cat] : null;
+  if (!tiers) return null;
+  for (const list of [tiers[4].concat(tiers[5]), tiers[3], tiers[2], tiers[1]]) {
+    const got = choose(list, tr, rnd);
+    if (got) return got;
+  }
+  return null;
+}
+
+// The fields of a question a save keeps, so a game still plays after the bank changes.
+function snapshot(q, cat) {
+  const out = {
+    cat,
+    tier: q.tier,
+    format: q.format,
+    q: q.q,
+    a: q.a,
+    alt: Array.isArray(q.alt) ? q.alt.slice() : [],
+    hint: typeof q.hint === 'string' ? q.hint : '',
+    note: typeof q.note === 'string' ? q.note : '',
+  };
+  if (Array.isArray(q.options) && q.options.length) out.options = q.options.slice();
+  if (q.asOf) out.asOf = q.asOf;
+  return out;
+}
+
+export function availability({ catIds, packs, history, today } = {}) {
+  const source = isObject(packs) ? packs : {};
+  const ids = Array.isArray(catIds) ? catIds : Object.keys(source);
+  const out = {};
+  ids.forEach((cat) => {
+    const entry = { total: 0, fresh: 0, tiers: {} };
+    TIERS.forEach((t) => {
+      entry.tiers[t] = { total: 0, fresh: 0 };
+    });
+    (has(source, cat) && Array.isArray(source[cat]) ? source[cat] : []).forEach((q) => {
+      if (!usable(q, today)) return;
+      const tier = entry.tiers[q.tier];
+      entry.total += 1;
+      tier.total += 1;
+      if (!shownOf(history, q.id).times) {
+        entry.fresh += 1;
+        tier.fresh += 1;
+      }
+    });
+    out[cat] = entry;
+  });
+  return out;
+}
+
+// Warnings are data for the screens to word: { code: 'no-pack' | 'empty' | 'borrowed' | 'no-final', ... }.
+export function buildBoards({ config, packs, history, today } = {}) {
+  const cfg = normalizeConfig(config);
+  const rnd = mulberry32(cfg.seed);
+  const pool = poolOf(packs, history, today);
+  const tr = tracker();
+  const chosen = [];
+  const warnings = [];
+  const boards = cfg.rounds.map((round) => ({
+    cats: round.cats.slice(),
+    cells: round.cats.map(() => {
+      const col = [];
+      for (let row = 0; row < round.rows; row++) col.push(null);
+      return col;
+    }),
+    doubles: [],
+    fallback: [],
+  }));
+  gameCats(cfg).forEach((cat) => {
+    if (!has(pool, cat)) warnings.push({ code: 'no-pack', cat });
+  });
+
+  const cells = [];
+  cfg.rounds.forEach((round, r) => {
+    round.cats.forEach((cat, c) => {
+      for (let row = 0; row < round.rows; row++) cells.push({ r, c, row, cat, tier: rowTier(round, row) });
+    });
+  });
+  // Fewest candidates first, so a thin cell is not starved by a well-stocked one. The seeded shuffle plus the index
+  // tie-break give the same order in every browser, whether or not its sort is stable.
+  const order = shuffle(cells, rnd).map((cell, i) => ({ cell, i, n: candidates(pool, cell.cat, cell.tier).length }));
+  order.sort((a, b) => a.n - b.n || a.i - b.i);
+
+  order.forEach(({ cell }) => {
+    const got = fill(pool, cell.cat, cell.tier, tr, rnd);
+    const where = { r: cell.r, c: cell.c, row: cell.row, cat: cell.cat, tier: cell.tier };
+    if (!got) {
+      warnings.push(Object.assign({ code: 'empty' }, where));
+      return;
+    }
+    take(tr, got);
+    chosen.push(got);
+    const board = boards[cell.r];
+    board.cells[cell.c][cell.row] = got.id;
+    if (got.tier !== cell.tier) {
+      board.fallback.push([cell.c, cell.row]);
+      warnings.push(Object.assign({ code: 'borrowed' }, where, { from: got.tier }));
+    }
+  });
+  boards.forEach((board, r) => {
+    board.fallback.sort(byCell);
+    placeDoubles(board, cfg.rounds[r], rnd);
+  });
+
+  let finalQ = null;
+  if (cfg.final.on) {
+    const cat = cfg.final.cat === 'auto' ? autoFinalCat(cfg, pool, tr) : cfg.final.cat;
+    const got = cat ? chooseFinal(pool, cat, tr, rnd) : null;
+    if (got) {
+      take(tr, got);
+      chosen.push(got);
+      finalQ = got.id;
+    } else {
+      warnings.push({ code: 'no-final', cat: cat || null });
+    }
+  }
+
+  const questions = {};
+  chosen.forEach((e) => {
+    questions[e.id] = snapshot(e.q, e.cat);
+  });
+  return { boards, finalQ, questions, warnings };
+}
+
+// A replacement for the open tile, under the same rules as the board. Every question already in the game (boards,
+// final, earlier swaps) and every question shown counts against it.
+export function pickSwap({ save, state, packs, history, today } = {}) {
+  const cur = state && state.current;
+  if (!isObject(save) || !cur) return null;
+  const cfg = normalizeConfig(save.config);
+  const round = cfg.rounds[cur.r];
+  const board = Array.isArray(save.boards) ? save.boards[cur.r] : null;
+  if (!round || !isObject(board) || !Array.isArray(board.cats)) return null;
+  const pool = poolOf(packs, history, today);
+  const subjects = {};
+  Object.keys(pool).forEach((cat) => {
+    TIERS.forEach((t) => {
+      pool[cat][t].forEach((e) => {
+        subjects[e.id] = e.subjects;
+      });
+    });
+  });
+  const tr = tracker();
+  const inGame = isObject(save.questions) ? save.questions : {};
+  Object.keys(inGame).forEach((id) => {
+    const snap = isObject(inGame[id]) ? inGame[id] : {};
+    const answers = answersOf(snap);
+    const leaks = answers.filter((a) => a.length >= MIN_LEAK);
+    take(tr, { id, subjects: subjects[id] || [], answers, leaks, text: textOf(snap) });
+  });
+  const shown = Array.isArray(state.shown) ? state.shown : [];
+  shown.forEach((id) => tr.ids.add(id));
+  const rnd = mulberry32(hashSeed(`${cfg.seed}:swap:${cur.r}:${cur.c}:${cur.row}:${shown.length}`));
+  const got = fill(pool, board.cats[cur.c], rowTier(round, cur.row), tr, rnd);
+  return got ? got.id : null;
+}
