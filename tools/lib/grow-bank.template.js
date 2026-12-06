@@ -40,20 +40,25 @@ async function slot(fn) {
 }
 const run = (prompt, opts) => slot(() => agent(prompt, opts));
 
+// The page reader, by absolute path so it works from any working directory.
+const SNIP = RUN.root ? `node ${RUN.root}/tools/snip.mjs` : 'node tools/snip.mjs';
+
 const RESEARCH = `How to research (strict):
+- Everything you need about the game and its rules is in this prompt. Do not read the repository's files or code;
+  spend your tool calls on research.
 - Use only the Bash tool. Never open a browser, never use WebFetch, never start Chrome, never write or edit files. At most
   5 tool calls per turn; put several commands in one Bash call.
-- Read pages with node tools/snip.mjs. It prints only the passages you ask for; never print whole pages, they fill your
+- Read pages with ${SNIP}. It prints only the passages you ask for; never print whole pages, they fill your
   context and slow the run. For Wikipedia use https://en.wikipedia.org/wiki/<Title_with_underscores>; the first line of
   the output gives the revision id to cite as rev.
-  node tools/snip.mjs "<https url>" --outline                        section headings and the opening of the page
-  node tools/snip.mjs "<https url>" --find "words" --find "more"     passages around each match (--max 5 --around 500 for more)
-  node tools/snip.mjs "<https url>" --rev <id> --check "exact quote" confirms a quote exactly as the final check will
+  ${SNIP} "<https url>" --outline                        section headings and the opening of the page
+  ${SNIP} "<https url>" --find "words" --find "more"     passages around each match (--max 5 --around 500 for more)
+  ${SNIP} "<https url>" --rev <id> --check "exact quote" confirms a quote exactly as the final check will
 - curl only for these, always with this User-Agent and never any email address: ${UA}
   Wikipedia search: curl -sL -m 30 -A "${UA}" "https://en.wikipedia.org/w/api.php?action=query&list=search&format=json&srlimit=5&srsearch=<words>"
   Wikidata entity: curl -sL -m 30 -A "${UA}" "https://www.wikidata.org/wiki/Special:EntityData/<Q-id>.json" | head -c 4000
-- If snip.mjs cannot fetch a site, give up on that source after two tries and find another.
-- Quotes are copied exactly from text snip.mjs printed, 200 characters or fewer, and confirmed with --check before you
+- If the page reader cannot fetch a site, give up on that source after two tries and find another.
+- Quotes are copied exactly from text the page reader printed, 200 characters or fewer, and confirmed with --check before you
   return them. Never write a quote from memory.`;
 
 const ITEM_PROPS = {
@@ -242,7 +247,7 @@ function factPrompt(entries, blindByKey) {
   return `Goal: find every factual error in these trivia questions before they are published. Questions that slip through get read out at family parties, so default to "fixable" or "fail" whenever a claim cannot be confirmed.
 Done means: one verdict per key.
 For each item:
-1. Check every quote with node tools/snip.mjs "<url>" --rev <rev> --check "<quote>" (several --check flags per page in one call), then use --find to read around it and decide whether it supports its claim (quoteFound, ok).
+1. Check every quote with ${SNIP} "<url>" --rev <rev> --check "<quote>" (several --check flags per page in one call), then use --find to read around it and decide whether it supports its claim (quoteFound, ok).
 2. Confirm the answer independently and that it is the only correct answer. Look for counterexamples: remakes, films or people with the same name, another answer that also fits. blindAnswer is what a separate solver answered without seeing the answer. If it differs, decide whether it is also correct (then answerUnique is false) or wrong (blindRefuted true, and say why in issues).
 3. Confirm the hint and the note are true and supported by their sources.
 4. Numbers, dates, records, firsts, superlatives and awards need two independent sources, one outside Wikipedia and Wikidata.
@@ -287,7 +292,7 @@ function repairPrompt(task, entries) {
   const items = entries.map((e) => Object.assign({}, e.item, { key: e.key, problems: e.reasons }));
   return `Goal: fix these trivia questions using the checkers' notes, so they pass a fresh check.
 Done means: each item returned with the same key and every listed problem fixed, or listed in "skipped" with the reason it cannot be fixed.
-Change only what the problems require; keep the subject; read the sources again with snip.mjs for every fact you change and copy quotes exactly.
+Change only what the problems require; keep the subject; read the sources again with the page reader for every fact you change and copy quotes exactly.
 
 ${topicBlock(task.cat)}
 

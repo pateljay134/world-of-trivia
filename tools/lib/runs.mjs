@@ -121,7 +121,7 @@ export async function planRun({ root, runId, taskSpecs, concurrency = 3, today, 
       seeds: taskSeeds,
     });
   }
-  const args = { runId, today, ua: UA, concurrency, tasks, canaries };
+  const args = { runId, today, ua: UA, root, concurrency, tasks, canaries };
   await mkdir(rawDir(root, runId), { recursive: true });
   await mkdir(publicDir(root, runId), { recursive: true });
   await writeFile(path.join(rawDir(root, runId), 'workflow-args.json'), stableJSON(args));
