@@ -14,6 +14,12 @@ const EN = {
   'error.body': 'Check your connection, then reload the page.',
   'error.retry': 'Reload',
 
+  'timer.label': 'Time left',
+  'timer.pause': 'Pause',
+  'timer.resume': 'Resume',
+  'timer.warn': '10 seconds left',
+  'timer.done': 'Time is up',
+
   'preview.label': 'Preview',
   'preview.banner': 'World of Trivia is being built in the open. Boards, teams and themes work now, and verified questions are on their way.',
 
