@@ -1,0 +1,1147 @@
+{
+  "category": "indian-web-series",
+  "next": 11,
+  "questions": [
+    {
+      "id": "iws-0001",
+      "cat": "indian-web-series",
+      "tier": 1,
+      "format": "qa",
+      "q": "Pankaj Tripathi plays Akhandanand Tripathi, the carpet-exporting crime boss known as Kaleen Bhaiya, in which Prime Video series?",
+      "a": "Mirzapur",
+      "alt": [
+        "Mirzapur (TV series)"
+      ],
+      "options": [],
+      "hint": "Its title is also the name of a district in Uttar Pradesh's Purvanchal region.",
+      "note": "The first season premiered on Amazon Prime Video in November 2018, with Divyendu Sharma as Kaleen Bhaiya's son, Munna.",
+      "subjects": [
+        "wd:Q58815840",
+        "wd:Q12071488"
+      ],
+      "angle": "character to series",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Cast, character and premiere of an aired season cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Pankaj Tripathi plays Akhandanand Tripathi (Kaleen Bhaiya), a mafia boss and millionaire carpet exporter",
+          "url": "https://en.wikipedia.org/wiki/Mirzapur_(TV_series)",
+          "rev": 1388008509,
+          "quote": "The series revolves around the principal character Pankaj Tripathi who plays the role of Akhandanad Tripathi (Kaleen Bhayya), a mafia boss and millionaire carpet exporter."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: Akhandanand Tripathi aka Kaleen Bhaiya is played by Pankaj Tripathi and runs his trade through carpets",
+          "url": "https://indianexpress.com/article/entertainment/web-series/mirzapur-show-review-amazone-prime-pankaj-tripathi-karan-anshuman-all-guns-blazing-3/",
+          "quote": "The man who runs this is Akhandanand Tripathi aka Kaleen Bhaiya, (Pankaj Tripathi), a crime and drug lord, who traffics guns and drugs in the intricately woven carpets."
+        },
+        {
+          "field": "q",
+          "claim": "It is a Prime Video series",
+          "url": "https://en.wikipedia.org/wiki/Mirzapur_(TV_series)",
+          "rev": 1388008509,
+          "quote": "an Indian action gangster drama streaming television series created for Amazon Prime Video"
+        },
+        {
+          "field": "a",
+          "claim": "The series is Mirzapur",
+          "url": "https://en.wikipedia.org/wiki/Mirzapur_(TV_series)",
+          "rev": 1388008509,
+          "quote": "The first season of Mirzapur was released on 16 November 2018."
+        },
+        {
+          "field": "a",
+          "claim": "Mirzapur is an Indian series on Amazon Prime Video",
+          "url": "https://www.hindustantimes.com/tv/mirzapur-review-even-pankaj-tripathi-can-t-save-amazon-s-anurag-kashyap-rip-off/story-8eJY3ct2mrUUKYZ9IL74yL.html",
+          "quote": "Virtually every character in Mirzapur, the new Indian series on Amazon Prime Video"
+        },
+        {
+          "field": "hint",
+          "claim": "Mirzapur is a district in the Purvanchal region of Uttar Pradesh",
+          "url": "https://en.wikipedia.org/wiki/Mirzapur_(TV_series)",
+          "rev": 1388008509,
+          "quote": "The story follows Akhandanand “Kaleen” Tripathi, a crime boss and businessman who is the proverbial ruler of Mirzapur district in the Purvanchal region of Uttar Pradesh state in India."
+        },
+        {
+          "field": "note",
+          "claim": "Season 1 premiered on Amazon Prime Video on 16 November 2018",
+          "url": "https://en.wikipedia.org/wiki/Mirzapur_(TV_series)",
+          "rev": 1388008509,
+          "quote": "The first season of the series aired on Amazon Prime Video on 16 November 2018"
+        },
+        {
+          "field": "note",
+          "claim": "Second source for November 2018: the review of the new series is dated 17 November 2018",
+          "url": "https://www.hindustantimes.com/tv/mirzapur-review-even-pankaj-tripathi-can-t-save-amazon-s-anurag-kashyap-rip-off/story-8eJY3ct2mrUUKYZ9IL74yL.html",
+          "quote": "Updated on: Nov 17, 2018, 11:51:27 IST"
+        },
+        {
+          "field": "note",
+          "claim": "Divyendu Sharma plays Kaleen Bhaiya's son, Munna",
+          "url": "https://www.hindustantimes.com/tv/mirzapur-review-even-pankaj-tripathi-can-t-save-amazon-s-anurag-kashyap-rip-off/story-8eJY3ct2mrUUKYZ9IL74yL.html",
+          "quote": "There’s Kaleen Bhaiya, a local crime lord played by the great Pankaj Tripathi, and his hot-headed son, Munna Bhaiya (Divyendu Sharma)."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "8715596ee14642ef"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "iws-0002",
+      "cat": "indian-web-series",
+      "tier": 2,
+      "format": "qa",
+      "q": "Hansal Mehta's 2020 series Scam 1992, starring Pratik Gandhi, premiered on which streaming platform?",
+      "a": "SonyLIV",
+      "alt": [
+        "Sony LIV",
+        "SonyLiv",
+        "Sony Liv"
+      ],
+      "options": [],
+      "hint": "The company that owns it also owns the TV channel that airs Kaun Banega Crorepati.",
+      "note": "It premiered on 9 October 2020 and is adapted from Sucheta Dalal and Debashish Basu's book The Scam.",
+      "subjects": [
+        "wd:Q100709273",
+        "wd:Q17021043"
+      ],
+      "angle": "premiere platform",
+      "industry": "hi",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "The answer is stable, but the hint relies on current ownership of SonyLIV and on which channel airs Kaun Banega Crorepati."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Hansal Mehta directed the series",
+          "url": "https://en.wikipedia.org/wiki/Scam_1992",
+          "rev": 1387752845,
+          "quote": "streaming television series on SonyLIV directed by Hansal Mehta"
+        },
+        {
+          "field": "q",
+          "claim": "Pratik Gandhi stars as the lead",
+          "url": "https://en.wikipedia.org/wiki/Scam_1992",
+          "rev": 1387752845,
+          "quote": "It stars Pratik Gandhi as the protagonist Harshad Mehta"
+        },
+        {
+          "field": "q",
+          "claim": "It premiered in 2020",
+          "url": "https://en.wikipedia.org/wiki/Scam_1992",
+          "rev": 1387752845,
+          "quote": "Scam 1992 was premiered on SonyLIV on 9 October 2020."
+        },
+        {
+          "field": "a",
+          "claim": "It premiered on SonyLIV (second source, dated 1 October 2020)",
+          "url": "https://indianexpress.com/article/entertainment/web-series/scam-1992-trailer-web-series-on-harshad-mehta-promises-to-be-an-intriguing-affair-6663177/",
+          "quote": "Updated: Oct 1, 2020 04:22 PM IST Scam 1992 – The Harshad Mehta Story starts streaming on SonyLIV on October 9."
+        },
+        {
+          "field": "a",
+          "claim": "The premiere platform was SonyLIV",
+          "url": "https://en.wikipedia.org/wiki/Scam_1992",
+          "rev": 1387752845,
+          "quote": "Scam 1992 was premiered on SonyLIV on 9 October 2020."
+        },
+        {
+          "field": "hint",
+          "claim": "SonyLIV is owned by Sony Pictures Networks",
+          "url": "https://en.wikipedia.org/wiki/SonyLIV",
+          "rev": 1386740887,
+          "quote": "Sony LIV is an Indian subscription video on-demand over-the-top streaming television service owned by Sony Pictures Networks"
+        },
+        {
+          "field": "hint",
+          "claim": "Sony Entertainment Television is also owned by Sony Pictures Networks",
+          "url": "https://en.wikipedia.org/wiki/Sony_Entertainment_Television",
+          "rev": 1387480581,
+          "quote": "general entertainment pay television channel that was launched in 1995 and is owned by Sony Pictures Networks"
+        },
+        {
+          "field": "hint",
+          "claim": "Kaun Banega Crorepati airs on Sony Entertainment Television",
+          "url": "https://en.wikipedia.org/wiki/Kaun_Banega_Crorepati",
+          "rev": 1389894203,
+          "quote": "In 2010, it started airing on Sony Entertainment Television"
+        },
+        {
+          "field": "note",
+          "claim": "It premiered on 9 October 2020",
+          "url": "https://en.wikipedia.org/wiki/Scam_1992",
+          "rev": 1387752845,
+          "quote": "Scam 1992 was premiered on SonyLIV on 9 October 2020."
+        },
+        {
+          "field": "note",
+          "claim": "Second source for the date: streaming from October 9 (article of 1 October 2020)",
+          "url": "https://indianexpress.com/article/entertainment/web-series/scam-1992-trailer-web-series-on-harshad-mehta-promises-to-be-an-intriguing-affair-6663177/",
+          "quote": "Updated: Oct 1, 2020 04:22 PM IST Scam 1992 – The Harshad Mehta Story starts streaming on SonyLIV on October 9."
+        },
+        {
+          "field": "note",
+          "claim": "It is adapted from Sucheta Dalal and Debashish Basu's work",
+          "url": "https://en.wikipedia.org/wiki/Scam_1992",
+          "rev": 1387752845,
+          "quote": "the series is adapted from journalist Sucheta Dalal and Debashish Basu"
+        },
+        {
+          "field": "note",
+          "claim": "The book is The Scam, by Dalal and Basu",
+          "url": "https://www.thehindu.com/entertainment/movies/scam-1992-the-harshad-mehta-story-review-a-gripping-saga-shot-artfully/article32899568.ece",
+          "quote": "Later she wrote a book about it with her husband Debashish Basu titled, The Scam: Who Won, Who Lost, Who Got Away on which this SonyLIV web series is based."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "98b96f3f1e64887d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "iws-0003",
+      "cat": "indian-web-series",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which TVF series about students preparing for the IIT entrance exam was released in black and white?",
+      "a": "Kota Factory",
+      "alt": [],
+      "options": [],
+      "hint": "Jitendra Kumar plays Jeetu Bhaiya in it.",
+      "note": "Season 1 premiered on YouTube and TVFPlay in April 2019; Netflix took over from season 2, released in September 2021.",
+      "subjects": [
+        "wd:Q65060813"
+      ],
+      "angle": "visual style",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The show's look, premiere and platform move are past events."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "It is a TVF (The Viral Fever) production",
+          "url": "https://en.wikipedia.org/wiki/Kota_Factory",
+          "rev": 1381212986,
+          "quote": "produced by Arunabh Kumar for The Viral Fever"
+        },
+        {
+          "field": "q",
+          "claim": "The lead student aims for an IIT through the Joint Entrance Examination",
+          "url": "https://en.wikipedia.org/wiki/Kota_Factory",
+          "rev": 1381212986,
+          "quote": "efforts to get into an Indian Institute of Technology (IIT) by cracking the Joint Entrance Examination"
+        },
+        {
+          "field": "q",
+          "claim": "The series is about IIT aspirants",
+          "url": "https://indianexpress.com/article/entertainment/web-series/ahsas-channa-tvf-kota-factory-black-and-white-5684653/",
+          "quote": "The series revolves around the lives of IIT aspirants based in Kota"
+        },
+        {
+          "field": "q",
+          "claim": "The show is in black and white",
+          "url": "https://indianexpress.com/article/entertainment/web-series/ahsas-channa-tvf-kota-factory-black-and-white-5684653/",
+          "quote": "What was your reaction when you got to know the show will be in black and white?"
+        },
+        {
+          "field": "a",
+          "claim": "Kota Factory was shot in colour and graded to monochrome",
+          "url": "https://en.wikipedia.org/wiki/Kota_Factory",
+          "rev": 1381212986,
+          "quote": "Kota Factory was shot in colour and graded into monochrome later during post production"
+        },
+        {
+          "field": "hint",
+          "claim": "Jitendra Kumar plays Jeetu Bhaiya",
+          "url": "https://en.wikipedia.org/wiki/Kota_Factory",
+          "rev": 1381212986,
+          "quote": "Jitendra Kumar as Jeetu Bhaiya, Founder of AIMERS Institute"
+        },
+        {
+          "field": "hint",
+          "claim": "Second source for Jitendra Kumar as Jeetu Bhaiya",
+          "url": "https://indianexpress.com/article/entertainment/web-series/kota-factory-season-2-director-raghav-subbu-netflix-jitendra-kumar-season-3-in-works-7525341/",
+          "quote": "Kota Factory’s Jitendra Kumar decodes the appeal of Jeetu Bhaiya"
+        },
+        {
+          "field": "note",
+          "claim": "Season 1 premiered on TVFPlay and YouTube in April 2019",
+          "url": "https://en.wikipedia.org/wiki/Kota_Factory",
+          "rev": 1381212986,
+          "quote": "The series premiered simultaneously on TVFPlay and YouTube from 16 April to 14 May 2019."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: in April 2019 the show was streaming on TVF Play and YouTube (article date)",
+          "url": "https://indianexpress.com/article/entertainment/web-series/ahsas-channa-tvf-kota-factory-black-and-white-5684653/",
+          "quote": "This is an archive article published on April 19, 2019"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: streaming on TVF Play and YouTube",
+          "url": "https://indianexpress.com/article/entertainment/web-series/ahsas-channa-tvf-kota-factory-black-and-white-5684653/",
+          "quote": "Kota Factory is currently streaming on TVF Play and YouTube."
+        },
+        {
+          "field": "note",
+          "claim": "Netflix acquired the series from season 2",
+          "url": "https://en.wikipedia.org/wiki/Kota_Factory",
+          "rev": 1381212986,
+          "quote": "After the second season being renewed Netflix acquired the distribution rights of the series"
+        },
+        {
+          "field": "note",
+          "claim": "Season 2 premiered on Netflix on 24 September 2021",
+          "url": "https://en.wikipedia.org/wiki/Kota_Factory",
+          "rev": 1381212986,
+          "quote": "Netflix announced that the second season of the series will premiere on 24 September 2021"
+        },
+        {
+          "field": "note",
+          "claim": "Second source for September 2021: article dated 26 September 2021",
+          "url": "https://indianexpress.com/article/entertainment/web-series/kota-factory-season-2-director-raghav-subbu-netflix-jitendra-kumar-season-3-in-works-7525341/",
+          "quote": "New Delhi Sep 26, 2021 08:34 AM IST"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: season 2 streams on Netflix",
+          "url": "https://indianexpress.com/article/entertainment/web-series/kota-factory-season-2-director-raghav-subbu-netflix-jitendra-kumar-season-3-in-works-7525341/",
+          "quote": "Kota Factory Season 2 is streaming on Netflix."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "c281c1cd01f3f2de"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "iws-0004",
+      "cat": "indian-web-series",
+      "tier": 3,
+      "format": "plot",
+      "q": "Two Delhi wedding planners stage lavish, expensive weddings, and in each episode, as tradition jostles with modern aspirations, the secrets and lies hidden behind the celebrations come to light.",
+      "a": "Made in Heaven",
+      "alt": [
+        "Made in Heaven (TV series)"
+      ],
+      "options": [],
+      "hint": "Zoya Akhtar and Reema Kagti created it.",
+      "note": "Prime Video premiered the series on 8 March 2019, with Sobhita Dhulipala and Arjun Mathur as the planners.",
+      "subjects": [
+        "wd:Q62059534"
+      ],
+      "angle": "plot riddle (premise)",
+      "time": {
+        "kind": "stable",
+        "why": "Premise, creators and premiere date of an aired season cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The leads are two wedding planners in Delhi",
+          "url": "https://en.wikipedia.org/wiki/Made_in_Heaven_(TV_series)",
+          "rev": 1350308928,
+          "quote": "the series chronicles the lives of Tara and Karan, two wedding planners in Delhi running an agency named Made in Heaven"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: two wedding planners based in Delhi",
+          "url": "https://www.hindustantimes.com/tv/zoya-akhtar-s-web-series-made-in-heaven-to-air-on-march-8-first-look-revealed/story-v9j001YEBj7IUHqEBH1rAP.html",
+          "quote": "the series will revolve around two wedding planners Tara and Karan, who are based in Delhi"
+        },
+        {
+          "field": "q",
+          "claim": "Each episode is set against a lavish, expensive wedding",
+          "url": "https://en.wikipedia.org/wiki/Made_in_Heaven_(TV_series)",
+          "rev": 1350308928,
+          "quote": "The show and protagonists' narratives play out against the backdrop of lavish and expensive weddings in each episode."
+        },
+        {
+          "field": "q",
+          "claim": "Tradition jostles with modern aspirations and secrets and lies are revealed",
+          "url": "https://www.hindustantimes.com/tv/zoya-akhtar-s-web-series-made-in-heaven-to-air-on-march-8-first-look-revealed/story-v9j001YEBj7IUHqEBH1rAP.html",
+          "quote": "“As tradition jostles with modern aspirations against a backdrop of the Big Fat Indian Wedding, many secrets and many lies are revealed.” The show will air on March 8."
+        },
+        {
+          "field": "q",
+          "claim": "Tradition and modern aspirations clash in the show",
+          "url": "https://en.wikipedia.org/wiki/Made_in_Heaven_(TV_series)",
+          "rev": 1350308928,
+          "quote": "where tradition and modern aspirations are at loggerheads"
+        },
+        {
+          "field": "a",
+          "claim": "The series is Made in Heaven, on Amazon Prime Video",
+          "url": "https://en.wikipedia.org/wiki/Made_in_Heaven_(TV_series)",
+          "rev": 1350308928,
+          "quote": "Made In Heaven is an Indian romantic drama television series that premiered on Amazon Prime Video on 8 March 2019."
+        },
+        {
+          "field": "hint",
+          "claim": "Zoya Akhtar and Reema Kagti created it",
+          "url": "https://en.wikipedia.org/wiki/Made_in_Heaven_(TV_series)",
+          "rev": 1350308928,
+          "quote": "Zoya Akhtar and Reema Kagti created the show"
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: Zoya Akhtar's series is co-created by Reema Kagti",
+          "url": "https://www.hindustantimes.com/tv/zoya-akhtar-s-web-series-made-in-heaven-to-air-on-march-8-first-look-revealed/story-v9j001YEBj7IUHqEBH1rAP.html",
+          "quote": "Zoya Akhtar’s upcoming webseries Made in Heaven is co-created by Reema Kagti. Published on: Jan 17, 2019"
+        },
+        {
+          "field": "note",
+          "claim": "It premiered on Amazon Prime Video on 8 March 2019",
+          "url": "https://en.wikipedia.org/wiki/Made_in_Heaven_(TV_series)",
+          "rev": 1350308928,
+          "quote": "Made In Heaven is an Indian romantic drama television series that premiered on Amazon Prime Video on 8 March 2019."
+        },
+        {
+          "field": "note",
+          "claim": "Second source for the date: an article of 17 January 2019 says it will air on March 8",
+          "url": "https://www.hindustantimes.com/tv/zoya-akhtar-s-web-series-made-in-heaven-to-air-on-march-8-first-look-revealed/story-v9j001YEBj7IUHqEBH1rAP.html",
+          "quote": "“As tradition jostles with modern aspirations against a backdrop of the Big Fat Indian Wedding, many secrets and many lies are revealed.” The show will air on March 8."
+        },
+        {
+          "field": "note",
+          "claim": "Sobhita Dhulipala and Arjun Mathur play the planners Tara and Karan",
+          "url": "https://en.wikipedia.org/wiki/Made_in_Heaven_(TV_series)",
+          "rev": 1350308928,
+          "quote": "Sobhita Dhulipala as Tara Singh Khanna Arjun Mathur as Karan Mehra"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "b3bbabd9f7fa36fd"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "iws-0005",
+      "cat": "indian-web-series",
+      "tier": 3,
+      "format": "qa",
+      "q": "Shahid Kapoor made his streaming debut as an artist who turns to counterfeiting in which 2023 Prime Video series?",
+      "a": "Farzi",
+      "alt": [
+        "Farzi: An Original Story About Copying"
+      ],
+      "options": [],
+      "hint": "Raj & DK, the duo behind The Family Man, created it.",
+      "note": "Shahid plays Sunny, and the title translates as 'Fake'. It premiered on 10 February 2023.",
+      "subjects": [
+        "wd:Q18354811",
+        "wd:Q319491"
+      ],
+      "angle": "lead actor's streaming debut",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A past debut and premiere date cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Farzi marked Shahid Kapoor's digital debut",
+          "url": "https://indianexpress.com/article/entertainment/web-series/i-feel-farzi-is-the-best-digital-debut-says-shahid-kapoor-8431948/",
+          "quote": "Farzi, an eight-part series, marks the digital debut of Shahid Kapoor."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: Farzi was Shahid Kapoor's OTT debut",
+          "url": "https://www.bollywoodhungama.com/news/features/raj-dk-explore-various-locations-shahid-kapoors-ott-debut-farzi/",
+          "quote": "Raj and DK explore various locations for Shahid Kapoor’s OTT debut Farzi"
+        },
+        {
+          "field": "q",
+          "claim": "The story is about an artist who makes counterfeit money",
+          "url": "https://en.wikipedia.org/wiki/Farzi",
+          "rev": 1388887574,
+          "quote": "tells the story of a disillusioned artist who decides to make counterfeit money"
+        },
+        {
+          "field": "q",
+          "claim": "It was released on Amazon Prime Video in 2023",
+          "url": "https://en.wikipedia.org/wiki/Farzi",
+          "rev": 1388887574,
+          "quote": "The eight-episode series was released on Amazon Prime Video on 10 February 2023."
+        },
+        {
+          "field": "q",
+          "claim": "Second source for 2023 on Prime: review published 10 February 2023",
+          "url": "https://www.thehindu.com/entertainment/movies/farzi-season-one-review-shahid-kapoor-vijay-sethupathi-are-splendid-but-sell-us-a-sham-beneath-the-shine/article66492953.ece",
+          "quote": "Farzi is currently streaming on Amazon Prime Published - February 10, 2023"
+        },
+        {
+          "field": "a",
+          "claim": "The series is Farzi",
+          "url": "https://indianexpress.com/article/entertainment/web-series/i-feel-farzi-is-the-best-digital-debut-says-shahid-kapoor-8431948/",
+          "quote": "Farzi, an eight-part series, marks the digital debut of Shahid Kapoor."
+        },
+        {
+          "field": "hint",
+          "claim": "Raj & DK created it",
+          "url": "https://en.wikipedia.org/wiki/Farzi",
+          "rev": 1388887574,
+          "quote": "black comedy crime thriller television series created, produced and directed by Raj & DK"
+        },
+        {
+          "field": "hint",
+          "claim": "Raj & DK made The Family Man",
+          "url": "https://en.wikipedia.org/wiki/Farzi",
+          "rev": 1388887574,
+          "quote": "The series shares continuity with Raj & DK's spy series The Family Man"
+        },
+        {
+          "field": "note",
+          "claim": "Shahid Kapoor plays Sunny",
+          "url": "https://indianexpress.com/article/entertainment/web-series/i-feel-farzi-is-the-best-digital-debut-says-shahid-kapoor-8431948/",
+          "quote": "In the upcoming Prime Video show, the actor plays the role of Sunny"
+        },
+        {
+          "field": "note",
+          "claim": "The title translates as Fake",
+          "url": "https://en.wikipedia.org/wiki/Farzi",
+          "rev": 1388887574,
+          "quote": "Farzi: An Original Story About Copying ( transl. Fake )"
+        },
+        {
+          "field": "note",
+          "claim": "It premiered on 10 February 2023",
+          "url": "https://en.wikipedia.org/wiki/Farzi",
+          "rev": 1388887574,
+          "quote": "The eight-episode series was released on Amazon Prime Video on 10 February 2023."
+        },
+        {
+          "field": "note",
+          "claim": "Second source for the date: streaming on 10 February 2023",
+          "url": "https://www.thehindu.com/entertainment/movies/farzi-season-one-review-shahid-kapoor-vijay-sethupathi-are-splendid-but-sell-us-a-sham-beneath-the-shine/article66492953.ece",
+          "quote": "Farzi is currently streaming on Amazon Prime Published - February 10, 2023"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "6d5b7a05bb3a8d6c"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "iws-0006",
+      "cat": "indian-web-series",
+      "tier": 4,
+      "format": "qa",
+      "q": "Jim Sarbh plays scientist Homi J. Bhabha in which 2022 series about the launch of India's atomic and space programmes?",
+      "a": "Rocket Boys",
+      "alt": [],
+      "options": [],
+      "hint": "Ishwak Singh plays Vikram Sarabhai opposite him.",
+      "note": "Abhay Pannu directed it for SonyLIV, which premiered it in February 2022.",
+      "subjects": [
+        "wd:Q110878443",
+        "wd:Q23883361"
+      ],
+      "angle": "lead role",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Cast, director and premiere of an aired season cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Jim Sarbh plays Homi J. Bhabha",
+          "url": "https://en.wikipedia.org/wiki/Rocket_Boys_(TV_series)",
+          "rev": 1388155524,
+          "quote": "Jim Sarbh as Dr. Homi J. Bhabha Ishwak Singh as Dr. Vikram Sarabhai"
+        },
+        {
+          "field": "q",
+          "claim": "The series is about the scientific community launching India's atomic and space programmes",
+          "url": "https://www.thehindu.com/entertainment/movies/rocket-boys-review-sonyliv-series-hits-it-out-of-the-orbit/article38382560.ece",
+          "quote": "Jim Sarbh and Ishwak Singh head a fantastic ensemble cast that gloriously bring to life the achievements of the scientific community in launching India’s atomic and space programmes"
+        },
+        {
+          "field": "q",
+          "claim": "It is based on the lives of Homi J. Bhabha and Vikram Sarabhai",
+          "url": "https://en.wikipedia.org/wiki/Rocket_Boys_(TV_series)",
+          "rev": 1388155524,
+          "quote": "biographical streaming television series on SonyLIV based on the lives of Homi J. Bhabha and Vikram Sarabhai"
+        },
+        {
+          "field": "q",
+          "claim": "It was released in 2022",
+          "url": "https://en.wikipedia.org/wiki/Rocket_Boys_(TV_series)",
+          "rev": 1388155524,
+          "quote": "The web series was released on 4 February 2022 exclusively on SonyLIV"
+        },
+        {
+          "field": "a",
+          "claim": "The series is Rocket Boys, with Jim Sarbh as Homi Bhabha",
+          "url": "https://www.thehindu.com/entertainment/movies/rocket-boys-review-sonyliv-series-hits-it-out-of-the-orbit/article38382560.ece",
+          "quote": "Watch | Jim Sarbh on playing Homi Bhabha in ‘Rocket Boys’"
+        },
+        {
+          "field": "hint",
+          "claim": "Ishwak Singh plays Vikram Sarabhai",
+          "url": "https://en.wikipedia.org/wiki/Rocket_Boys_(TV_series)",
+          "rev": 1388155524,
+          "quote": "Jim Sarbh as Dr. Homi J. Bhabha Ishwak Singh as Dr. Vikram Sarabhai"
+        },
+        {
+          "field": "note",
+          "claim": "Abhay Pannu directed it",
+          "url": "https://en.wikipedia.org/wiki/Rocket_Boys_(TV_series)",
+          "rev": 1388155524,
+          "quote": "It is directed by Abhay Pannu"
+        },
+        {
+          "field": "note",
+          "claim": "It premiered on SonyLIV in February 2022",
+          "url": "https://en.wikipedia.org/wiki/Rocket_Boys_(TV_series)",
+          "rev": 1388155524,
+          "quote": "The web series was released on 4 February 2022 exclusively on SonyLIV"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: streaming on SonyLIV, review published 5 February 2022",
+          "url": "https://www.thehindu.com/entertainment/movies/rocket-boys-review-sonyliv-series-hits-it-out-of-the-orbit/article38382560.ece",
+          "quote": "Rocket Boys is currently streaming on SonyLIV Published - February 05, 2022"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a5d36dd418d7706f"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "iws-0007",
+      "cat": "indian-web-series",
+      "tier": 5,
+      "format": "qa",
+      "q": "Sushmita Sen's 2020 Disney+ Hotstar series Aarya is adapted from which Dutch TV series?",
+      "a": "Penoza",
+      "alt": [],
+      "options": [],
+      "hint": "The same Dutch show was remade in the US as Red Widow.",
+      "note": "Ram Madhvani co-created the Indian version, which marked Sushmita Sen's comeback and her digital debut.",
+      "subjects": [
+        "wd:Q96371360",
+        "tv:penoza",
+        "wd:Q2152147",
+        "wd:Q255076"
+      ],
+      "angle": "source material",
+      "time": {
+        "kind": "stable",
+        "why": "A show's source material and a past debut cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Aarya stars Sushmita Sen and is based on a Dutch drama series",
+          "url": "https://en.wikipedia.org/wiki/Aarya_(TV_series)",
+          "rev": 1387969738,
+          "quote": "it stars Sushmita Sen in the title role and is based on the Dutch drama series Penoza"
+        },
+        {
+          "field": "q",
+          "claim": "Aarya is a Disney+ Hotstar series",
+          "url": "https://en.wikipedia.org/wiki/Aarya_(TV_series)",
+          "rev": 1387969738,
+          "quote": "drama television series on Disney+ Hotstar , co-created by Ram Madhvani and Sandeep Modi"
+        },
+        {
+          "field": "q",
+          "claim": "It was released in 2020",
+          "url": "https://en.wikipedia.org/wiki/Aarya_(TV_series)",
+          "rev": 1387969738,
+          "quote": "It was released on Disney+ Hotstar on 19 June 2020. The series marked the comeback of Sushmita Sen, as well as her digital debut."
+        },
+        {
+          "field": "q",
+          "claim": "Second source for 2020 on Disney+ Hotstar (article of 16 June 2020)",
+          "url": "https://indianexpress.com/article/entertainment/web-series/sushmita-sen-starrer-aarya-streaming-this-friday-6459602/",
+          "quote": "Updated: Jun 16, 2020 08:42 AM IST Make us preferred source on Google Whatsapp twitter Facebook Reddit Sushmita Sen starrer Aarya starts streaming on Disney+ Hotsar from June 19."
+        },
+        {
+          "field": "a",
+          "claim": "The source series is Penoza",
+          "url": "https://en.wikipedia.org/wiki/Aarya_(TV_series)",
+          "rev": 1387969738,
+          "quote": "it stars Sushmita Sen in the title role and is based on the Dutch drama series Penoza"
+        },
+        {
+          "field": "a",
+          "claim": "Second source: Ram Madhvani's project adapts the Dutch TV series Penoza",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/Kajol-returns-to-big-screen-as-a-mafia-mom/articleshow/39595227.cms",
+          "quote": "Yes, we are adapting Penoza. Ram Madhvani is a wonderful director."
+        },
+        {
+          "field": "a",
+          "claim": "Penoza is a Dutch TV series",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/Kajol-returns-to-big-screen-as-a-mafia-mom/articleshow/39595227.cms",
+          "quote": "the film is an adaptation of the Dutch TV series Penoza"
+        },
+        {
+          "field": "hint",
+          "claim": "Red Widow is an American series",
+          "url": "https://en.wikipedia.org/wiki/Red_Widow",
+          "rev": 1387246351,
+          "quote": "Red Widow is an American drama television series created by Melissa Rosenberg"
+        },
+        {
+          "field": "hint",
+          "claim": "Red Widow is based on the Dutch series Penoza",
+          "url": "https://en.wikipedia.org/wiki/Red_Widow",
+          "rev": 1387246351,
+          "quote": "The series is based on a 2010 Dutch drama series titled Penoza created by Pieter Bart Korthuis and Diederik van Rooijen"
+        },
+        {
+          "field": "note",
+          "claim": "Ram Madhvani co-created Aarya",
+          "url": "https://en.wikipedia.org/wiki/Aarya_(TV_series)",
+          "rev": 1387969738,
+          "quote": "drama television series on Disney+ Hotstar , co-created by Ram Madhvani and Sandeep Modi"
+        },
+        {
+          "field": "note",
+          "claim": "It marked Sushmita Sen's comeback and digital debut",
+          "url": "https://en.wikipedia.org/wiki/Aarya_(TV_series)",
+          "rev": 1387969738,
+          "quote": "It was released on Disney+ Hotstar on 19 June 2020. The series marked the comeback of Sushmita Sen, as well as her digital debut."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: Aarya was Sushmita Sen's first web project",
+          "url": "https://indianexpress.com/article/entertainment/web-series/sushmita-sen-starrer-aarya-streaming-this-friday-6459602/",
+          "quote": "Excited to watch Sushmita Sen's first web project Aarya?"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "7349cd7805d3196a"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "iws-0008",
+      "cat": "indian-web-series",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which 2014 Indian web series follows a couple who face the prospect of marriage after three years of long-distance dating?",
+      "a": "Permanent Roommates",
+      "alt": [],
+      "options": [],
+      "hint": "The Viral Fever made it, with Sumeet Vyas and Nidhi Singh as the couple.",
+      "note": "It premiered on YouTube in 2014; season 2 moved to TVF Play and season 3 to Prime Video.",
+      "subjects": [
+        "wd:Q24521502"
+      ],
+      "angle": "premise",
+      "time": {
+        "kind": "stable",
+        "why": "Premise, cast and platform history of aired seasons cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "A couple face the prospect of marriage after three years of long-distance dating",
+          "url": "https://en.wikipedia.org/wiki/Permanent_Roommates",
+          "rev": 1362272087,
+          "quote": "this series revolves around a young couple, Tanya and Mikesh, who after being in a long distance relationship for three years, face the prospect of marriage."
+        },
+        {
+          "field": "q",
+          "claim": "Second source for the three-year long-distance relationship",
+          "url": "https://indianexpress.com/article/entertainment/web-series/streaming-guide-sumeet-vyas-web-series-6590934/",
+          "quote": "The five-episode series follows the story of Mikesh (Sumeet Vyas) and Tanya (Nidhi Singh) who have been in a long-distance relationship for three years."
+        },
+        {
+          "field": "q",
+          "claim": "It premiered in 2014",
+          "url": "https://en.wikipedia.org/wiki/Permanent_Roommates",
+          "rev": 1362272087,
+          "quote": "The first season consisting of five episodes, had its premiere on YouTube on 31 October 2014 and ended on 12 December 2014."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: it came out in 2014 and is an Indian web series",
+          "url": "https://indianexpress.com/article/entertainment/web-series/streaming-guide-sumeet-vyas-web-series-6590934/",
+          "quote": "With Permanent Roommates which came out in 2014, The Viral Fever delivered one of the first web series in India."
+        },
+        {
+          "field": "a",
+          "claim": "The series is Permanent Roommates, produced by The Viral Fever",
+          "url": "https://en.wikipedia.org/wiki/Permanent_Roommates",
+          "rev": 1362272087,
+          "quote": "Permanent Roommates is an Indian romantic comedy web series produced by The Viral Fever Media Labs."
+        },
+        {
+          "field": "hint",
+          "claim": "Sumeet Vyas and Nidhi Singh star",
+          "url": "https://en.wikipedia.org/wiki/Permanent_Roommates",
+          "rev": 1362272087,
+          "quote": "Starring Sumeet Vyas and Nidhi Singh"
+        },
+        {
+          "field": "hint",
+          "claim": "The Viral Fever made it",
+          "url": "https://indianexpress.com/article/entertainment/web-series/streaming-guide-sumeet-vyas-web-series-6590934/",
+          "quote": "With Permanent Roommates which came out in 2014, The Viral Fever delivered one of the first web series in India."
+        },
+        {
+          "field": "note",
+          "claim": "Season 1 premiered on YouTube in 2014",
+          "url": "https://en.wikipedia.org/wiki/Permanent_Roommates",
+          "rev": 1362272087,
+          "quote": "The first season consisting of five episodes, had its premiere on YouTube on 31 October 2014 and ended on 12 December 2014."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: it was a YouTube series from The Viral Fever",
+          "url": "https://www.thehindu.com/features/metroplus/permanent-roommates-going-the-web-way/article7329851.ece",
+          "quote": "A still from YouTube group The Viral Fever’s web series Permanent Roommates."
+        },
+        {
+          "field": "note",
+          "claim": "Season 2 was broadcast on TVF Play",
+          "url": "https://en.wikipedia.org/wiki/Permanent_Roommates",
+          "rev": 1362272087,
+          "quote": "which eventually was broadcast on The Viral Fever's premium online video streaming medium, TVF Play"
+        },
+        {
+          "field": "note",
+          "claim": "Season 3 was released on Amazon Prime Video",
+          "url": "https://en.wikipedia.org/wiki/Permanent_Roommates",
+          "rev": 1362272087,
+          "quote": "A third season was released on 18 October 2023, on Amazon Prime Video"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "7de30535b562c1ad"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "iws-0009",
+      "cat": "indian-web-series",
+      "tier": 1,
+      "format": "plot",
+      "q": "With few job options, an engineering graduate from the city takes a low-paid secretary's post in a remote Uttar Pradesh village, where he must navigate the challenges of rural life.",
+      "a": "Panchayat",
+      "alt": [
+        "Panchayat (TV series)"
+      ],
+      "options": [],
+      "hint": "Its fictional village is called Phulera.",
+      "note": "TVF made it for Amazon Prime Video, which premiered it on 3 April 2020.",
+      "subjects": [
+        "wd:Q96398312"
+      ],
+      "angle": "plot riddle (premise)",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The premise and premiere date of an aired season cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The lead is an engineering graduate from the city who gets a low-paid secretary's post in a remote village",
+          "url": "https://en.wikipedia.org/wiki/Panchayat_(TV_series)",
+          "rev": 1389904558,
+          "quote": "an urban engineering graduate, unfamiliar with village cultures, who on completing his degree gets a low-salary position as a secretary of a Gram panchayat in a remote village"
+        },
+        {
+          "field": "q",
+          "claim": "He takes the post because of limited job opportunities; the village is in Uttar Pradesh",
+          "url": "https://en.wikipedia.org/wiki/Panchayat_(TV_series)",
+          "rev": 1389904558,
+          "quote": "It follows an engineering graduate who becomes the secretary of a gram panchayat in the fictional village of Phulera in Uttar Pradesh due to limited job opportunities."
+        },
+        {
+          "field": "q",
+          "claim": "The lead, a man from the city, has to navigate the challenges of rural life",
+          "url": "https://indianexpress.com/article/entertainment/web-series/panchayat-trailer-jitendra-kumar-and-neena-gupta-reunite-for-amazon-prime-video-series-watch-video-6338803/",
+          "quote": "The trailer offers glimpses of an urban guy navigating the challenging terrains of rural India."
+        },
+        {
+          "field": "a",
+          "claim": "The series is Panchayat, streaming on Amazon Prime Video",
+          "url": "https://indianexpress.com/article/entertainment/web-series/panchayat-trailer-jitendra-kumar-and-neena-gupta-reunite-for-amazon-prime-video-series-watch-video-6338803/",
+          "quote": "Mar 30, 2020 05:22 PM IST Make us preferred source on Google Whatsapp twitter Facebook Reddit PRINT Panchayat will start streaming from April 3 on Amazon Prime Video."
+        },
+        {
+          "field": "hint",
+          "claim": "The show's fictional village is Phulera",
+          "url": "https://en.wikipedia.org/wiki/Panchayat_(TV_series)",
+          "rev": 1389904558,
+          "quote": "It follows an engineering graduate who becomes the secretary of a gram panchayat in the fictional village of Phulera in Uttar Pradesh due to limited job opportunities."
+        },
+        {
+          "field": "note",
+          "claim": "The Viral Fever (TVF) created it for Amazon Prime Video",
+          "url": "https://en.wikipedia.org/wiki/Panchayat_(TV_series)",
+          "rev": 1389904558,
+          "quote": "comedy drama television series created by The Viral Fever for Amazon Prime Video"
+        },
+        {
+          "field": "note",
+          "claim": "The first season premiered on 3 April 2020",
+          "url": "https://en.wikipedia.org/wiki/Panchayat_(TV_series)",
+          "rev": 1389904558,
+          "quote": "The first season premiered on 3 April 2020 and received critical acclaim for its writing, performances, and portrayal of rural life."
+        },
+        {
+          "field": "note",
+          "claim": "Second source for the date: an article of 30 March 2020 says it streams on Prime Video from April 3",
+          "url": "https://indianexpress.com/article/entertainment/web-series/panchayat-trailer-jitendra-kumar-and-neena-gupta-reunite-for-amazon-prime-video-series-watch-video-6338803/",
+          "quote": "Mar 30, 2020 05:22 PM IST Make us preferred source on Google Whatsapp twitter Facebook Reddit PRINT Panchayat will start streaming from April 3 on Amazon Prime Video."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "20341044c2d7be3d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "iws-0010",
+      "cat": "indian-web-series",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which 2015 TVF series follows four friends who quit their jobs to build their own start-up?",
+      "a": "TVF Pitchers",
+      "alt": [
+        "Pitchers"
+      ],
+      "options": [],
+      "hint": "Naveen Kasturia and Arunabh Kumar star in it.",
+      "note": "It premiered on TVF's own platform, TVFPlay, before reaching YouTube; season 2 moved to ZEE5 in December 2022.",
+      "subjects": [
+        "wd:Q20900170"
+      ],
+      "angle": "premise",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Premise, cast and platform history of aired seasons cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Four friends quit their jobs to develop their own start-up",
+          "url": "https://en.wikipedia.org/wiki/TVF_Pitchers",
+          "rev": 1366509406,
+          "quote": "The story follows four friends, Naveen, Jitu, Yogi and Mandal, who quit their jobs in order to develop their own start-up company"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: the TVF show premiered in 2015 and follows four friends who quit their jobs to start a company",
+          "url": "https://timesofindia.indiatimes.com/web-series/reviews/hindi/pitchers/pitchers-season-2/seasonreview/96341455.cms",
+          "quote": "The iconic TVF show, Pitchers , premiered in 2015 and followed the journey of four friends who quit their 9-to-5 jobs to start their own company together."
+        },
+        {
+          "field": "q",
+          "claim": "Season 1 was released in June 2015",
+          "url": "https://en.wikipedia.org/wiki/The_Viral_Fever",
+          "rev": 1388080228,
+          "quote": "A second original series titled TVF Pitchers was released in June 2015."
+        },
+        {
+          "field": "a",
+          "claim": "The series is TVF Pitchers, created by The Viral Fever",
+          "url": "https://en.wikipedia.org/wiki/TVF_Pitchers",
+          "rev": 1366509406,
+          "quote": "TVF Pitchers is an Indian Hindi-language streaming television series created by The Viral Fever (TVF)"
+        },
+        {
+          "field": "hint",
+          "claim": "Naveen Kasturia and Arunabh Kumar are in the cast",
+          "url": "https://en.wikipedia.org/wiki/TVF_Pitchers",
+          "rev": 1366509406,
+          "quote": "It features Naveen Kasturia , Arunabh Kumar , Jitendra Kumar and Abhay Mahajan"
+        },
+        {
+          "field": "note",
+          "claim": "Its first episode was released on TVF's own streaming platform, TVF Play (TVFPlay)",
+          "url": "https://en.wikipedia.org/wiki/TVF_Pitchers",
+          "rev": 1366509406,
+          "quote": "The first episode of the series was released on The Viral Fever's official media streaming platform TVF Play"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: the first episode was already up on TVFPlay while its YouTube release was still to come, on 10 June",
+          "url": "https://www.huffpost.com/archive/in/entry/arunabh-kumar-tvf_n_7511834",
+          "quote": "‘Pitchers’ will be available on YouTube on June 10, but loyalists can watch it on TVF’s new website, TVFPlay.com , where the first episode was uploaded on Thursday."
+        },
+        {
+          "field": "note",
+          "claim": "Episodes went up on TVF Play first, and YouTube viewers had to wait longer",
+          "url": "https://www.huffpost.com/archive/in/entry/arunabh-kumar-tvf_n_7511834",
+          "quote": "uploaded every fortnight on TVF Play; users who want to watch it on YouTube might have to wait a little longer."
+        },
+        {
+          "field": "note",
+          "claim": "Season 2 moved to ZEE5",
+          "url": "https://en.wikipedia.org/wiki/TVF_Pitchers",
+          "rev": 1366509406,
+          "quote": "For the second season, the series moved to ZEE5 as a part of its original programming."
+        },
+        {
+          "field": "note",
+          "claim": "Season 2 premiered on ZEE5 on 23 December 2022",
+          "url": "https://en.wikipedia.org/wiki/TVF_Pitchers",
+          "rev": 1366509406,
+          "quote": "The second season of the show premiered on 23 December 2022 on ZEE5"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: season 2 dated 23 Dec 2022, streaming on ZEE5",
+          "url": "https://timesofindia.indiatimes.com/web-series/reviews/hindi/pitchers/pitchers-season-2/seasonreview/96341455.cms",
+          "quote": "Pitchers Season 2 23 Dec, 2022 Hindi Streaming on: ZEE5"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "092dc5fb2054f0c3"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    }
+  ]
+}

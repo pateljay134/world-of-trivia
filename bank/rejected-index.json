@@ -98,6 +98,30 @@
       "codes": [
         "other"
       ]
+    },
+    {
+      "fp": "09891a052ddbbb",
+      "cat": "tamil-cinema",
+      "run": "2026-12-06-wave3",
+      "codes": [
+        "quote-missing"
+      ]
+    },
+    {
+      "fp": "04ed5e4a762c97",
+      "cat": "space-isro",
+      "run": "2026-12-06-wave3",
+      "codes": [
+        "fact-unsupported"
+      ]
+    },
+    {
+      "fp": "1df73e55a490cd",
+      "cat": "world-geography",
+      "run": "2026-12-06-wave3",
+      "codes": [
+        "hint"
+      ]
     }
   ]
 }

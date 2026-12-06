@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "cat": "malayalam-cinema",
+  "count": 10,
+  "questions": [
+    {
+      "id": "mal-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "'Lalettan' is the pet name of which Malayalam actor?",
+      "a": "Mohanlal",
+      "alt": [
+        "Mohan Lal",
+        "Mohanlal Viswanathan"
+      ],
+      "hint": "He starred in the Malayalam crime thriller Drishyam.",
+      "note": "He received the Dadasaheb Phalke Award at the 71st National Film Awards.",
+      "subjects": [
+        "wd:Q2050534"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Mohanlal"
+    },
+    {
+      "id": "mal-0002",
+      "tier": 1,
+      "format": "qa",
+      "q": "'Mammukka' is what fellow actors call which Malayalam star?",
+      "a": "Mammootty",
+      "alt": [
+        "Mammooty",
+        "Mamootty",
+        "Muhammad Kutty Panaparambil Ismail"
+      ],
+      "hint": "He starred in the Tamil gangster drama Thalapathi.",
+      "note": "He was born Muhammad Kutty Panaparambil Ismail; Mammootty is his screen name.",
+      "subjects": [
+        "wd:Q2721855"
+      ],
+      "added": "2026-12-06",
+      "src": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/asif-ali-meets-mammootty-after-state-award-win-calls-nomination-alongside-mammukka-a-dream-come-true/articleshow/125072780.cms"
+    },
+    {
+      "id": "mal-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "Prithviraj Sukumaran made his directorial debut with which 2019 Malayalam action thriller?",
+      "a": "Lucifer",
+      "alt": [],
+      "hint": "Chiranjeevi starred in its Telugu remake, GodFather.",
+      "note": "Mohanlal leads the cast, and the story continues in the sequel L2: Empuraan.",
+      "subjects": [
+        "wd:Q55621418",
+        "wd:Q3595178"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Lucifer_(2019_Indian_film)"
+    },
+    {
+      "id": "mal-0004",
+      "tier": 4,
+      "format": "plot",
+      "q": "When their final school exams go badly, a gang of friends learns that boxing could win them college seats through the sports quota. They join a local boxing school, and those who stick with it train hard for district and state championships.",
+      "a": "Alappuzha Gymkhana",
+      "alt": [],
+      "hint": "Naslen and Lukman Avaran star in it.",
+      "note": "Khalid Rahman directed it; the title is the name of the boxing school the friends join.",
+      "subjects": [
+        "wd:Q130558706"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Alappuzha_Gymkhana"
+    },
+    {
+      "id": "mal-0005",
+      "tier": 4,
+      "format": "qa",
+      "q": "Who made Vigathakumaran, regarded as the first Malayalam feature film?",
+      "a": "J. C. Daniel",
+      "alt": [
+        "J.C. Daniel",
+        "JC Daniel",
+        "Joseph Chellaiya Daniel"
+      ],
+      "hint": "A Kerala State Film Award for contributions to Malayalam cinema is named after him.",
+      "note": "He is widely called the 'father of Malayalam cinema'.",
+      "subjects": [
+        "wd:Q3522904",
+        "wd:Q7928860"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.thehindu.com/news/national/kerala/tracing-evolution-of-malayalam-cinema/article21292834.ece"
+    },
+    {
+      "id": "mal-0006",
+      "tier": 4,
+      "format": "qa",
+      "q": "Composer Salil Chowdhury made his South Indian debut with which Malayalam classic directed by Ramu Kariat?",
+      "a": "Chemmeen",
+      "alt": [],
+      "hint": "It is based on Thakazhi Sivasankara Pillai's novel of the same name.",
+      "note": "It was the first South Indian film to win the President's Gold Medal for Best Film, and Manna Dey sang its song 'Maanasa Maine Varu'.",
+      "subjects": [
+        "wd:Q3595616",
+        "wd:Q3349404"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Chemmeen"
+    },
+    {
+      "id": "mal-0007",
+      "tier": 2,
+      "format": "qa",
+      "q": "In which 2024 Malayalam thriller does a Kodaikanal holiday turn into a rescue mission when a friend gets trapped in the Guna Caves?",
+      "a": "Manjummel Boys",
+      "alt": [],
+      "hint": "Soubin Shahir co-produced and stars in it, and its title names the friends' home locality near Kochi.",
+      "note": "Chidambaram wrote and directed it; the crew built a replica of the cave inside a warehouse in Perumbavoor.",
+      "subjects": [
+        "wd:Q124636001"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Manjummel_Boys"
+    },
+    {
+      "id": "mal-0008",
+      "tier": 3,
+      "format": "plot",
+      "q": "Four brothers from a blended family share a half-built, rundown house in a fishing village in Kochi, where the elder ones fight constantly. When one wants to marry his girlfriend, her pompous brother-in-law looks down on the family, and the brothers must finally stand up for one another.",
+      "a": "Kumbalangi Nights",
+      "alt": [],
+      "hint": "Fahadh Faasil plays the brother-in-law.",
+      "note": "Madhu C. Narayanan directed it from a script by Syam Pushkaran.",
+      "subjects": [
+        "wd:Q60737728"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kumbalangi_Nights"
+    },
+    {
+      "id": "mal-0009",
+      "tier": 3,
+      "format": "qa",
+      "q": "Who plays the title role in the 2025 Malayalam superhero film Lokah Chapter 1: Chandra?",
+      "a": "Kalyani Priyadarshan",
+      "alt": [
+        "Kalyani"
+      ],
+      "hint": "She played Nithya opposite Pranav Mohanlal in Hridayam.",
+      "note": "Dominic Arun wrote and directed the film, and Dulquer Salmaan produced it.",
+      "subjects": [
+        "wd:Q46994915",
+        "wd:Q134972728"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Lokah_Chapter_1:_Chandra"
+    },
+    {
+      "id": "mal-0010",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which 2026 Malayalam romantic comedy, released for Onam, pairs Nivin Pauly with Mamitha Baiju?",
+      "a": "Bethlehem Kudumba Unit",
+      "alt": [],
+      "hint": "Its director, Girish A. D., also made Premalu.",
+      "note": "The title means 'Bethlehem Family Unit', and Fahadh Faasil, Dileesh Pothan and Syam Pushkaran produced it.",
+      "subjects": [
+        "wd:Q138716562"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Bethlehem_Kudumba_Unit"
+    }
+  ]
+}

@@ -1,0 +1,1019 @@
+{
+  "category": "indian-brands",
+  "next": 11,
+  "questions": [
+    {
+      "id": "brd-0001",
+      "cat": "indian-brands",
+      "tier": 1,
+      "format": "qa",
+      "q": "The dairy brand Amul is owned by a cooperative federation based in which Indian state?",
+      "a": "Gujarat",
+      "alt": [],
+      "options": [],
+      "hint": "The federation is based in Anand.",
+      "note": "Its owner is the Gujarat Cooperative Milk Marketing Federation (GCMMF). Verghese Kurien, the 'Father of the White Revolution', helped build Amul as general manager.",
+      "subjects": [
+        "wd:Q2721482",
+        "wd:Q1061"
+      ],
+      "angle": "home state",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "The brand's owner and its base can change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Amul is a dairy brand owned by a cooperative federation.",
+          "url": "https://en.wikipedia.org/wiki/Amul",
+          "rev": 1388912448,
+          "quote": "Amul is an Indian dairy brand owned by the cooperative society , Gujarat Cooperative Milk Marketing Federation (GCMMF) , based in Anand, Gujarat"
+        },
+        {
+          "field": "a",
+          "claim": "Amul's owner, GCMMF, is based in Anand, Gujarat.",
+          "url": "https://en.wikipedia.org/wiki/Amul",
+          "rev": 1388912448,
+          "quote": "Amul is an Indian dairy brand owned by the cooperative society , Gujarat Cooperative Milk Marketing Federation (GCMMF) , based in Anand, Gujarat"
+        },
+        {
+          "field": "a",
+          "claim": "Amul is owned by the Anand-based Gujarat Cooperative Milk Marketing Federation.",
+          "url": "https://www.thehindu.com/business/Industry/amul-crosses-1-lakh-crore-mark-reports-11-growth/article70826221.ece",
+          "quote": "Amul, a dairy brand owner by Anand-based Gujarat Cooperative Milk Marketing Federation Ltd. (GVMMF)"
+        },
+        {
+          "field": "hint",
+          "claim": "The federation is based in Anand.",
+          "url": "https://www.thehindu.com/business/Industry/amul-crosses-1-lakh-crore-mark-reports-11-growth/article70826221.ece",
+          "quote": "Amul, a dairy brand owner by Anand-based Gujarat Cooperative Milk Marketing Federation Ltd. (GVMMF)"
+        },
+        {
+          "field": "note",
+          "claim": "Tribhuvandas Patel hired Verghese Kurien.",
+          "url": "https://en.wikipedia.org/wiki/Amul",
+          "rev": 1388912448,
+          "quote": "Tribhuvandas Patel hired Verghese Kurien"
+        },
+        {
+          "field": "note",
+          "claim": "Kurien became General Manager and scaled the cooperative model.",
+          "url": "https://en.wikipedia.org/wiki/Amul",
+          "rev": 1388912448,
+          "quote": "Kurien eventually became the General Manager, where he provided the strategic vision and professional management that scaled the \"Anand Pattern\" of cooperatives."
+        },
+        {
+          "field": "note",
+          "claim": "Kurien is known as the Father of the White Revolution.",
+          "url": "https://en.wikipedia.org/wiki/Amul",
+          "rev": 1388912448,
+          "quote": "He is recognized as the \"Father of the White Revolution\" for spearheading Operation Flood"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "963f0a40176a9cea"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "brd-0002",
+      "cat": "indian-brands",
+      "tier": 2,
+      "format": "qa",
+      "q": "Bajaj's Chetak scooter was named after the horse of which warrior king?",
+      "a": "Maharana Pratap",
+      "alt": [
+        "Pratap Singh I",
+        "Rana Pratap",
+        "Maharana Pratap Singh"
+      ],
+      "options": [],
+      "hint": "He was king of Mewar, in present-day Rajasthan.",
+      "note": "The scooter was derived from the Italian Vespa Sprint, which Bajaj built under a technical tie-up with Vespa.",
+      "subjects": [
+        "wd:Q2094417",
+        "wd:Q2722956"
+      ],
+      "angle": "name origin",
+      "time": {
+        "kind": "stable",
+        "why": "The origin of the scooter's name is historical."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Chetak is a Bajaj scooter.",
+          "url": "https://en.wikipedia.org/wiki/Bajaj_Chetak",
+          "rev": 1378035161,
+          "quote": "the scooter was originally an unofficial continuation of Bajaj's official Indian production of the Italian Vespa Sprint 2-stroke scooter."
+        },
+        {
+          "field": "a",
+          "claim": "The scooter is named after Chetak, the horse of Maharana Pratap.",
+          "url": "https://en.wikipedia.org/wiki/Bajaj_Chetak",
+          "rev": 1378035161,
+          "quote": "Named after Chetak , the horse of the Indian warrior Maharana Pratap"
+        },
+        {
+          "field": "a",
+          "claim": "The Chetak took its name from the horse ridden by Maharana Pratap.",
+          "url": "https://www.autocarindia.com/bike-news/bajaj-chetak-from-inception-to-rebirth-414930",
+          "quote": "The Chetak was eponymous with the name of the horse ridden by Maharana Pratap at the battle of Haldighati in the 16th century."
+        },
+        {
+          "field": "hint",
+          "claim": "Maharana Pratap was king of Mewar, in present-day Rajasthan.",
+          "url": "https://en.wikipedia.org/wiki/Maharana_Pratap",
+          "rev": 1383271300,
+          "quote": "was king of the Kingdom of Mewar , in north-western India in the present-day state of Rajasthan"
+        },
+        {
+          "field": "note",
+          "claim": "The Chetak was derived from Vespa's Sprint under a technical alliance.",
+          "url": "https://www.autocarindia.com/bike-news/bajaj-chetak-from-inception-to-rebirth-414930",
+          "quote": "The Chetak was derived from the Sprint model by Vespa, with which Bajaj Auto had a technical alliance."
+        },
+        {
+          "field": "note",
+          "claim": "It continued Bajaj's Indian production of the Italian Vespa Sprint.",
+          "url": "https://en.wikipedia.org/wiki/Bajaj_Chetak",
+          "rev": 1378035161,
+          "quote": "the scooter was originally an unofficial continuation of Bajaj's official Indian production of the Italian Vespa Sprint 2-stroke scooter."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "7719f4122d93902f"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "brd-0003",
+      "cat": "indian-brands",
+      "tier": 3,
+      "format": "qa",
+      "q": "Tomáš Baťa and his siblings founded the Bata shoe company in 1894 in which present-day country?",
+      "a": "Czech Republic",
+      "alt": [
+        "Czechia"
+      ],
+      "options": [],
+      "hint": "The founding town, Zlín, was then part of Austria-Hungary.",
+      "note": "Bata set up in India in 1931 in Calcutta, starting trial production at Konnagar before moving to a much larger site at Batanagar.",
+      "subjects": [
+        "wd:Q688082",
+        "wd:Q213"
+      ],
+      "angle": "country of origin",
+      "time": {
+        "kind": "stable",
+        "why": "The founding year and place are historical."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Bata was founded in 1894 in Zlín by Tomáš Baťa and his siblings.",
+          "url": "https://indianexpress.com/article/research/how-a-czech-company-became-part-of-everyday-india-the-untold-story-of-bata-10790641/",
+          "quote": "It was founded in 1894 in Zlín, a Moravian town then part of the Austro-Hungarian Empire, by Tomáš Baťa and his siblings, Anna and Antonín."
+        },
+        {
+          "field": "a",
+          "claim": "The company was founded in 1894 in Zlín, today in the Czech Republic.",
+          "url": "https://en.wikipedia.org/wiki/Bata_Corporation",
+          "rev": 1384980398,
+          "quote": "The T. & A. Baťa Shoe Company was founded on 21 September 1894 in the Moravian town of Zlín , Austria-Hungary (today in the Czech Republic )"
+        },
+        {
+          "field": "hint",
+          "claim": "Zlín was then in Austria-Hungary.",
+          "url": "https://en.wikipedia.org/wiki/Bata_Corporation",
+          "rev": 1384980398,
+          "quote": "The T. & A. Baťa Shoe Company was founded on 21 September 1894 in the Moravian town of Zlín , Austria-Hungary (today in the Czech Republic )"
+        },
+        {
+          "field": "hint",
+          "claim": "Zlín was then part of the Austro-Hungarian Empire.",
+          "url": "https://indianexpress.com/article/research/how-a-czech-company-became-part-of-everyday-india-the-untold-story-of-bata-10790641/",
+          "quote": "It was founded in 1894 in Zlín, a Moravian town then part of the Austro-Hungarian Empire, by Tomáš Baťa and his siblings, Anna and Antonín."
+        },
+        {
+          "field": "note",
+          "claim": "Bata set up in Calcutta in 1931 and began experimental production at Konnagar.",
+          "url": "https://indianexpress.com/article/research/how-a-czech-company-became-part-of-everyday-india-the-untold-story-of-bata-10790641/",
+          "quote": "Bata established its Indian corporate presence in Calcutta in 1931 and began experimental production at Konnagar"
+        },
+        {
+          "field": "note",
+          "claim": "It later moved to the larger site at Batanagar.",
+          "url": "https://indianexpress.com/article/research/how-a-czech-company-became-part-of-everyday-india-the-untold-story-of-bata-10790641/",
+          "quote": "before shifting to the much larger site at Batanagar"
+        },
+        {
+          "field": "note",
+          "claim": "Bata first established itself in India in 1931 with an experimental plant at Konnagar.",
+          "url": "https://en.wikipedia.org/wiki/Batanagar",
+          "rev": 1374987151,
+          "quote": "The company first established itself in India in 1931 by renting a building to start an experimental shoe production plant in Konnagar , with 75 Czechoslovak experts."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "bf172e8db7c62965"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "brd-0004",
+      "cat": "indian-brands",
+      "tier": 3,
+      "format": "qa",
+      "q": "Name the antiseptic cream, first made by a Kolkata trader in 1929, whose logo is an elephant.",
+      "a": "Boroline",
+      "alt": [],
+      "options": [],
+      "hint": "It comes in a green tube.",
+      "note": "On 15 August 1947, its maker marked Independence by giving away one lakh tubes free, announced in newspaper ads.",
+      "subjects": [
+        "wd:Q4946230"
+      ],
+      "angle": "logo",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "A brand's logo and packaging can change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Boroline was first produced in 1929 by Gour Mohan Dutta.",
+          "url": "https://en.wikipedia.org/wiki/Boroline",
+          "rev": 1384825615,
+          "quote": "First produced in 1929 by Gour Mohan Dutta"
+        },
+        {
+          "field": "q",
+          "claim": "In 1929 a Kolkata trader began making an antiseptic cream.",
+          "url": "https://www.financialexpress.com/business/he-started-with-1-lakh-and-a-swadeshi-dream-his-firm-may-now-be-worth-over-1000-cr-4402561/",
+          "quote": "In 1929 a young Kolkata trader and his wife began making an antiseptic cream at home, so India would not have to buy it from Britain."
+        },
+        {
+          "field": "q",
+          "claim": "The cream's packaging has an elephant logo.",
+          "url": "https://en.wikipedia.org/wiki/Boroline",
+          "rev": 1384825615,
+          "quote": "The packaging of the cream in green tubes featuring an elephant logo allowed it to be easily identified by consumers"
+        },
+        {
+          "field": "a",
+          "claim": "The product was named Boroline.",
+          "url": "https://en.wikipedia.org/wiki/Boroline",
+          "rev": 1384825615,
+          "quote": "Dutta officially founded G. D. Pharmaceuticals in 1929 and named the product Boroline."
+        },
+        {
+          "field": "a",
+          "claim": "Boroline comes in a green tube with an elephant on it.",
+          "url": "https://www.financialexpress.com/business/he-started-with-1-lakh-and-a-swadeshi-dream-his-firm-may-now-be-worth-over-1000-cr-4402561/",
+          "quote": "Boroline still comes in the same green tube with an elephant on it"
+        },
+        {
+          "field": "hint",
+          "claim": "Boroline is sold in green tubes.",
+          "url": "https://en.wikipedia.org/wiki/Boroline",
+          "rev": 1384825615,
+          "quote": "Marketed in distinctive green tubes adorned with an elephant logo"
+        },
+        {
+          "field": "hint",
+          "claim": "Boroline still comes in a green tube.",
+          "url": "https://www.financialexpress.com/business/he-started-with-1-lakh-and-a-swadeshi-dream-his-firm-may-now-be-worth-over-1000-cr-4402561/",
+          "quote": "Boroline still comes in the same green tube with an elephant on it"
+        },
+        {
+          "field": "note",
+          "claim": "The link to the freedom struggle became public on 15 August 1947.",
+          "url": "https://www.financialexpress.com/business/he-started-with-1-lakh-and-a-swadeshi-dream-his-firm-may-now-be-worth-over-1000-cr-4402561/",
+          "quote": "That link became public on 15 August 1947."
+        },
+        {
+          "field": "note",
+          "claim": "To mark Independence, newspaper ads announced one lakh free tubes.",
+          "url": "https://www.financialexpress.com/business/he-started-with-1-lakh-and-a-swadeshi-dream-his-firm-may-now-be-worth-over-1000-cr-4402561/",
+          "quote": "To mark Independence, the company placed advertisements in Calcutta newspapers, including Amrita Bazar Patrika and Jugantar, announcing that one lakh tubes of Boroline would be given away free."
+        },
+        {
+          "field": "note",
+          "claim": "On 15 August 1947 the company gave away one lakh products free.",
+          "url": "https://shop.boroline.com/pages/about-us",
+          "quote": "On August 15, 1947 - the day India became free - Boroline did something amazing. We gave away one lakh (100,000) Boroline products for free!"
+        },
+        {
+          "field": "note",
+          "claim": "In 1947, for Independence Day, newspaper ads offered free tubes.",
+          "url": "https://en.wikipedia.org/wiki/Boroline",
+          "rev": 1384825615,
+          "quote": "In 1947, during the Independence Day celebrations, G. D. Pharmaceuticals ran an ad in national newspapers that distributed coupons for free tubes of Boroline."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "ff8531bf13680b2e"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "brd-0005",
+      "cat": "indian-brands",
+      "tier": 4,
+      "format": "qa",
+      "q": "MDH spices began as a shop in Sialkot in 1919. What do its initials stand for?",
+      "a": "Mahashian Di Hatti",
+      "alt": [
+        "Mahashian Di Hatti Private Limited",
+        "Mahashiyan Di Hatti"
+      ],
+      "options": [],
+      "hint": "The name roughly means 'gentlemen's shop'.",
+      "note": "Founder Chunnilal Gulati's son, Dharampal, later restarted the business under the same name in Delhi's Karol Bagh.",
+      "subjects": [
+        "wd:Q6733451"
+      ],
+      "angle": "initials",
+      "time": {
+        "kind": "stable",
+        "why": "The origin of the brand's name is historical."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Chunnilal Gulati set up the company in 1919 in Sialkot.",
+          "url": "https://en.wikipedia.org/wiki/MDH_(spice_company)",
+          "rev": 1374006068,
+          "quote": "Mahashay Chunnilal Gulati set up the masala company in 1919 in Sialkot"
+        },
+        {
+          "field": "q",
+          "claim": "It started as a small shop in Sialkot in 1919.",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/fmcg-sectors-highest-paid-ceo-is-a-94-year-old-school-drop-out/articleshow/56613386.cms",
+          "quote": "What his father Chuni Lal started as a small shop in Sialkot, Pakistan, way back in 1919"
+        },
+        {
+          "field": "a",
+          "claim": "Mahashian Di Hatti does business as MDH.",
+          "url": "https://en.wikipedia.org/wiki/MDH_(spice_company)",
+          "rev": 1374006068,
+          "quote": "Mahashian Di Hatti Private Limited , doing business as MDH , is an Indian spice producer and seller"
+        },
+        {
+          "field": "a",
+          "claim": "Mahashian Di Hatti is popularly known as MDH.",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/fmcg-sectors-highest-paid-ceo-is-a-94-year-old-school-drop-out/articleshow/56613386.cms",
+          "quote": "His company Mahashian Di Hatti, popularly known as MDH"
+        },
+        {
+          "field": "a",
+          "claim": "The Sialkot spice shop was named Mahashian Di Hatti.",
+          "url": "https://en.wikipedia.org/wiki/Dharampal_Gulati",
+          "rev": 1387680650,
+          "quote": "His father, Chunnilal Gulati, had a spice shop in the town named Mahashian Di Hatti"
+        },
+        {
+          "field": "hint",
+          "claim": "Mahashian Di Hatti translates as 'gentlemen's shop'.",
+          "url": "https://en.wikipedia.org/wiki/Dharampal_Gulati",
+          "rev": 1387680650,
+          "quote": "MDH (Mahashian Di Hatti; transl. \"gentlemen's shop\" )"
+        },
+        {
+          "field": "note",
+          "claim": "Dharampal Gulati restarted his father's store in Karol Bagh under the same name.",
+          "url": "https://en.wikipedia.org/wiki/Dharampal_Gulati",
+          "rev": 1387680650,
+          "quote": "In 1958, he set up a small wooden pop-up store in the Karol Bagh region of New Delhi to restart his father's spice store and restored it with the same name, Mahashian Di Hatti."
+        },
+        {
+          "field": "note",
+          "claim": "Gulati moved to a shop in Karol Bagh, Delhi.",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/fmcg-sectors-highest-paid-ceo-is-a-94-year-old-school-drop-out/articleshow/56613386.cms",
+          "quote": "After the partition of the country, Gulati moved to a shop in Karol Bagh in Delhi"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "ed649d034d1d0a7e"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "brd-0006",
+      "cat": "indian-brands",
+      "tier": 5,
+      "format": "qa",
+      "q": "The packaged-food brand MTR takes its initials from a famous Bengaluru restaurant. What do they stand for?",
+      "a": "Mavalli Tiffin Rooms",
+      "alt": [
+        "Mavalli Tiffin Room"
+      ],
+      "options": [],
+      "hint": "The restaurant is credited with inventing rava idli when rice ran short during the Second World War.",
+      "note": "The restaurant on Lalbagh Road dates its start to 1924; the MTR food company is now a subsidiary of Norway's Orkla.",
+      "subjects": [
+        "wd:Q28169242",
+        "wd:Q6794121"
+      ],
+      "angle": "initials",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "The note gives the food company's current owner."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "MTR's company makes packaged foods.",
+          "url": "https://en.wikipedia.org/wiki/MTR_Foods",
+          "rev": 1387725626,
+          "quote": "The company manufactures packaged foods including breakfast mixes, ready to eat meals, masalas and spices, snacks and beverages."
+        },
+        {
+          "field": "q",
+          "claim": "MTR began as an eating place on Lal Bagh road in Bengaluru.",
+          "url": "https://en.wikipedia.org/wiki/Mavalli_Tiffin_Rooms",
+          "rev": 1389033048,
+          "quote": "Having its origin as a mess located on Lal Bagh road in Bengaluru"
+        },
+        {
+          "field": "a",
+          "claim": "The company began with the Mavalli Tiffin Room (MTR) restaurant in Bangalore.",
+          "url": "https://en.wikipedia.org/wiki/MTR_Foods",
+          "rev": 1387725626,
+          "quote": "The company began with the establishment of the Mavalli Tiffin Room (commonly known as MTR) restaurant in Bangalore in 1924 by Yagnanarayana Maiya."
+        },
+        {
+          "field": "a",
+          "claim": "MTR stands for Mavalli Tiffin Rooms.",
+          "url": "https://en.wikipedia.org/wiki/Mavalli_Tiffin_Rooms",
+          "rev": 1389033048,
+          "quote": "The Mavalli Tiffin Rooms ( MTR ) is the brand name of a food-related enterprise in India."
+        },
+        {
+          "field": "a",
+          "claim": "The restaurant calls itself MTR, Mavalli Tiffin Rooms.",
+          "url": "https://mavallitiffinrooms.com/",
+          "quote": "MTR — Mavalli Tiffin Rooms | Since 1924"
+        },
+        {
+          "field": "hint",
+          "claim": "Rava idli was created there during World War II when rice was scarce.",
+          "url": "https://karnatakatourism.org/en/experiences/mtr/",
+          "quote": "The Rava Idli is arguably its most famous invention. It was created during World War II when rice was scarce."
+        },
+        {
+          "field": "hint",
+          "claim": "Wartime rice shortages stopped its rice idli.",
+          "url": "https://mavallitiffinrooms.com/",
+          "quote": "During the Second World War, rice supplies dwindle under British wartime policies, and MTR can no longer make its staple rice idli."
+        },
+        {
+          "field": "hint",
+          "claim": "Yagnanarayana Maiya invented rava idli using semolina.",
+          "url": "https://mavallitiffinrooms.com/",
+          "quote": "Yagnanarayana Maiya experiments with semolina and sour curd, inventing the now-legendary Rave Idli — a stroke of genius born from scarcity."
+        },
+        {
+          "field": "note",
+          "claim": "The main restaurant is on Lalbagh Road, Bengaluru.",
+          "url": "https://karnatakatourism.org/en/experiences/mtr/",
+          "quote": "Main Restaurant Address #14, Lalbagh Road, Bengaluru 560027"
+        },
+        {
+          "field": "note",
+          "claim": "The restaurant dates from 1924.",
+          "url": "https://mavallitiffinrooms.com/",
+          "quote": "MTR — Mavalli Tiffin Rooms | Since 1924"
+        },
+        {
+          "field": "note",
+          "claim": "The restaurant was established in Bangalore in 1924.",
+          "url": "https://en.wikipedia.org/wiki/MTR_Foods",
+          "rev": 1387725626,
+          "quote": "The company began with the establishment of the Mavalli Tiffin Room (commonly known as MTR) restaurant in Bangalore in 1924 by Yagnanarayana Maiya."
+        },
+        {
+          "field": "note",
+          "claim": "The food company is a subsidiary of Norway's Orkla.",
+          "url": "https://en.wikipedia.org/wiki/MTR_Foods",
+          "rev": 1387725626,
+          "quote": "It is a subsidiary of Norwegian conglomerate Orkla"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "3715183a40108977"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "brd-0007",
+      "cat": "indian-brands",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which ruby-red summer syrup was created by Hakim Hafiz Abdul Majeed, founder of Hamdard?",
+      "a": "Rooh Afza",
+      "alt": [
+        "Ruh Afza",
+        "Roohafza",
+        "Rooh Afzah"
+      ],
+      "options": [],
+      "hint": "Its name is sometimes translated as 'refresher of the soul'.",
+      "note": "Its Unani recipe blends herbs, fruit and flowers such as rose and kewra, and it is often drunk at iftar during Ramadan.",
+      "subjects": [
+        "wd:Q3015203",
+        "wd:Q5644379"
+      ],
+      "angle": "product from its creator and maker",
+      "time": {
+        "kind": "stable",
+        "why": "Its creation by Hamdard's founder is a historical fact; no launch year is given."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Rooh Afza was created by Hakim Hafiz Abdul Majeed, the founder of Hamdard.",
+          "url": "https://en.wikipedia.org/wiki/Rooh_Afza",
+          "rev": 1387450290,
+          "quote": "Rooh Afza was founded by Hamdard's founder Hakim Hafiz Abdul Majeed in Ghaziabad"
+        },
+        {
+          "field": "q",
+          "claim": "Hakeem Hafiz Abdul Majeed, a Unani practitioner, sought a remedy for north India's summers.",
+          "url": "https://www.thedailystar.net/culture/news/rooh-afza-the-making-south-asian-icon-4123801",
+          "quote": "Hakeem Hafiz Abdul Majeed, a practitioner of traditional Unani medicine, sought a remedy for the punishing summers of north India."
+        },
+        {
+          "field": "q",
+          "claim": "It is a ruby red syrup that became a summer drink.",
+          "url": "https://www.thedailystar.net/culture/news/rooh-afza-the-making-south-asian-icon-4123801",
+          "quote": "The result was a ruby red syrup combining rose, kewra, herbs and fruit extracts, a formula that quickly gained popularity as a restorative summer drink."
+        },
+        {
+          "field": "a",
+          "claim": "Rooh Afza was created by Hamdard's founder, Hakim Hafiz Abdul Majeed.",
+          "url": "https://en.wikipedia.org/wiki/Rooh_Afza",
+          "rev": 1387450290,
+          "quote": "Rooh Afza was founded by Hamdard's founder Hakim Hafiz Abdul Majeed in Ghaziabad"
+        },
+        {
+          "field": "hint",
+          "claim": "The name is sometimes translated as 'refresher of the soul'.",
+          "url": "https://en.wikipedia.org/wiki/Rooh_Afza",
+          "rev": 1387450290,
+          "quote": "The Hindi-Urdu name Rooh Afza is sometimes translated as \"refresher of the soul\"."
+        },
+        {
+          "field": "note",
+          "claim": "Its Unani recipe uses herbs and rose.",
+          "url": "https://en.wikipedia.org/wiki/Rooh_Afza",
+          "rev": 1387450290,
+          "quote": "The specific Unani recipe of Rooh Afza combines several ingredients (including thirteen herbs) popularly thought to be cooling agents, such as rose"
+        },
+        {
+          "field": "note",
+          "claim": "It combines rose, kewra, herbs and fruit extracts.",
+          "url": "https://www.thedailystar.net/culture/news/rooh-afza-the-making-south-asian-icon-4123801",
+          "quote": "The result was a ruby red syrup combining rose, kewra, herbs and fruit extracts, a formula that quickly gained popularity as a restorative summer drink."
+        },
+        {
+          "field": "note",
+          "claim": "The drink is associated with Ramadan.",
+          "url": "https://en.wikipedia.org/wiki/Rooh_Afza",
+          "rev": 1387450290,
+          "quote": "The drink is also associated with the month of Ramadan"
+        },
+        {
+          "field": "note",
+          "claim": "It is usually drunk at iftar.",
+          "url": "https://en.wikipedia.org/wiki/Rooh_Afza",
+          "rev": 1387450290,
+          "quote": "in which it is usually consumed during iftar"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "d17b1ba62fb76d1d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "brd-0008",
+      "cat": "indian-brands",
+      "tier": 2,
+      "format": "qa",
+      "q": "In 1952, Tata Oil Mills started a cosmetics company and named it after a French opera. What is the brand?",
+      "a": "Lakmé",
+      "alt": [
+        "Lakme",
+        "Lakmé Cosmetics"
+      ],
+      "options": [],
+      "hint": "A fashion week held in Mumbai carries its name.",
+      "note": "The opera is by Léo Delibes, and Lakmé is the French form of the goddess Lakshmi's name.",
+      "subjects": [
+        "wd:Q6479731",
+        "wd:Q776107"
+      ],
+      "angle": "name origin",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12",
+        "why": "The 1952 start and the name's origin are historical, but the hint's fashion week, now billed as Lakmé Fashion Week X FDCI and held in Mumbai and Delhi, could be renamed or moved."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Lakmé was started in 1952 as a subsidiary of Tata Oil Mills.",
+          "url": "https://en.wikipedia.org/wiki/Lakm%C3%A9_Cosmetics",
+          "rev": 1371602486,
+          "quote": "It was started in 1952 as a subsidiary of Tata Oil Mills"
+        },
+        {
+          "field": "q",
+          "claim": "Lakmé was introduced as a cosmetics brand in 1952 as a Tata Oil Mills subsidiary.",
+          "url": "https://theprint.in/feature/brandma/from-lakshmi-to-lakme-story-of-indias-first-cosmetic-brand-envisioned-by-pm-nehru/992910/",
+          "quote": "Lakmé was introduced as India’s first homegrown cosmetics brand in 1952. It was a subsidiary of Tata Oil Mills"
+        },
+        {
+          "field": "a",
+          "claim": "The brand is named after the French opera Lakmé.",
+          "url": "https://en.wikipedia.org/wiki/Lakm%C3%A9_Cosmetics",
+          "rev": 1371602486,
+          "quote": "It was named after the French opera Lakmé"
+        },
+        {
+          "field": "a",
+          "claim": "The brand was named after the French opera Lakmé.",
+          "url": "https://theprint.in/feature/brandma/from-lakshmi-to-lakme-story-of-indias-first-cosmetic-brand-envisioned-by-pm-nehru/992910/",
+          "quote": "The brand was named after the popular French opera Lakmé, which in turn is the French word for goddess Lakshmi."
+        },
+        {
+          "field": "hint",
+          "claim": "Lakmé is title sponsor of Lakmé Fashion Week in Mumbai.",
+          "url": "https://en.wikipedia.org/wiki/Lakm%C3%A9_Cosmetics",
+          "rev": 1371602486,
+          "quote": "The company is the title sponsor for Lakmé Fashion Week (LFW), a bi-annual fashion week which takes place in Mumbai."
+        },
+        {
+          "field": "hint",
+          "claim": "Lakmé Fashion Week takes place in Mumbai.",
+          "url": "https://theprint.in/feature/brandma/from-lakshmi-to-lakme-story-of-indias-first-cosmetic-brand-envisioned-by-pm-nehru/992910/",
+          "quote": "It has also been a title sponsor of the prestigious bi-annual event Lakmé Fashion Week (LFW), which takes place in Mumbai."
+        },
+        {
+          "field": "hint",
+          "claim": "The event is now Lakmé Fashion Week X FDCI, a twice-yearly fashion week held in Delhi and Mumbai.",
+          "url": "https://en.wikipedia.org/wiki/Lakm%C3%A9_Fashion_Week",
+          "rev": 1388820353,
+          "quote": "Lakmé Fashion Week X FDCI is a bi-annual fashion week which takes place at Delhi and Mumbai ."
+        },
+        {
+          "field": "hint",
+          "claim": "Its summer-resort show is held in Mumbai in March.",
+          "url": "https://en.wikipedia.org/wiki/Lakm%C3%A9_Fashion_Week",
+          "rev": 1388820353,
+          "quote": "Its Summer-Resort show takes place in March at Mumbai while the Winter-Festive show takes place in October at Delhi."
+        },
+        {
+          "field": "note",
+          "claim": "The opera Lakmé is by Léo Delibes.",
+          "url": "https://theprint.in/feature/brandma/from-lakshmi-to-lakme-story-of-indias-first-cosmetic-brand-envisioned-by-pm-nehru/992910/",
+          "quote": "Lakme was a popular opera in France by Léo Delibes, named after its protagonist who was inspired by the Indian goddess."
+        },
+        {
+          "field": "note",
+          "claim": "Lakmé is the French word for the goddess Lakshmi.",
+          "url": "https://en.wikipedia.org/wiki/Lakm%C3%A9_Cosmetics",
+          "rev": 1371602486,
+          "quote": "which itself is the French word for the goddess Lakshmi who is renowned for her beauty."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "bb91cc36c3c59c6f"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "brd-0009",
+      "cat": "indian-brands",
+      "tier": 4,
+      "format": "qa",
+      "q": "The Ambassador car, built by Hindustan Motors, was modelled on which British car?",
+      "a": "Morris Oxford",
+      "alt": [
+        "Morris Oxford Series III",
+        "Morris Oxford III"
+      ],
+      "options": [],
+      "hint": "When it sold the design to India, its British maker was part of the British Motor Corporation.",
+      "note": "Hindustan Motors suspended production at its Uttarpara plant, outside Kolkata, in 2014.",
+      "subjects": [
+        "wd:Q1619367",
+        "wd:Q772742"
+      ],
+      "angle": "design origin",
+      "time": {
+        "kind": "stable",
+        "why": "The car's design origin and the 2014 suspension of production are historical; no start year is given."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Hindustan Motors manufactured the Ambassador.",
+          "url": "https://en.wikipedia.org/wiki/Hindustan_Ambassador",
+          "rev": 1375299175,
+          "quote": "The Hindustan Ambassador is an automobile manufactured by Indian manufacturer Hindustan Motors"
+        },
+        {
+          "field": "q",
+          "claim": "Hindustan Motors called the Ambassador its core product.",
+          "url": "https://www.bbc.co.uk/news/business-27563784",
+          "quote": "lack of demand for its core product the Ambassador"
+        },
+        {
+          "field": "a",
+          "claim": "The Ambassador was modelled on the Morris Oxford.",
+          "url": "https://www.bbc.co.uk/news/business-27563784",
+          "quote": "Modelled on the Morris Oxford, the design of the Ambassador has changed little"
+        },
+        {
+          "field": "a",
+          "claim": "It was based on the Morris Oxford Series III.",
+          "url": "https://en.wikipedia.org/wiki/Hindustan_Ambassador",
+          "rev": 1375299175,
+          "quote": "It was based on the Morris Oxford Series III by Morris Motors"
+        },
+        {
+          "field": "hint",
+          "claim": "Morris Motors, then part of the British Motor Corporation, sold the design rights to Hindustan Motors.",
+          "url": "https://en.wikipedia.org/wiki/Hindustan_Ambassador",
+          "rev": 1375299175,
+          "quote": "In 1956 Morris Motors (then a part of British Motor Corporation ) sold the rights and tooling of the Morris Oxford Series III to Hindustan Motors"
+        },
+        {
+          "field": "note",
+          "claim": "Production was suspended in May 2014.",
+          "url": "https://www.bbc.co.uk/news/business-27563784",
+          "quote": "Production of India's Ambassador car suspended Published 25 May 2014"
+        },
+        {
+          "field": "note",
+          "claim": "The plant was at Uttarpara.",
+          "url": "https://www.bbc.co.uk/news/business-27563784",
+          "quote": "Hindustan Motors blamed the shutdown on \"worsening conditions at its Uttarpara plant"
+        },
+        {
+          "field": "note",
+          "claim": "The plant is outside Kolkata.",
+          "url": "https://www.bbc.co.uk/news/business-27563784",
+          "quote": "Hindustan Motors said it had suspended work at its plant outside the city of Kolkata"
+        },
+        {
+          "field": "note",
+          "claim": "Production ran until 2014.",
+          "url": "https://en.wikipedia.org/wiki/Hindustan_Ambassador",
+          "rev": 1375299175,
+          "quote": "The Hindustan Ambassador is an automobile manufactured by Indian manufacturer Hindustan Motors from 1957 to 2014."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "819f1a4b52e52993"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "brd-0010",
+      "cat": "indian-brands",
+      "tier": 5,
+      "format": "qa",
+      "q": "Mysore Sandal Soap was first made in 1916 at a Bengaluru factory set up under which king of Mysore?",
+      "a": "Krishna Raja Wadiyar IV",
+      "alt": [
+        "Krishnaraja Wadiyar IV",
+        "Nalvadi Krishnaraja Wadiyar",
+        "Nalvadi Krishnaraja Wodeyar",
+        "Krishnaraja Wodeyar IV",
+        "Krishna Raja Wodeyar IV",
+        "Krishnaraja Wadiyar",
+        "Krishna Raja Wadiyar",
+        "Krishnaraja Wodeyar",
+        "Krishna Raja Wodeyar"
+      ],
+      "options": [],
+      "hint": "His diwan, M. Visvesvaraya, helped set up the factory.",
+      "note": "The factory put to use sandalwood that could not be exported to Europe during the First World War.",
+      "subjects": [
+        "wd:Q6948719",
+        "wd:Q2429324"
+      ],
+      "angle": "founder",
+      "time": {
+        "kind": "stable",
+        "why": "The 1916 founding and its royal patron are historical."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The soap has been made since 1916 at a Bangalore factory set up by the king of Mysore.",
+          "url": "https://en.wikipedia.org/wiki/Mysore_Sandal_Soap",
+          "rev": 1386873694,
+          "quote": "This soap has been manufactured since 1916, when Krishna Raja Wadiyar IV , the king of Mysore , set up the Government Soap Factory in Bangalore"
+        },
+        {
+          "field": "q",
+          "claim": "Mysore Sandal Soap was first made in 1916.",
+          "url": "https://www.thehindu.com/society/history-and-culture/aroma-lingers-even-after-100-years/article61989153.ece",
+          "quote": "Manufacturing Mysore Sandal Soap in 1916 is one such attempt of farsightedness"
+        },
+        {
+          "field": "q",
+          "claim": "The 1916 soap unit was in Bangalore.",
+          "url": "https://www.thehindu.com/society/history-and-culture/aroma-lingers-even-after-100-years/article61989153.ece",
+          "quote": "The Mysore Government started a unit near KR Circle in 1916 to manufacture Sandal Soap in Bangalore using pure sandalwood oil."
+        },
+        {
+          "field": "a",
+          "claim": "Krishna Raja Wadiyar IV set up the soap factory.",
+          "url": "https://en.wikipedia.org/wiki/Mysore_Sandal_Soap",
+          "rev": 1386873694,
+          "quote": "This soap has been manufactured since 1916, when Krishna Raja Wadiyar IV , the king of Mysore , set up the Government Soap Factory in Bangalore"
+        },
+        {
+          "field": "a",
+          "claim": "The soap is credited to Krishnaraja Wadiyar IV and Diwan Visvesvaraya.",
+          "url": "https://www.thehindu.com/society/history-and-culture/aroma-lingers-even-after-100-years/article61989153.ece",
+          "quote": "Mysore Sandal Soap is one of the great contributions to the motherland by Sri Krishnaraja Wadiyar IV and Dewan Sir M. Visvesvaraya."
+        },
+        {
+          "field": "hint",
+          "claim": "Diwan M. Visvesvaraya helped the king establish the factory.",
+          "url": "https://en.wikipedia.org/wiki/Mysore_Sandal_Soap",
+          "rev": 1386873694,
+          "quote": "Nalvadi Krishnaraja Wodeyar , the king of Mysore, Diwan Sir M. Vishweshwaraiah and Sri S.G.Shastri established the Government Soap Factory in Bangalore."
+        },
+        {
+          "field": "hint",
+          "claim": "Visvesvaraya was the king's diwan.",
+          "url": "https://www.thehindu.com/society/history-and-culture/aroma-lingers-even-after-100-years/article61989153.ece",
+          "quote": "Mysore Sandal Soap is one of the great contributions to the motherland by Sri Krishnaraja Wadiyar IV and Dewan Sir M. Visvesvaraya."
+        },
+        {
+          "field": "note",
+          "claim": "The factory used sandalwood that could not be exported to Europe in the First World War.",
+          "url": "https://en.wikipedia.org/wiki/Mysore_Sandal_Soap",
+          "rev": 1386873694,
+          "quote": "The main motivation for setting up the factory was the excessive sandalwood reserves that the Mysore Kingdom had, which could not be exported to Europe because of the First World War"
+        },
+        {
+          "field": "note",
+          "claim": "Sandalwood was left over in the First World War because it could not be sent out.",
+          "url": "https://www.thehindu.com/society/history-and-culture/aroma-lingers-even-after-100-years/article61989153.ece",
+          "quote": "But during the first world war, a large resource of sandalwood was left over as they could not be sent out due to war."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "056f079b0e539b10"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    }
+  ]
+}

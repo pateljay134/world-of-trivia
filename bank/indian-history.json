@@ -1,0 +1,927 @@
+{
+  "category": "indian-history",
+  "next": 11,
+  "questions": [
+    {
+      "id": "his-0001",
+      "cat": "indian-history",
+      "tier": 1,
+      "format": "qa",
+      "q": "In 1930, Mahatma Gandhi led a march to the coastal village of Dandi to protest a British tax on what?",
+      "a": "Salt",
+      "alt": [
+        "Salt tax",
+        "Namak"
+      ],
+      "options": [],
+      "hint": "A British law gave the government a monopoly on making and selling it.",
+      "note": "Also called the Dandi March, it began at Sabarmati Ashram and launched the Civil Disobedience Movement.",
+      "subjects": [
+        "wd:Q239344",
+        "wd:Q1001"
+      ],
+      "angle": "what was taxed",
+      "time": {
+        "kind": "stable",
+        "why": "A completed historical event from 1930."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Gandhi's march took place in 1930 as a protest against the British salt monopoly.",
+          "url": "https://en.wikipedia.org/wiki/Salt_March",
+          "rev": 1389884327,
+          "quote": "The 24 day march (padayatra) lasted from 12 March 1930 to 6 April 1930 as a direct action campaign of tax resistance and nonviolent protest against the British salt monopoly."
+        },
+        {
+          "field": "q",
+          "claim": "Second source for the year 1930.",
+          "url": "https://indianexpress.com/article/explained/explained-mahatma-gandhi-dandi-march-significance-7225491/",
+          "quote": "The 24-day march from March 12 to April 5, 1930 was a tax resistance campaign against the British salt monopoly."
+        },
+        {
+          "field": "q",
+          "claim": "Dandi is a coastal village.",
+          "url": "https://en.wikipedia.org/wiki/Salt_March",
+          "rev": 1389884327,
+          "quote": "set out on foot for the coastal village of Dandi in Navsari district of Gujarat"
+        },
+        {
+          "field": "a",
+          "claim": "The protest was aimed at the British salt tax.",
+          "url": "https://en.wikipedia.org/wiki/Salt_March",
+          "rev": 1389884327,
+          "quote": "Gandhi's plan was to begin civil disobedience with a satyagraha aimed at the British salt tax."
+        },
+        {
+          "field": "hint",
+          "claim": "A British law gave the government a monopoly on making and selling salt.",
+          "url": "https://indianexpress.com/article/explained/explained-mahatma-gandhi-dandi-march-significance-7225491/",
+          "quote": "The 1882 Salt Act gave the British a monopoly in the manufacture and sale of salt."
+        },
+        {
+          "field": "hint",
+          "claim": "The Salt Act gave the British a monopoly on salt manufacture.",
+          "url": "https://en.wikipedia.org/wiki/Salt_March",
+          "rev": 1389884327,
+          "quote": "The 1882 Salt Act gave the British a monopoly on the collection and manufacture of salt"
+        },
+        {
+          "field": "note",
+          "claim": "The Salt March is also called the Dandi March.",
+          "url": "https://en.wikipedia.org/wiki/Salt_March",
+          "rev": 1389884327,
+          "quote": "The Salt March, also known as the Salt Satyagraha, Dandi March, and the Dandi Satyagraha, was an act of nonviolent civil disobedience in colonial India, led by Mahatma Gandhi."
+        },
+        {
+          "field": "note",
+          "claim": "The march started at Sabarmati Ashram.",
+          "url": "https://en.wikipedia.org/wiki/Salt_March",
+          "rev": 1389884327,
+          "quote": "The march spanned 387 kilometres (240 mi), from Sabarmati Ashram to Dandi"
+        },
+        {
+          "field": "note",
+          "claim": "The march launched the Civil Disobedience Movement.",
+          "url": "https://indianexpress.com/article/explained/explained-mahatma-gandhi-dandi-march-significance-7225491/",
+          "quote": "the march marked the inauguration of the civil disobedience movement."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "6abff9dae9c0237b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "his-0002",
+      "cat": "indian-history",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Mughal emperor commissioned the Taj Mahal in Agra?",
+      "a": "Shah Jahan",
+      "alt": [
+        "Shahjahan",
+        "Shah Jehan",
+        "Khurram"
+      ],
+      "options": [],
+      "hint": "He also commissioned the Red Fort in Delhi.",
+      "note": "It holds the tomb of his wife Mumtaz Mahal, and his own tomb too.",
+      "subjects": [
+        "wd:Q9141",
+        "wd:Q83672"
+      ],
+      "angle": "builder",
+      "time": {
+        "kind": "stable",
+        "why": "Who commissioned a 17th-century monument cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Taj Mahal is in Agra.",
+          "url": "https://en.wikipedia.org/wiki/Taj_Mahal",
+          "rev": 1388984596,
+          "quote": "is an ivory-white marble mausoleum on the right bank of the river Yamuna in Agra, Uttar Pradesh, India."
+        },
+        {
+          "field": "a",
+          "claim": "Mughal emperor Shah Jahan commissioned the Taj Mahal.",
+          "url": "https://en.wikipedia.org/wiki/Taj_Mahal",
+          "rev": 1388984596,
+          "quote": "It was commissioned in 1631 by the fifth Mughal emperor, Shah Jahan (r. 1628–1658), to house the tomb of his late wife, Mumtaz Mahal"
+        },
+        {
+          "field": "a",
+          "claim": "UNESCO confirms Shah Jahan built it.",
+          "url": "https://whc.unesco.org/en/list/252",
+          "quote": "It was built by Mughal Emperor Shah Jahan in memory of his wife Mumtaz Mahal"
+        },
+        {
+          "field": "hint",
+          "claim": "Shah Jahan commissioned the Red Fort.",
+          "url": "https://en.wikipedia.org/wiki/Shah_Jahan",
+          "rev": 1385863444,
+          "quote": "He commissioned many monuments, including the Red Fort, Shah Jahan Mosque and the famous Taj Mahal"
+        },
+        {
+          "field": "hint",
+          "claim": "The Red Fort is the Delhi Fort.",
+          "url": "https://en.wikipedia.org/wiki/Shah_Jahan",
+          "rev": 1385863444,
+          "quote": "Among other constructions from his reign are the Red Fort, also called the Delhi Fort or Lal Qila in Urdu"
+        },
+        {
+          "field": "note",
+          "claim": "It holds Mumtaz Mahal's tomb.",
+          "url": "https://en.wikipedia.org/wiki/Taj_Mahal",
+          "rev": 1388984596,
+          "quote": "It was commissioned in 1631 by the fifth Mughal emperor, Shah Jahan (r. 1628–1658), to house the tomb of his late wife, Mumtaz Mahal"
+        },
+        {
+          "field": "note",
+          "claim": "It also holds Shah Jahan's tomb.",
+          "url": "https://en.wikipedia.org/wiki/Taj_Mahal",
+          "rev": 1388984596,
+          "quote": "it also houses the tomb of Shah Jahan himself."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "f42797ec5e9e307b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "his-0003",
+      "cat": "indian-history",
+      "tier": 2,
+      "format": "qa",
+      "q": "Rabindranath Tagore renounced his British knighthood in protest at which massacre in Punjab in 1919?",
+      "a": "Jallianwala Bagh massacre",
+      "alt": [
+        "Jallianwala Bagh",
+        "Amritsar massacre",
+        "Jallianwalla Bagh massacre"
+      ],
+      "options": [],
+      "hint": "It happened during the Baisakhi fair, near the Golden Temple.",
+      "note": "Tagore addressed his letter giving up the knighthood to the Viceroy, Lord Chelmsford.",
+      "subjects": [
+        "wd:Q208855",
+        "wd:Q7241"
+      ],
+      "angle": "event from a protest",
+      "time": {
+        "kind": "stable",
+        "why": "A completed historical event from 1919."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "After news of the massacre, Tagore renounced his British knighthood.",
+          "url": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre",
+          "rev": 1389554380,
+          "quote": "Rabindranath Tagore received the news of the massacre by 22 May 1919. He tried to arrange a protest meeting in Calcutta and finally decided to renounce his British knighthood"
+        },
+        {
+          "field": "q",
+          "claim": "The massacre took place in 1919.",
+          "url": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre",
+          "rev": 1389554380,
+          "quote": "also known as the Amritsar massacre, took place on 13 April 1919."
+        },
+        {
+          "field": "q",
+          "claim": "Second source for the year 1919.",
+          "url": "https://www.bbc.co.uk/news/world-asia-india-47887322",
+          "quote": "The tragedy of Jallianwala Bagh of 1919 is a shameful scar on British Indian history."
+        },
+        {
+          "field": "a",
+          "claim": "The crowd gathered at Jallianwala Bagh in Amritsar, Punjab.",
+          "url": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre",
+          "rev": 1389554380,
+          "quote": "A large crowd had gathered at the Jallianwala Bagh in Amritsar, Punjab, British India, during the annual Baisakhi fair"
+        },
+        {
+          "field": "hint",
+          "claim": "It happened during the Baisakhi fair.",
+          "url": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre",
+          "rev": 1389554380,
+          "quote": "A large crowd had gathered at the Jallianwala Bagh in Amritsar, Punjab, British India, during the annual Baisakhi fair"
+        },
+        {
+          "field": "hint",
+          "claim": "The Bagh is near the Harmandir Sahib.",
+          "url": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre",
+          "rev": 1389554380,
+          "quote": "thousands of Indians had gathered in the Jallianwala Bagh (garden) near the Harmandir Sahib in Amritsar."
+        },
+        {
+          "field": "hint",
+          "claim": "People passed from the Golden Temple through the Bagh.",
+          "url": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre",
+          "rev": 1389554380,
+          "quote": "Many who were present had been worshipping earlier at the Golden Temple and were merely passing through the Bagh on their way home."
+        },
+        {
+          "field": "note",
+          "claim": "Tagore's letter was addressed to Viceroy Lord Chelmsford.",
+          "url": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre",
+          "rev": 1389554380,
+          "quote": "In the repudiation letter, dated 31 May 1919 and addressed to the Viceroy of India, Lord Chelmsford"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "2cf26d532d7f2be2"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "his-0004",
+      "cat": "indian-history",
+      "tier": 2,
+      "format": "qa",
+      "q": "The Chinese pilgrim Xuanzang studied at which famed Buddhist university in present-day Bihar?",
+      "a": "Nalanda mahavihara",
+      "alt": [
+        "Nalanda",
+        "Nalanda University",
+        "Nalanda Mahavihara"
+      ],
+      "options": [],
+      "hint": "It stood near the town now called Rajgir.",
+      "note": "There Xuanzang studied logic, grammar and Sanskrit under the monk Śīlabhadra.",
+      "subjects": [
+        "wd:Q216243",
+        "wd:Q42063"
+      ],
+      "angle": "place of study",
+      "time": {
+        "kind": "stable",
+        "why": "A 7th-century historical fact."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Xuanzang was a Chinese pilgrim.",
+          "url": "https://en.wikipedia.org/wiki/Nalanda_mahavihara",
+          "rev": 1370243277,
+          "quote": "According to the early 7th-century Tang dynasty Chinese pilgrim, Xuanzang"
+        },
+        {
+          "field": "q",
+          "claim": "Nalanda was a Buddhist great monastery in present-day Bihar.",
+          "url": "https://en.wikipedia.org/wiki/Nalanda_mahavihara",
+          "rev": 1370243277,
+          "quote": "was a renowned Buddhist mahavihara (great monastery) in medieval Magadha (modern-day Bihar), eastern India."
+        },
+        {
+          "field": "a",
+          "claim": "Xuanzang studied at Nalanda University in modern-day Bihar.",
+          "url": "https://en.wikipedia.org/wiki/Xuanzang",
+          "rev": 1387769903,
+          "quote": "He visited, among other places, the famed Nalanda University in modern-day Bihar, India, where he studied with the monk Śīlabhadra."
+        },
+        {
+          "field": "hint",
+          "claim": "Nalanda was near Rajagriha, now Rajgir.",
+          "url": "https://en.wikipedia.org/wiki/Nalanda_mahavihara",
+          "rev": 1370243277,
+          "quote": "it was located near the city of Rajagriha (now Rajgir)"
+        },
+        {
+          "field": "hint",
+          "claim": "Xuanzang reached Rajgir and Nalanda together.",
+          "url": "https://en.wikipedia.org/wiki/Xuanzang",
+          "rev": 1387769903,
+          "quote": "Xuanzang arrived in Rajagriha (present-day Rajgir) and Nalanda University."
+        },
+        {
+          "field": "note",
+          "claim": "Xuanzang studied logic, grammar and Sanskrit at Nalanda with Śīlabhadra.",
+          "url": "https://en.wikipedia.org/wiki/Xuanzang",
+          "rev": 1387769903,
+          "quote": "Xuanzang studied logic, grammar, Sanskrit, and the Yogacara school of Buddhism during his time at Nalanda with Silabhadra."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "8073a41f25531ef6"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "his-0005",
+      "cat": "indian-history",
+      "tier": 3,
+      "format": "qa",
+      "q": "Bihar's name is believed to come from a Sanskrit and Pali word for what kind of Buddhist building?",
+      "a": "Monastery (vihara)",
+      "alt": [
+        "Vihara",
+        "Monastery",
+        "Buddhist monastery",
+        "Vihar",
+        "Monasteries"
+      ],
+      "options": [],
+      "hint": "It began as a shelter for monks during the rains.",
+      "note": "The area had many Buddhist monasteries; medieval Persian and Turkic writers used the name Bihar for it.",
+      "subjects": [
+        "wd:Q1165",
+        "wd:Q844619"
+      ],
+      "angle": "etymology of a state's name",
+      "time": {
+        "kind": "stable",
+        "why": "The historical origin of a place name does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Bihar's name is generally believed to come from the Sanskrit and Pali word vihara.",
+          "url": "https://en.wikipedia.org/wiki/Bihar",
+          "rev": 1389531220,
+          "quote": "The name Bihar is generally believed to derive from the Sanskrit and Pali word vihāra (विहार), meaning \"monastery\" or \"religious dwelling\"."
+        },
+        {
+          "field": "a",
+          "claim": "Vihara means monastery.",
+          "url": "https://en.wikipedia.org/wiki/Bihar",
+          "rev": 1389531220,
+          "quote": "The name Bihar is generally believed to derive from the Sanskrit and Pali word vihāra (विहार), meaning \"monastery\" or \"religious dwelling\"."
+        },
+        {
+          "field": "a",
+          "claim": "Bihar is named after the vihara, the Buddhist monastery.",
+          "url": "https://en.wikipedia.org/wiki/Vihara",
+          "rev": 1387256132,
+          "quote": "The eastern Indian state of Bihar derives its name from vihāra due to the abundance of Buddhist monasteries in that area."
+        },
+        {
+          "field": "hint",
+          "claim": "The vihara began as a shelter for monks in the rains.",
+          "url": "https://en.wikipedia.org/wiki/Vihara",
+          "rev": 1387256132,
+          "quote": "The vihara originated as a shelter for monks when it rains."
+        },
+        {
+          "field": "note",
+          "claim": "The area had many Buddhist monasteries.",
+          "url": "https://en.wikipedia.org/wiki/Vihara",
+          "rev": 1387256132,
+          "quote": "The eastern Indian state of Bihar derives its name from vihāra due to the abundance of Buddhist monasteries in that area."
+        },
+        {
+          "field": "note",
+          "claim": "Medieval Persian and Turkic writers used the name Bihar for the area.",
+          "url": "https://en.wikipedia.org/wiki/Bihar",
+          "rev": 1389531220,
+          "quote": "Medieval Persian and Turkic writers applied the name Bihar to the area, a form thought to have evolved from vihāra."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "c56d80a2c789745f"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "his-0006",
+      "cat": "indian-history",
+      "tier": 3,
+      "format": "qa",
+      "q": "Who became the first Viceroy of India when the British Crown took over from the East India Company?",
+      "a": "Charles Canning, 1st Earl Canning",
+      "alt": [
+        "Lord Canning",
+        "Charles Canning",
+        "Earl Canning",
+        "Viscount Canning",
+        "Canning"
+      ],
+      "options": [],
+      "hint": "He was nicknamed 'Clemency'.",
+      "note": "His wife Charlotte, an artist and botanist, collected plants and drew scenery on her travels across India.",
+      "subjects": [
+        "wd:Q335786"
+      ],
+      "angle": "first office-holder",
+      "time": {
+        "kind": "stable",
+        "why": "A 'first' about the past, from 1858; it cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Power passed from the East India Company to the Crown, and Canning became first Viceroy.",
+          "url": "https://en.wikipedia.org/wiki/Charles_Canning,_1st_Earl_Canning",
+          "rev": 1386221053,
+          "quote": "He was the first Viceroy of India after the transfer of power from the East India Company to the Crown of Queen Victoria in 1858 after the rebellion was crushed."
+        },
+        {
+          "field": "a",
+          "claim": "Lord Canning was the first Viceroy of India (non-Wikipedia source).",
+          "url": "https://frontline.thehindu.com/other/travel/diary-singapore-a-unique-balance-heterogeneous-multicultural-society-internalised-idea-of-progress/article66493485.ece",
+          "quote": "The thickly wooded hilltop is named after Lord Canning, the last Governor General and first Viceroy of India."
+        },
+        {
+          "field": "a",
+          "claim": "Canning was the first Viceroy of India.",
+          "url": "https://en.wikipedia.org/wiki/Charles_Canning,_1st_Earl_Canning",
+          "rev": 1386221053,
+          "quote": "He was the first Viceroy of India after the transfer of power from the East India Company to the Crown of Queen Victoria in 1858 after the rebellion was crushed."
+        },
+        {
+          "field": "hint",
+          "claim": "He was known as 'Clemency Canning'.",
+          "url": "https://en.wikipedia.org/wiki/Charles_Canning,_1st_Earl_Canning",
+          "rev": 1386221053,
+          "quote": "also styled Viscount Canning and referred to as \"Clemency Canning\""
+        },
+        {
+          "field": "note",
+          "claim": "Lady Canning was an artist and botanist who collected plants and drew scenery on her trips around India.",
+          "url": "https://en.wikipedia.org/wiki/Charlotte_Canning,_Countess_Canning",
+          "rev": 1384417239,
+          "quote": "As an artist and botanist Lady Canning collected flowers and plants during her frequent trips around India, while drawing the natural scenes around her."
+        },
+        {
+          "field": "note",
+          "claim": "Charlotte came to Calcutta because of her husband's appointment.",
+          "url": "https://en.wikipedia.org/wiki/Charlotte_Canning,_Countess_Canning",
+          "rev": 1384417239,
+          "quote": "She moved to Calcutta in 1856 upon her husband's appointment"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "7444ded9f1b95027"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "his-0007",
+      "cat": "indian-history",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which 1565 battle led to the collapse of the Vijayanagara Empire?",
+      "a": "Battle of Talikota",
+      "alt": [
+        "Talikota",
+        "Battle of Rakshasi-Tangadi",
+        "Rakshasi-Tangadi",
+        "Battle of Rakkasa-Tangadi"
+      ],
+      "options": [],
+      "hint": "The empire fought an alliance of the Deccan sultanates.",
+      "note": "It is also called the Battle of Rakshasi-Tangadi; the remains of the empire's capital stand at Hampi.",
+      "subjects": [
+        "wd:Q1362188",
+        "wd:Q167639"
+      ],
+      "angle": "battle from its outcome",
+      "time": {
+        "kind": "stable",
+        "why": "A completed historical event from 1565."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The battle was fought in 1565 by the Vijayanagara Empire.",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Talikota",
+          "rev": 1376679482,
+          "quote": "The Battle of Talikota, also known as that of Rakshasi-Tangadi, (23 January 1565) was a watershed battle fought between the Vijayanagara Empire and an alliance of the Deccan sultanates."
+        },
+        {
+          "field": "q",
+          "claim": "The defeat led to the collapse of the Vijayanagara state.",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Talikota",
+          "rev": 1376679482,
+          "quote": "The battle resulted in the defeat of Aliya Rama Raya which led to the eventual collapse of the polity"
+        },
+        {
+          "field": "q",
+          "claim": "Second source for 1565 and the fall of the kingdom.",
+          "url": "https://whc.unesco.org/en/list/241",
+          "quote": "the destruction of the Vijayanagara kingdom at the Battle of Talikota (1565 CE)"
+        },
+        {
+          "field": "a",
+          "claim": "The battle is the Battle of Talikota.",
+          "url": "https://whc.unesco.org/en/list/241",
+          "quote": "the destruction of the Vijayanagara kingdom at the Battle of Talikota (1565 CE)"
+        },
+        {
+          "field": "hint",
+          "claim": "Vijayanagara fought an alliance of the Deccan sultanates.",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Talikota",
+          "rev": 1376679482,
+          "quote": "The Battle of Talikota, also known as that of Rakshasi-Tangadi, (23 January 1565) was a watershed battle fought between the Vijayanagara Empire and an alliance of the Deccan sultanates."
+        },
+        {
+          "field": "note",
+          "claim": "It is also known as the Battle of Rakshasi-Tangadi.",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Talikota",
+          "rev": 1376679482,
+          "quote": "The Battle of Talikota, also known as that of Rakshasi-Tangadi, (23 January 1565) was a watershed battle fought between the Vijayanagara Empire and an alliance of the Deccan sultanates."
+        },
+        {
+          "field": "note",
+          "claim": "Hampi holds the remains of the Vijayanagara capital.",
+          "url": "https://whc.unesco.org/en/list/241",
+          "quote": "The austere and grandiose site of Hampi comprise mainly the remnants of the Capital City of Vijayanagara Empire (14th-16th Cent CE)"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "bb4054e9b7690461"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "his-0008",
+      "cat": "indian-history",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which pair of brothers became the real power in the Mughal Empire after Aurangzeb, seating and unseating emperors?",
+      "a": "Sayyid brothers",
+      "alt": [
+        "Syed brothers",
+        "Sayyids of Barha",
+        "Barha brothers"
+      ],
+      "options": [],
+      "hint": "They helped Farrukhsiyar take the throne, then reduced him to a figurehead.",
+      "note": "Their later puppet, Shah Jahan II, lived as their prisoner with no independence even in his private life.",
+      "subjects": [
+        "wd:Q7429370"
+      ],
+      "angle": "power brokers",
+      "time": {
+        "kind": "stable",
+        "why": "Early 18th-century history that cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "After Aurangzeb's death the brothers became de facto sovereigns who seated and unseated emperors.",
+          "url": "https://en.wikipedia.org/wiki/Sayyid_brothers",
+          "rev": 1386234190,
+          "quote": "The brothers became highly influential in the Mughal court after Aurangzeb's death in 1707 and became de facto sovereigns of the empire when they began to seat and unseat emperors."
+        },
+        {
+          "field": "a",
+          "claim": "The Sayyid brothers were two powerful Mughal nobles.",
+          "url": "https://en.wikipedia.org/wiki/Sayyid_brothers",
+          "rev": 1386234190,
+          "quote": "The Sayyid brothers were Abdullah Khan II and Syed Hussain Ali Khan, two powerful Mughal nobles who were active during the decline of the Mughal Empire."
+        },
+        {
+          "field": "hint",
+          "claim": "Farrukhsiyar became emperor with the brothers' help.",
+          "url": "https://en.wikipedia.org/wiki/Sayyid_brothers",
+          "rev": 1386234190,
+          "quote": "Farrukhsiyar (r. 1713–1719) became the emperor also with the help of the brothers."
+        },
+        {
+          "field": "hint",
+          "claim": "They reduced Farrukhsiyar to a figurehead.",
+          "url": "https://en.wikipedia.org/wiki/Sayyid_brothers",
+          "rev": 1386234190,
+          "quote": "His reign marked the ascendancy of the brothers, who monopolised state power and reduced the emperor to a figurehead."
+        },
+        {
+          "field": "note",
+          "claim": "Shah Jahan II lived as their prisoner without independence even in private life.",
+          "url": "https://en.wikipedia.org/wiki/Sayyid_brothers",
+          "rev": 1386234190,
+          "quote": "Rafi-ud-Daulah was enthroned as Shah Jahan II. He, too, lived within the fort, as a prisoner of the Sayyid Brothers, and was not allowed independence even in his private life."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "c0865e40aa347200"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "his-0009",
+      "cat": "indian-history",
+      "tier": 4,
+      "format": "qa",
+      "q": "What was the name of India's first printed newspaper, launched in Calcutta in 1780?",
+      "a": "Hicky's Bengal Gazette",
+      "alt": [
+        "Bengal Gazette",
+        "Hicky's Gazette",
+        "Original Calcutta General Advertiser",
+        "Calcutta General Advertiser"
+      ],
+      "options": [],
+      "hint": "It was an English-language weekly named after its Irish founder.",
+      "note": "It was strongly critical of Governor-General Warren Hastings, and the East India Company later seized its printing press.",
+      "subjects": [
+        "wd:Q3631135",
+        "wd:Q4320318"
+      ],
+      "angle": "first newspaper",
+      "time": {
+        "kind": "stable",
+        "why": "A 'first' about the past, from 1780; it cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "It was published in Calcutta.",
+          "url": "https://en.wikipedia.org/wiki/Hicky%27s_Bengal_Gazette",
+          "rev": 1387930767,
+          "quote": "was an English-language weekly newspaper published in Kolkata (then Calcutta), the capital of British India."
+        },
+        {
+          "field": "a",
+          "claim": "Hicky's Bengal Gazette was first published in 1780.",
+          "url": "https://en.wikipedia.org/wiki/Hicky%27s_Bengal_Gazette",
+          "rev": 1387930767,
+          "quote": "Hicky's Bengal Gazette was first published on 29 January 1780"
+        },
+        {
+          "field": "a",
+          "claim": "Hicky was the first to print a newspaper in India.",
+          "url": "https://en.wikipedia.org/wiki/Hicky%27s_Bengal_Gazette",
+          "rev": 1387930767,
+          "quote": "The idea of printing a newspaper in India had been floated twelve years earlier by the Dutch Adventurer William Bolts, but Hicky was the first to execute the concept."
+        },
+        {
+          "field": "a",
+          "claim": "Second source: Hicky gave India its first printed newspaper in 1780.",
+          "url": "https://www.thehindu.com/books/books-reviews/hickys-bengal-gazette-the-untold-story-of-indias-first-newspaper-review-winds-of-freedom/article24408852.ece",
+          "quote": "an Irishman called James Augustus Hicky gave Calcutta and India its first printed newspaper in 1780."
+        },
+        {
+          "field": "hint",
+          "claim": "It was an English-language weekly.",
+          "url": "https://en.wikipedia.org/wiki/Hicky%27s_Bengal_Gazette",
+          "rev": 1387930767,
+          "quote": "was an English-language weekly newspaper published in Kolkata (then Calcutta), the capital of British India."
+        },
+        {
+          "field": "hint",
+          "claim": "Its founder James Augustus Hicky was Irish.",
+          "url": "https://en.wikipedia.org/wiki/Hicky%27s_Bengal_Gazette",
+          "rev": 1387930767,
+          "quote": "Founded by James Augustus Hicky, a highly eccentric Irishman"
+        },
+        {
+          "field": "note",
+          "claim": "It was strongly critical of Warren Hastings.",
+          "url": "https://en.wikipedia.org/wiki/Hicky%27s_Bengal_Gazette",
+          "rev": 1387930767,
+          "quote": "the newspaper was strongly critical of the administration of Governor General Warren Hastings."
+        },
+        {
+          "field": "note",
+          "claim": "The East India Company seized its printing press.",
+          "url": "https://en.wikipedia.org/wiki/Hicky%27s_Bengal_Gazette",
+          "rev": 1387930767,
+          "quote": "before the East India Company seized the newspaper's types and printing press."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "d9fa2ad7f68ea025"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "his-0010",
+      "cat": "indian-history",
+      "tier": 2,
+      "format": "qa",
+      "q": "Raja Man Singh I, who served in Emperor Akbar's army, began building which hilltop fort near Jaipur?",
+      "a": "Amber Fort",
+      "alt": [
+        "Amer Fort",
+        "Amer Palace",
+        "Amber Palace"
+      ],
+      "options": [],
+      "hint": "It overlooks Maota Lake.",
+      "note": "It is one of the Hill Forts of Rajasthan, a UNESCO World Heritage Site.",
+      "subjects": [
+        "wd:Q456817",
+        "wd:Q3630505"
+      ],
+      "angle": "fort from its builder",
+      "time": {
+        "kind": "stable",
+        "why": "Who began building a 16th-century fort cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Man Singh I served in Akbar's army.",
+          "url": "https://en.wikipedia.org/wiki/Man_Singh_I",
+          "rev": 1389304692,
+          "quote": "He served in the imperial Mughal Army under Emperor Akbar."
+        },
+        {
+          "field": "q",
+          "claim": "Man Singh I ruled the Kingdom of Amber.",
+          "url": "https://en.wikipedia.org/wiki/Man_Singh_I",
+          "rev": 1389304692,
+          "quote": "was the 24th Kachawaha ruler of the Kingdom of Amber from 1589 to 1614."
+        },
+        {
+          "field": "q",
+          "claim": "The fort stands on a hill near Jaipur.",
+          "url": "https://en.wikipedia.org/wiki/Amber_Fort",
+          "rev": 1387974284,
+          "quote": "Amer Palace is situated on a forested hill promontory that juts into Maota Lake near the town of Amer, about 11 kilometres (6.8 mi) from Jaipur city"
+        },
+        {
+          "field": "a",
+          "claim": "Raja Man Singh began building Amber Fort, and Jai Singh I later expanded it.",
+          "url": "https://en.wikipedia.org/wiki/Amber_Fort",
+          "rev": 1387974284,
+          "quote": "The Amber Fort was originally built by Raja Man Singh. Jai Singh I expanded it in the early 1600's."
+        },
+        {
+          "field": "a",
+          "claim": "Man Singh I began building Amber Fort, and later rulers (Mirza Raja Jai Singh I and Sawai Jai Singh II) modified it. Source: the official Hill Forts of Rajasthan site (archived copy).",
+          "url": "https://web.archive.org/web/20160729164135/http://hillfortsrajasthan.nic.in/amber-fort/history.html",
+          "quote": "Maharaja Man Singh I built this fort in 1592 A.D. Mirza Raja Jai Singh I and Sawai Jai Singh II made modifications and changes as per the needs from time to time."
+        },
+        {
+          "field": "hint",
+          "claim": "The fort overlooks Maota Lake.",
+          "url": "https://en.wikipedia.org/wiki/Amber_Fort",
+          "rev": 1387974284,
+          "quote": "the fort overlooks Maota Lake, which is the main source of water for the Amer Palace."
+        },
+        {
+          "field": "note",
+          "claim": "Amer Fort is a UNESCO World Heritage Site as one of the Hill Forts of Rajasthan.",
+          "url": "https://en.wikipedia.org/wiki/Amber_Fort",
+          "rev": 1387974284,
+          "quote": "Amer Fort, along with five other forts of Rajasthan, was declared a UNESCO World Heritage Site as part of the group Hill Forts of Rajasthan."
+        },
+        {
+          "field": "note",
+          "claim": "UNESCO's Hill Forts of Rajasthan listing includes Amber Fort.",
+          "url": "https://whc.unesco.org/en/list/247",
+          "quote": "The original exterior plaster at Amber Fort and Gagron Fort has been replaced"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "34d9d21dcaa33910"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    }
+  ]
+}

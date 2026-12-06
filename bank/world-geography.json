@@ -1,0 +1,746 @@
+{
+  "category": "world-geography",
+  "next": 9,
+  "questions": [
+    {
+      "id": "wgo-0001",
+      "cat": "world-geography",
+      "tier": 1,
+      "format": "qa",
+      "q": "Name the capital of Bangladesh, a city that lies on the Ganges Delta.",
+      "a": "Dhaka",
+      "alt": [
+        "Dacca"
+      ],
+      "options": [],
+      "hint": "It stands on the eastern bank of the Buriganga River.",
+      "note": "Its older English spelling was Dacca.",
+      "subjects": [
+        "wd:Q1354",
+        "wd:Q902"
+      ],
+      "angle": "capital",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "A country can move its capital."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Dhaka lies on the Ganges Delta.",
+          "url": "https://en.wikipedia.org/wiki/Dhaka",
+          "rev": 1389652976,
+          "quote": "Lying on the Ganges Delta, it is bounded by the Buriganga, Turag, Dhaleshwari and Shitalakshya rivers."
+        },
+        {
+          "field": "a",
+          "claim": "Dhaka is the capital of Bangladesh.",
+          "url": "https://www.bbc.co.uk/news/world-south-asia-12650940",
+          "quote": "Capital: Dhaka"
+        },
+        {
+          "field": "a",
+          "claim": "Dhaka, formerly spelled Dacca, is the capital of Bangladesh.",
+          "url": "https://en.wikipedia.org/wiki/Dhaka",
+          "rev": 1389652976,
+          "quote": "formerly spelled as Dacca, is the capital and largest city of Bangladesh"
+        },
+        {
+          "field": "hint",
+          "claim": "Dhaka is on the eastern bank of the Buriganga River.",
+          "url": "https://en.wikipedia.org/wiki/Dhaka",
+          "rev": 1389652976,
+          "quote": "Dhaka is located in central Bangladesh at 23°42′N 90°22′E, on the eastern banks of the Buriganga River."
+        },
+        {
+          "field": "note",
+          "claim": "Dhaka was formerly spelled Dacca.",
+          "url": "https://en.wikipedia.org/wiki/Dhaka",
+          "rev": 1389652976,
+          "quote": "formerly spelled as Dacca, is the capital and largest city of Bangladesh"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "549fdd5ab7207ffd"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "wgo-0002",
+      "cat": "world-geography",
+      "tier": 1,
+      "format": "qa",
+      "q": "In 1972, as it became a republic, the country took the name Sri Lanka. What had it been called?",
+      "a": "Ceylon",
+      "alt": [
+        "Dominion of Ceylon"
+      ],
+      "options": [],
+      "hint": "The island's tea is sold under this brand name.",
+      "note": "It gained independence from Britain as the Dominion of Ceylon in 1948.",
+      "subjects": [
+        "wd:Q854",
+        "wd:Q2670092"
+      ],
+      "angle": "former name",
+      "time": {
+        "kind": "stable",
+        "why": "The 1948 independence and the 1972 renaming are fixed historical events."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "In 1972 the country became a republic named Sri Lanka.",
+          "url": "https://en.wikipedia.org/wiki/Sri_Lanka",
+          "rev": 1389419606,
+          "quote": "In 1972, the country became a republic named Sri Lanka, repudiating its dominion status."
+        },
+        {
+          "field": "q",
+          "claim": "In 1972 the country became a republic and changed its name to Sri Lanka.",
+          "url": "https://www.bbc.co.uk/news/world-south-asia-12004081",
+          "quote": "1972 - Ceylon becomes a republic and changes its name to Sri Lanka."
+        },
+        {
+          "field": "a",
+          "claim": "Before the 1972 change the country was called Ceylon.",
+          "url": "https://www.bbc.co.uk/news/world-south-asia-12004081",
+          "quote": "1972 - Ceylon becomes a republic and changes its name to Sri Lanka."
+        },
+        {
+          "field": "a",
+          "claim": "As a British colony and then a dominion, the island was called Ceylon.",
+          "url": "https://en.wikipedia.org/wiki/Sri_Lanka",
+          "rev": 1389419606,
+          "quote": "As a British crown colony, the island was known as Ceylon; it achieved independence as the Dominion of Ceylon in 1948."
+        },
+        {
+          "field": "hint",
+          "claim": "Ceylon is the brand of the tea produced in Sri Lanka.",
+          "url": "https://en.wikipedia.org/wiki/Ceylon_tea",
+          "rev": 1384825536,
+          "quote": "Ceylon tea is both the brand of tea which is produced in Sri Lanka and a historic term describing black tea from that land."
+        },
+        {
+          "field": "note",
+          "claim": "The island gained independence as the Dominion of Ceylon in 1948.",
+          "url": "https://en.wikipedia.org/wiki/Sri_Lanka",
+          "rev": 1389419606,
+          "quote": "As a British crown colony, the island was known as Ceylon; it achieved independence as the Dominion of Ceylon in 1948."
+        },
+        {
+          "field": "note",
+          "claim": "Ceylon gained full independence in 1948.",
+          "url": "https://www.bbc.co.uk/news/world-south-asia-12004081",
+          "quote": "1948 - Ceylon gains full independence."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "8c7c290e495376c6"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "wgo-0003",
+      "cat": "world-geography",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which country's national flag is shaped like two red pennants, one stacked on top of the other?",
+      "a": "Nepal",
+      "alt": [],
+      "options": [],
+      "hint": "Mount Everest's summit lies on its border with China.",
+      "note": "It is the world's only non-rectangular national flag, and its red stands for the rhododendron, the national flower.",
+      "subjects": [
+        "wd:Q159741",
+        "wd:Q837"
+      ],
+      "angle": "flag",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "The 'only non-rectangular national flag' claim holds only until a country adopts a new flag."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Nepal's flag combines two pennants into one double-pennon shape.",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Nepal",
+          "rev": 1389340166,
+          "quote": "The flag's unique shape is a combination of two single pennants, and is known as a double-pennon."
+        },
+        {
+          "field": "q",
+          "claim": "The flag's field is red.",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Nepal",
+          "rev": 1389340166,
+          "quote": "The red colour of the field represents bravery and Nepal's national flower, the rhododendron"
+        },
+        {
+          "field": "a",
+          "claim": "Nepal's flag is two pennants, one on top of the other.",
+          "url": "https://theworld.org/stories/2015/06/03/funny-shape-nepals-flag",
+          "quote": "Bartram describes the shape of Nepal's flag as two pennants on top of each other"
+        },
+        {
+          "field": "hint",
+          "claim": "Everest's summit marks part of the China-Nepal border.",
+          "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+          "rev": 1389334726,
+          "quote": "marks part of the China–Nepal border at its summit"
+        },
+        {
+          "field": "note",
+          "claim": "Nepal's is the only non-rectangular national flag.",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Nepal",
+          "rev": 1389340166,
+          "quote": "It is the only non-rectangular national flag in the world and the only one that is taller than it is wide."
+        },
+        {
+          "field": "note",
+          "claim": "Nepal is the only nation whose flag is not a rectangle or square.",
+          "url": "https://theworld.org/stories/2015/06/03/funny-shape-nepals-flag",
+          "quote": "Nepal is the only nation in the world with a flag that is not a rectangle or square."
+        },
+        {
+          "field": "note",
+          "claim": "The red represents the rhododendron, Nepal's national flower.",
+          "url": "https://en.wikipedia.org/wiki/Flag_of_Nepal",
+          "rev": 1389340166,
+          "quote": "The red colour of the field represents bravery and Nepal's national flower, the rhododendron"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a3be2b78e953141b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "wgo-0004",
+      "cat": "world-geography",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which country spans five geographical time zones yet officially uses just one time zone nationwide?",
+      "a": "China",
+      "alt": [
+        "People's Republic of China"
+      ],
+      "options": [],
+      "hint": "Its single official time is named after its capital city.",
+      "note": "That time is called Beijing Time, and China is the largest country to officially keep a single time zone.",
+      "subjects": [
+        "wd:Q187189",
+        "wd:Q148"
+      ],
+      "angle": "time zone",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "Time-zone policy can change by government decision."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "China spans five geographical time zones but follows one standard time.",
+          "url": "https://en.wikipedia.org/wiki/Time_in_China",
+          "rev": 1385980886,
+          "quote": "The time in China follows a single standard time offset of UTC+08:00, where Beijing is located, even though the country spans five geographical time zones."
+        },
+        {
+          "field": "q",
+          "claim": "China is big enough to span five time zones but uses a single one.",
+          "url": "https://www.latimes.com/archives/la-xpm-2009-mar-31-fg-china-timezone31-story.html",
+          "quote": "China is big enough to span five time zones but is the largest country in the world to insist on a single one."
+        },
+        {
+          "field": "a",
+          "claim": "The country described is China.",
+          "url": "https://en.wikipedia.org/wiki/Time_in_China",
+          "rev": 1385980886,
+          "quote": "The time in China follows a single standard time offset of UTC+08:00, where Beijing is located, even though the country spans five geographical time zones."
+        },
+        {
+          "field": "hint",
+          "claim": "China's nationwide standard time is named Beijing Time.",
+          "url": "https://en.wikipedia.org/wiki/Time_in_China",
+          "rev": 1385980886,
+          "quote": "The nationwide standardized time is named Beijing Time"
+        },
+        {
+          "field": "hint",
+          "claim": "Beijing is the capital of China.",
+          "url": "https://en.wikipedia.org/wiki/China",
+          "rev": 1389728959,
+          "quote": "Beijing is the capital, while Shanghai is the most populous city by urban area."
+        },
+        {
+          "field": "note",
+          "claim": "The nationwide time is called Beijing Time.",
+          "url": "https://en.wikipedia.org/wiki/Time_in_China",
+          "rev": 1385980886,
+          "quote": "The nationwide standardized time is named Beijing Time"
+        },
+        {
+          "field": "note",
+          "claim": "China is the largest country that officially observes only one time zone.",
+          "url": "https://en.wikipedia.org/wiki/Time_in_China",
+          "rev": 1385980886,
+          "quote": "It is the largest sovereign nation in the world that officially observes only one time zone."
+        },
+        {
+          "field": "note",
+          "claim": "China is the largest country to insist on a single time zone.",
+          "url": "https://www.latimes.com/archives/la-xpm-2009-mar-31-fg-china-timezone31-story.html",
+          "quote": "China is big enough to span five time zones but is the largest country in the world to insist on a single one."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "f96506b79afbb6a1"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "wgo-0005",
+      "cat": "world-geography",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Indonesian island, lying just east of Java, has a Hindu-majority population?",
+      "a": "Bali",
+      "alt": [],
+      "options": [],
+      "hint": "Its provincial capital is Denpasar.",
+      "note": "Bali teems with temples, and the upland town of Ubud is seen as its cultural centre.",
+      "subjects": [
+        "wd:Q3125978",
+        "wd:Q4850935"
+      ],
+      "angle": "majority religion",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "A population's religious make-up can shift over time."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Bali lies east of Java.",
+          "url": "https://en.wikipedia.org/wiki/Bali",
+          "rev": 1388389357,
+          "quote": "East of Java and west of Lombok, the province includes the island of Bali"
+        },
+        {
+          "field": "a",
+          "claim": "Bali is Indonesia's Hindu-majority province.",
+          "url": "https://en.wikipedia.org/wiki/Bali",
+          "rev": 1388389357,
+          "quote": "Bali is the only Hindu-majority province in Indonesia"
+        },
+        {
+          "field": "a",
+          "claim": "Hindus form a large majority on the island of Bali.",
+          "url": "https://www.thehindu.com/opinion/op-ed/lessons-from-indonesias-hindu-legacy/article5231758.ece",
+          "quote": "form close to a 90 per cent majority on the island of Bali"
+        },
+        {
+          "field": "hint",
+          "claim": "Denpasar is Bali's provincial capital.",
+          "url": "https://en.wikipedia.org/wiki/Bali",
+          "rev": 1388389357,
+          "quote": "The provincial capital, Denpasar, is the most populous city in the Lesser Sunda Islands"
+        },
+        {
+          "field": "note",
+          "claim": "Bali teems with temples.",
+          "url": "https://www.thehindu.com/opinion/op-ed/lessons-from-indonesias-hindu-legacy/article5231758.ece",
+          "quote": "Bali teems with temples devoted to various Hindu gods"
+        },
+        {
+          "field": "note",
+          "claim": "The upland town of Ubud is considered Bali's cultural centre.",
+          "url": "https://en.wikipedia.org/wiki/Bali",
+          "rev": 1388389357,
+          "quote": "The upland town of Ubud in Greater Denpasar is considered as Bali's cultural center."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "3a42ae6313c21ae3"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "wgo-0006",
+      "cat": "world-geography",
+      "tier": 4,
+      "format": "qa",
+      "q": "Taumata Hill's full name runs to 85 characters, making it one of the world's longest place names. Which country is it in?",
+      "a": "New Zealand",
+      "alt": [
+        "Aotearoa",
+        "NZ"
+      ],
+      "options": [],
+      "hint": "The hill's name comes from the Māori language.",
+      "note": "Roughly translated, the name describes the summit where Tamatea, 'the land-swallower', played his flute to his loved one.",
+      "subjects": [
+        "wd:Q791",
+        "wd:Q664"
+      ],
+      "angle": "long place name",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "'One of the longest place names' is a ranking that a newly recognised name could change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The hill's name is 85 characters long.",
+          "url": "https://en.wikipedia.org/wiki/Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu",
+          "rev": 1382948412,
+          "quote": "With a name that is 85 characters long, it has gained a measure of fame for having the longest place name found in any English-speaking country"
+        },
+        {
+          "field": "q",
+          "claim": "At 85 characters the name is one of the longest in the world.",
+          "url": "https://www.newzealand.com/us/feature/the-longest-place-name-in-new-zealand/",
+          "quote": "At 85 characters, this place name is one of the longest in the world."
+        },
+        {
+          "field": "q",
+          "claim": "It may be the longest place name in the world.",
+          "url": "https://en.wikipedia.org/wiki/Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu",
+          "rev": 1382948412,
+          "quote": "possibly the longest place name in the world, according to World Atlas and Guinness World Records"
+        },
+        {
+          "field": "q",
+          "claim": "The hill is known for short as Taumata Hill.",
+          "url": "https://en.wikipedia.org/wiki/Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu",
+          "rev": 1382948412,
+          "quote": "it is often shortened to Taumata and Taumata Hill for brevity"
+        },
+        {
+          "field": "q",
+          "claim": "Locals call it Taumata Hill.",
+          "url": "https://www.newzealand.com/us/feature/the-longest-place-name-in-new-zealand/",
+          "quote": "Locals simply call it Taumata Hill."
+        },
+        {
+          "field": "a",
+          "claim": "The hill is in Hawke's Bay, New Zealand.",
+          "url": "https://en.wikipedia.org/wiki/Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu",
+          "rev": 1382948412,
+          "quote": "in southern Hawke's Bay, New Zealand"
+        },
+        {
+          "field": "a",
+          "claim": "Tourism New Zealand presents it as New Zealand's longest place name.",
+          "url": "https://www.newzealand.com/us/feature/the-longest-place-name-in-new-zealand/",
+          "quote": "The longest place name in New Zealand"
+        },
+        {
+          "field": "hint",
+          "claim": "The name is of Māori origin.",
+          "url": "https://en.wikipedia.org/wiki/Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu",
+          "rev": 1382948412,
+          "quote": "The hill is notable primarily for its unusually long name, which is of Māori origin"
+        },
+        {
+          "field": "note",
+          "claim": "The name translates roughly as the summit where Tamatea, the land-swallower, played his flute to his loved one.",
+          "url": "https://en.wikipedia.org/wiki/Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu",
+          "rev": 1382948412,
+          "quote": "the summit where Tamatea, the man with the big knees, the slider, climber of mountains, the land-swallower who travelled about, played his kōauau (flute) to his loved one"
+        },
+        {
+          "field": "note",
+          "claim": "The translated name ends with Tamatea playing his flute to his loved one.",
+          "url": "https://www.newzealand.com/us/feature/the-longest-place-name-in-new-zealand/",
+          "quote": "played his flute to his loved one."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "b68034380f93bded"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "wgo-0007",
+      "cat": "world-geography",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which former royal capital of Thailand takes its name from Ayodhya, the city of Rama in the Ramayana?",
+      "a": "Phra Nakhon Si Ayutthaya",
+      "alt": [
+        "Ayutthaya",
+        "Ayudhya",
+        "Ayuthaya"
+      ],
+      "options": [],
+      "hint": "Its old city sits on a river island north of Bangkok.",
+      "note": "It was the capital of the Ayutthaya Kingdom and the second Siamese capital, after Sukhothai.",
+      "subjects": [
+        "wd:Q203370",
+        "wd:Q186040"
+      ],
+      "angle": "name origin",
+      "time": {
+        "kind": "stable",
+        "why": "The city's name origin and its past as a capital are settled history."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Ayutthaya was the capital of the Ayutthaya Kingdom.",
+          "url": "https://en.wikipedia.org/wiki/Phra_Nakhon_Si_Ayutthaya_(city)",
+          "rev": 1386467842,
+          "quote": "Ayutthaya was the capital of the Ayutthaya Kingdom"
+        },
+        {
+          "field": "q",
+          "claim": "Ayutthaya was a capital of the Siamese Kingdom.",
+          "url": "https://whc.unesco.org/en/list/576/",
+          "quote": "The Historic City of Ayutthaya, founded in 1350, was the second capital of the Siamese Kingdom."
+        },
+        {
+          "field": "a",
+          "claim": "Ayutthaya's name comes from Ayodhya, the city of Rama in the Ramayana.",
+          "url": "https://en.wikipedia.org/wiki/Phra_Nakhon_Si_Ayutthaya_(city)",
+          "rev": 1386467842,
+          "quote": "Ayutthaya (อยุธยา) is derived from Sanskrit अयोध्या (Ayodhya), the invincible city of Rama in the Hindu epic Ramayana"
+        },
+        {
+          "field": "a",
+          "claim": "The city's full name is Phra Nakhon Si Ayutthaya, and it is in Thailand.",
+          "url": "https://en.wikipedia.org/wiki/Phra_Nakhon_Si_Ayutthaya_(city)",
+          "rev": 1386467842,
+          "quote": "Phra Nakhon Si Ayutthaya, commonly known locally as Ayutthaya, is the capital of Phra Nakhon Si Ayutthaya province in Thailand."
+        },
+        {
+          "field": "hint",
+          "claim": "The city lies on an island where rivers meet.",
+          "url": "https://en.wikipedia.org/wiki/Phra_Nakhon_Si_Ayutthaya_(city)",
+          "rev": 1386467842,
+          "quote": "It lies on an island at the confluence of the Chao Phraya and Pa Sak rivers."
+        },
+        {
+          "field": "hint",
+          "claim": "Ayutthaya was built on an island ringed by rivers.",
+          "url": "https://whc.unesco.org/en/list/576/",
+          "quote": "Ayutthaya was strategically located on an island surrounded by three rivers connecting the city to the sea."
+        },
+        {
+          "field": "hint",
+          "claim": "The area lies north of Bangkok.",
+          "url": "https://en.wikipedia.org/wiki/Phra_Nakhon_Si_Ayutthaya_(city)",
+          "rev": 1386467842,
+          "quote": "the surrounding area forms part of Thailand's industrial and transport corridor north of Bangkok"
+        },
+        {
+          "field": "note",
+          "claim": "Ayutthaya was the capital of the Ayutthaya Kingdom.",
+          "url": "https://en.wikipedia.org/wiki/Phra_Nakhon_Si_Ayutthaya_(city)",
+          "rev": 1386467842,
+          "quote": "Ayutthaya was the capital of the Ayutthaya Kingdom"
+        },
+        {
+          "field": "note",
+          "claim": "Ayutthaya was the second Siamese capital, after Sukhothai.",
+          "url": "https://en.wikipedia.org/wiki/Phra_Nakhon_Si_Ayutthaya_(city)",
+          "rev": 1386467842,
+          "quote": "Ayutthaya became the second Siamese capital after Sukhothai."
+        },
+        {
+          "field": "note",
+          "claim": "Ayutthaya was the second capital of the Siamese Kingdom.",
+          "url": "https://whc.unesco.org/en/list/576/",
+          "quote": "The Historic City of Ayutthaya, founded in 1350, was the second capital of the Siamese Kingdom."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "52a7199ab5f70298"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "wgo-0008",
+      "cat": "world-geography",
+      "tier": 5,
+      "format": "qa",
+      "q": "What name do the people of Bhutan use for their national language, written in the Tibetan script?",
+      "a": "Dzongkha",
+      "alt": [],
+      "options": [],
+      "hint": "Its name means 'the language of the fortress'.",
+      "note": "It is partly intelligible with Sikkimese, one of the official languages of the Indian state of Sikkim.",
+      "subjects": [
+        "wd:Q33081",
+        "wd:Q917"
+      ],
+      "angle": "national language",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "A country can change its official or national language."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Bhutan's official and national language is written in the Tibetan script.",
+          "url": "https://en.wikipedia.org/wiki/Dzongkha",
+          "rev": 1382905685,
+          "quote": "It is the official and national language of Bhutan, and is written using the Tibetan script in formal contexts"
+        },
+        {
+          "field": "a",
+          "claim": "Bhutan's language is Dzongkha.",
+          "url": "https://www.bbc.co.uk/news/world-south-asia-12480707",
+          "quote": "Language: Dzongkha"
+        },
+        {
+          "field": "hint",
+          "claim": "Dzongkha means 'the language of the fortress'.",
+          "url": "https://en.wikipedia.org/wiki/Dzongkha",
+          "rev": 1382905685,
+          "quote": "The word dzongkha means \"the language of the fortress\", from dzong \"fortress\" and kha \"language\"."
+        },
+        {
+          "field": "note",
+          "claim": "Dzongkha is partly intelligible with Sikkimese.",
+          "url": "https://en.wikipedia.org/wiki/Dzongkha",
+          "rev": 1382905685,
+          "quote": "It is closely related to Laya and Lunana and partially intelligible with Sikkimese"
+        },
+        {
+          "field": "note",
+          "claim": "Sikkimese is spoken by the Bhutia people of the Indian state of Sikkim.",
+          "url": "https://en.wikipedia.org/wiki/Sikkimese_Bhutia_language",
+          "rev": 1384917561,
+          "quote": "is a Sino-Tibetan language spoken by the Bhutia people of the Indian state of Sikkim"
+        },
+        {
+          "field": "note",
+          "claim": "Sikkimese is one of Sikkim's official languages.",
+          "url": "https://en.wikipedia.org/wiki/Sikkimese_Bhutia_language",
+          "rev": 1384917561,
+          "quote": "It is one of the official languages of Sikkim."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "08267600fcb7827c"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    }
+  ]
+}

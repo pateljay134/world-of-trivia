@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "cat": "science-space",
+  "count": 10,
+  "questions": [
+    {
+      "id": "sci-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "On 12 April 1961, which pilot made history as the first person to journey into outer space?",
+      "a": "Yuri Gagarin",
+      "alt": [
+        "Gagarin",
+        "Yury Gagarin",
+        "Yuri Alekseyevich Gagarin"
+      ],
+      "hint": "He was a Soviet cosmonaut who flew aboard Vostok 1.",
+      "note": "Since 2011, the United Nations has marked 12 April each year as the International Day of Human Space Flight.",
+      "subjects": [
+        "wd:Q7327"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Yuri_Gagarin"
+    },
+    {
+      "id": "sci-0002",
+      "tier": 2,
+      "format": "qa",
+      "q": "Phobos and Deimos are the moons of which planet?",
+      "a": "Mars",
+      "alt": [],
+      "hint": "It is the fourth planet from the Sun.",
+      "note": "American astronomer Asaph Hall discovered both in August 1877; they are named after the twin figures of fear and terror in Greek mythology.",
+      "subjects": [
+        "wd:Q111",
+        "wd:Q7547",
+        "wd:Q7548"
+      ],
+      "added": "2026-12-06",
+      "src": "https://science.nasa.gov/mars/moons/"
+    },
+    {
+      "id": "sci-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "An intense greenhouse effect, driven by a dense carbon dioxide atmosphere, makes which planet the hottest in the solar system?",
+      "a": "Venus",
+      "alt": [],
+      "hint": "It is often seen shining as the 'morning star' or 'evening star'.",
+      "note": "Its surface is hot enough to melt lead, and its clouds are made of sulfuric acid.",
+      "subjects": [
+        "wd:Q313"
+      ],
+      "added": "2026-12-06",
+      "src": "https://science.nasa.gov/venus/"
+    },
+    {
+      "id": "sci-0004",
+      "tier": 3,
+      "format": "qa",
+      "q": "While Neil Armstrong and Buzz Aldrin landed on the Moon in 1969, who piloted Apollo 11's command module in lunar orbit?",
+      "a": "Michael Collins",
+      "alt": [
+        "Collins"
+      ],
+      "hint": "He was born in Rome.",
+      "note": "His command module was named Columbia, and he later became director of the National Air and Space Museum.",
+      "subjects": [
+        "wd:Q104859",
+        "wd:Q43653"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.nasa.gov/mission/apollo-11/"
+    },
+    {
+      "id": "sci-0005",
+      "tier": 3,
+      "format": "qa",
+      "q": "Alan Shepard, commander of Apollo 14 in 1971, played which sport on the surface of the Moon?",
+      "a": "Golf",
+      "alt": [],
+      "hint": "He joked that one of his shots went 'miles and miles and miles'.",
+      "note": "He swung a six-iron club head fixed to the handle of a lunar sample scoop.",
+      "subjects": [
+        "wd:Q174979",
+        "wd:Q178871",
+        "wd:Q5377"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Alan_Shepard"
+    },
+    {
+      "id": "sci-0006",
+      "tier": 4,
+      "format": "qa",
+      "q": "Who won the very first Nobel Prize in Physics, in 1901?",
+      "a": "Wilhelm Röntgen",
+      "alt": [
+        "Röntgen",
+        "Roentgen",
+        "Rontgen",
+        "Wilhelm Roentgen",
+        "Wilhelm Rontgen",
+        "Wilhelm Conrad Röntgen"
+      ],
+      "hint": "He discovered X-rays.",
+      "note": "Shy of public speaking, he declined to give a Nobel lecture; the element roentgenium is named in his honour.",
+      "subjects": [
+        "wd:Q35149",
+        "wd:Q38104"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Nobel_Prize_in_Physics"
+    },
+    {
+      "id": "sci-0007",
+      "tier": 5,
+      "format": "qa",
+      "q": "A World War II hunt for synthetic rubber produced which bouncy, stretchy toy, later used on Apollo 8 to hold tools down?",
+      "a": "Silly Putty",
+      "alt": [],
+      "hint": "It is sold inside an egg-shaped plastic container.",
+      "note": "Credit for inventing it is disputed, and it entered the National Toy Hall of Fame in 2001.",
+      "subjects": [
+        "wd:Q1529908",
+        "wd:Q184201"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.museumofplay.org/toys/silly-putty/"
+    },
+    {
+      "id": "sci-0008",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which planet's English name comes from an old Germanic word meaning 'the ground'?",
+      "a": "Earth",
+      "alt": [
+        "The Earth",
+        "Planet Earth"
+      ],
+      "hint": "It is the largest of the four rocky planets nearest the Sun.",
+      "note": "Every other planet in our solar system is named after a Greek or Roman god or goddess.",
+      "subjects": [
+        "wd:Q2"
+      ],
+      "added": "2026-12-06",
+      "src": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "sci-0009",
+      "tier": 2,
+      "format": "qa",
+      "q": "Chemist Dmitri Mendeleev gave one element he predicted the name 'eka-silicon'. Which ancient language does the prefix 'eka' come from?",
+      "a": "Sanskrit",
+      "alt": [],
+      "hint": "In that language, 'eka', 'dvi' and 'tri' mean one, two and three.",
+      "note": "Eka-silicon turned out to be germanium, and Mendeleev was a friend of the Sanskrit scholar Otto von Böhtlingk.",
+      "subjects": [
+        "wd:Q9106",
+        "wd:Q11059",
+        "wd:Q867"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Mendeleev%27s_predicted_elements"
+    },
+    {
+      "id": "sci-0010",
+      "tier": 4,
+      "format": "qa",
+      "q": "Halley's Comet last passed through the inner Solar System in 1986. In which year do astronomers expect it to return?",
+      "a": "2061",
+      "alt": [],
+      "hint": "It comes back roughly every 74 to 79 years.",
+      "note": "During its 1986 visit, Europe's Giotto spacecraft flew past the comet and photographed its nucleus.",
+      "subjects": [
+        "wd:Q23054"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Halley%27s_Comet"
+    }
+  ]
+}

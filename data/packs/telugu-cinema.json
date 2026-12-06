@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "cat": "telugu-cinema",
+  "count": 8,
+  "questions": [
+    {
+      "id": "tel-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Name the Telugu film whose song 'Naatu Naatu' won the 2023 Academy Award for Best Original Song.",
+      "a": "RRR",
+      "alt": [
+        "RRR (film)",
+        "Rise Roar Revolt"
+      ],
+      "hint": "S. S. Rajamouli directed it.",
+      "note": "M. M. Keeravani composed the song and Chandrabose wrote its lyrics; it was the first song from an Indian film to win an Oscar.",
+      "subjects": [
+        "wd:Q60424165",
+        "wd:Q112039704"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.bbc.com/news/world-asia-india-64935389"
+    },
+    {
+      "id": "tel-0002",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which 2024 science-fiction epic stars Prabhas as the bounty hunter Bhairava and Amitabh Bachchan as the immortal Ashwatthama?",
+      "a": "Kalki 2898 AD",
+      "alt": [
+        "Kalki",
+        "Kalki 2898 A.D."
+      ],
+      "hint": "Much of it is set in Kasi, imagined as the last city on Earth.",
+      "note": "Nag Ashwin wrote and directed it; it was previously titled Project K.",
+      "subjects": [
+        "wd:Q112430183"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kalki_2898_AD"
+    },
+    {
+      "id": "tel-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "In the Baahubali films, which actor plays Kattappa, the slave-commander sworn to serve the throne of Mahishmati?",
+      "a": "Sathyaraj",
+      "alt": [
+        "Satyaraj",
+        "Sathya Raj"
+      ],
+      "hint": "He played a father role in the Hindi film Chennai Express.",
+      "note": "The now-famous question 'Kattappa ne Baahubali ko kyun maara?' was answered when Baahubali 2: The Conclusion reached cinemas.",
+      "subjects": [
+        "wd:Q3522947",
+        "wd:Q13897247",
+        "wd:Q21001674"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Sathyaraj"
+    },
+    {
+      "id": "tel-0004",
+      "tier": 2,
+      "format": "qa",
+      "q": "'Stylish Star' and 'Icon Star' are media nicknames for which Telugu actor?",
+      "a": "Allu Arjun",
+      "alt": [],
+      "hint": "He was the first Telugu actor to win the National Film Award for Best Actor.",
+      "note": "He rose to fame with Sukumar's Arya; its spiritual sequel, Arya 2, cemented his 'Stylish Star' image.",
+      "subjects": [
+        "wd:Q642827"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://indianexpress.com/article/entertainment/telugu/allu-arjun-telugu-cinemas-icon-star-clinched-national-award-first-attempt-nepo-baby-9257227/"
+    },
+    {
+      "id": "tel-0005",
+      "tier": 3,
+      "format": "plot",
+      "q": "A young man in love with his neighbour is murdered by a wealthy industrialist who sees him as a rival. Reborn as a housefly, he sets out to avenge his death and protect her. Name this 2012 Telugu film.",
+      "a": "Eega",
+      "alt": [
+        "Naan Ee",
+        "Makkhi"
+      ],
+      "hint": "Nani, Samantha and Sudeepa star in it.",
+      "note": "Directed by S. S. Rajamouli, it was filmed at the same time in Tamil as Naan Ee; the Hindi-dubbed version was called Makkhi.",
+      "subjects": [
+        "wd:Q3234794"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Eega"
+    },
+    {
+      "id": "tel-0006",
+      "tier": 3,
+      "format": "qa",
+      "q": "In which 2024 Prasanth Varma film does Teja Sajja play a petty thief who gains superhuman strength from a mysterious gem?",
+      "a": "Hanu-Man",
+      "alt": [
+        "HanuMan",
+        "Hanuman",
+        "Hanu Man"
+      ],
+      "hint": "It is set in the fictional village of Anjanadri.",
+      "note": "Released at Sankranti, it was the first film in the Prasanth Varma Cinematic Universe.",
+      "subjects": [
+        "wd:Q108940313"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Hanu-Man"
+    },
+    {
+      "id": "tel-0007",
+      "tier": 3,
+      "format": "qa",
+      "q": "K. V. Reddy's 1957 film Mayabazar, based on a folk tale about Mahabharata characters, was made in two languages at once: Telugu and which other?",
+      "a": "Tamil",
+      "alt": [],
+      "hint": "In that version, Gemini Ganesan played Abhimanyu.",
+      "note": "Savitri played Sasirekha, and the Telugu version was released on 27 March 1957.",
+      "subjects": [
+        "wd:Q3418150"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Mayabazar"
+    },
+    {
+      "id": "tel-0008",
+      "tier": 5,
+      "format": "qa",
+      "q": "Who directed Kuberaa (2025), in which Dhanush plays a beggar named Deva alongside Nagarjuna?",
+      "a": "Sekhar Kammula",
+      "alt": [
+        "Shekhar Kammula"
+      ],
+      "hint": "He also directed Happy Days and Fidaa.",
+      "note": "Shot at the same time in Telugu and Tamil, it also stars Rashmika Mandanna and Jim Sarbh.",
+      "subjects": [
+        "wd:Q131226667",
+        "wd:Q3536755"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kuberaa"
+    }
+  ]
+}

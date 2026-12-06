@@ -1,0 +1,1001 @@
+{
+  "category": "malayalam-cinema",
+  "next": 11,
+  "questions": [
+    {
+      "id": "mal-0001",
+      "cat": "malayalam-cinema",
+      "tier": 1,
+      "format": "qa",
+      "q": "'Lalettan' is the pet name of which Malayalam actor?",
+      "a": "Mohanlal",
+      "alt": [
+        "Mohan Lal",
+        "Mohanlal Viswanathan"
+      ],
+      "options": [],
+      "hint": "He starred in the Malayalam crime thriller Drishyam.",
+      "note": "He received the Dadasaheb Phalke Award at the 71st National Film Awards.",
+      "subjects": [
+        "wd:Q2050534"
+      ],
+      "angle": "nickname",
+      "industry": "ml",
+      "time": {
+        "kind": "stable",
+        "why": "A long-standing pet name and an award that has already been presented."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Mohanlal is an actor who works mainly in Malayalam cinema.",
+          "url": "https://en.wikipedia.org/wiki/Mohanlal",
+          "rev": 1388549898,
+          "quote": "known mononymously as Mohanlal, is an Indian actor, producer, and playback singer who predominantly works in Malayalam cinema"
+        },
+        {
+          "field": "a",
+          "claim": "Mohanlal's pet name is Lalettan.",
+          "url": "https://en.wikipedia.org/wiki/Mohanlal",
+          "rev": 1388549898,
+          "quote": "Mohanlal is also known by his pet name \"Lalettan\"."
+        },
+        {
+          "field": "a",
+          "claim": "Announcing Lucifer, Prithviraj referred to Mohanlal as 'The Lalettan'.",
+          "url": "https://indianexpress.com/article/entertainment/regional/prithviraj-to-direct-mohanlal-in-debut-venture-lucifer-3033059/",
+          "quote": "starring The Lalettan (Mohanlal), written by Murali Gopy"
+        },
+        {
+          "field": "hint",
+          "claim": "Mohanlal stars in the Malayalam crime thriller Drishyam.",
+          "url": "https://en.wikipedia.org/wiki/Drishyam",
+          "rev": 1389119105,
+          "quote": "is a 2013 Indian Malayalam-language crime thriller film written and directed by Jeethu Joseph. It stars Mohanlal alongside Meena"
+        },
+        {
+          "field": "note",
+          "claim": "Mohanlal received the Dadasaheb Phalke Award at the 71st National Film Awards.",
+          "url": "https://en.wikipedia.org/wiki/Mohanlal",
+          "rev": 1388549898,
+          "quote": "the Government of India felicitated him with the Dadasaheb Phalke Award, the highest accolade in the field of Indian cinema, at the 71st National Film Awards"
+        },
+        {
+          "field": "note",
+          "claim": "Mohanlal was conferred the Dadasaheb Phalke Award at the 71st National Film Awards.",
+          "url": "https://www.newindianexpress.com/nation/2025/Sep/23/mohanlal-honoured-with-dadasaheb-phalke-award-at-71st-national-film-awards-ceremony",
+          "quote": "veteran actor Mohanlal was conferred the prestigious Dadasaheb Phalke Award at the 71st National Film Awards"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "dd61db5a071efed7"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "mal-0002",
+      "cat": "malayalam-cinema",
+      "tier": 1,
+      "format": "qa",
+      "q": "'Mammukka' is what fellow actors call which Malayalam star?",
+      "a": "Mammootty",
+      "alt": [
+        "Mammooty",
+        "Mamootty",
+        "Muhammad Kutty Panaparambil Ismail"
+      ],
+      "options": [],
+      "hint": "He starred in the Tamil gangster drama Thalapathi.",
+      "note": "He was born Muhammad Kutty Panaparambil Ismail; Mammootty is his screen name.",
+      "subjects": [
+        "wd:Q2721855"
+      ],
+      "angle": "nickname",
+      "industry": "ml",
+      "time": {
+        "kind": "stable",
+        "why": "How colleagues address him and his birth name do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Mammootty works mainly in Malayalam films.",
+          "url": "https://en.wikipedia.org/wiki/Mammootty",
+          "rev": 1388347936,
+          "quote": "is an Indian actor and film producer who works predominantly in Malayalam-language films"
+        },
+        {
+          "field": "a",
+          "claim": "Actor Asif Ali calls Mammootty 'Mammukka'.",
+          "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/asif-ali-meets-mammootty-after-state-award-win-calls-nomination-alongside-mammukka-a-dream-come-true/articleshow/125072780.cms",
+          "quote": "Asif Ali meets Mammootty after State Award win; Calls nomination alongside Mammukka a dream come true"
+        },
+        {
+          "field": "a",
+          "claim": "Anjali Ameer, cast as the heroine of Peranbu, calls Mammootty 'Mammukka'.",
+          "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/it-was-mammukka-who-recommended-me-to-the-team-of-peranbu-anjali-ameer/articleshow/56717105.cms",
+          "quote": "Mammootty: It was Mammukka who recommended me to the team of Peranbu: Anjali Ameer"
+        },
+        {
+          "field": "hint",
+          "claim": "Mammootty starred in the Tamil gangster drama Thalapathi.",
+          "url": "https://en.wikipedia.org/wiki/Mammootty",
+          "rev": 1388347936,
+          "quote": "Some of his best known non-Malayalam films include the Tamil gangster drama film Thalapathi (1991)"
+        },
+        {
+          "field": "note",
+          "claim": "He was born Muhammad Kutty Panaparambil Ismail and works under the name Mammootty.",
+          "url": "https://en.wikipedia.org/wiki/Mammootty",
+          "rev": 1388347936,
+          "quote": "Muhammad Kutty Panaparambil Ismail (born 7 September 1951), known professionally as Mammootty"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "78df48f228506568"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "mal-0003",
+      "cat": "malayalam-cinema",
+      "tier": 2,
+      "format": "qa",
+      "q": "Prithviraj Sukumaran made his directorial debut with which 2019 Malayalam action thriller?",
+      "a": "Lucifer",
+      "alt": [],
+      "options": [],
+      "hint": "Chiranjeevi starred in its Telugu remake, GodFather.",
+      "note": "Mohanlal leads the cast, and the story continues in the sequel L2: Empuraan.",
+      "subjects": [
+        "wd:Q55621418",
+        "wd:Q3595178"
+      ],
+      "angle": "director's debut",
+      "industry": "ml",
+      "time": {
+        "kind": "stable",
+        "why": "A past debut and release year."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Lucifer is a 2019 Malayalam action thriller and Prithviraj Sukumaran's directorial debut.",
+          "url": "https://en.wikipedia.org/wiki/Lucifer_(2019_Indian_film)",
+          "rev": 1389119520,
+          "quote": "Lucifer is a 2019 Indian Malayalam-language political action thriller film directed by Prithviraj Sukumaran (in his directorial debut)"
+        },
+        {
+          "field": "q",
+          "claim": "Lucifer was Prithviraj Sukumaran's directorial debut.",
+          "url": "https://indianexpress.com/article/entertainment/malayalam/lucifer-quick-review-mohanlal-5646915/",
+          "quote": "Mohanlal starrer Lucifer marks Prithviraj Sukumaran’s directorial debut."
+        },
+        {
+          "field": "q",
+          "claim": "Lucifer was released in theatres on 28 March 2019.",
+          "url": "https://en.wikipedia.org/wiki/Lucifer_(2019_Indian_film)",
+          "rev": 1389119520,
+          "quote": "The film was released in theatres worldwide on 28 March 2019."
+        },
+        {
+          "field": "q",
+          "claim": "The Indian Express reviewed Lucifer on 28 March 2019, its release day.",
+          "url": "https://indianexpress.com/article/entertainment/malayalam/lucifer-quick-review-mohanlal-5646915/",
+          "quote": "This is an archive article published on March 28, 2019"
+        },
+        {
+          "field": "hint",
+          "claim": "GodFather is a Telugu film starring Chiranjeevi in the title role.",
+          "url": "https://en.wikipedia.org/wiki/Godfather_(2022_film)",
+          "rev": 1388007887,
+          "quote": "GodFather is a 2022 Indian Telugu-language political action thriller film directed by Mohan Raja. The film stars Chiranjeevi in the title role"
+        },
+        {
+          "field": "hint",
+          "claim": "GodFather is a remake of Lucifer.",
+          "url": "https://en.wikipedia.org/wiki/Godfather_(2022_film)",
+          "rev": 1388007887,
+          "quote": "It is a remake of the 2019 Malayalam film Lucifer."
+        },
+        {
+          "field": "note",
+          "claim": "Mohanlal stars in Lucifer.",
+          "url": "https://en.wikipedia.org/wiki/Lucifer_(2019_Indian_film)",
+          "rev": 1389119520,
+          "quote": "It stars Mohanlal along with an ensemble cast"
+        },
+        {
+          "field": "note",
+          "claim": "Its sequel is L2: Empuraan.",
+          "url": "https://en.wikipedia.org/wiki/Lucifer_(2019_Indian_film)",
+          "rev": 1389119520,
+          "quote": "A sequel titled L2: Empuraan (2025) was released on 27 March 2025."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "70b28eddc2180cc8"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "mal-0004",
+      "cat": "malayalam-cinema",
+      "tier": 4,
+      "format": "plot",
+      "q": "When their final school exams go badly, a gang of friends learns that boxing could win them college seats through the sports quota. They join a local boxing school, and those who stick with it train hard for district and state championships.",
+      "a": "Alappuzha Gymkhana",
+      "alt": [],
+      "options": [],
+      "hint": "Naslen and Lukman Avaran star in it.",
+      "note": "Khalid Rahman directed it; the title is the name of the boxing school the friends join.",
+      "subjects": [
+        "wd:Q130558706"
+      ],
+      "angle": "plot",
+      "industry": "ml",
+      "time": {
+        "kind": "stable",
+        "why": "Story and credits of a released film."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The friends sit their 12th-grade board exams and most of them fail.",
+          "url": "https://en.wikipedia.org/wiki/Alappuzha_Gymkhana",
+          "rev": 1387658840,
+          "quote": "are five friends from Alappuzha who have just completed their 12th-grade board exams. While Shanavas passes, the rest of the group fails"
+        },
+        {
+          "field": "q",
+          "claim": "Boxing offers a sports-quota route into college, so they join a local boxing school.",
+          "url": "https://en.wikipedia.org/wiki/Alappuzha_Gymkhana",
+          "rev": 1387658840,
+          "quote": "discovers that sports quota admissions through boxing tournaments are a viable route. The group decides to pursue boxing and enroll at the local Alappuzha Gymkhana boxing school"
+        },
+        {
+          "field": "q",
+          "claim": "Three of the friends stick with boxing.",
+          "url": "https://en.wikipedia.org/wiki/Alappuzha_Gymkhana",
+          "rev": 1387658840,
+          "quote": "Jojo, Valuth and Cheruth persist"
+        },
+        {
+          "field": "q",
+          "claim": "They go through hard training.",
+          "url": "https://en.wikipedia.org/wiki/Alappuzha_Gymkhana",
+          "rev": 1387658840,
+          "quote": "Antony enforces a strict training and diet plan, pushing them to their physical limits."
+        },
+        {
+          "field": "q",
+          "claim": "They compete in district and state championships.",
+          "url": "https://en.wikipedia.org/wiki/Alappuzha_Gymkhana",
+          "rev": 1387658840,
+          "quote": "To earn a spot in the Kerala State Amateur Boxing Championship, the trio competes in the Alappuzha District Boxing Selection Championship."
+        },
+        {
+          "field": "a",
+          "claim": "Alappuzha Gymkhana is a Malayalam sports film directed by Khalid Rahman.",
+          "url": "https://en.wikipedia.org/wiki/Alappuzha_Gymkhana",
+          "rev": 1387658840,
+          "quote": "Alappuzha Gymkhana is a 2025 Indian Malayalam-language action sports film directed and produced by Khalid Rahman"
+        },
+        {
+          "field": "hint",
+          "claim": "Naslen and Lukman Avaran star in the film.",
+          "url": "https://en.wikipedia.org/wiki/Alappuzha_Gymkhana",
+          "rev": 1387658840,
+          "quote": "The film stars Naslen, Lukman Avaran, Ganapathi S. Poduval"
+        },
+        {
+          "field": "note",
+          "claim": "Khalid Rahman directed the film.",
+          "url": "https://en.wikipedia.org/wiki/Alappuzha_Gymkhana",
+          "rev": 1387658840,
+          "quote": "Alappuzha Gymkhana is a 2025 Indian Malayalam-language action sports film directed and produced by Khalid Rahman"
+        },
+        {
+          "field": "note",
+          "claim": "The title is the name of the boxing school the friends join.",
+          "url": "https://en.wikipedia.org/wiki/Alappuzha_Gymkhana",
+          "rev": 1387658840,
+          "quote": "discovers that sports quota admissions through boxing tournaments are a viable route. The group decides to pursue boxing and enroll at the local Alappuzha Gymkhana boxing school"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "9ea1f413bf0dbf8b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "mal-0005",
+      "cat": "malayalam-cinema",
+      "tier": 4,
+      "format": "qa",
+      "q": "Who made Vigathakumaran, regarded as the first Malayalam feature film?",
+      "a": "J. C. Daniel",
+      "alt": [
+        "J.C. Daniel",
+        "JC Daniel",
+        "Joseph Chellaiya Daniel"
+      ],
+      "options": [],
+      "hint": "A Kerala State Film Award for contributions to Malayalam cinema is named after him.",
+      "note": "He is widely called the 'father of Malayalam cinema'.",
+      "subjects": [
+        "wd:Q3522904",
+        "wd:Q7928860"
+      ],
+      "angle": "pioneer and first film",
+      "industry": "ml",
+      "time": {
+        "kind": "stable",
+        "why": "A historical first and a long-established award name."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "J. C. Daniel wrote, produced and directed Vigathakumaran, the first film made in Malayalam.",
+          "url": "https://www.thehindu.com/news/national/kerala/tracing-evolution-of-malayalam-cinema/article21292834.ece",
+          "quote": "the first movie to be made in Malayalam, Vigathakumaran , written, produced, and directed by J.C. Daniel in 1928."
+        },
+        {
+          "field": "a",
+          "claim": "Daniel produced and directed Vigathakumaran, the first Malayalam feature film.",
+          "url": "https://en.wikipedia.org/wiki/J._C._Daniel",
+          "rev": 1387698745,
+          "quote": "He produced, directed, wrote, photographed, edited and starred in Vigathakumaran (The Lost Child, 1928 or 1930), the first Malayalam feature film, made in Kerala."
+        },
+        {
+          "field": "hint",
+          "claim": "The J. C. Daniel Award is part of the Kerala State Film Awards.",
+          "url": "https://en.wikipedia.org/wiki/J._C._Daniel",
+          "rev": 1387698745,
+          "quote": "instituted the J. C. Daniel Award, the highest honour in Malayalam cinema, as part of the Kerala State Film Awards"
+        },
+        {
+          "field": "hint",
+          "claim": "The J. C. Daniel Award recognises contribution to Malayalam cinema.",
+          "url": "https://www.deccanchronicle.com/140924/nation-current-affairs/article/m-t-vasudevan-nair-selected-j-c-daniel-award",
+          "quote": "the J.C. Daniel award, the ultimate recognition in Malayalam films, for multi-fold contribution to cinema"
+        },
+        {
+          "field": "note",
+          "claim": "He is widely called the father of Malayalam cinema.",
+          "url": "https://en.wikipedia.org/wiki/J._C._Daniel",
+          "rev": 1387698745,
+          "quote": "widely recognised as the \"father of Malayalam cinema\""
+        },
+        {
+          "field": "note",
+          "claim": "The Hindu calls him the father of Malayalam cinema.",
+          "url": "https://www.thehindu.com/news/national/kerala/tracing-evolution-of-malayalam-cinema/article21292834.ece",
+          "quote": "ensures prominence for the ‘father of Malayalam cinema’"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "20faac76b6d8a118"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "mal-0006",
+      "cat": "malayalam-cinema",
+      "tier": 4,
+      "format": "qa",
+      "q": "Composer Salil Chowdhury made his South Indian debut with which Malayalam classic directed by Ramu Kariat?",
+      "a": "Chemmeen",
+      "alt": [],
+      "options": [],
+      "hint": "It is based on Thakazhi Sivasankara Pillai's novel of the same name.",
+      "note": "It was the first South Indian film to win the President's Gold Medal for Best Film, and Manna Dey sang its song 'Maanasa Maine Varu'.",
+      "subjects": [
+        "wd:Q3595616",
+        "wd:Q3349404"
+      ],
+      "angle": "composer's debut",
+      "industry": "ml",
+      "time": {
+        "kind": "stable",
+        "why": "A past debut and a historical first."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Chemmeen marked Salil Chowdhury's debut in South Indian music.",
+          "url": "https://en.wikipedia.org/wiki/Chemmeen",
+          "rev": 1389296526,
+          "quote": "Chemmeen marked Salil Chowdhary's debut in South Indian music."
+        },
+        {
+          "field": "q",
+          "claim": "Ramu Kariat brought in Salil Chowdhury, his South Indian debut.",
+          "url": "https://www.thehindu.com/features/friday-review/collection-of-facts-and-trivia-about-malayalam-film-chemmeen/article7530083.ece",
+          "quote": "Ramu Kariat took a gamble against expert advice by bringing in Salil Chowdhury. This marked his debut in South Indian music."
+        },
+        {
+          "field": "q",
+          "claim": "Chemmeen is a Malayalam film.",
+          "url": "https://en.wikipedia.org/wiki/Chemmeen",
+          "rev": 1389296526,
+          "quote": "is a 1966 Indian Malayalam-language romance film"
+        },
+        {
+          "field": "q",
+          "claim": "Ramu Kariat directed Chemmeen.",
+          "url": "https://en.wikipedia.org/wiki/Chemmeen",
+          "rev": 1389296526,
+          "quote": "It was adapted into a screenplay by S. L. Puram Sadanandan, directed by Ramu Kariat"
+        },
+        {
+          "field": "q",
+          "claim": "Chemmeen is regarded as a classic.",
+          "url": "https://www.thehindu.com/features/friday-review/malayalam-film-chemmeen-completes-50-years-of-its-release/article7530129.ece",
+          "quote": "Ramu Kariat’s Chemmeen is one of the very few ‘popular classics’ in Malayalam cinema."
+        },
+        {
+          "field": "hint",
+          "claim": "It is based on Thakazhi Sivasankara Pillai's novel of the same name.",
+          "url": "https://en.wikipedia.org/wiki/Chemmeen",
+          "rev": 1389296526,
+          "quote": "based on the novel of the same name by Thakazhi Sivasankara Pillai"
+        },
+        {
+          "field": "note",
+          "claim": "It was the first South Indian film to win the President's Gold Medal for Best Film.",
+          "url": "https://en.wikipedia.org/wiki/Chemmeen",
+          "rev": 1389296526,
+          "quote": "It became the first South Indian film to win President's Gold Medal for the Best Film."
+        },
+        {
+          "field": "note",
+          "claim": "It was the first South Indian film to win the President's Gold Medal for Best Film.",
+          "url": "https://www.thehindu.com/features/friday-review/malayalam-film-chemmeen-completes-50-years-of-its-release/article7530129.ece",
+          "quote": "being the first South Indian film to win President’s Gold Medal for the Best Film"
+        },
+        {
+          "field": "note",
+          "claim": "Manna Dey sang 'Maanasa maine varu'.",
+          "url": "https://www.thehindu.com/features/friday-review/collection-of-facts-and-trivia-about-malayalam-film-chemmeen/article7530083.ece",
+          "quote": "One of the songs, ‘Maanasa maine varu’, rendered by Manna Dey, went through many rehearsals."
+        },
+        {
+          "field": "note",
+          "claim": "Manna Dey is among the film's singers.",
+          "url": "https://en.wikipedia.org/wiki/Chemmeen",
+          "rev": 1389296526,
+          "quote": "songs featuring the voices of K. J. Yesudas, P. Leela, Manna Dey and Santha P. Nair"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "647ff73abc027bc9"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "mal-0007",
+      "cat": "malayalam-cinema",
+      "tier": 2,
+      "format": "qa",
+      "q": "In which 2024 Malayalam thriller does a Kodaikanal holiday turn into a rescue mission when a friend gets trapped in the Guna Caves?",
+      "a": "Manjummel Boys",
+      "alt": [],
+      "options": [],
+      "hint": "Soubin Shahir co-produced and stars in it, and its title names the friends' home locality near Kochi.",
+      "note": "Chidambaram wrote and directed it; the crew built a replica of the cave inside a warehouse in Perumbavoor.",
+      "subjects": [
+        "wd:Q124636001"
+      ],
+      "angle": "plot premise",
+      "industry": "ml",
+      "time": {
+        "kind": "stable",
+        "why": "Release year, story and production facts of a released film."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Manjummel Boys is a 2024 Malayalam survival thriller written and directed by Chidambaram.",
+          "url": "https://en.wikipedia.org/wiki/Manjummel_Boys",
+          "rev": 1387998078,
+          "quote": "Manjummel Boys is a 2024 Indian Malayalam-language survival thriller film written and directed by Chidambaram."
+        },
+        {
+          "field": "q",
+          "claim": "The film was released in theatres on 22 February 2024.",
+          "url": "https://en.wikipedia.org/wiki/Manjummel_Boys",
+          "rev": 1387998078,
+          "quote": "Manjummel Boys was theatrically released on 22 February 2024."
+        },
+        {
+          "field": "q",
+          "claim": "The Hindu published its review of the film on 22 February 2024, release day.",
+          "url": "https://www.thehindu.com/entertainment/movies/manjummel-boys-movie-review-chidambaram-pulls-off-an-immaculately-crafted-survival-thriller/article67874296.ece",
+          "quote": "Published - February 22, 2024 06:25 pm IST"
+        },
+        {
+          "field": "q",
+          "claim": "The Hindu describes the film as a survival thriller.",
+          "url": "https://www.thehindu.com/entertainment/movies/manjummel-boys-movie-review-chidambaram-pulls-off-an-immaculately-crafted-survival-thriller/article67874296.ece",
+          "quote": "Chidambaram pulls off an immaculately-crafted survival thriller"
+        },
+        {
+          "field": "q",
+          "claim": "The friends' Kodaikanal vacation is upended when one of them is trapped in the Guna Caves.",
+          "url": "https://en.wikipedia.org/wiki/Manjummel_Boys",
+          "rev": 1387998078,
+          "quote": "who decide to have a vacation in Kodaikanal, which is affected when one of them becomes trapped in the Guna Caves"
+        },
+        {
+          "field": "q",
+          "claim": "The trapped friend is rescued and pulled back to the surface.",
+          "url": "https://en.wikipedia.org/wiki/Manjummel_Boys",
+          "rev": 1387998078,
+          "quote": "Kuttan manages to secure Subhash to his harness, and the rescue teams pull both men back to the surface."
+        },
+        {
+          "field": "hint",
+          "claim": "Soubin Shahir co-produced the film with Babu Shahir and Shawn Antony.",
+          "url": "https://en.wikipedia.org/wiki/Manjummel_Boys",
+          "rev": 1387998078,
+          "quote": "Soubin also produced the film with his father Babu Shahir and producer-distributor Shawn Antony under their maiden production house Parava Films."
+        },
+        {
+          "field": "hint",
+          "claim": "Soubin Shahir plays one of the lead roles.",
+          "url": "https://en.wikipedia.org/wiki/Manjummel_Boys",
+          "rev": 1387998078,
+          "quote": "Soubin Shahir and Sreenath Bhasi were roped to play the lead roles"
+        },
+        {
+          "field": "hint",
+          "claim": "The friends come from Manjummel, a small locality near Kochi, which the title names.",
+          "url": "https://en.wikipedia.org/wiki/Manjummel_Boys",
+          "rev": 1387998078,
+          "quote": "the film follows a group of friends from a small locality called Manjummel near Kochi"
+        },
+        {
+          "field": "note",
+          "claim": "Chidambaram wrote and directed the film.",
+          "url": "https://en.wikipedia.org/wiki/Manjummel_Boys",
+          "rev": 1387998078,
+          "quote": "written and directed by Chidambaram"
+        },
+        {
+          "field": "note",
+          "claim": "A replica of the cave was built in a warehouse in Perumbavoor.",
+          "url": "https://en.wikipedia.org/wiki/Manjummel_Boys",
+          "rev": 1387998078,
+          "quote": "they took the measurements and built a similar cave at a warehouse in Perumbavoor"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "7445f4614767e22b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "mal-0008",
+      "cat": "malayalam-cinema",
+      "tier": 3,
+      "format": "plot",
+      "q": "Four brothers from a blended family share a half-built, rundown house in a fishing village in Kochi, where the elder ones fight constantly. When one wants to marry his girlfriend, her pompous brother-in-law looks down on the family, and the brothers must finally stand up for one another.",
+      "a": "Kumbalangi Nights",
+      "alt": [],
+      "options": [],
+      "hint": "Fahadh Faasil plays the brother-in-law.",
+      "note": "Madhu C. Narayanan directed it from a script by Syam Pushkaran.",
+      "subjects": [
+        "wd:Q60737728"
+      ],
+      "angle": "plot",
+      "industry": "ml",
+      "time": {
+        "kind": "stable",
+        "why": "Story and credits of a released film."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The brothers share a dilapidated, half-constructed house in their coastal village.",
+          "url": "https://en.wikipedia.org/wiki/Kumbalangi_Nights",
+          "rev": 1387708875,
+          "quote": "share a fractured domestic life in a dilapidated, half-constructed house in the coastal village of Kumbalangi"
+        },
+        {
+          "field": "q",
+          "claim": "They are a blended family: Saji's father married Bonny's mother, and that marriage produced Bobby and Franky.",
+          "url": "https://en.wikipedia.org/wiki/Kumbalangi_Nights",
+          "rev": 1387708875,
+          "quote": "Their complex family parentage stems from a past marriage between Saji's father and Bonny's mother, which subsequently produced Bobby and Franky."
+        },
+        {
+          "field": "q",
+          "claim": "The Hindu calls Saji, Bony, Bobby and Frankie brothers who live in one house.",
+          "url": "https://www.thehindu.com/entertainment/movies/kumbalangi-nights-review-life-and-love-in-a-beautiful-borderless-isle/article26218170.ece",
+          "quote": "Brothers Saji (Soubin Shahir), Bony (Sreenath Bhasi), Bobby (Shane Nigam) and Frankie live in a house"
+        },
+        {
+          "field": "q",
+          "claim": "The film is set in a fishing village in Kochi.",
+          "url": "https://en.wikipedia.org/wiki/Kumbalangi_Nights",
+          "rev": 1387708875,
+          "quote": "Set in the eponymous fishing village of Kumbalangi in Kochi, Kerala"
+        },
+        {
+          "field": "q",
+          "claim": "The elder brothers fight constantly.",
+          "url": "https://www.thehindu.com/entertainment/movies/kumbalangi-nights-review-life-and-love-in-a-beautiful-borderless-isle/article26218170.ece",
+          "quote": "The elder brothers, with no proper job to speak of and little inclination to find one, are constantly fighting."
+        },
+        {
+          "field": "q",
+          "claim": "One brother proposes marriage to his girlfriend.",
+          "url": "https://en.wikipedia.org/wiki/Kumbalangi_Nights",
+          "rev": 1387708875,
+          "quote": "When Bobby proposes marriage, Baby insists that he formally approach her family for approval."
+        },
+        {
+          "field": "q",
+          "claim": "Her brother-in-law is pompous.",
+          "url": "https://en.wikipedia.org/wiki/Kumbalangi_Nights",
+          "rev": 1387708875,
+          "quote": "they confront Shammi, Baby’s intensely pompous, chauvinistic, and hyper-masculine brother-in-law"
+        },
+        {
+          "field": "q",
+          "claim": "The brother-in-law looks down on the brothers' family.",
+          "url": "https://en.wikipedia.org/wiki/Kumbalangi_Nights",
+          "rev": 1387708875,
+          "quote": "Shammi subtly demeans the brothers, ridiculing their family's notorious reputation among the villagers"
+        },
+        {
+          "field": "q",
+          "claim": "The brothers ultimately stand up for each other.",
+          "url": "https://en.wikipedia.org/wiki/Kumbalangi_Nights",
+          "rev": 1387708875,
+          "quote": "how they ultimately stand up for each other as a family"
+        },
+        {
+          "field": "a",
+          "claim": "Kumbalangi Nights is the Malayalam film directed by Madhu C. Narayanan and written by Syam Pushkaran.",
+          "url": "https://en.wikipedia.org/wiki/Kumbalangi_Nights",
+          "rev": 1387708875,
+          "quote": "Kumbalangi Nights is a 2019 Indian Malayalam-language romantic comedy drama film directed by Madhu C. Narayanan in his directorial debut. It was written by Syam Pushkaran"
+        },
+        {
+          "field": "hint",
+          "claim": "Fahadh Faasil plays Shammi, the brother-in-law.",
+          "url": "https://en.wikipedia.org/wiki/Kumbalangi_Nights",
+          "rev": 1387708875,
+          "quote": "Fahadh's character \"Shammi\" also developed a cult following"
+        },
+        {
+          "field": "note",
+          "claim": "Madhu C. Narayanan directed it and Syam Pushkaran wrote it.",
+          "url": "https://en.wikipedia.org/wiki/Kumbalangi_Nights",
+          "rev": 1387708875,
+          "quote": "Kumbalangi Nights is a 2019 Indian Malayalam-language romantic comedy drama film directed by Madhu C. Narayanan in his directorial debut. It was written by Syam Pushkaran"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "df1e653638b7df9d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "mal-0009",
+      "cat": "malayalam-cinema",
+      "tier": 3,
+      "format": "qa",
+      "q": "Who plays the title role in the 2025 Malayalam superhero film Lokah Chapter 1: Chandra?",
+      "a": "Kalyani Priyadarshan",
+      "alt": [
+        "Kalyani"
+      ],
+      "options": [],
+      "hint": "She played Nithya opposite Pranav Mohanlal in Hridayam.",
+      "note": "Dominic Arun wrote and directed the film, and Dulquer Salmaan produced it.",
+      "subjects": [
+        "wd:Q46994915",
+        "wd:Q134972728"
+      ],
+      "angle": "lead actor",
+      "industry": "ml",
+      "time": {
+        "kind": "stable",
+        "why": "Cast and release year of a released film."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Lokah Chapter 1: Chandra is a 2025 Malayalam superhero film.",
+          "url": "https://en.wikipedia.org/wiki/Lokah_Chapter_1:_Chandra",
+          "rev": 1389887405,
+          "quote": "Lokah Chapter 1: Chandra is a 2025 Indian Malayalam-language superhero film written and directed by Dominic Arun and produced by Dulquer Salmaan for Wayfarer Films."
+        },
+        {
+          "field": "q",
+          "claim": "It was released in theatres on 28 August 2025.",
+          "url": "https://en.wikipedia.org/wiki/Lokah_Chapter_1:_Chandra",
+          "rev": 1389887405,
+          "quote": "Lokah Chapter 1: Chandra was released theatrically on 28 August 2025."
+        },
+        {
+          "field": "q",
+          "claim": "It was released in theatres on 28 August 2025.",
+          "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/lokah-chapter-1-chandra-ott-release-when-and-where-to-watch-the-kalyani-priyadarshan-starrer-superhero-film/articleshow/124456234.cms",
+          "quote": "The film was released in theaters on August 28, 2025."
+        },
+        {
+          "field": "a",
+          "claim": "Kalyani Priyadarshan plays the title role.",
+          "url": "https://en.wikipedia.org/wiki/Lokah_Chapter_1:_Chandra",
+          "rev": 1389887405,
+          "quote": "It stars Kalyani Priyadarshan (in the title role) and Naslen"
+        },
+        {
+          "field": "a",
+          "claim": "Kalyani Priyadarshan headlines the film.",
+          "url": "https://www.thehindu.com/entertainment/movies/lokah-30-crore-success-malayalam-cinema-superhero-fantasy-kalyani-priyadarshan-dulquer-salmaan-dominic-arun/article70056495.ece",
+          "quote": "The film, headlined by Kalyani Priyadarshan, slipped quietly into theatres worldwide that morning"
+        },
+        {
+          "field": "hint",
+          "claim": "Kalyani Priyadarshan starred opposite Pranav Mohanlal in Hridayam.",
+          "url": "https://en.wikipedia.org/wiki/Kalyani_Priyadarshan",
+          "rev": 1389082832,
+          "quote": "in Hridayam opposite Pranav Mohanlal"
+        },
+        {
+          "field": "hint",
+          "claim": "Her Hridayam character was Nithya, paired with Pranav.",
+          "url": "https://en.wikipedia.org/wiki/Kalyani_Priyadarshan",
+          "rev": 1389082832,
+          "quote": "Kalyani was effective as Nithya and her chemistry with Pranav is one of the high points of the film."
+        },
+        {
+          "field": "hint",
+          "claim": "The Times of India's Hridayam review lists Pranav Mohanlal and Kalyani Priyadarshan in the cast.",
+          "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movie-reviews/hridayam/movie-review/89039039.cms",
+          "quote": "Pranav Mohanlal Actor Kalyani Priyadarshan Actor Darshana Rajendran Actor"
+        },
+        {
+          "field": "hint",
+          "claim": "The Times of India's review says Kalyani's character enters the protagonist's life.",
+          "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movie-reviews/hridayam/movie-review/89039039.cms",
+          "quote": "Kalyani’s character, too, could have been developed with a little more depth, considering that she entered the protagonist’s life"
+        },
+        {
+          "field": "note",
+          "claim": "Dominic Arun wrote and directed it; Dulquer Salmaan produced it.",
+          "url": "https://en.wikipedia.org/wiki/Lokah_Chapter_1:_Chandra",
+          "rev": 1389887405,
+          "quote": "Lokah Chapter 1: Chandra is a 2025 Indian Malayalam-language superhero film written and directed by Dominic Arun and produced by Dulquer Salmaan for Wayfarer Films."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "249a5830b00ca685"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "mal-0010",
+      "cat": "malayalam-cinema",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which 2026 Malayalam romantic comedy, released for Onam, pairs Nivin Pauly with Mamitha Baiju?",
+      "a": "Bethlehem Kudumba Unit",
+      "alt": [],
+      "options": [],
+      "hint": "Its director, Girish A. D., also made Premalu.",
+      "note": "The title means 'Bethlehem Family Unit', and Fahadh Faasil, Dileesh Pothan and Syam Pushkaran produced it.",
+      "subjects": [
+        "wd:Q138716562"
+      ],
+      "angle": "lead pair",
+      "industry": "ml",
+      "time": {
+        "kind": "stable",
+        "why": "Cast, credits and release year of a released film."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Bethlehem Kudumba Unit is a 2026 Malayalam romantic comedy starring Nivin Pauly and Mamitha Baiju.",
+          "url": "https://en.wikipedia.org/wiki/Bethlehem_Kudumba_Unit",
+          "rev": 1386445883,
+          "quote": "Bethlehem Kudumba Unit (transl. Bethlehem Family Unit) is a 2026 Indian Malayalam-language romantic comedy film starring Nivin Pauly and Mamitha Baiju in the lead roles"
+        },
+        {
+          "field": "q",
+          "claim": "It was released on 21 August 2026, during the Onam festival season.",
+          "url": "https://en.wikipedia.org/wiki/Bethlehem_Kudumba_Unit",
+          "rev": 1386445883,
+          "quote": "The film was released on 21 August 2026, coinciding with the Onam festival season."
+        },
+        {
+          "field": "q",
+          "claim": "The Times of India's review, published on release day, calls it a perfect Onam release.",
+          "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movie-reviews/bethlehem-kudumba-unit/movie-review/133402475.cms",
+          "quote": "it is well made and a perfect Onam release"
+        },
+        {
+          "field": "q",
+          "claim": "The Times of India gives its release date as 21 August 2026.",
+          "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movie-reviews/bethlehem-kudumba-unit/movie-review/133402475.cms",
+          "quote": "Released: 21 Aug, 2026"
+        },
+        {
+          "field": "q",
+          "claim": "It is a 2026 Malayalam film led by Nivin Pauly and Mamitha Baiju.",
+          "url": "https://indianexpress.com/article/entertainment/movie-review/bethlehem-kudumba-unit-review-nivin-pauly-mamitha-lead-a-sweet-non-creepy-age-gap-rom-com-10842662/",
+          "quote": "Nivin Pauly and Mamitha Baiju deliver delightful performances in one of the most heartwarming Malayalam films of 2026."
+        },
+        {
+          "field": "hint",
+          "claim": "Girish A. D. directed Bethlehem Kudumba Unit.",
+          "url": "https://en.wikipedia.org/wiki/Bethlehem_Kudumba_Unit",
+          "rev": 1386445883,
+          "quote": "directed by Girish A. D. and produced by Fahadh Faasil, Dileesh Pothan and Syam Pushkaran"
+        },
+        {
+          "field": "hint",
+          "claim": "Girish A. D. directed Premalu.",
+          "url": "https://en.wikipedia.org/wiki/Premalu",
+          "rev": 1388151676,
+          "quote": "is a 2024 Indian Malayalam-language romantic comedy film directed by Girish A. D."
+        },
+        {
+          "field": "note",
+          "claim": "The title translates as 'Bethlehem Family Unit'.",
+          "url": "https://en.wikipedia.org/wiki/Bethlehem_Kudumba_Unit",
+          "rev": 1386445883,
+          "quote": "Bethlehem Kudumba Unit (transl. Bethlehem Family Unit)"
+        },
+        {
+          "field": "note",
+          "claim": "Fahadh Faasil, Dileesh Pothan and Syam Pushkaran produced it.",
+          "url": "https://en.wikipedia.org/wiki/Bethlehem_Kudumba_Unit",
+          "rev": 1386445883,
+          "quote": "directed by Girish A. D. and produced by Fahadh Faasil, Dileesh Pothan and Syam Pushkaran"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "f7262c0431f3208c"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    }
+  ]
+}

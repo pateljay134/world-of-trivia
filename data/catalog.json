@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "preview": false,
-  "total": 220,
+  "total": 331,
   "cats": {
     "bollywood-retro": {
       "count": 10,
@@ -169,82 +169,94 @@
       "newest": "2026-12-06"
     },
     "telugu-cinema": {
-      "count": 0,
+      "count": 8,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
+        "1": 2,
+        "2": 2,
+        "3": 3,
         "4": 0,
-        "5": 0
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/telugu-cinema.json"
+      ],
+      "hash": "b9718b1ecc32",
+      "newest": "2026-12-06"
     },
     "tamil-cinema": {
-      "count": 0,
+      "count": 9,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/tamil-cinema.json"
+      ],
+      "hash": "c9f3284d6458",
+      "newest": "2026-12-06"
     },
     "malayalam-cinema": {
-      "count": 0,
+      "count": 10,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
+        "1": 2,
+        "2": 2,
+        "3": 3,
+        "4": 3,
         "5": 0
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/malayalam-cinema.json"
+      ],
+      "hash": "6327e44d5b83",
+      "newest": "2026-12-06"
     },
     "kannada-cinema": {
-      "count": 0,
+      "count": 10,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/kannada-cinema.json"
+      ],
+      "hash": "fb2d6477e39f",
+      "newest": "2026-12-06"
     },
     "indian-web-series": {
-      "count": 0,
+      "count": 10,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 2,
+        "3": 3,
+        "4": 2,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/indian-web-series.json"
+      ],
+      "hash": "5c5647314a60",
+      "newest": "2026-12-06"
     },
     "netflix-world": {
-      "count": 0,
+      "count": 9,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 2,
+        "3": 1,
+        "4": 3,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/netflix-world.json"
+      ],
+      "hash": "851c0a142ed5",
+      "newest": "2026-12-06"
     },
     "sports-india": {
       "count": 9,
@@ -262,69 +274,79 @@
       "newest": "2026-12-06"
     },
     "filmi-music": {
-      "count": 0,
+      "count": 10,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 3,
+        "3": 2,
+        "4": 2,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/filmi-music.json"
+      ],
+      "hash": "12ce0e019fef",
+      "newest": "2026-12-06"
     },
     "indian-history": {
-      "count": 0,
+      "count": 10,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 3,
+        "3": 2,
+        "4": 2,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/indian-history.json"
+      ],
+      "hash": "47dddf659be1",
+      "newest": "2026-12-06"
     },
     "science-space": {
-      "count": 0,
+      "count": 10,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 3,
+        "3": 2,
+        "4": 2,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/science-space.json"
+      ],
+      "hash": "3c496f71cd0c",
+      "newest": "2026-12-06"
     },
     "indian-brands": {
-      "count": 0,
+      "count": 10,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/indian-brands.json"
+      ],
+      "hash": "86eeb6866007",
+      "newest": "2026-12-06"
     },
     "world-geography": {
-      "count": 0,
+      "count": 8,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 2,
+        "3": 1,
+        "4": 2,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/world-geography.json"
+      ],
+      "hash": "f9b1c0f87b0b",
+      "newest": "2026-12-06"
     },
     "tennis": {
       "count": 10,
@@ -635,17 +657,19 @@
       "newest": null
     },
     "space-isro": {
-      "count": 0,
+      "count": 7,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 1,
+        "2": 2,
+        "3": 2,
+        "4": 1,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/space-isro.json"
+      ],
+      "hash": "b413da0a62a1",
+      "newest": "2026-12-06"
     },
     "languages-words": {
       "count": 0,

@@ -4,7 +4,7 @@ import { mkdtemp, mkdir, copyFile, readFile, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { precheck, judge, checksum, leaks, answersMatch, hostOf, normText } from '../tools/lib/checks.mjs';
-import { readJournal, ingestRun, spreadTiers, seedHistory, pickSeeds, sameQuestion } from '../tools/lib/runs.mjs';
+import { readJournal, ingestRun, spreadTiers, seedHistory, pickSeeds, sameQuestion, nearDuplicate } from '../tools/lib/runs.mjs';
 import { quoteIn, htmlToText } from '../tools/quotes.mjs';
 import { passages, outline } from '../tools/snip.mjs';
 import { fameLevel, yearlyViews, tooEasy } from '../tools/fame.mjs';
@@ -247,3 +247,11 @@ test('precheck: a quote that names the answer sources it, even when filed under 
   const unnamed = Object.assign({}, base, { facts: noA.map((f) => Object.assign({}, f, { quote: 'A test quote that names nothing in particular.' })) });
   assert.ok(precheck(unnamed, ctx()).some((p) => /no source for the answer/.test(p.text)));
 });
+
+test('merge holds back a question that repeats one in another topic', () => {
+  const live = [{ cat: 'topic-a', q: 'What was the name of the first test satellite, launched in 1975?', a: 'Alpha Sat' }];
+  assert.ok(nearDuplicate({ cat: 'topic-b', q: 'What was the name of the first test satellite, launched on a borrowed rocket in 1975?', a: 'Alpha Sat' }, live));
+  assert.ok(!nearDuplicate({ cat: 'topic-b', q: 'Which test scientist gave the first test satellite its name?', a: 'Alpha Sat' }, live), 'a different question with the same answer is fine');
+  assert.ok(!nearDuplicate({ cat: 'topic-a', q: 'What was the name of the first test satellite, launched in 1975?', a: 'Alpha Sat' }, live), 'the same topic is handled by the exact check');
+});
+

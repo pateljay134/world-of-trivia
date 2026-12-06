@@ -275,6 +275,22 @@ export function sameQuestion(rec) {
   return String(rec.q || '').normalize('NFC').toLowerCase().replace(/\s+/g, ' ').trim() + '|' + normText(rec.a);
 }
 
+// True when a question repeats one already in the bank under another topic: the same answer, and at least half of
+// the words of the two questions shared. The game never shows both in one game, but a regular player would meet the
+// same question twice under different topics.
+export function nearDuplicate(rec, others) {
+  const words = (s) => new Set(normText(s).split(' ').filter((w) => w.length > 2));
+  const mine = words(rec.q);
+  const ans = normText(rec.a);
+  return others.some((o) => {
+    if (o.cat === rec.cat || normText(o.a) !== ans) return false;
+    const theirs = words(o.q);
+    let shared = 0;
+    for (const w of mine) if (theirs.has(w)) shared += 1;
+    return shared / Math.max(1, mine.size + theirs.size - shared) >= 0.5;
+  });
+}
+
 // Moves verified records into bank/, writes the run report and the run log row.
 export async function mergeRun({ root, runId, today }) {
   const dir = rawDir(root, runId);
@@ -285,6 +301,10 @@ export async function mergeRun({ root, runId, today }) {
   const banks = {};
   const added = [];
   const quoteFailures = [];
+  const nearDuplicates = [];
+  // Every question already in the bank, in any topic, for the cross-topic duplicate check.
+  const everyone = [];
+  for (const cat of categories) everyone.push(...(await loadBankFile(root, cat)).questions);
   for (const rec of records) {
     if (rec.verify.status !== 'verified') {
       quoteFailures.push(rec);
@@ -295,6 +315,10 @@ export async function mergeRun({ root, runId, today }) {
     const bank = banks[cat.id];
     const known = new Set(bank.questions.map(sameQuestion));
     if (known.has(sameQuestion(rec))) continue;
+    if (nearDuplicate(rec, everyone.concat(added))) {
+      nearDuplicates.push(rec);
+      continue;
+    }
     const id = `${cat.code}-${String(bank.next).padStart(4, '0')}`;
     bank.next += 1;
     const question = Object.assign({ id }, rec, { added: today, batch: runId });
@@ -350,7 +374,7 @@ export async function mergeRun({ root, runId, today }) {
   const existing = await readFile(log, 'utf8').catch(() => '');
   await writeFile(log, (existing || header) +
     `| ${runId} | ${today} | ${topics} | ${totals.written} | ${totals.accepted} | ${totals.repaired} | ${totals.rejected} | ${totals.caught} of ${totals.planted} | [report](${runId}/report.md) |\n`);
-  return { added: added.length, quoteFailures: quoteFailures.length, totals };
+  return { added: added.length, quoteFailures: quoteFailures.length, nearDuplicates: nearDuplicates.map((r) => `${r.cat}: ${r.q}`), totals };
 }
 
 export { UA };

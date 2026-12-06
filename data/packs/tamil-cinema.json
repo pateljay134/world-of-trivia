@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "cat": "tamil-cinema",
+  "count": 9,
+  "questions": [
+    {
+      "id": "tam-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Who plays the retired jailer 'Tiger' Muthuvel Pandian in the Tamil film Jailer and its sequel, Jailer 2?",
+      "a": "Rajinikanth",
+      "alt": [
+        "Rajnikanth",
+        "Rajini",
+        "Rajni",
+        "Shivaji Rao Gaikwad"
+      ],
+      "hint": "His other hits include Muthu and Padayappa.",
+      "note": "Nelson Dilipkumar wrote and directed both films, and Anirudh Ravichander composed their music.",
+      "subjects": [
+        "wd:Q60068",
+        "wd:Q113625011",
+        "wd:Q133255153"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Jailer_(2023_Tamil_film)"
+    },
+    {
+      "id": "tam-0002",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which composer made his film debut scoring the 1992 Tamil film Roja?",
+      "a": "A. R. Rahman",
+      "alt": [
+        "AR Rahman",
+        "A.R. Rahman",
+        "Rahman",
+        "ARR",
+        "Allah Rakha Rahman"
+      ],
+      "hint": "He wrote the music for Slumdog Millionaire, including the song 'Jai Ho'.",
+      "note": "Roja's soundtrack, led by 'Chinna Chinna Aasai', was a success in Tamil and in its dubbed versions.",
+      "subjects": [
+        "wd:Q108560",
+        "wd:Q2739153"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Roja_(film)"
+    },
+    {
+      "id": "tam-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "Mani Ratnam's two-part epic follows the Chola prince who would become Rajaraja I. What title do both films share?",
+      "a": "Ponniyin Selvan",
+      "alt": [
+        "Ponniyin Selvan: I",
+        "Ponniyin Selvan: II",
+        "PS-1",
+        "PS-2",
+        "PS1",
+        "PS2",
+        "Ponniyin Selvan Part 1",
+        "Ponniyin Selvan Part 2"
+      ],
+      "hint": "Aishwarya Rai Bachchan and Trisha Krishnan are part of its ensemble cast.",
+      "note": "Planned as a single film, it was split into two parts made together; Ravi Mohan plays the title character.",
+      "subjects": [
+        "wd:Q108940413",
+        "wd:Q117810920"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Ponniyin_Selvan:_I"
+    },
+    {
+      "id": "tam-0004",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which director of Kaithi and Vikram made his debut as a leading man in the Tamil film DC?",
+      "a": "Lokesh Kanagaraj",
+      "alt": [
+        "Lokesh",
+        "Lokesh Kanagraj"
+      ],
+      "hint": "He also directed Master and Leo.",
+      "note": "Kaithi launched his shared 'Lokesh Cinematic Universe'; DC itself was directed by Arun Matheswaran.",
+      "subjects": [
+        "wd:Q63150092",
+        "wd:Q140836374"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/DC_(film)"
+    },
+    {
+      "id": "tam-0005",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Sudha Kongara film stars Suriya as a former Air Force officer set on launching a low-cost airline?",
+      "a": "Soorarai Pottru",
+      "alt": [
+        "Soorarai Potru",
+        "Surarai Pottru",
+        "Sorarai Pottru"
+      ],
+      "hint": "Akshay Kumar starred in its Hindi remake, Sarfira.",
+      "note": "Inspired by airline founder G. R. Gopinath, it premiered on Amazon Prime Video and won the National Film Award for Best Feature Film.",
+      "subjects": [
+        "wd:Q63135778",
+        "wd:Q3345518"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Soorarai_Pottru"
+    },
+    {
+      "id": "tam-0006",
+      "tier": 3,
+      "format": "plot",
+      "q": "A reserved Chennai barber walks into a police station to report that his family's treasured dustbin has been stolen, and offers the officers a huge bribe to find it. They soon realise he is really after something else. Name this Tamil thriller.",
+      "a": "Maharaja",
+      "alt": [
+        "Maharaja (2024 film)",
+        "Maharaaja"
+      ],
+      "hint": "Vijay Sethupathi plays the barber, and Anurag Kashyap is also in the cast.",
+      "note": "Nithilan Saminathan directed it, and in November 2024 it was released in China.",
+      "subjects": [
+        "wd:Q126595889"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Maharaja_(2024_film)"
+    },
+    {
+      "id": "tam-0007",
+      "tier": 4,
+      "format": "plot",
+      "q": "Fleeing an economic crisis in Sri Lanka, a Tamil couple and their sons slip into India. In Chennai they pose as Malayalis and rent a floor of a police inspector's house. Name this 2025 Tamil comedy drama.",
+      "a": "Tourist Family",
+      "alt": [],
+      "hint": "M. Sasikumar and Simran lead the cast.",
+      "note": "Abishan Jeevinth wrote and directed it, and Sean Roldan composed the music.",
+      "subjects": [
+        "wd:Q133816460"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Tourist_Family"
+    },
+    {
+      "id": "tam-0008",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Tamil action comedy starring Vishal, meant for Pongal 2013, finally reached cinemas at Pongal 2025?",
+      "a": "Madha Gaja Raja",
+      "alt": [
+        "Mada Gaja Raja",
+        "Madhagajaraja",
+        "MGR"
+      ],
+      "hint": "Sundar C directed it, and Santhanam co-stars.",
+      "note": "Legal and financial troubles held it up for 12 years; Vijay Antony composed the music.",
+      "subjects": [
+        "wd:Q6727219",
+        "wd:Q3534989"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Madha_Gaja_Raja"
+    },
+    {
+      "id": "tam-0009",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which Tamil film by Ameer, set in a village near Madurai, earned Priyamani the National Film Award for Best Actress?",
+      "a": "Paruthiveeran",
+      "alt": [
+        "Paruthi Veeran"
+      ],
+      "hint": "Karthi plays the title role.",
+      "note": "Released in 2007, it was Karthi's first lead role; Yuvan Shankar Raja composed the music.",
+      "subjects": [
+        "wd:Q3429450",
+        "wd:Q3519936"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Paruthiveeran"
+    }
+  ]
+}

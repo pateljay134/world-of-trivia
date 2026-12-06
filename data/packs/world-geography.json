@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "cat": "world-geography",
+  "count": 8,
+  "questions": [
+    {
+      "id": "wgo-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Name the capital of Bangladesh, a city that lies on the Ganges Delta.",
+      "a": "Dhaka",
+      "alt": [
+        "Dacca"
+      ],
+      "hint": "It stands on the eastern bank of the Buriganga River.",
+      "note": "Its older English spelling was Dacca.",
+      "subjects": [
+        "wd:Q1354",
+        "wd:Q902"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://www.bbc.co.uk/news/world-south-asia-12650940"
+    },
+    {
+      "id": "wgo-0002",
+      "tier": 1,
+      "format": "qa",
+      "q": "In 1972, as it became a republic, the country took the name Sri Lanka. What had it been called?",
+      "a": "Ceylon",
+      "alt": [
+        "Dominion of Ceylon"
+      ],
+      "hint": "The island's tea is sold under this brand name.",
+      "note": "It gained independence from Britain as the Dominion of Ceylon in 1948.",
+      "subjects": [
+        "wd:Q854",
+        "wd:Q2670092"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.bbc.co.uk/news/world-south-asia-12004081"
+    },
+    {
+      "id": "wgo-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which country's national flag is shaped like two red pennants, one stacked on top of the other?",
+      "a": "Nepal",
+      "alt": [],
+      "hint": "Mount Everest's summit lies on its border with China.",
+      "note": "It is the world's only non-rectangular national flag, and its red stands for the rhododendron, the national flower.",
+      "subjects": [
+        "wd:Q159741",
+        "wd:Q837"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://theworld.org/stories/2015/06/03/funny-shape-nepals-flag"
+    },
+    {
+      "id": "wgo-0004",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which country spans five geographical time zones yet officially uses just one time zone nationwide?",
+      "a": "China",
+      "alt": [
+        "People's Republic of China"
+      ],
+      "hint": "Its single official time is named after its capital city.",
+      "note": "That time is called Beijing Time, and China is the largest country to officially keep a single time zone.",
+      "subjects": [
+        "wd:Q187189",
+        "wd:Q148"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Time_in_China"
+    },
+    {
+      "id": "wgo-0005",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Indonesian island, lying just east of Java, has a Hindu-majority population?",
+      "a": "Bali",
+      "alt": [],
+      "hint": "Its provincial capital is Denpasar.",
+      "note": "Bali teems with temples, and the upland town of Ubud is seen as its cultural centre.",
+      "subjects": [
+        "wd:Q3125978",
+        "wd:Q4850935"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Bali"
+    },
+    {
+      "id": "wgo-0006",
+      "tier": 4,
+      "format": "qa",
+      "q": "Taumata Hill's full name runs to 85 characters, making it one of the world's longest place names. Which country is it in?",
+      "a": "New Zealand",
+      "alt": [
+        "Aotearoa",
+        "NZ"
+      ],
+      "hint": "The hill's name comes from the Māori language.",
+      "note": "Roughly translated, the name describes the summit where Tamatea, 'the land-swallower', played his flute to his loved one.",
+      "subjects": [
+        "wd:Q791",
+        "wd:Q664"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu"
+    },
+    {
+      "id": "wgo-0007",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which former royal capital of Thailand takes its name from Ayodhya, the city of Rama in the Ramayana?",
+      "a": "Phra Nakhon Si Ayutthaya",
+      "alt": [
+        "Ayutthaya",
+        "Ayudhya",
+        "Ayuthaya"
+      ],
+      "hint": "Its old city sits on a river island north of Bangkok.",
+      "note": "It was the capital of the Ayutthaya Kingdom and the second Siamese capital, after Sukhothai.",
+      "subjects": [
+        "wd:Q203370",
+        "wd:Q186040"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Phra_Nakhon_Si_Ayutthaya_(city)"
+    },
+    {
+      "id": "wgo-0008",
+      "tier": 5,
+      "format": "qa",
+      "q": "What name do the people of Bhutan use for their national language, written in the Tibetan script?",
+      "a": "Dzongkha",
+      "alt": [],
+      "hint": "Its name means 'the language of the fortress'.",
+      "note": "It is partly intelligible with Sikkimese, one of the official languages of the Indian state of Sikkim.",
+      "subjects": [
+        "wd:Q33081",
+        "wd:Q917"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://www.bbc.co.uk/news/world-south-asia-12480707"
+    }
+  ]
+}

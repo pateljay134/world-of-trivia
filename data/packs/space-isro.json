@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "cat": "space-isro",
+  "count": 7,
+  "questions": [
+    {
+      "id": "isr-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "In 2023, which ISRO mission made India the first country to soft-land in the Moon's south polar region?",
+      "a": "Chandrayaan-3",
+      "alt": [
+        "Chandrayaan 3",
+        "Chandrayan-3",
+        "Chandrayaan III"
+      ],
+      "hint": "Its lander was named Vikram and its rover Pragyan.",
+      "note": "The landing also made India the fourth country to soft-land on the Moon, after the US, the former Soviet Union and China.",
+      "subjects": [
+        "wd:Q65049774"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.bbc.co.uk/news/world-asia-india-66594520"
+    },
+    {
+      "id": "isr-0002",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which ISRO observatory, launched in September 2023, is India's first space mission devoted to the Sun?",
+      "a": "Aditya-L1",
+      "alt": [
+        "Aditya L1",
+        "Aditya"
+      ],
+      "hint": "Its name comes from a Sanskrit word for the Sun.",
+      "note": "In January 2024 it entered a halo orbit about 1.5 million km from Earth, where it can watch the Sun without eclipses.",
+      "subjects": [
+        "wd:Q2824476"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Aditya-L1"
+    },
+    {
+      "id": "isr-0003",
+      "tier": 3,
+      "format": "qa",
+      "q": "In 2025, which Indian Air Force test pilot became the first Indian to set foot on the International Space Station?",
+      "a": "Shubhanshu Shukla",
+      "alt": [
+        "Group Captain Shubhanshu Shukla",
+        "Shubanshu Shukla"
+      ],
+      "hint": "Born in Lucknow, he piloted the private Axiom Mission 4.",
+      "note": "In February 2024 he was named one of four Air Force pilots shortlisted for India's first crewed Gaganyaan flight.",
+      "subjects": [
+        "wd:Q124670652",
+        "wd:Q115651863"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.bbc.co.uk/news/articles/crenw0nyqnqo"
+    },
+    {
+      "id": "isr-0004",
+      "tier": 3,
+      "format": "qa",
+      "q": "In February 2017, ISRO set a world record by launching how many satellites on a single rocket?",
+      "a": "104",
+      "alt": [
+        "One hundred and four",
+        "104 satellites"
+      ],
+      "hint": "The previous record, set by a Russian rocket in 2014, was 37 satellites.",
+      "note": "The rocket was PSLV-C37. ISRO's own previous best was 20 satellites, on PSLV-C34 in June 2016.",
+      "subjects": [
+        "wd:Q28770315",
+        "wd:Q24729033"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/PSLV-C37"
+    },
+    {
+      "id": "isr-0005",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which ISRO communication satellite, launched in 1981, was placed on a bullock cart for antenna tests?",
+      "a": "APPLE",
+      "alt": [
+        "Ariane Passenger Payload Experiment",
+        "Ariane Passenger PayLoad Experiment",
+        "Apple"
+      ],
+      "hint": "It lifted off from Kourou in French Guiana on a European rocket.",
+      "note": "It was ISRO's first experimental communication satellite. The bullock cart gave the antenna tests a non-magnetic setting.",
+      "subjects": [
+        "wd:Q2248280"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Ariane_Passenger_Payload_Experiment"
+    },
+    {
+      "id": "isr-0006",
+      "tier": 4,
+      "format": "qa",
+      "q": "India's first rocket launch, in November 1963, took place from which coastal area of Thiruvananthapuram?",
+      "a": "Thumba",
+      "alt": [
+        "Thumba Equatorial Rocket Launching Station",
+        "TERLS"
+      ],
+      "hint": "The site was picked because it lies very close to Earth's magnetic equator.",
+      "note": "The rocket was an American-built two-stage Nike Apache. At the time, Thumba was a sleepy fishing village.",
+      "subjects": [
+        "wd:Q7798824",
+        "wd:Q1522917"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Thumba_Equatorial_Rocket_Launching_Station"
+    },
+    {
+      "id": "isr-0007",
+      "tier": 2,
+      "format": "qa",
+      "q": "In September 2014, which ISRO probe reached the Red Planet on India's very first attempt?",
+      "a": "Mars Orbiter Mission",
+      "alt": [
+        "Mangalyaan",
+        "MOM",
+        "Mangalyan"
+      ],
+      "hint": "A 2019 film starring Akshay Kumar and Vidya Balan dramatised the story of the scientists behind it.",
+      "note": "Popularly called Mangalyaan, it made ISRO the fourth space agency to reach Mars orbit.",
+      "subjects": [
+        "wd:Q2156739"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.isro.gov.in/MarsOrbiterMissionSpacecraft.html"
+    }
+  ]
+}

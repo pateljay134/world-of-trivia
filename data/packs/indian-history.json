@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "cat": "indian-history",
+  "count": 10,
+  "questions": [
+    {
+      "id": "his-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "In 1930, Mahatma Gandhi led a march to the coastal village of Dandi to protest a British tax on what?",
+      "a": "Salt",
+      "alt": [
+        "Salt tax",
+        "Namak"
+      ],
+      "hint": "A British law gave the government a monopoly on making and selling it.",
+      "note": "Also called the Dandi March, it began at Sabarmati Ashram and launched the Civil Disobedience Movement.",
+      "subjects": [
+        "wd:Q239344",
+        "wd:Q1001"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Salt_March"
+    },
+    {
+      "id": "his-0002",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Mughal emperor commissioned the Taj Mahal in Agra?",
+      "a": "Shah Jahan",
+      "alt": [
+        "Shahjahan",
+        "Shah Jehan",
+        "Khurram"
+      ],
+      "hint": "He also commissioned the Red Fort in Delhi.",
+      "note": "It holds the tomb of his wife Mumtaz Mahal, and his own tomb too.",
+      "subjects": [
+        "wd:Q9141",
+        "wd:Q83672"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Taj_Mahal"
+    },
+    {
+      "id": "his-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "Rabindranath Tagore renounced his British knighthood in protest at which massacre in Punjab in 1919?",
+      "a": "Jallianwala Bagh massacre",
+      "alt": [
+        "Jallianwala Bagh",
+        "Amritsar massacre",
+        "Jallianwalla Bagh massacre"
+      ],
+      "hint": "It happened during the Baisakhi fair, near the Golden Temple.",
+      "note": "Tagore addressed his letter giving up the knighthood to the Viceroy, Lord Chelmsford.",
+      "subjects": [
+        "wd:Q208855",
+        "wd:Q7241"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre"
+    },
+    {
+      "id": "his-0004",
+      "tier": 2,
+      "format": "qa",
+      "q": "The Chinese pilgrim Xuanzang studied at which famed Buddhist university in present-day Bihar?",
+      "a": "Nalanda mahavihara",
+      "alt": [
+        "Nalanda",
+        "Nalanda University",
+        "Nalanda Mahavihara"
+      ],
+      "hint": "It stood near the town now called Rajgir.",
+      "note": "There Xuanzang studied logic, grammar and Sanskrit under the monk Śīlabhadra.",
+      "subjects": [
+        "wd:Q216243",
+        "wd:Q42063"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Xuanzang"
+    },
+    {
+      "id": "his-0005",
+      "tier": 3,
+      "format": "qa",
+      "q": "Bihar's name is believed to come from a Sanskrit and Pali word for what kind of Buddhist building?",
+      "a": "Monastery (vihara)",
+      "alt": [
+        "Vihara",
+        "Monastery",
+        "Buddhist monastery",
+        "Vihar",
+        "Monasteries"
+      ],
+      "hint": "It began as a shelter for monks during the rains.",
+      "note": "The area had many Buddhist monasteries; medieval Persian and Turkic writers used the name Bihar for it.",
+      "subjects": [
+        "wd:Q1165",
+        "wd:Q844619"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Bihar"
+    },
+    {
+      "id": "his-0006",
+      "tier": 3,
+      "format": "qa",
+      "q": "Who became the first Viceroy of India when the British Crown took over from the East India Company?",
+      "a": "Charles Canning, 1st Earl Canning",
+      "alt": [
+        "Lord Canning",
+        "Charles Canning",
+        "Earl Canning",
+        "Viscount Canning",
+        "Canning"
+      ],
+      "hint": "He was nicknamed 'Clemency'.",
+      "note": "His wife Charlotte, an artist and botanist, collected plants and drew scenery on her travels across India.",
+      "subjects": [
+        "wd:Q335786"
+      ],
+      "added": "2026-12-06",
+      "src": "https://frontline.thehindu.com/other/travel/diary-singapore-a-unique-balance-heterogeneous-multicultural-society-internalised-idea-of-progress/article66493485.ece"
+    },
+    {
+      "id": "his-0007",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which 1565 battle led to the collapse of the Vijayanagara Empire?",
+      "a": "Battle of Talikota",
+      "alt": [
+        "Talikota",
+        "Battle of Rakshasi-Tangadi",
+        "Rakshasi-Tangadi",
+        "Battle of Rakkasa-Tangadi"
+      ],
+      "hint": "The empire fought an alliance of the Deccan sultanates.",
+      "note": "It is also called the Battle of Rakshasi-Tangadi; the remains of the empire's capital stand at Hampi.",
+      "subjects": [
+        "wd:Q1362188",
+        "wd:Q167639"
+      ],
+      "added": "2026-12-06",
+      "src": "https://whc.unesco.org/en/list/241"
+    },
+    {
+      "id": "his-0008",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which pair of brothers became the real power in the Mughal Empire after Aurangzeb, seating and unseating emperors?",
+      "a": "Sayyid brothers",
+      "alt": [
+        "Syed brothers",
+        "Sayyids of Barha",
+        "Barha brothers"
+      ],
+      "hint": "They helped Farrukhsiyar take the throne, then reduced him to a figurehead.",
+      "note": "Their later puppet, Shah Jahan II, lived as their prisoner with no independence even in his private life.",
+      "subjects": [
+        "wd:Q7429370"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Sayyid_brothers"
+    },
+    {
+      "id": "his-0009",
+      "tier": 4,
+      "format": "qa",
+      "q": "What was the name of India's first printed newspaper, launched in Calcutta in 1780?",
+      "a": "Hicky's Bengal Gazette",
+      "alt": [
+        "Bengal Gazette",
+        "Hicky's Gazette",
+        "Original Calcutta General Advertiser",
+        "Calcutta General Advertiser"
+      ],
+      "hint": "It was an English-language weekly named after its Irish founder.",
+      "note": "It was strongly critical of Governor-General Warren Hastings, and the East India Company later seized its printing press.",
+      "subjects": [
+        "wd:Q3631135",
+        "wd:Q4320318"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Hicky%27s_Bengal_Gazette"
+    },
+    {
+      "id": "his-0010",
+      "tier": 2,
+      "format": "qa",
+      "q": "Raja Man Singh I, who served in Emperor Akbar's army, began building which hilltop fort near Jaipur?",
+      "a": "Amber Fort",
+      "alt": [
+        "Amer Fort",
+        "Amer Palace",
+        "Amber Palace"
+      ],
+      "hint": "It overlooks Maota Lake.",
+      "note": "It is one of the Hill Forts of Rajasthan, a UNESCO World Heritage Site.",
+      "subjects": [
+        "wd:Q456817",
+        "wd:Q3630505"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Amber_Fort"
+    }
+  ]
+}

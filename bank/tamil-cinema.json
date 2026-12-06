@@ -1,0 +1,989 @@
+{
+  "category": "tamil-cinema",
+  "next": 10,
+  "questions": [
+    {
+      "id": "tam-0001",
+      "cat": "tamil-cinema",
+      "tier": 1,
+      "format": "qa",
+      "q": "Who plays the retired jailer 'Tiger' Muthuvel Pandian in the Tamil film Jailer and its sequel, Jailer 2?",
+      "a": "Rajinikanth",
+      "alt": [
+        "Rajnikanth",
+        "Rajini",
+        "Rajni",
+        "Shivaji Rao Gaikwad"
+      ],
+      "options": [],
+      "hint": "His other hits include Muthu and Padayappa.",
+      "note": "Nelson Dilipkumar wrote and directed both films, and Anirudh Ravichander composed their music.",
+      "subjects": [
+        "wd:Q60068",
+        "wd:Q113625011",
+        "wd:Q133255153"
+      ],
+      "angle": "lead actor",
+      "industry": "ta",
+      "time": {
+        "kind": "stable",
+        "why": "Who starred in two released films does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Jailer is a Tamil-language film written and directed by Nelson Dilipkumar.",
+          "url": "https://en.wikipedia.org/wiki/Jailer_(2023_Tamil_film)",
+          "rev": 1388006347,
+          "quote": "Jailer is a 2023 Indian Tamil-language action comedy film written and directed by Nelson Dilipkumar."
+        },
+        {
+          "field": "a",
+          "claim": "Rajinikanth plays the retired jailer in Jailer.",
+          "url": "https://en.wikipedia.org/wiki/Jailer_(2023_Tamil_film)",
+          "rev": 1388006347,
+          "quote": "the film stars Rajinikanth as a retired jailer who sets out to apprehend an eccentric idol smuggler threatening his family."
+        },
+        {
+          "field": "q",
+          "claim": "The hero is called \"Tiger\" Muthuvel Pandian.",
+          "url": "https://en.wikipedia.org/wiki/Jailer_(2023_Tamil_film)",
+          "rev": 1388006347,
+          "quote": "The narrative then shifts to \"Tiger\" Muthuvel Pandian, who lives in Tamil Nadu with his family."
+        },
+        {
+          "field": "a",
+          "claim": "Muthuvel Pandian is Rajinikanth's character.",
+          "url": "https://en.wikipedia.org/wiki/Jailer_(2023_Tamil_film)",
+          "rev": 1388006347,
+          "quote": "the makers released a teaser that introduced Rajinikanth's character Muthuvel Pandian."
+        },
+        {
+          "field": "q",
+          "claim": "Jailer 2 is the sequel, with Rajinikanth reprising his role.",
+          "url": "https://en.wikipedia.org/wiki/Jailer_2",
+          "rev": 1389370434,
+          "quote": "A sequel to Jailer (2023), the film stars Rajinikanth, Ramya Krishnan, Yogi Babu, Mirnaa and Rithvik reprising their roles from the predecessor"
+        },
+        {
+          "field": "q",
+          "claim": "In Jailer 2 the hero is still the retired jailer Muthuvel Pandian.",
+          "url": "https://en.wikipedia.org/wiki/Jailer_2",
+          "rev": 1389370434,
+          "quote": "retired jailer Muthuvel Pandian lives a secluded life"
+        },
+        {
+          "field": "hint",
+          "claim": "Muthu and Padayappa are among Rajinikanth's other successes.",
+          "url": "https://en.wikipedia.org/wiki/Rajinikanth",
+          "rev": 1388963656,
+          "quote": "His other successes include P. Vasu's Mannan (1992), Uzhaippali (1993) and K. S. Ravikumar's Muthu (1995) and Padayappa (1999)"
+        },
+        {
+          "field": "note",
+          "claim": "Nelson Dilipkumar wrote and directed Jailer.",
+          "url": "https://en.wikipedia.org/wiki/Jailer_(2023_Tamil_film)",
+          "rev": 1388006347,
+          "quote": "written and directed by Nelson Dilipkumar"
+        },
+        {
+          "field": "note",
+          "claim": "Nelson Dilipkumar wrote and directed Jailer 2.",
+          "url": "https://en.wikipedia.org/wiki/Jailer_2",
+          "rev": 1389370434,
+          "quote": "Jailer 2 is a 2026 Indian Tamil-language action comedy film written and directed by Nelson Dilipkumar."
+        },
+        {
+          "field": "note",
+          "claim": "Anirudh Ravichander composed the music of Jailer.",
+          "url": "https://en.wikipedia.org/wiki/Jailer_(2023_Tamil_film)",
+          "rev": 1388006347,
+          "quote": "The music is composed by Anirudh Ravichander"
+        },
+        {
+          "field": "note",
+          "claim": "Anirudh Ravichander composed the music of Jailer 2.",
+          "url": "https://en.wikipedia.org/wiki/Jailer_2",
+          "rev": 1389370434,
+          "quote": "The film has music composed by Anirudh Ravichander"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "655f695a26c371d6"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "tam-0002",
+      "cat": "tamil-cinema",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which composer made his film debut scoring the 1992 Tamil film Roja?",
+      "a": "A. R. Rahman",
+      "alt": [
+        "AR Rahman",
+        "A.R. Rahman",
+        "Rahman",
+        "ARR",
+        "Allah Rakha Rahman"
+      ],
+      "options": [],
+      "hint": "He wrote the music for Slumdog Millionaire, including the song 'Jai Ho'.",
+      "note": "Roja's soundtrack, led by 'Chinna Chinna Aasai', was a success in Tamil and in its dubbed versions.",
+      "subjects": [
+        "wd:Q108560",
+        "wd:Q2739153"
+      ],
+      "angle": "composer debut",
+      "industry": "ta",
+      "time": {
+        "kind": "stable",
+        "why": "A debut in a 1992 film is a fixed past fact."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Roja is a 1992 Tamil-language film.",
+          "url": "https://en.wikipedia.org/wiki/Roja_(film)",
+          "rev": 1388108598,
+          "quote": "Roja is a 1992 Indian Tamil-language romantic thriller film directed and co-written by Mani Ratnam."
+        },
+        {
+          "field": "q",
+          "claim": "Roja opened in Indian cinemas on 15 August 1992, so the Wikipedia year and the theatrical year agree.",
+          "url": "https://en.wikipedia.org/wiki/Roja_(film)",
+          "rev": 1388108598,
+          "quote": "The film released on 15 August 1992, India's independence day, to positive reviews"
+        },
+        {
+          "field": "q",
+          "claim": "The Hindu: Roja released in Madras cinemas in August 1992, with music by A. R. Rahman.",
+          "url": "https://www.thehindu.com/entertainment/movies/greener-than-the-greenest-grass/article19523450.ece",
+          "quote": "It was just another weekday in August in just another theatre of Madras in 1992. Roja , Mani Ratnam’s first collaboration with A.R. Rahman, had released to packed houses."
+        },
+        {
+          "field": "a",
+          "claim": "Roja's music was A. R. Rahman's debut.",
+          "url": "https://en.wikipedia.org/wiki/Roja_(film)",
+          "rev": 1388108598,
+          "quote": "music by A. R. Rahman in his debut"
+        },
+        {
+          "field": "a",
+          "claim": "The Hindu: a singer on the album was told Roja would be Rahman's debut.",
+          "url": "https://www.thehindu.com/entertainment/music/revisiting-roja-25-years-later/article62045225.ece",
+          "quote": "He told me the song was for Mani Ratnam’s new film, and that it was going to be Rahman’s debut."
+        },
+        {
+          "field": "hint",
+          "claim": "Rahman scored Slumdog Millionaire, including the song Jai Ho.",
+          "url": "https://en.wikipedia.org/wiki/A._R._Rahman",
+          "rev": 1389092008,
+          "quote": "His music for Slumdog Millionaire (2008) earned him Best Original Score and Best Original Song (for Jai Ho) at the 81st Academy Awards."
+        },
+        {
+          "field": "note",
+          "claim": "Roja's score, led by Chinna Chinna Aasai, succeeded in its original and dubbed versions.",
+          "url": "https://en.wikipedia.org/wiki/A._R._Rahman",
+          "rev": 1389092008,
+          "quote": "The films' score was critically and commercially successful in its original and dubbed versions, led by the innovative theme \"Chinna Chinna Aasai\"."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "7780f629221cf235"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "tam-0003",
+      "cat": "tamil-cinema",
+      "tier": 2,
+      "format": "qa",
+      "q": "Mani Ratnam's two-part epic follows the Chola prince who would become Rajaraja I. What title do both films share?",
+      "a": "Ponniyin Selvan",
+      "alt": [
+        "Ponniyin Selvan: I",
+        "Ponniyin Selvan: II",
+        "PS-1",
+        "PS-2",
+        "PS1",
+        "PS2",
+        "Ponniyin Selvan Part 1",
+        "Ponniyin Selvan Part 2"
+      ],
+      "options": [],
+      "hint": "Aishwarya Rai Bachchan and Trisha Krishnan are part of its ensemble cast.",
+      "note": "Planned as a single film, it was split into two parts made together; Ravi Mohan plays the title character.",
+      "subjects": [
+        "wd:Q108940413",
+        "wd:Q117810920"
+      ],
+      "angle": "title",
+      "industry": "ta",
+      "time": {
+        "kind": "stable",
+        "why": "The title, director and subject of released films do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Ponniyin Selvan: I is a Tamil film directed by Mani Ratnam.",
+          "url": "https://en.wikipedia.org/wiki/Ponniyin_Selvan:_I",
+          "rev": 1388049417,
+          "quote": "Ponniyin Selvan: I (PS-1, transl. The Son of Ponni) is a 2022 Indian Tamil-language epic historical fiction action drama film directed by Mani Ratnam"
+        },
+        {
+          "field": "a",
+          "claim": "Ponniyin Selvan: II, the second part, is also directed by Mani Ratnam.",
+          "url": "https://en.wikipedia.org/wiki/Ponniyin_Selvan:_II",
+          "rev": 1388731029,
+          "quote": "Ponniyin Selvan: II (PS-2, transl. The Son of Ponni) is a 2023 Indian Tamil-language epic historical action drama film directed by Mani Ratnam"
+        },
+        {
+          "field": "q",
+          "claim": "The story follows the Chola prince Arulmozhi Varman, who became Rajaraja I.",
+          "url": "https://en.wikipedia.org/wiki/Ponniyin_Selvan:_I",
+          "rev": 1388049417,
+          "quote": "Ponniyin Selvan: I dramatises the early life of Chola prince Arulmozhi Varman, who would become the renowned emperor Rajaraja I (947–1014)."
+        },
+        {
+          "field": "q",
+          "claim": "Indian Express: the story is about Arulmozhi Varman, who became Rajaraja Chola I.",
+          "url": "https://indianexpress.com/article/entertainment/tamil/ponniyin-selvan-first-look-posters-vikram-aishwarya-rai-bachchan-trisha-karthi-7797815/",
+          "quote": "The five-volume novel Ponniyin Selvan narrates the story of Arulmozhi Varman, who eventually became Rajaraja Chola I."
+        },
+        {
+          "field": "q",
+          "claim": "The story was made as two films.",
+          "url": "https://en.wikipedia.org/wiki/Ponniyin_Selvan:_II",
+          "rev": 1388731029,
+          "quote": "Ponniyin Selvan was initially intended to be a single film, but was split into two parts that were produced concurrently."
+        },
+        {
+          "field": "q",
+          "claim": "Indian Express: Ponniyin Selvan was released in two parts.",
+          "url": "https://indianexpress.com/article/entertainment/tamil/ponniyin-selvan-first-look-posters-vikram-aishwarya-rai-bachchan-trisha-karthi-7797815/",
+          "quote": "Ponniyin Selvan will release in two parts."
+        },
+        {
+          "field": "q",
+          "claim": "Indian Express: Mani Ratnam directed it.",
+          "url": "https://indianexpress.com/article/entertainment/tamil/ponniyin-selvan-first-look-posters-vikram-aishwarya-rai-bachchan-trisha-karthi-7797815/",
+          "quote": "director Mani Ratnam has doubled down on his unique sense of visual style"
+        },
+        {
+          "field": "hint",
+          "claim": "Aishwarya Rai Bachchan and Trisha Krishnan are in the ensemble cast.",
+          "url": "https://en.wikipedia.org/wiki/Ponniyin_Selvan:_I",
+          "rev": 1388049417,
+          "quote": "The film stars an ensemble cast including Vikram, Aishwarya Rai Bachchan, Karthi, Ravi Mohan (as the title character), Trisha Krishnan"
+        },
+        {
+          "field": "note",
+          "claim": "Planned as one film, it was split into two parts produced at the same time.",
+          "url": "https://en.wikipedia.org/wiki/Ponniyin_Selvan:_II",
+          "rev": 1388731029,
+          "quote": "Ponniyin Selvan was initially intended to be a single film, but was split into two parts that were produced concurrently."
+        },
+        {
+          "field": "note",
+          "claim": "Ravi Mohan plays the title character.",
+          "url": "https://en.wikipedia.org/wiki/Ponniyin_Selvan:_I",
+          "rev": 1388049417,
+          "quote": "The film stars an ensemble cast including Vikram, Aishwarya Rai Bachchan, Karthi, Ravi Mohan (as the title character), Trisha Krishnan"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "7d4c79de3aee7b41"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "tam-0004",
+      "cat": "tamil-cinema",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which director of Kaithi and Vikram made his debut as a leading man in the Tamil film DC?",
+      "a": "Lokesh Kanagaraj",
+      "alt": [
+        "Lokesh",
+        "Lokesh Kanagraj"
+      ],
+      "options": [],
+      "hint": "He also directed Master and Leo.",
+      "note": "Kaithi launched his shared 'Lokesh Cinematic Universe'; DC itself was directed by Arun Matheswaran.",
+      "subjects": [
+        "wd:Q63150092",
+        "wd:Q140836374"
+      ],
+      "angle": "director turned actor",
+      "industry": "ta",
+      "time": {
+        "kind": "stable",
+        "why": "His acting debut in an already released film is a fixed past fact."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Lokesh Kanagaraj directed Kaithi, which established his shared film universe.",
+          "url": "https://en.wikipedia.org/wiki/Lokesh_Kanagaraj",
+          "rev": 1387445905,
+          "quote": "He made his directorial debut with Maanagaram (2017) and gained wider recognition with Kaithi (2019), which established the Lokesh Cinematic Universe."
+        },
+        {
+          "field": "q",
+          "claim": "He directed Vikram.",
+          "url": "https://en.wikipedia.org/wiki/Lokesh_Kanagaraj",
+          "rev": 1387445905,
+          "quote": "He subsequently directed Master (2021), Vikram (2022) and Leo (2023)."
+        },
+        {
+          "field": "q",
+          "claim": "DC is a Tamil-language film.",
+          "url": "https://en.wikipedia.org/wiki/DC_(film)",
+          "rev": 1388237391,
+          "quote": "DC is a 2026 Indian Tamil-language action thriller film directed by Arun Matheswaran and produced by Kalanithi Maran's Sun Pictures."
+        },
+        {
+          "field": "a",
+          "claim": "DC was Lokesh Kanagaraj's debut as a lead actor.",
+          "url": "https://en.wikipedia.org/wiki/DC_(film)",
+          "rev": 1388237391,
+          "quote": "The film stars Lokesh Kanagaraj (in his debut as a lead actor), Wamiqa Gabbi and Sanjana Krishnamoorthy"
+        },
+        {
+          "field": "a",
+          "claim": "Hindustan Times: DC is Lokesh Kanagaraj's debut as a hero.",
+          "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/dc-movie-review-lokesh-kanagaraj-might-debut-as-a-hero-but-anirudh-ravichander-steals-the-show-101786091591824.html",
+          "quote": "DC movie review: Lokesh Kanagaraj might debut as a hero, but Anirudh Ravichander steals the show"
+        },
+        {
+          "field": "a",
+          "claim": "Hindustan Times: he plays one of the leads in DC.",
+          "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/dc-movie-review-lokesh-kanagaraj-might-debut-as-a-hero-but-anirudh-ravichander-steals-the-show-101786091591824.html",
+          "quote": "Lokesh Kanagaraj and Wamiqa Gabbi play the leads in this action film."
+        },
+        {
+          "field": "a",
+          "claim": "DC was his full-fledged acting debut after cameos.",
+          "url": "https://en.wikipedia.org/wiki/Lokesh_Kanagaraj",
+          "rev": 1387445905,
+          "quote": "Lokesh made his full-fledged acting debut with the Tamil film DC (2026)."
+        },
+        {
+          "field": "hint",
+          "claim": "He also directed Master and Leo.",
+          "url": "https://en.wikipedia.org/wiki/Lokesh_Kanagaraj",
+          "rev": 1387445905,
+          "quote": "He subsequently directed Master (2021), Vikram (2022) and Leo (2023)."
+        },
+        {
+          "field": "note",
+          "claim": "Kaithi established the Lokesh Cinematic Universe.",
+          "url": "https://en.wikipedia.org/wiki/Lokesh_Kanagaraj",
+          "rev": 1387445905,
+          "quote": "He made his directorial debut with Maanagaram (2017) and gained wider recognition with Kaithi (2019), which established the Lokesh Cinematic Universe."
+        },
+        {
+          "field": "note",
+          "claim": "Arun Matheswaran directed DC.",
+          "url": "https://en.wikipedia.org/wiki/DC_(film)",
+          "rev": 1388237391,
+          "quote": "DC is a 2026 Indian Tamil-language action thriller film directed by Arun Matheswaran and produced by Kalanithi Maran's Sun Pictures."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "bac54d21bf87a5a3"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "tam-0005",
+      "cat": "tamil-cinema",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Sudha Kongara film stars Suriya as a former Air Force officer set on launching a low-cost airline?",
+      "a": "Soorarai Pottru",
+      "alt": [
+        "Soorarai Potru",
+        "Surarai Pottru",
+        "Sorarai Pottru"
+      ],
+      "options": [],
+      "hint": "Akshay Kumar starred in its Hindi remake, Sarfira.",
+      "note": "Inspired by airline founder G. R. Gopinath, it premiered on Amazon Prime Video and won the National Film Award for Best Feature Film.",
+      "subjects": [
+        "wd:Q63135778",
+        "wd:Q3345518"
+      ],
+      "angle": "film from premise",
+      "industry": "ta",
+      "time": {
+        "kind": "stable",
+        "why": "Cast, story and past awards of a released film do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Soorarai Pottru is a Tamil film directed by Sudha Kongara.",
+          "url": "https://en.wikipedia.org/wiki/Soorarai_Pottru",
+          "rev": 1389117956,
+          "quote": "Soorarai Pottru (transl. Praise the Brave) is a 2020 Indian Tamil-language drama film directed by Sudha Kongara, who wrote the screenplay with Shalini Usha Nair."
+        },
+        {
+          "field": "q",
+          "claim": "Suriya plays the lead, Nedumaaran Rajangam (Maara).",
+          "url": "https://en.wikipedia.org/wiki/Soorarai_Pottru",
+          "rev": 1389117956,
+          "quote": "Suriya played the role of Nedumaaran Rajangam (Maara), an ambitious man from Madurai; the character is loosely based on G. R. Gopinath."
+        },
+        {
+          "field": "q",
+          "claim": "Maara is a former Air Force officer who wants to start a low-cost airline.",
+          "url": "https://en.wikipedia.org/wiki/Soorarai_Pottru",
+          "rev": 1389117956,
+          "quote": "Nedumaaran Rajangam, nicknamed \"Maara,\" is a former Indian Air Force pilot officer who dreams of starting a low-cost carrier airline."
+        },
+        {
+          "field": "hint",
+          "claim": "Its Hindi remake Sarfira stars Akshay Kumar.",
+          "url": "https://en.wikipedia.org/wiki/Soorarai_Pottru",
+          "rev": 1389117956,
+          "quote": "Soorarai Pottru was remade in Hindi as Sarfira by Sudha Kongara. The remake was produced by Suriya and Vikram Malhotra. It stars Akshay Kumar and Radhika Madan"
+        },
+        {
+          "field": "note",
+          "claim": "The film was inspired by the life of airline founder G. R. Gopinath.",
+          "url": "https://en.wikipedia.org/wiki/Soorarai_Pottru",
+          "rev": 1389117956,
+          "quote": "The film was inspired by events from the life of G. R. Gopinath, founder of Indian low-cost airline Simplifly Deccan"
+        },
+        {
+          "field": "note",
+          "claim": "It was first released through Amazon Prime Video.",
+          "url": "https://en.wikipedia.org/wiki/Soorarai_Pottru",
+          "rev": 1389117956,
+          "quote": "it was released through Amazon Prime Video on 12 November 2020, the eve of the Diwali festival"
+        },
+        {
+          "field": "note",
+          "claim": "It won Best Feature Film at the 68th National Film Awards.",
+          "url": "https://en.wikipedia.org/wiki/Soorarai_Pottru",
+          "rev": 1389117956,
+          "quote": "earned five awards at the 68th National Film Awards: Best Feature Film, Best Actor (Suriya)"
+        },
+        {
+          "field": "note",
+          "claim": "The Hindu: Soorarai Pottru won the National award for best feature film.",
+          "url": "https://www.thehindu.com/entertainment/movies/68th-national-film-awards-live-here-are-all-the-winners/article65670011.ece",
+          "quote": "This year, Soorarai Pottru (Tamil) won the best feature film award as actors Suriya and Ajay Devgn shared the best actor award."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e74aa71ec3c21854"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "tam-0006",
+      "cat": "tamil-cinema",
+      "tier": 3,
+      "format": "plot",
+      "q": "A reserved Chennai barber walks into a police station to report that his family's treasured dustbin has been stolen, and offers the officers a huge bribe to find it. They soon realise he is really after something else. Name this Tamil thriller.",
+      "a": "Maharaja",
+      "alt": [
+        "Maharaja (2024 film)",
+        "Maharaaja"
+      ],
+      "options": [],
+      "hint": "Vijay Sethupathi plays the barber, and Anurag Kashyap is also in the cast.",
+      "note": "Nithilan Saminathan directed it, and in November 2024 it was released in China.",
+      "subjects": [
+        "wd:Q126595889"
+      ],
+      "angle": "plot",
+      "industry": "ta",
+      "time": {
+        "kind": "stable",
+        "why": "The story and past release dates of a released film do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Maharaja is a Tamil thriller directed by Nithilan Saminathan.",
+          "url": "https://en.wikipedia.org/wiki/Maharaja_(2024_film)",
+          "rev": 1388141007,
+          "quote": "Maharaja (transl. The Great King) is a 2024 Indian Tamil -language neo-noir action thriller film directed by Nithilan Saminathan."
+        },
+        {
+          "field": "q",
+          "claim": "The hero is a reserved barber in Chennai.",
+          "url": "https://en.wikipedia.org/wiki/Maharaja_(2024_film)",
+          "rev": 1388141007,
+          "quote": "Maharaja is a reserved barber employed at Ramki Saloon in Chennai."
+        },
+        {
+          "field": "q",
+          "claim": "The family treasures the dustbin.",
+          "url": "https://en.wikipedia.org/wiki/Maharaja_(2024_film)",
+          "rev": 1388141007,
+          "quote": "Maharaja and his daughter, Jothi, affectionately name the dustbin \"Lakshmi\" and keep it as a prized household object."
+        },
+        {
+          "field": "q",
+          "claim": "He goes to a police station to report it stolen.",
+          "url": "https://en.wikipedia.org/wiki/Maharaja_(2024_film)",
+          "rev": 1388141007,
+          "quote": "Years later, Maharaja enters a local police station to report that Lakshmi has been stolen."
+        },
+        {
+          "field": "q",
+          "claim": "He offers the police a large bribe.",
+          "url": "https://en.wikipedia.org/wiki/Maharaja_(2024_film)",
+          "rev": 1388141007,
+          "quote": "by offering a massive bribe of ₹5 lakhs"
+        },
+        {
+          "field": "q",
+          "claim": "The police find his real intentions are something else.",
+          "url": "https://en.wikipedia.org/wiki/Maharaja_(2024_film)",
+          "rev": 1388141007,
+          "quote": "The story follows a barber in Chennai who goes to the police station to retrieve his stolen dustbin, only for the police to find his intentions to be something else."
+        },
+        {
+          "field": "hint",
+          "claim": "Vijay Sethupathi plays the barber.",
+          "url": "https://www.thehindu.com/entertainment/movies/vijay-sethupathis-maharaja-to-release-in-china/article68871516.ece",
+          "quote": "Maharaja is a revenge saga about a barber (Sethupathi) whose house is broken into."
+        },
+        {
+          "field": "hint",
+          "claim": "Vijay Sethupathi and Anurag Kashyap star.",
+          "url": "https://en.wikipedia.org/wiki/Maharaja_(2024_film)",
+          "rev": 1388141007,
+          "quote": "the film stars Vijay Sethupathi, alongside Anurag Kashyap and Sachana Namidass"
+        },
+        {
+          "field": "note",
+          "claim": "It was released in China on 29 November 2024.",
+          "url": "https://en.wikipedia.org/wiki/Maharaja_(2024_film)",
+          "rev": 1388141007,
+          "quote": "The film was released in China on 29 November 2024, in over 40,000 screens."
+        },
+        {
+          "field": "note",
+          "claim": "Hindustan Times: it released in Chinese cinemas in November 2024.",
+          "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/vijay-sethupathi-maharaja-becomes-highest-grossing-indian-film-in-china-since-aamir-khan-secret-superstar-rs-92-crore-101736070617879.html",
+          "quote": "Maharaja is a Tamil film directed by Nithilan Swaminathan and headlined by Vijay Sethupathi. It released in Chinese cinemas in November 2024."
+        },
+        {
+          "field": "note",
+          "claim": "Nithilan Saminathan directed it.",
+          "url": "https://en.wikipedia.org/wiki/Maharaja_(2024_film)",
+          "rev": 1388141007,
+          "quote": "Maharaja (transl. The Great King) is a 2024 Indian Tamil -language neo-noir action thriller film directed by Nithilan Saminathan."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "38253f0daab496a9"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "tam-0007",
+      "cat": "tamil-cinema",
+      "tier": 4,
+      "format": "plot",
+      "q": "Fleeing an economic crisis in Sri Lanka, a Tamil couple and their sons slip into India. In Chennai they pose as Malayalis and rent a floor of a police inspector's house. Name this 2025 Tamil comedy drama.",
+      "a": "Tourist Family",
+      "alt": [],
+      "options": [],
+      "hint": "M. Sasikumar and Simran lead the cast.",
+      "note": "Abishan Jeevinth wrote and directed it, and Sean Roldan composed the music.",
+      "subjects": [
+        "wd:Q133816460"
+      ],
+      "angle": "plot",
+      "industry": "ta",
+      "time": {
+        "kind": "stable",
+        "why": "The story and 2025 release of a released film do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Tourist Family is a 2025 Tamil comedy drama written and directed by Abishan Jeevinth.",
+          "url": "https://en.wikipedia.org/wiki/Tourist_Family",
+          "rev": 1388183855,
+          "quote": "Tourist Family is a 2025 Indian Tamil-language comedy drama film written and directed by Abishan Jeevinth, in his directorial debut."
+        },
+        {
+          "field": "q",
+          "claim": "It premiered and opened in Indian cinemas in 2025.",
+          "url": "https://en.wikipedia.org/wiki/Tourist_Family",
+          "rev": 1388183855,
+          "quote": "Tourist Family premiered on 29 April 2025, and released theatrically on 1 May."
+        },
+        {
+          "field": "q",
+          "claim": "Hindustan Times: Tourist Family is a Tamil film of 2025.",
+          "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/indias-most-profitable-film-of-2025-tourist-family-budget-7-crore-box-office-1200-chhaava-sitaare-zameen-par-sikandar-101752735955141.html",
+          "quote": "India's most profitable film of 2025 The Tamil sleeper hit, Tourist Family , is the most profitable Indian film of this year so far."
+        },
+        {
+          "field": "q",
+          "claim": "After Sri Lanka's economic crisis, a Tamil couple and their sons flee their home.",
+          "url": "https://en.wikipedia.org/wiki/Tourist_Family",
+          "rev": 1388183855,
+          "quote": "Following the economic crisis in Sri Lanka, a Tamil family of four – Dharmadas \"Das\", his wife Vasanthi, and their sons Nithushan \"Nithu\" and Murali \"Mulli\" – flee their native Jaffna"
+        },
+        {
+          "field": "q",
+          "claim": "They enter India illegally and must hide from the law.",
+          "url": "https://en.wikipedia.org/wiki/Tourist_Family",
+          "rev": 1388183855,
+          "quote": "illegally immigrate to India, but must hide from law enforcement"
+        },
+        {
+          "field": "q",
+          "claim": "In Chennai they pose as Malayalis and rent a floor of a police inspector's house.",
+          "url": "https://en.wikipedia.org/wiki/Tourist_Family",
+          "rev": 1388183855,
+          "quote": "arrive at a neighbourhood in Chennai, where they pose as Malayalis to Inspector Raghavan, who leases the vacant floor of his house to them."
+        },
+        {
+          "field": "hint",
+          "claim": "M. Sasikumar and Simran lead the cast.",
+          "url": "https://en.wikipedia.org/wiki/Tourist_Family",
+          "rev": 1388183855,
+          "quote": "the film stars M. Sasikumar, Simran, Mithun Jai Sankar and Kamalesh Jagan as a Sri Lankan Tamil family"
+        },
+        {
+          "field": "note",
+          "claim": "Abishan Jeevinth wrote and directed it.",
+          "url": "https://en.wikipedia.org/wiki/Tourist_Family",
+          "rev": 1388183855,
+          "quote": "Tourist Family is a 2025 Indian Tamil-language comedy drama film written and directed by Abishan Jeevinth, in his directorial debut."
+        },
+        {
+          "field": "note",
+          "claim": "Sean Roldan composed the music.",
+          "url": "https://en.wikipedia.org/wiki/Tourist_Family",
+          "rev": 1388183855,
+          "quote": "The film has music composed by Sean Roldan"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "32678db0d37bb6d5"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "tam-0008",
+      "cat": "tamil-cinema",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Tamil action comedy starring Vishal, meant for Pongal 2013, finally reached cinemas at Pongal 2025?",
+      "a": "Madha Gaja Raja",
+      "alt": [
+        "Mada Gaja Raja",
+        "Madhagajaraja",
+        "MGR"
+      ],
+      "options": [],
+      "hint": "Sundar C directed it, and Santhanam co-stars.",
+      "note": "Legal and financial troubles held it up for 12 years; Vijay Antony composed the music.",
+      "subjects": [
+        "wd:Q6727219",
+        "wd:Q3534989"
+      ],
+      "angle": "delayed release",
+      "industry": "ta",
+      "time": {
+        "kind": "stable",
+        "why": "A past release delay and date are fixed facts."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "It is a Tamil action comedy written and directed by Sundar C.",
+          "url": "https://en.wikipedia.org/wiki/Madha_Gaja_Raja",
+          "rev": 1388026499,
+          "quote": "is a 2025 Indian Tamil-language action comedy film written and directed by Sundar C"
+        },
+        {
+          "field": "q",
+          "claim": "Vishal stars in the title role, alongside Santhanam.",
+          "url": "https://en.wikipedia.org/wiki/Madha_Gaja_Raja",
+          "rev": 1388026499,
+          "quote": "The film stars Vishal in the titular role, alongside Santhanam, Anjali, Varalaxmi Sarathkumar"
+        },
+        {
+          "field": "a",
+          "claim": "Madha Gaja Raja was meant for January 2013, was delayed 12 years and released on 12 January 2025.",
+          "url": "https://en.wikipedia.org/wiki/Madha_Gaja_Raja",
+          "rev": 1388026499,
+          "quote": "Originally intended for a January 2013 release, Madha Gaja Raja was delayed for 12 years due to legal and financial troubles, before releasing on 12 January 2025."
+        },
+        {
+          "field": "a",
+          "claim": "Indian Express: it was due for Pongal 2013 and released at Pongal 2025.",
+          "url": "https://indianexpress.com/article/entertainment/movie-review/madha-gaja-raja-movie-review-vishal-santhanam-power-this-sundar-c-throwback-to-simpler-yet-sus-times-9774207/",
+          "quote": "Sundar C’s long-delayed Madha Gaja Raja, which was supposed to hit screens for Pongal 2013, but a time traveler moved a chair somewhere in the past, and it saw the light of day for Pongal 2025."
+        },
+        {
+          "field": "hint",
+          "claim": "Sundar C directed it.",
+          "url": "https://en.wikipedia.org/wiki/Madha_Gaja_Raja",
+          "rev": 1388026499,
+          "quote": "is a 2025 Indian Tamil-language action comedy film written and directed by Sundar C"
+        },
+        {
+          "field": "hint",
+          "claim": "Santhanam co-stars.",
+          "url": "https://en.wikipedia.org/wiki/Madha_Gaja_Raja",
+          "rev": 1388026499,
+          "quote": "The film stars Vishal in the titular role, alongside Santhanam, Anjali, Varalaxmi Sarathkumar"
+        },
+        {
+          "field": "note",
+          "claim": "Legal and financial troubles delayed it for 12 years.",
+          "url": "https://en.wikipedia.org/wiki/Madha_Gaja_Raja",
+          "rev": 1388026499,
+          "quote": "Originally intended for a January 2013 release, Madha Gaja Raja was delayed for 12 years due to legal and financial troubles, before releasing on 12 January 2025."
+        },
+        {
+          "field": "note",
+          "claim": "The Hindu: it released after 12 years.",
+          "url": "https://www.thehindu.com/entertainment/movies/madha-gaja-raja-movie-review-vishal-sundar-cs-fun-largely-engaging-throwback-to-masala-cinema-of-the-past/article69092122.ece",
+          "quote": "Madha Gaja Raja — masala cinema master chef Sundar C’s long-delayed comedy entertainer, releasing after 12 years."
+        },
+        {
+          "field": "note",
+          "claim": "Vijay Antony composed the music.",
+          "url": "https://en.wikipedia.org/wiki/Madha_Gaja_Raja",
+          "rev": 1388026499,
+          "quote": "The music was composed by Vijay Antony"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "9118312393f6093e"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "tam-0009",
+      "cat": "tamil-cinema",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which Tamil film by Ameer, set in a village near Madurai, earned Priyamani the National Film Award for Best Actress?",
+      "a": "Paruthiveeran",
+      "alt": [
+        "Paruthi Veeran"
+      ],
+      "options": [],
+      "hint": "Karthi plays the title role.",
+      "note": "Released in 2007, it was Karthi's first lead role; Yuvan Shankar Raja composed the music.",
+      "subjects": [
+        "wd:Q3429450",
+        "wd:Q3519936"
+      ],
+      "angle": "award",
+      "industry": "ta",
+      "time": {
+        "kind": "stable",
+        "why": "A past award and a 2007 release are fixed facts."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Paruthiveeran is a Tamil film written, directed and produced by Ameer.",
+          "url": "https://en.wikipedia.org/wiki/Paruthiveeran",
+          "rev": 1375833330,
+          "quote": "Paruthiveeran (transl. Hero of Paruthiyur) is a 2007 Indian Tamil-language romantic action drama film written, directed and produced by Ameer."
+        },
+        {
+          "field": "q",
+          "claim": "The story is set in a rural area around Madurai, in the village of Paruthiyur.",
+          "url": "https://en.wikipedia.org/wiki/Paruthiveeran",
+          "rev": 1375833330,
+          "quote": "The story is set in a rural area around Madurai in the village called Paruthiyur"
+        },
+        {
+          "field": "q",
+          "claim": "Priyamani won the National Film Award for Best Actress for the film.",
+          "url": "https://en.wikipedia.org/wiki/Paruthiveeran",
+          "rev": 1375833330,
+          "quote": "The female lead of this film Priyamani has won the National Film Award for Best Actress (2006) for her intense performance."
+        },
+        {
+          "field": "q",
+          "claim": "The Hindu: Priyamani won the National Film Award for Best Actress for Paruthi Veeran.",
+          "url": "https://www.thehindu.com/todays-paper/tp-features/tp-fridayreview/ms-confidence/article3308768.ece",
+          "quote": "Winning the National Film Award for Best Actress for her work in ‘Paruthi Veeran' in 2006"
+        },
+        {
+          "field": "hint",
+          "claim": "Karthi plays the title character.",
+          "url": "https://en.wikipedia.org/wiki/Paruthiveeran",
+          "rev": 1375833330,
+          "quote": "The film stars Karthi in his feature film debut as the title character, with Priyamani as the lead actress."
+        },
+        {
+          "field": "note",
+          "claim": "It was released in cinemas in February 2007.",
+          "url": "https://en.wikipedia.org/wiki/Paruthiveeran",
+          "rev": 1375833330,
+          "quote": "After two years of making, the film was released on 23 February 2007 and received universal critical acclaim."
+        },
+        {
+          "field": "note",
+          "claim": "The Hindu: Paruthi Veeran reached the box office in 2007.",
+          "url": "https://www.thehindu.com/todays-paper/tp-features/tp-fridayreview/ms-confidence/article3308768.ece",
+          "quote": "had to wait till 2007 for a ‘Paruthi Veeran' to woo the box office"
+        },
+        {
+          "field": "note",
+          "claim": "Karthi debuted as a lead actor with Paruthiveeran.",
+          "url": "https://en.wikipedia.org/wiki/Karthi",
+          "rev": 1388133527,
+          "quote": "He debuted as a lead actor with Paruthiveeran (2007)."
+        },
+        {
+          "field": "note",
+          "claim": "Rediff (January 2007 interview): after assisting Mani Ratnam, Karthi debuted as a hero (lead) in Ameer's film.",
+          "url": "https://www.rediff.com/movies/2007/jan/24karthi.htm",
+          "quote": "You got to assist Mani Ratnam in your first film. You debuted as a hero in a film made by Ameer."
+        },
+        {
+          "field": "note",
+          "claim": "Yuvan Shankar Raja composed the music.",
+          "url": "https://en.wikipedia.org/wiki/Paruthiveeran",
+          "rev": 1375833330,
+          "quote": "The film features a soundtrack and score composed by Yuvan Shankar Raja"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "e2e3818b411103bf"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    }
+  ]
+}

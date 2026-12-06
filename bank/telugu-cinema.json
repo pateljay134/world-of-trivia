@@ -1,0 +1,905 @@
+{
+  "category": "telugu-cinema",
+  "next": 9,
+  "questions": [
+    {
+      "id": "tel-0001",
+      "cat": "telugu-cinema",
+      "tier": 1,
+      "format": "qa",
+      "q": "Name the Telugu film whose song 'Naatu Naatu' won the 2023 Academy Award for Best Original Song.",
+      "a": "RRR",
+      "alt": [
+        "RRR (film)",
+        "Rise Roar Revolt"
+      ],
+      "options": [],
+      "hint": "S. S. Rajamouli directed it.",
+      "note": "M. M. Keeravani composed the song and Chandrabose wrote its lyrics; it was the first song from an Indian film to win an Oscar.",
+      "subjects": [
+        "wd:Q60424165",
+        "wd:Q112039704"
+      ],
+      "angle": "Oscar-winning song",
+      "industry": "te",
+      "time": {
+        "kind": "stable",
+        "why": "An Oscar presented at the 2023 ceremony cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "'Naatu Naatu' won Best Original Song at the 2023 Oscars.",
+          "url": "https://www.bbc.com/news/world-asia-india-64935389",
+          "quote": "Oscars 2023: RRR's Naatu Naatu wins best original song 13 March 2023"
+        },
+        {
+          "field": "q",
+          "claim": "The award was presented at the 95th Academy Awards on 12 March 2023.",
+          "url": "https://www.thehindu.com/entertainment/movies/oscars-2023-rrr-creates-history-naatu-naatu-wins-best-original-song/article66612385.ece",
+          "quote": "accept the Best Original Song award for ‘Naatu Naatu’ from “RRR” onstage during the 95th Annual Academy Awards at Dolby Theatre on March 12, 2023"
+        },
+        {
+          "field": "q",
+          "claim": "'Naatu Naatu' won the Oscar for Best Original Song at the 95th Academy Awards.",
+          "url": "https://en.wikipedia.org/wiki/RRR_(film)",
+          "rev": 1389372546,
+          "quote": "The song \"Naatu Naatu\" won the Oscar for Best Original Song at the 95th Academy Awards, making it the first song from an Asian film to win in this category."
+        },
+        {
+          "field": "q",
+          "claim": "RRR is a Telugu-language film.",
+          "url": "https://en.wikipedia.org/wiki/RRR_(film)",
+          "rev": 1389372546,
+          "quote": "RRR is a 2022 Indian Telugu-language epic period action drama film directed by S. S. Rajamouli, who co-wrote the screenplay with V. Vijayendra Prasad."
+        },
+        {
+          "field": "a",
+          "claim": "'Naatu Naatu' is from the Telugu-language film RRR.",
+          "url": "https://www.bbc.com/news/world-asia-india-64935389",
+          "quote": "The song Naatu Naatu from the hit Telugu-language film RRR has made history by becoming the first Indian film song to win an Oscar."
+        },
+        {
+          "field": "a",
+          "claim": "'Naatu Naatu' was recorded for the soundtrack album of RRR.",
+          "url": "https://en.wikipedia.org/wiki/Naatu_Naatu",
+          "rev": 1389901395,
+          "quote": "composed by M. M. Keeravani, with lyrics by Chandrabose and recorded by Rahul Sipligunj and Kaala Bhairava for the soundtrack album of the 2022 Indian film RRR"
+        },
+        {
+          "field": "a",
+          "claim": "Rise Roar Revolt is the title's expansion in the Hindi version, accepted as an alternative.",
+          "url": "https://en.wikipedia.org/wiki/RRR_(film)",
+          "rev": 1389372546,
+          "quote": "Rise Roar Revolt in the Hindi version"
+        },
+        {
+          "field": "hint",
+          "claim": "S. S. Rajamouli directed RRR.",
+          "url": "https://en.wikipedia.org/wiki/RRR_(film)",
+          "rev": 1389372546,
+          "quote": "RRR is a 2022 Indian Telugu-language epic period action drama film directed by S. S. Rajamouli, who co-wrote the screenplay with V. Vijayendra Prasad."
+        },
+        {
+          "field": "note",
+          "claim": "M. M. Keeravani composed the song and Chandrabose wrote its lyrics.",
+          "url": "https://en.wikipedia.org/wiki/Naatu_Naatu",
+          "rev": 1389901395,
+          "quote": "composed by M. M. Keeravani, with lyrics by Chandrabose and recorded by Rahul Sipligunj and Kaala Bhairava for the soundtrack album of the 2022 Indian film RRR"
+        },
+        {
+          "field": "note",
+          "claim": "It was the first song from an Indian film to win an Oscar.",
+          "url": "https://www.thehindu.com/entertainment/movies/oscars-2023-rrr-creates-history-naatu-naatu-wins-best-original-song/article66612385.ece",
+          "quote": "The win also makes Naatu Naatu the first song from an Indian movie to win an Oscar."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: it was the first Indian film song to win an Oscar.",
+          "url": "https://www.bbc.com/news/world-asia-india-64935389",
+          "quote": "The song Naatu Naatu from the hit Telugu-language film RRR has made history by becoming the first Indian film song to win an Oscar."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "936d9ec7014a8106"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "tel-0002",
+      "cat": "telugu-cinema",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which 2024 science-fiction epic stars Prabhas as the bounty hunter Bhairava and Amitabh Bachchan as the immortal Ashwatthama?",
+      "a": "Kalki 2898 AD",
+      "alt": [
+        "Kalki",
+        "Kalki 2898 A.D."
+      ],
+      "options": [],
+      "hint": "Much of it is set in Kasi, imagined as the last city on Earth.",
+      "note": "Nag Ashwin wrote and directed it; it was previously titled Project K.",
+      "subjects": [
+        "wd:Q112430183"
+      ],
+      "angle": "cast and setting",
+      "industry": "te",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's cast and release year cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Kalki 2898 AD is a 2024 Telugu-language science-fiction epic.",
+          "url": "https://en.wikipedia.org/wiki/Kalki_2898_AD",
+          "rev": 1388861385,
+          "quote": "Kalki 2898 AD is a 2024 Indian Telugu-language epic mythological science fiction film written and directed by Nag Ashwin."
+        },
+        {
+          "field": "q",
+          "claim": "It was released in cinemas on 27 June 2024.",
+          "url": "https://en.wikipedia.org/wiki/Kalki_2898_AD",
+          "rev": 1388861385,
+          "quote": "It was released worldwide on 27 June 2024 in standard, IMAX, and 3D formats"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: it was released on 27 June.",
+          "url": "https://www.thehindu.com/entertainment/movies/kalki-2898-ad-crosses-rs-800-crore-mark-at-global-box-office/article68374479.ece",
+          "quote": "released globally on June 27 in six languages"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: the release was in 2024.",
+          "url": "https://www.thehindu.com/entertainment/movies/kalki-2898-ad-crosses-rs-800-crore-mark-at-global-box-office/article68374479.ece",
+          "quote": "was released worldwide in Telugu, Tamil, Malayalam, Kannada, Hindi and English. Published - July 06, 2024"
+        },
+        {
+          "field": "q",
+          "claim": "Prabhas plays Bhairava.",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/movie-reviews/kalki-2898-ad/movie-review/111302049.cms",
+          "quote": "The only ray of hope, perhaps, is Bhairava ( Prabhas )"
+        },
+        {
+          "field": "q",
+          "claim": "Bhairava is a bounty hunter.",
+          "url": "https://en.wikipedia.org/wiki/Kalki_2898_AD",
+          "rev": 1388861385,
+          "quote": "bounty hunters, including Bhairava, a cynical mercenary seeking enough bounty points to enter the Complex"
+        },
+        {
+          "field": "q",
+          "claim": "Amitabh Bachchan plays Ashwatthama, who is cursed with immortality in the film's story.",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/movie-reviews/kalki-2898-ad/movie-review/111302049.cms",
+          "quote": "when Lord Krishna cursed Ashwatthama ( Amitabh Bachchan ) with immortality"
+        },
+        {
+          "field": "a",
+          "claim": "The film is Kalki 2898 AD.",
+          "url": "https://en.wikipedia.org/wiki/Kalki_2898_AD",
+          "rev": 1388861385,
+          "quote": "Kalki 2898 AD is a 2024 Indian Telugu-language epic mythological science fiction film written and directed by Nag Ashwin."
+        },
+        {
+          "field": "hint",
+          "claim": "The film is set in Kasi, the only city still standing.",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/movie-reviews/kalki-2898-ad/movie-review/111302049.cms",
+          "quote": "takes us into the lone existing city of Kasi"
+        },
+        {
+          "field": "note",
+          "claim": "Nag Ashwin wrote and directed it.",
+          "url": "https://en.wikipedia.org/wiki/Kalki_2898_AD",
+          "rev": 1388861385,
+          "quote": "Kalki 2898 AD is a 2024 Indian Telugu-language epic mythological science fiction film written and directed by Nag Ashwin."
+        },
+        {
+          "field": "note",
+          "claim": "It was previously titled Project K.",
+          "url": "https://www.thehindu.com/entertainment/movies/kalki-2898-ad-crosses-rs-800-crore-mark-at-global-box-office/article68374479.ece",
+          "quote": "The film, previously titled \"Project K, was released worldwide"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a70215a4f9a1e122"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "tel-0003",
+      "cat": "telugu-cinema",
+      "tier": 2,
+      "format": "qa",
+      "q": "In the Baahubali films, which actor plays Kattappa, the slave-commander sworn to serve the throne of Mahishmati?",
+      "a": "Sathyaraj",
+      "alt": [
+        "Satyaraj",
+        "Sathya Raj"
+      ],
+      "options": [],
+      "hint": "He played a father role in the Hindi film Chennai Express.",
+      "note": "The now-famous question 'Kattappa ne Baahubali ko kyun maara?' was answered when Baahubali 2: The Conclusion reached cinemas.",
+      "subjects": [
+        "wd:Q3522947",
+        "wd:Q13897247",
+        "wd:Q21001674"
+      ],
+      "angle": "actor behind a character",
+      "industry": "te",
+      "time": {
+        "kind": "stable",
+        "why": "The casting of a released film cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Kattappa is the slave-commander of Mahishmati, bound by an oath to its throne.",
+          "url": "https://en.wikipedia.org/wiki/Baahubali:_The_Beginning",
+          "rev": 1387666744,
+          "quote": "Kattappa, the royal slave-commander of Mahishmati, is bound by a sacred oath of absolute fealty to the throne despite detesting Bhallaladeva's tyranny."
+        },
+        {
+          "field": "q",
+          "claim": "Baahubali: The Beginning is a Telugu film, shot in Telugu and Tamil.",
+          "url": "https://en.wikipedia.org/wiki/Baahubali:_The_Beginning",
+          "rev": 1387666744,
+          "quote": "Produced in the Telugu film industry, the film was shot in both Telugu and Tamil languages."
+        },
+        {
+          "field": "a",
+          "claim": "Sathyaraj played Kattappa in the Baahubali films.",
+          "url": "https://en.wikipedia.org/wiki/Sathyaraj",
+          "rev": 1387450749,
+          "quote": "He played the role of Kattappa in the Baahubali (2015–2017) duology."
+        },
+        {
+          "field": "a",
+          "claim": "A review names Sathyaraj as Kattappa.",
+          "url": "https://www.hindustantimes.com/movie-reviews/baahubali-2-the-conclusion-movie-review-prabhas-anushka-shetty-impress-in-ss-rajamouli-s-film/story-FQ6O18Syd5uGcABCIUjf9L.html",
+          "quote": "it will not be surprising if Daggubati, Sathyaraj or Prabhas are identified as Bhallaladeva, Kattappa or Baahubali for some time to come."
+        },
+        {
+          "field": "hint",
+          "claim": "He played a father role in the Hindi film Chennai Express.",
+          "url": "https://en.wikipedia.org/wiki/Sathyaraj",
+          "rev": 1387450749,
+          "quote": "in Thalaivaa, Raja Rani, Mirchi (Telugu) and Chennai Express (Hindi) he played father characters."
+        },
+        {
+          "field": "note",
+          "claim": "'Kattappa ne Baahubali ko kyun maara?' became a famous question.",
+          "url": "https://indianexpress.com/article/express-sunday-eye/vijayendra-prasad-why-did-katappa-kill-baahubali-5100373/",
+          "quote": "the now-famous question ‘Katappa ne Baahubali ko kyun maara?’"
+        },
+        {
+          "field": "note",
+          "claim": "Baahubali 2: The Conclusion answered why Kattappa killed Baahubali.",
+          "url": "https://www.thehindu.com/news/cities/Hyderabad/why-did-katappa-kill-baahubali/article61790881.ece",
+          "quote": "the much-awaited Baahubali-The Conclusion , hit the screens at last. And the answer to the question of why Katappa killed Baahubali"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: the sequel answered the question.",
+          "url": "https://www.hindustantimes.com/movie-reviews/baahubali-2-the-conclusion-movie-review-prabhas-anushka-shetty-impress-in-ss-rajamouli-s-film/story-FQ6O18Syd5uGcABCIUjf9L.html",
+          "quote": "Most importantly, why Kattappa killed Baahubali has been answered."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "1fdcbd91e3c5e0c4"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "tel-0004",
+      "cat": "telugu-cinema",
+      "tier": 2,
+      "format": "qa",
+      "q": "'Stylish Star' and 'Icon Star' are media nicknames for which Telugu actor?",
+      "a": "Allu Arjun",
+      "alt": [],
+      "options": [],
+      "hint": "He was the first Telugu actor to win the National Film Award for Best Actor.",
+      "note": "He rose to fame with Sukumar's Arya; its spiritual sequel, Arya 2, cemented his 'Stylish Star' image.",
+      "subjects": [
+        "wd:Q642827"
+      ],
+      "angle": "nickname",
+      "industry": "te",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "The nicknames the media use for a working star can change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Allu Arjun is popularly called 'Stylish Star' and 'Icon Star' in the media.",
+          "url": "https://en.wikipedia.org/wiki/Allu_Arjun",
+          "rev": 1389377926,
+          "quote": "is popularly referred to as \"Stylish Star\" and \"Icon Star\" in the media."
+        },
+        {
+          "field": "a",
+          "claim": "Allu Arjun is called 'Icon Star'.",
+          "url": "https://indianexpress.com/article/entertainment/telugu/allu-arjun-telugu-cinemas-icon-star-clinched-national-award-first-attempt-nepo-baby-9257227/",
+          "quote": "And “Icon Star” Allu Arjun , who celebrates his 42nd birthday today, is no exception."
+        },
+        {
+          "field": "a",
+          "claim": "Allu Arjun is called 'Stylish Star'.",
+          "url": "https://indianexpress.com/article/entertainment/telugu/allu-arjun-telugu-cinemas-icon-star-clinched-national-award-first-attempt-nepo-baby-9257227/",
+          "quote": "The film solidified Arjun’s status as the “Stylish Star,”"
+        },
+        {
+          "field": "hint",
+          "claim": "He was the first Telugu actor to win the National Film Award for Best Actor.",
+          "url": "https://en.wikipedia.org/wiki/Allu_Arjun",
+          "rev": 1389377926,
+          "quote": "alongside National Film Award for Best Actor for his performance, of which the latter became a first for a Telugu film actor."
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: the first Telugu actor to win the Best Actor award.",
+          "url": "https://indianexpress.com/article/entertainment/telugu/allu-arjun-telugu-cinemas-icon-star-clinched-national-award-first-attempt-nepo-baby-9257227/",
+          "quote": "making him the first Telugu thespian to receive such recognition"
+        },
+        {
+          "field": "hint",
+          "claim": "Third source: the first Telugu actor to win a National Award in the Best Actor category.",
+          "url": "https://economictimes.indiatimes.com/magazines/panache/man-of-the-moment-allu-arjun-becomes-1st-telugu-actor-to-bag-national-award-fans-get-emotional/articleshow/103045388.cms",
+          "quote": "He has also become the first Telugu actor to win a National Award in this category."
+        },
+        {
+          "field": "note",
+          "claim": "He rose to fame with Sukumar's Arya.",
+          "url": "https://en.wikipedia.org/wiki/Allu_Arjun",
+          "rev": 1389377926,
+          "quote": "He rose to prominence starring in Sukumar's cult classic Arya (2004)"
+        },
+        {
+          "field": "note",
+          "claim": "Arya 2 is a spiritual sequel to Arya.",
+          "url": "https://indianexpress.com/article/entertainment/telugu/allu-arjun-telugu-cinemas-icon-star-clinched-national-award-first-attempt-nepo-baby-9257227/",
+          "quote": "Arjun reunited with Sukumar for a spiritual sequel to Arya and emerged with Arya 2 in 2009"
+        },
+        {
+          "field": "note",
+          "claim": "Arya 2 cemented his 'Stylish Star' image.",
+          "url": "https://indianexpress.com/article/entertainment/telugu/allu-arjun-telugu-cinemas-icon-star-clinched-national-award-first-attempt-nepo-baby-9257227/",
+          "quote": "The film solidified Arjun’s status as the “Stylish Star,”"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e8d6ecf156a3b258"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "tel-0005",
+      "cat": "telugu-cinema",
+      "tier": 3,
+      "format": "plot",
+      "q": "A young man in love with his neighbour is murdered by a wealthy industrialist who sees him as a rival. Reborn as a housefly, he sets out to avenge his death and protect her. Name this 2012 Telugu film.",
+      "a": "Eega",
+      "alt": [
+        "Naan Ee",
+        "Makkhi"
+      ],
+      "options": [],
+      "hint": "Nani, Samantha and Sudeepa star in it.",
+      "note": "Directed by S. S. Rajamouli, it was filmed at the same time in Tamil as Naan Ee; the Hindi-dubbed version was called Makkhi.",
+      "subjects": [
+        "wd:Q3234794"
+      ],
+      "angle": "plot",
+      "industry": "te",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's story and release year cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "A man in love with his neighbour is murdered by a wealthy industrialist.",
+          "url": "https://en.wikipedia.org/wiki/Eega",
+          "rev": 1388239984,
+          "quote": "Nani, who is in love with his neighbour Bindu, is murdered by a wealthy industrialist Sudeep"
+        },
+        {
+          "field": "q",
+          "claim": "The industrialist sees him as a rival.",
+          "url": "https://en.wikipedia.org/wiki/Eega",
+          "rev": 1388239984,
+          "quote": "is murdered by a wealthy industrialist Sudeep, who is attracted to Bindu and considers Nani a rival"
+        },
+        {
+          "field": "q",
+          "claim": "He is reborn as a housefly to avenge his death and protect her.",
+          "url": "https://en.wikipedia.org/wiki/Eega",
+          "rev": 1388239984,
+          "quote": "Nani reincarnates as a housefly and tries to avenge his death and protect Bindu from an obsessive Sudeep."
+        },
+        {
+          "field": "q",
+          "claim": "Eega is a 2012 Telugu-language film.",
+          "url": "https://en.wikipedia.org/wiki/Eega",
+          "rev": 1388239984,
+          "quote": "Eega (transl. Fly) is a 2012 Indian Telugu-language fantasy action film written and directed by S. S. Rajamouli."
+        },
+        {
+          "field": "q",
+          "claim": "It was released on 6 July 2012.",
+          "url": "https://en.wikipedia.org/wiki/Eega",
+          "rev": 1388239984,
+          "quote": "Eega, with Naan Ee and Eecha, was released on 6 July 2012 on approximately 1,100 screens."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: the release was in July 2012.",
+          "url": "https://www.thehindu.com/todays-paper/tp-national/tp-andhrapradesh/eega-to-fly-across-1100-screens/article3604362.ece",
+          "quote": "‘Eega’ to fly across 1,100 screens Updated - July 05, 2012"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: it was about to open on 1,100 screens.",
+          "url": "https://www.thehindu.com/todays-paper/tp-national/tp-andhrapradesh/eega-to-fly-across-1100-screens/article3604362.ece",
+          "quote": "Thirty-six hours before it is scheduled to hit a whopping 1,100 screens across the globe in four languages"
+        },
+        {
+          "field": "a",
+          "claim": "The film is Eega.",
+          "url": "https://en.wikipedia.org/wiki/Eega",
+          "rev": 1388239984,
+          "quote": "Eega (transl. Fly) is a 2012 Indian Telugu-language fantasy action film written and directed by S. S. Rajamouli."
+        },
+        {
+          "field": "a",
+          "claim": "The Tamil version, shot at the same time, is Naan Ee (accepted).",
+          "url": "https://en.wikipedia.org/wiki/Eega",
+          "rev": 1388239984,
+          "quote": "It was filmed simultaneously in Tamil with the title Naan Ee"
+        },
+        {
+          "field": "a",
+          "claim": "The Hindi-dubbed version is Makkhi (accepted).",
+          "url": "https://en.wikipedia.org/wiki/Eega",
+          "rev": 1388239984,
+          "quote": "Eega's Hindi-dubbed version, titled Makkhi, was released on 12 October 2012."
+        },
+        {
+          "field": "hint",
+          "claim": "Nani, Sudeepa and Samantha star in it.",
+          "url": "https://en.wikipedia.org/wiki/Eega",
+          "rev": 1388239984,
+          "quote": "The film stars Nani, Sudeepa and Samantha."
+        },
+        {
+          "field": "note",
+          "claim": "S. S. Rajamouli directed it.",
+          "url": "https://en.wikipedia.org/wiki/Eega",
+          "rev": 1388239984,
+          "quote": "Eega (transl. Fly) is a 2012 Indian Telugu-language fantasy action film written and directed by S. S. Rajamouli."
+        },
+        {
+          "field": "note",
+          "claim": "It was filmed at the same time in Tamil as Naan Ee.",
+          "url": "https://en.wikipedia.org/wiki/Eega",
+          "rev": 1388239984,
+          "quote": "It was filmed simultaneously in Tamil with the title Naan Ee"
+        },
+        {
+          "field": "note",
+          "claim": "The Hindi-dubbed version was called Makkhi.",
+          "url": "https://en.wikipedia.org/wiki/Eega",
+          "rev": 1388239984,
+          "quote": "Eega's Hindi-dubbed version, titled Makkhi, was released on 12 October 2012."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "f95bc5e460ee4d55"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "tel-0006",
+      "cat": "telugu-cinema",
+      "tier": 3,
+      "format": "qa",
+      "q": "In which 2024 Prasanth Varma film does Teja Sajja play a petty thief who gains superhuman strength from a mysterious gem?",
+      "a": "Hanu-Man",
+      "alt": [
+        "HanuMan",
+        "Hanuman",
+        "Hanu Man"
+      ],
+      "options": [],
+      "hint": "It is set in the fictional village of Anjanadri.",
+      "note": "Released at Sankranti, it was the first film in the Prasanth Varma Cinematic Universe.",
+      "subjects": [
+        "wd:Q108940313"
+      ],
+      "angle": "premise",
+      "industry": "te",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's cast, story and release year cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Hanu-Man is a 2024 Telugu-language film written and directed by Prasanth Varma.",
+          "url": "https://en.wikipedia.org/wiki/Hanu-Man",
+          "rev": 1388007297,
+          "quote": "Hanu-Man (also marketed as HanuMan) is a 2024 Indian Telugu-language superhero film written and directed by Prasanth Varma"
+        },
+        {
+          "field": "q",
+          "claim": "It was released on 12 January 2024.",
+          "url": "https://en.wikipedia.org/wiki/Hanu-Man",
+          "rev": 1388007297,
+          "quote": "Released on 12 January 2024, during Sankranti"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: the film's review ran on 12 January 2024.",
+          "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/hanuman-review-teja-sajja-s-film-is-a-delightful-addition-to-the-superhero-genre-101704999534726.html",
+          "quote": "Teja Sajja shines in his second film with Prasanth Varma after Zombie Reddy. Updated on: Jan 12, 2024"
+        },
+        {
+          "field": "q",
+          "claim": "Third source: The Hindu's review was published on 12 January 2024.",
+          "url": "https://www.thehindu.com/entertainment/movies/hanuman-telugu-movie-review-prasanth-varma-and-teja-sajjas-superhero-film-is-largely-a-fun-ride/article67733097.ece",
+          "quote": "Published - January 12, 2024"
+        },
+        {
+          "field": "q",
+          "claim": "Teja Sajja plays the title role.",
+          "url": "https://en.wikipedia.org/wiki/Hanu-Man",
+          "rev": 1388007297,
+          "quote": "It stars Teja Sajja in the title role"
+        },
+        {
+          "field": "q",
+          "claim": "The hero is a petty thief.",
+          "url": "https://en.wikipedia.org/wiki/Hanu-Man",
+          "rev": 1388007297,
+          "quote": "Hanumanthu, a petty thief, has unrequited feelings for Meenakshi"
+        },
+        {
+          "field": "q",
+          "claim": "A gem gives him superhuman strength.",
+          "url": "https://en.wikipedia.org/wiki/Hanu-Man",
+          "rev": 1388007297,
+          "quote": "he discovers that sunlight activates the gem, granting him superhuman strength."
+        },
+        {
+          "field": "q",
+          "claim": "The gem is described as mysterious.",
+          "url": "https://en.wikipedia.org/wiki/Hanu-Man",
+          "rev": 1388007297,
+          "quote": "ultimately facing off against Michael after encountering a mysterious gem."
+        },
+        {
+          "field": "a",
+          "claim": "The film is Hanu-Man.",
+          "url": "https://en.wikipedia.org/wiki/Hanu-Man",
+          "rev": 1388007297,
+          "quote": "Hanu-Man (also marketed as HanuMan) is a 2024 Indian Telugu-language superhero film written and directed by Prasanth Varma"
+        },
+        {
+          "field": "hint",
+          "claim": "It is set in the fictional village of Anjanadri.",
+          "url": "https://en.wikipedia.org/wiki/Hanu-Man",
+          "rev": 1388007297,
+          "quote": "Set in the fictional village of Anjanadri, Hanu-Man is the first installment of the Prasanth Varma Cinematic Universe."
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: the story takes place in the fictional town of Anjanadri.",
+          "url": "https://www.thehindu.com/entertainment/movies/hanuman-telugu-movie-review-prasanth-varma-and-teja-sajjas-superhero-film-is-largely-a-fun-ride/article67733097.ece",
+          "quote": "In the fictional town of Anjanadri, Hanumanthu is bestowed with superpowers"
+        },
+        {
+          "field": "note",
+          "claim": "It was released at Sankranti.",
+          "url": "https://en.wikipedia.org/wiki/Hanu-Man",
+          "rev": 1388007297,
+          "quote": "Released on 12 January 2024, during Sankranti"
+        },
+        {
+          "field": "note",
+          "claim": "It is the first film of the Prasanth Varma Cinematic Universe.",
+          "url": "https://en.wikipedia.org/wiki/Hanu-Man",
+          "rev": 1388007297,
+          "quote": "Set in the fictional village of Anjanadri, Hanu-Man is the first installment of the Prasanth Varma Cinematic Universe."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: it kicks off Prasanth Varma's cinematic universe.",
+          "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/hanuman-review-teja-sajja-s-film-is-a-delightful-addition-to-the-superhero-genre-101704999534726.html",
+          "quote": "HanuMan review: Teja Sajja’s superhero film kicks off Prasanth Varma's cinematic universe"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "84420f471944b24f"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "tel-0007",
+      "cat": "telugu-cinema",
+      "tier": 3,
+      "format": "qa",
+      "q": "K. V. Reddy's 1957 film Mayabazar, based on a folk tale about Mahabharata characters, was made in two languages at once: Telugu and which other?",
+      "a": "Tamil",
+      "alt": [],
+      "options": [],
+      "hint": "In that version, Gemini Ganesan played Abhimanyu.",
+      "note": "Savitri played Sasirekha, and the Telugu version was released on 27 March 1957.",
+      "subjects": [
+        "wd:Q3418150"
+      ],
+      "angle": "second language of a bilingual shoot",
+      "industry": "te",
+      "time": {
+        "kind": "stable",
+        "why": "The languages and release year of a 1957 film cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Mayabazar is a 1957 film directed by K. V. Reddy.",
+          "url": "https://en.wikipedia.org/wiki/Mayabazar",
+          "rev": 1388031111,
+          "quote": "Mayabazar (transl. Market of Illusions) is a 1957 Indian Hindu mythological film directed by K. V. Reddy."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: K. V. Reddy's film was released in 1957.",
+          "url": "https://www.thehindu.com/todays-paper/tp-features/tp-fridayreview/fifty-and-still-refreshing/article3230310.ece",
+          "quote": "directed by K.V. Reddy for Vijaya Productions of Nagi Reddy and Chakrapani in the 50s and released on March 27, 1957"
+        },
+        {
+          "field": "q",
+          "claim": "It adapts a folk tale based on characters of the Mahabharata.",
+          "url": "https://en.wikipedia.org/wiki/Mayabazar",
+          "rev": 1388031111,
+          "quote": "The story is an adaptation of the folk tale Sasirekha Parinayam, which is based on the characters of the Sanskrit epic Mahabharata."
+        },
+        {
+          "field": "a",
+          "claim": "It was shot simultaneously in Telugu and Tamil.",
+          "url": "https://en.wikipedia.org/wiki/Mayabazar",
+          "rev": 1388031111,
+          "quote": "Produced by Telugu cinema, it was shot simultaneously in Telugu and Tamil, with a few differences in the cast."
+        },
+        {
+          "field": "a",
+          "claim": "Second source: K. V. Reddy made it in 1957 in Telugu and Tamil.",
+          "url": "https://www.thehindu.com/todays-paper/tp-features/tp-fridayreview/fifty-and-still-refreshing/article3230310.ece",
+          "quote": "the picture under discussion by K.V. Reddy in 1957 in Telugu and Tamil"
+        },
+        {
+          "field": "hint",
+          "claim": "Gemini Ganesan played Abhimanyu in the Tamil version.",
+          "url": "https://en.wikipedia.org/wiki/Mayabazar",
+          "rev": 1388031111,
+          "quote": "Arjuna's son Abhimanyu (Telugu: Akkineni Nageswara Rao, Tamil: Gemini Ganesan)"
+        },
+        {
+          "field": "note",
+          "claim": "Savitri played Sasirekha.",
+          "url": "https://en.wikipedia.org/wiki/Mayabazar",
+          "rev": 1388031111,
+          "quote": "Balarama's daughter Sasirekha (Savitri)"
+        },
+        {
+          "field": "note",
+          "claim": "The Telugu version was released on 27 March 1957.",
+          "url": "https://en.wikipedia.org/wiki/Mayabazar",
+          "rev": 1388031111,
+          "quote": "Mayabazar's Telugu version was released on 27 March 1957; the Tamil version was released two weeks later, on 12 April."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: released on 27 March 1957.",
+          "url": "https://www.thehindu.com/todays-paper/tp-features/tp-fridayreview/fifty-and-still-refreshing/article3230310.ece",
+          "quote": "directed by K.V. Reddy for Vijaya Productions of Nagi Reddy and Chakrapani in the 50s and released on March 27, 1957"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "14de8f1eef891cc4"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "tel-0008",
+      "cat": "telugu-cinema",
+      "tier": 5,
+      "format": "qa",
+      "q": "Who directed Kuberaa (2025), in which Dhanush plays a beggar named Deva alongside Nagarjuna?",
+      "a": "Sekhar Kammula",
+      "alt": [
+        "Shekhar Kammula"
+      ],
+      "options": [],
+      "hint": "He also directed Happy Days and Fidaa.",
+      "note": "Shot at the same time in Telugu and Tamil, it also stars Rashmika Mandanna and Jim Sarbh.",
+      "subjects": [
+        "wd:Q131226667",
+        "wd:Q3536755"
+      ],
+      "angle": "director",
+      "industry": "te",
+      "time": {
+        "kind": "stable",
+        "why": "A released film's director and release year cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Sekhar Kammula directed Kuberaa, a 2025 film.",
+          "url": "https://en.wikipedia.org/wiki/Kuberaa",
+          "rev": 1388182860,
+          "quote": "Kuberaa is a 2025 Indian action drama film directed by Sekhar Kammula"
+        },
+        {
+          "field": "a",
+          "claim": "Second source: Kuberaa is Sekhar Kammula's film.",
+          "url": "https://www.thehindu.com/entertainment/movies/kuberaa-movie-review-dhanush-nagarjuna-akkineni-rashmika-mandanna-sekhar-kammula/article69716924.ece",
+          "quote": "‘Kuberaa’ movie review: Sekhar Kammula’s brave film is imperfect, yet compelling"
+        },
+        {
+          "field": "q",
+          "claim": "It was released on 20 June 2025.",
+          "url": "https://en.wikipedia.org/wiki/Kuberaa",
+          "rev": 1388182860,
+          "quote": "Kuberaa was released worldwide on 20 June 2025"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: it was in cinemas in June 2025.",
+          "url": "https://www.thehindu.com/entertainment/movies/kuberaa-movie-review-dhanush-nagarjuna-akkineni-rashmika-mandanna-sekhar-kammula/article69716924.ece",
+          "quote": "Kuberaa is currently running in theatres Published - June 20, 2025"
+        },
+        {
+          "field": "q",
+          "claim": "Dhanush plays Deva, a beggar.",
+          "url": "https://www.thehindu.com/entertainment/movies/kuberaa-movie-review-dhanush-nagarjuna-akkineni-rashmika-mandanna-sekhar-kammula/article69716924.ece",
+          "quote": "When Dhanush , as Deva the beggar, comes into view, the audience cheer."
+        },
+        {
+          "field": "q",
+          "claim": "Nagarjuna co-stars, and the film was shot in Telugu and Tamil.",
+          "url": "https://en.wikipedia.org/wiki/Kuberaa",
+          "rev": 1388182860,
+          "quote": "the film was simultaneously shot in Telugu and Tamil. It stars Dhanush, Nagarjuna, Rashmika Mandanna and Jim Sarbh."
+        },
+        {
+          "field": "hint",
+          "claim": "He directed Happy Days and Fidaa.",
+          "url": "https://en.wikipedia.org/wiki/Sekhar_Kammula",
+          "rev": 1388157862,
+          "quote": "Kammula went onto direct critically and commercially successful Telugu films Anand (2004), Godavari (2006), Happy Days (2007), Leader (2010), Fidaa (2017)"
+        },
+        {
+          "field": "note",
+          "claim": "It was shot at the same time in Telugu and Tamil and also stars Rashmika Mandanna and Jim Sarbh.",
+          "url": "https://en.wikipedia.org/wiki/Kuberaa",
+          "rev": 1388182860,
+          "quote": "the film was simultaneously shot in Telugu and Tamil. It stars Dhanush, Nagarjuna, Rashmika Mandanna and Jim Sarbh."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "15c732d14ffb9c46"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "schema": 1,
+  "cat": "kannada-cinema",
+  "count": 10,
+  "questions": [
+    {
+      "id": "kan-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Who is the writer, director and lead actor of the 2022 Kannada film Kantara?",
+      "a": "Rishab Shetty",
+      "alt": [
+        "Rishabh Shetty"
+      ],
+      "hint": "In the film he plays Shiva, a Kambala athlete.",
+      "note": "The role won him the Best Actor award at the 70th National Film Awards.",
+      "subjects": [
+        "wd:Q23761826",
+        "wd:Q114322727"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kantara_(2022_film)"
+    },
+    {
+      "id": "kan-0002",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Kannada film series follows Rocky, a Mumbai-based mercenary born in poverty, played by Yash?",
+      "a": "KGF",
+      "alt": [
+        "K.G.F",
+        "K.G.F.",
+        "KGF: Chapter 1",
+        "KGF: Chapter 2",
+        "K.G.F: Chapter 1",
+        "K.G.F: Chapter 2"
+      ],
+      "hint": "Prashanth Neel wrote and directed it.",
+      "note": "The series takes its name from the Kolar Gold Fields, where most of it is set.",
+      "subjects": [
+        "wd:Q111973464",
+        "wd:Q15721444"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/KGF_(film_series)"
+    },
+    {
+      "id": "kan-0003",
+      "tier": 2,
+      "format": "plot",
+      "q": "A reclusive factory worker in Mysore, living an isolated and aggressive life, takes in a Labrador puppy that escaped a cruel breeding facility. When she is diagnosed with terminal cancer, he sets off on a road trip so she can see the snow that excites her whenever it appears on television.",
+      "a": "777 Charlie",
+      "alt": [
+        "Charlie 777"
+      ],
+      "hint": "Its human lead is Rakshit Shetty.",
+      "note": "Written and directed by Kiranraj K., the 2022 film casts a Labrador named Charlie in the title role.",
+      "subjects": [
+        "wd:Q97401953"
+      ],
+      "added": "2026-12-06",
+      "src": "https://indianexpress.com/article/entertainment/regional/rakshit-shetty-777-charlie-gets-ott-release-date-8015388/"
+    },
+    {
+      "id": "kan-0004",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which actress made her film debut playing Saanvi in the 2016 Kannada romantic comedy Kirik Party?",
+      "a": "Rashmika Mandanna",
+      "alt": [
+        "Rashmika",
+        "Rashmika Mandana"
+      ],
+      "hint": "She was the lead actress opposite Allu Arjun in Pushpa: The Rise.",
+      "note": "The role won her the SIIMA Award for Best Debut Actress.",
+      "subjects": [
+        "wd:Q28088964",
+        "wd:Q27962674"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Rashmika_Mandanna"
+    },
+    {
+      "id": "kan-0005",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which music composer directed the 2025 Kannada film Veera Chandrahasa, which tells its story in the form of Yakshagana?",
+      "a": "Ravi Basrur",
+      "alt": [
+        "Basrur"
+      ],
+      "hint": "His film scores include Salaar: Part 1 – Ceasefire and Marco.",
+      "note": "He also composed the film's soundtrack, and Shiva Rajkumar makes a special appearance.",
+      "subjects": [
+        "wd:Q28967586",
+        "wd:Q134114138"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.thehindu.com/entertainment/movies/veera-chandrahasa-movie-review-ravi-basrur-yakshagana-shivarajkumar/article69468148.ece"
+    },
+    {
+      "id": "kan-0006",
+      "tier": 4,
+      "format": "plot",
+      "q": "In a quiet coastal village, a carefree young man's innocent crush spirals into rumours that he is possessed by a ghost. As the villagers try to drive the spirit away, a series of strange and hilarious events turns village life upside down.",
+      "a": "Su From So",
+      "alt": [
+        "Su from So",
+        "Sulochana from Someshwara"
+      ],
+      "hint": "Raj B. Shetty co-produced it and also acts in it.",
+      "note": "Released in 2025, it was J. P. Thuminad's first film as director; the title is short for 'Sulochana from Someshwara'.",
+      "subjects": [
+        "wd:Q135486084"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Su_From_So"
+    },
+    {
+      "id": "kan-0007",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which 1972 Puttanna Kanagal film made Vishnuvardhan a star with his role as the angry young Ramachari?",
+      "a": "Naagarahaavu",
+      "alt": [
+        "Nagarahavu",
+        "Naagarahavu",
+        "Nagarahaavu"
+      ],
+      "hint": "Its song 'Baare Baare' was the first Indian film song shot fully in slow motion.",
+      "note": "Puttanna Kanagal gave the actor, then known as Kumar, his screen name after the Hoysala king Vishnuvardhana.",
+      "subjects": [
+        "wd:Q10981828",
+        "wd:Q2097394"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Naagarahaavu"
+    },
+    {
+      "id": "kan-0008",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Kannada screen legend, hailed as 'Nata Saarvabhouma' or Emperor of Actors, received the 1995 Dadasaheb Phalke Award?",
+      "a": "Dr. Rajkumar",
+      "alt": [
+        "Rajkumar",
+        "Dr Rajkumar",
+        "Raj Kumar"
+      ],
+      "hint": "Fans call him 'Annavru', meaning elder brother.",
+      "note": "He was also a celebrated singer, nicknamed 'Gaana Gandharva' (celestial singer).",
+      "subjects": [
+        "wd:Q984634",
+        "wd:Q2167384"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.indiatoday.in/magazine/signposts/story/19960831-raj-kumar-receives-1995-dada-saheb-phalke-award-833816-1996-08-30"
+    },
+    {
+      "id": "kan-0009",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which 2006 Kannada romance, directed by Yogaraj Bhat and starring Ganesh, features the song 'Anisuthide'?",
+      "a": "Mungaru Male",
+      "alt": [
+        "Mungaaru Male",
+        "Mungaru Maley"
+      ],
+      "hint": "Pooja Gandhi and Anant Nag are also in the cast.",
+      "note": "Its success earned Ganesh the nickname 'Golden Star'.",
+      "subjects": [
+        "wd:Q6935994"
+      ],
+      "added": "2026-12-06",
+      "src": "https://timesofindia.indiatimes.com/entertainment/kannada/movies/news/mungaru-male-gave-me-everything-ganesh/articleshow/67287960.cms"
+    },
+    {
+      "id": "kan-0010",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which 1934 film, directed by Y. V. Rao, was the first talkie in the Kannada language?",
+      "a": "Sati Sulochana",
+      "alt": [
+        "Sathi Sulochana"
+      ],
+      "hint": "Its heroine appears in later versions of the Ramayana as the wife of Indrajit and daughter-in-law of Ravana.",
+      "note": "It opened in March 1934 at the Paramount cinema near the City Market in Bangalore.",
+      "subjects": [
+        "wd:Q7426204"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.thehindu.com/todays-paper/tp-features/tp-fridayreview/first-film-to-talk-in-kannada/article28578207.ece"
+    }
+  ]
+}

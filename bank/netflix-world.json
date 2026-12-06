@@ -1,0 +1,930 @@
+{
+  "category": "netflix-world",
+  "next": 10,
+  "questions": [
+    {
+      "id": "nfx-0001",
+      "cat": "netflix-world",
+      "tier": 1,
+      "format": "qa",
+      "q": "Netflix's Squid Game, in which debt-ridden players compete in children's games for a huge cash prize, was made in which country?",
+      "a": "South Korea",
+      "alt": [
+        "Korea",
+        "Republic of Korea"
+      ],
+      "options": [],
+      "hint": "The prize money is counted in the currency called the won.",
+      "note": "A Netflix original created by Hwang Dong-hyuk, its first season was released on 17 September 2021.",
+      "subjects": [
+        "wd:Q106582931"
+      ],
+      "angle": "country of origin",
+      "time": {
+        "kind": "stable",
+        "why": "Where the series was made and when its first season came out cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Squid Game shows players in deep financial hardship playing children's games",
+          "url": "https://en.wikipedia.org/wiki/Squid_Game",
+          "rev": 1389435485,
+          "quote": "The series depicts a secret contest where 456 players, all of whom are in deep financial hardship, risk their lives to play a series of children's games"
+        },
+        {
+          "field": "q",
+          "claim": "The contest offers a huge cash prize",
+          "url": "https://about.netflix.com/en/news/squid-game-invites-you-to-deadly-childhood-games-on-september-17",
+          "quote": "The prize: 45.6 Billion Won."
+        },
+        {
+          "field": "a",
+          "claim": "Squid Game is a South Korean series made for Netflix",
+          "url": "https://en.wikipedia.org/wiki/Squid_Game",
+          "rev": 1389435485,
+          "quote": "is a South Korean dystopian survival thriller drama television series created, written, and directed by Hwang Dong-hyuk for Netflix"
+        },
+        {
+          "field": "hint",
+          "claim": "The show's prize money is stated in won",
+          "url": "https://about.netflix.com/en/news/squid-game-invites-you-to-deadly-childhood-games-on-september-17",
+          "quote": "The prize: 45.6 Billion Won."
+        },
+        {
+          "field": "note",
+          "claim": "Hwang Dong-hyuk created the series for Netflix",
+          "url": "https://en.wikipedia.org/wiki/Squid_Game",
+          "rev": 1389435485,
+          "quote": "is a South Korean dystopian survival thriller drama television series created, written, and directed by Hwang Dong-hyuk for Netflix"
+        },
+        {
+          "field": "note",
+          "claim": "The first season was released on 17 September 2021",
+          "url": "https://en.wikipedia.org/wiki/Squid_Game",
+          "rev": 1389435485,
+          "quote": "The first season of Squid Game was released on September 17, 2021, in more than 190 countries."
+        },
+        {
+          "field": "note",
+          "claim": "Netflix confirmed 17 September 2021 as the release date",
+          "url": "https://about.netflix.com/en/news/squid-game-invites-you-to-deadly-childhood-games-on-september-17",
+          "quote": "Netflix has confirmed September 17, 2021 as the release date for Squid Game"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "7169fa439aa3aa3c"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "nfx-0002",
+      "cat": "netflix-world",
+      "tier": 2,
+      "format": "qa",
+      "q": "In the Spanish series Money Heist, the robbers wear red jumpsuits and masks showing the face of which artist?",
+      "a": "Salvador Dalí",
+      "alt": [
+        "Dalí",
+        "Dali",
+        "Salvador Dali"
+      ],
+      "options": [],
+      "hint": "He painted The Persistence of Memory, famous for its melting pocket watches.",
+      "note": "Made for Spain's Antena 3, the show was bought by Netflix, which began streaming it in December 2017 and then commissioned new episodes itself.",
+      "subjects": [
+        "wd:Q29647346",
+        "wd:Q5577"
+      ],
+      "angle": "masks worn by the robbers",
+      "time": {
+        "kind": "stable",
+        "why": "The costume design and the show's broadcast history are past facts."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Money Heist is a Spanish series",
+          "url": "https://en.wikipedia.org/wiki/Money_Heist",
+          "rev": 1381220767,
+          "quote": "is a Spanish heist crime drama television series created by Álex Pina"
+        },
+        {
+          "field": "a",
+          "claim": "The robbers wear red jumpsuits and Salvador Dalí masks",
+          "url": "https://en.wikipedia.org/wiki/Money_Heist",
+          "rev": 1381220767,
+          "quote": "Dressed in red jumpsuits and masks depicting artist Salvador Dalí, the robbers take 67 hostages"
+        },
+        {
+          "field": "a",
+          "claim": "The criminals wear Salvador Dalí masks",
+          "url": "https://www.bbc.com/culture/story/20190312-la-casa-de-papel-setting-the-bar-for-global-television",
+          "quote": "The criminals storm in wearing Salvador Dalí masks, which look simultaneously creepy, cool and tasteful."
+        },
+        {
+          "field": "hint",
+          "claim": "Dalí painted The Persistence of Memory with its melting pocket watches",
+          "url": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD",
+          "rev": 1388239791,
+          "quote": "In 1931, Dalí painted one of his most famous works, The Persistence of Memory, which developed a surrealistic image of soft, melting pocket watches."
+        },
+        {
+          "field": "note",
+          "claim": "It first aired on Antena 3 and Netflix then acquired streaming rights",
+          "url": "https://en.wikipedia.org/wiki/Money_Heist",
+          "rev": 1381220767,
+          "quote": "It had its original run of 15 episodes on Spanish network Antena 3 from 2 May 2017 through 23 November 2017. Netflix acquired global streaming rights in late 2017."
+        },
+        {
+          "field": "note",
+          "claim": "The show was created for Antena 3",
+          "url": "https://www.bbc.com/culture/story/20190312-la-casa-de-papel-setting-the-bar-for-global-television",
+          "quote": "Though it was created for Spain’s Antena 3 network and intended as a limited series"
+        },
+        {
+          "field": "note",
+          "claim": "Netflix began streaming it in December 2017",
+          "url": "https://en.wikipedia.org/wiki/Money_Heist",
+          "rev": 1381220767,
+          "quote": "beginning with the first part on 20 December 2017"
+        },
+        {
+          "field": "note",
+          "claim": "Netflix acquired it and began streaming it in December 2017",
+          "url": "https://www.bbc.com/culture/story/20190312-la-casa-de-papel-setting-the-bar-for-global-television",
+          "quote": "its popularity and worldwide potential caught the eye of Netflix, which acquired it, re-edited it, dubbed it, and began streaming it in December 2017"
+        },
+        {
+          "field": "note",
+          "claim": "Netflix commissioned new episodes",
+          "url": "https://en.wikipedia.org/wiki/Money_Heist",
+          "rev": 1381220767,
+          "quote": "In April 2018, Netflix renewed the series with a significantly increased budget for 16 new episodes total."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "c034c4a34e8568f0"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "nfx-0003",
+      "cat": "netflix-world",
+      "tier": 3,
+      "format": "qa",
+      "q": "Netflix's 2018 interactive film Bandersnatch lets the audience make choices for a young video game programmer. It is part of which TV series?",
+      "a": "Black Mirror",
+      "alt": [],
+      "options": [],
+      "hint": "Its episode \"Nosedive\" imagines a world where people rate each other on their smartphones.",
+      "note": "Charlie Brooker's series began on Britain's Channel 4 and moved to Netflix, which released Bandersnatch on 28 December 2018.",
+      "subjects": [
+        "wd:Q558112",
+        "wd:Q60178661"
+      ],
+      "angle": "parent series of a film",
+      "industry": "en",
+      "time": {
+        "kind": "stable",
+        "why": "The film's release and the series' broadcast history are past facts."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "In Bandersnatch viewers make decisions for a young programmer adapting a gamebook into a video game",
+          "url": "https://en.wikipedia.org/wiki/Black_Mirror:_Bandersnatch",
+          "rev": 1387848610,
+          "quote": "In Bandersnatch, viewers make decisions for the main character, the young programmer Stefan Butler (Fionn Whitehead), who is adapting a fantasy gamebook into a video game in 1984."
+        },
+        {
+          "field": "q",
+          "claim": "Bandersnatch came out in December 2018",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-46699402",
+          "quote": "Bandersnatch: The critics' verdicts on Black Mirror's interactive adventure Published 28 December 2018"
+        },
+        {
+          "field": "a",
+          "claim": "Bandersnatch is a 2018 interactive film in the series Black Mirror",
+          "url": "https://en.wikipedia.org/wiki/Black_Mirror:_Bandersnatch",
+          "rev": 1387848610,
+          "quote": "Black Mirror: Bandersnatch was a 2018 interactive film in the science fiction anthology series Black Mirror."
+        },
+        {
+          "field": "a",
+          "claim": "The interactive Black Mirror episode was released on Netflix",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-46699402",
+          "quote": "The interactive episode of Black Mirror that dropped on Netflix on Friday has been judged a success by many of the critics who have tried it out."
+        },
+        {
+          "field": "hint",
+          "claim": "Nosedive is an episode of Black Mirror",
+          "url": "https://en.wikipedia.org/wiki/Nosedive_(Black_Mirror)",
+          "rev": 1388543149,
+          "quote": "\"Nosedive\" is the first episode in the third series of the British science fiction anthology series Black Mirror."
+        },
+        {
+          "field": "hint",
+          "claim": "Nosedive is set in a world where people rate each other using smartphones",
+          "url": "https://en.wikipedia.org/wiki/Nosedive_(Black_Mirror)",
+          "rev": 1388543149,
+          "quote": "The episode is set in a world where people can rate each other from one to five stars, using their smartphones, for every interaction they have"
+        },
+        {
+          "field": "note",
+          "claim": "Charlie Brooker created Black Mirror",
+          "url": "https://en.wikipedia.org/wiki/Black_Mirror",
+          "rev": 1387999188,
+          "quote": "Black Mirror is a British anthology television series created by Charlie Brooker."
+        },
+        {
+          "field": "note",
+          "claim": "The series began on Channel 4 and moved to Netflix",
+          "url": "https://en.wikipedia.org/wiki/Black_Mirror",
+          "rev": 1387999188,
+          "quote": "The first two series aired on the British network Channel 4 in 2011 and 2013, as did the 2014 special \"White Christmas\". The programme then moved to Netflix"
+        },
+        {
+          "field": "note",
+          "claim": "Bandersnatch premiered on Netflix on 28 December 2018",
+          "url": "https://en.wikipedia.org/wiki/Black_Mirror:_Bandersnatch",
+          "rev": 1387848610,
+          "quote": "The film premiered on Netflix on 28 December 2018"
+        },
+        {
+          "field": "note",
+          "claim": "BBC covered the release on 28 December 2018",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-46699402",
+          "quote": "Bandersnatch: The critics' verdicts on Black Mirror's interactive adventure Published 28 December 2018"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "8c2e354e97a5fb0a"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "nfx-0004",
+      "cat": "netflix-world",
+      "tier": 4,
+      "format": "qa",
+      "q": "In Netflix's British spy thriller Black Doves, which actress plays Helen, a woman hiding a secret identity as a spy?",
+      "a": "Keira Knightley",
+      "alt": [
+        "Knightley"
+      ],
+      "options": [],
+      "hint": "She played Elizabeth Swann in the Pirates of the Caribbean films.",
+      "note": "Joe Barton created the series for Netflix, and Ben Whishaw and Sarah Lancashire co-star.",
+      "subjects": [
+        "wd:Q123153922",
+        "wd:Q42581"
+      ],
+      "angle": "lead actress",
+      "time": {
+        "kind": "stable",
+        "why": "The casting of a released series cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Black Doves is a British spy thriller series",
+          "url": "https://en.wikipedia.org/wiki/Black_Doves",
+          "rev": 1389285871,
+          "quote": "Black Doves is a British spy action thriller television series created by Joe Barton."
+        },
+        {
+          "field": "q",
+          "claim": "Knightley plays a spy in the Netflix series Black Doves",
+          "url": "https://en.wikipedia.org/wiki/Keira_Knightley",
+          "rev": 1389618461,
+          "quote": "In the following year, she starred as a spy in the Netflix thriller series Black Doves."
+        },
+        {
+          "field": "a",
+          "claim": "Keira Knightley plays Helen Webb",
+          "url": "https://en.wikipedia.org/wiki/Black_Doves",
+          "rev": 1389285871,
+          "quote": "Keira Knightley as Helen Webb"
+        },
+        {
+          "field": "a",
+          "claim": "Knightley stars as Helen, a woman with a secret identity",
+          "url": "https://variety.com/2023/tv/global/keira-knightley-black-doves-netflix-1235595146/",
+          "quote": "the drama will see Knightley star as Helen, a woman with a secret identity"
+        },
+        {
+          "field": "hint",
+          "claim": "Knightley played Elizabeth Swann in Pirates of the Caribbean",
+          "url": "https://en.wikipedia.org/wiki/Keira_Knightley",
+          "rev": 1389618461,
+          "quote": "She achieved global recognition for playing Elizabeth Swann in the Pirates of the Caribbean film series (2003–2007, 2017)."
+        },
+        {
+          "field": "note",
+          "claim": "Joe Barton created the series",
+          "url": "https://en.wikipedia.org/wiki/Black_Doves",
+          "rev": 1389285871,
+          "quote": "Black Doves is a British spy action thriller television series created by Joe Barton."
+        },
+        {
+          "field": "note",
+          "claim": "It was made for Netflix and co-stars Ben Whishaw and Sarah Lancashire",
+          "url": "https://en.wikipedia.org/wiki/Black_Doves",
+          "rev": 1389285871,
+          "quote": "The series, starring Keira Knightley, Ben Whishaw, and Sarah Lancashire, is developed by Sister and Barton's production company Noisy Bear for Netflix."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "50bf71f5d8e44779"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "nfx-0005",
+      "cat": "netflix-world",
+      "tier": 4,
+      "format": "plot",
+      "q": "In Paris, the son of a Senegalese immigrant, inspired by a book about a gentleman thief that his father gave him, sets out to clear his father's name after a wealthy employer framed the father for stealing a diamond necklace. Name the series.",
+      "a": "Lupin",
+      "alt": [],
+      "options": [],
+      "hint": "Omar Sy plays the lead role.",
+      "note": "Netflix ordered this French series from Gaumont; its hero takes his cue from Maurice Leblanc's master thief Arsène Lupin.",
+      "subjects": [
+        "wd:Q104082429"
+      ],
+      "angle": "title from premise",
+      "time": {
+        "kind": "stable",
+        "why": "The premise and production history of the series cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The hero is the son of an immigrant from Senegal",
+          "url": "https://en.wikipedia.org/wiki/Lupin_(French_TV_series)",
+          "rev": 1387205248,
+          "quote": "The story follows professional thief Assane Diop, the only son of an immigrant from Senegal who had come to France to seek a better life for himself and his child."
+        },
+        {
+          "field": "q",
+          "claim": "His father was framed for stealing a diamond necklace by his wealthy employer",
+          "url": "https://en.wikipedia.org/wiki/Lupin_(French_TV_series)",
+          "rev": 1387205248,
+          "quote": "Assane's father is framed for the theft of an expensive diamond necklace by his employer, the wealthy and powerful Hubert Pellegrini"
+        },
+        {
+          "field": "q",
+          "claim": "Inspired by a gentleman-thief book from his father, he sets out to clear his father's name",
+          "url": "https://en.wikipedia.org/wiki/Lupin_(French_TV_series)",
+          "rev": 1387205248,
+          "quote": "inspired by a book about gentleman thief Arsène Lupin his father had given him on his birthday, Assane sets out to clear his father's name"
+        },
+        {
+          "field": "q",
+          "claim": "The story is set in Paris",
+          "url": "https://en.wikipedia.org/wiki/Lupin_(French_TV_series)",
+          "rev": 1387205248,
+          "quote": "to fend for himself on the streets of Paris"
+        },
+        {
+          "field": "a",
+          "claim": "The series is Lupin, a French series on Netflix",
+          "url": "https://en.wikipedia.org/wiki/Lupin_(French_TV_series)",
+          "rev": 1387205248,
+          "quote": "Lupin is a French mystery thriller television series created by George Kay and François Uzan. It premiered on Netflix on 8 January 2021"
+        },
+        {
+          "field": "hint",
+          "claim": "Omar Sy plays the lead, Assane Diop",
+          "url": "https://en.wikipedia.org/wiki/Lupin_(French_TV_series)",
+          "rev": 1387205248,
+          "quote": "The show stars Omar Sy in the role of Assane Diop, a man who is inspired by the adventures of master thief Arsène Lupin, a character created by Maurice Leblanc in the early 1900s."
+        },
+        {
+          "field": "note",
+          "claim": "Netflix ordered the series, produced by Gaumont",
+          "url": "https://en.wikipedia.org/wiki/Lupin_(French_TV_series)",
+          "rev": 1387205248,
+          "quote": "On 19 July 2018, Netflix ordered a new series, to be produced by Gaumont, about the character Arsène Lupin, portrayed by Omar Sy."
+        },
+        {
+          "field": "note",
+          "claim": "The hero is inspired by Maurice Leblanc's master thief Arsène Lupin",
+          "url": "https://en.wikipedia.org/wiki/Lupin_(French_TV_series)",
+          "rev": 1387205248,
+          "quote": "The show stars Omar Sy in the role of Assane Diop, a man who is inspired by the adventures of master thief Arsène Lupin, a character created by Maurice Leblanc in the early 1900s."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "2b27904c3f8ab0e7"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "nfx-0006",
+      "cat": "netflix-world",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Netflix series stars Saif Ali Khan as a Mumbai police officer and Nawazuddin Siddiqui as the gangster Ganesh Gaitonde?",
+      "a": "Sacred Games",
+      "alt": [],
+      "options": [],
+      "hint": "It is adapted from Vikram Chandra's novel of the same name.",
+      "note": "Released in July 2018, it was Netflix's first original series from India; Vikramaditya Motwane and Anurag Kashyap directed its first season.",
+      "subjects": [
+        "wd:Q48727094"
+      ],
+      "angle": "title from its stars",
+      "time": {
+        "kind": "stable",
+        "why": "The cast and the 2018 launch as Netflix's first Indian original are past facts."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Saif Ali Khan plays a Mumbai police officer and Nawazuddin Siddiqui plays gangster Ganesh Gaitonde",
+          "url": "https://en.wikipedia.org/wiki/Sacred_Games_(TV_series)",
+          "rev": 1388001176,
+          "quote": "The series follows Sartaj Singh (Saif Ali Khan), a troubled police officer in Mumbai who receives a phone call from gangster Ganesh Gaitonde (Nawazuddin Siddiqui)"
+        },
+        {
+          "field": "a",
+          "claim": "Sacred Games stars Saif Ali Khan as a police officer",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-44736542",
+          "quote": "Sacred Games sees Bollywood stars Saif Ali Khan and Radhika Apte play a police officer and intelligence officer on the trail of a powerful criminal kingpin."
+        },
+        {
+          "field": "hint",
+          "claim": "The series is based on Vikram Chandra's novel of the same name",
+          "url": "https://en.wikipedia.org/wiki/Sacred_Games_(TV_series)",
+          "rev": 1388001176,
+          "quote": "Sacred Games is an Indian Hindi-language neo-noir crime thriller television series based on Vikram Chandra's 2006 novel of the same name."
+        },
+        {
+          "field": "note",
+          "claim": "It is India's first Netflix original series",
+          "url": "https://en.wikipedia.org/wiki/Sacred_Games_(TV_series)",
+          "rev": 1388001176,
+          "quote": "it is India's first Netflix original series."
+        },
+        {
+          "field": "note",
+          "claim": "Netflix launched it as its first original Indian series",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-44736542",
+          "quote": "Netflix has launched its first original Indian series"
+        },
+        {
+          "field": "note",
+          "claim": "The first season was released on Netflix in July 2018",
+          "url": "https://en.wikipedia.org/wiki/Sacred_Games_(TV_series)",
+          "rev": 1388001176,
+          "quote": "The first season of Sacred Games consisting of eight episodes was released on Netflix on 6 July 2018 in 191 countries."
+        },
+        {
+          "field": "note",
+          "claim": "BBC reported the launch in July 2018",
+          "url": "https://www.bbc.co.uk/news/entertainment-arts-44736542",
+          "quote": "Sacred Games: Netflix launches its first Indian drama series Published 6 July 2018"
+        },
+        {
+          "field": "note",
+          "claim": "Motwane and Kashyap co-directed the first season, Motwane directing Sartaj Singh's scenes and Kashyap Gaitonde's",
+          "url": "https://en.wikipedia.org/wiki/Sacred_Games_(TV_series)",
+          "rev": 1388001176,
+          "quote": "Motwane asked Kashyap to co-direct; Motwane directed the scenes with Singh, and Kashyap directed Gaitonde's scenes."
+        },
+        {
+          "field": "note",
+          "claim": "In the second season Neeraj Ghaywan replaced Motwane as director, so the Motwane and Kashyap pairing covers the first season only",
+          "url": "https://en.wikipedia.org/wiki/Sacred_Games_(TV_series)",
+          "rev": 1388001176,
+          "quote": "In the second season, Motwane reduced his involvement to showrunner and was replaced as director by Neeraj Ghaywan."
+        },
+        {
+          "field": "note",
+          "claim": "For season 2, Kashyap kept directing and Ghaywan replaced Motwane as co-director",
+          "url": "https://en.wikipedia.org/wiki/Sacred_Games_(TV_series)",
+          "rev": 1388001176,
+          "quote": "Kashyap continued to direct, and Neeraj Ghaywan replaced Motwane as co-director."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "c08f5affd630f555"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "nfx-0007",
+      "cat": "netflix-world",
+      "tier": 2,
+      "format": "qa",
+      "q": "Millie Bobby Brown plays which Stranger Things character, a girl with psychic powers who escapes from Hawkins Laboratory?",
+      "a": "Eleven",
+      "alt": [
+        "El",
+        "Jane Hopper",
+        "11",
+        "Jane Ives"
+      ],
+      "options": [],
+      "hint": "She has a soft spot for Eggo waffles.",
+      "note": "Her real name is Jane, and the Duffer Brothers created Stranger Things for Netflix.",
+      "subjects": [
+        "wd:Q27955792",
+        "wd:Q19798734"
+      ],
+      "angle": "character name",
+      "time": {
+        "kind": "stable",
+        "why": "A character's name and story in released seasons cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Millie Bobby Brown plays the character, who has psychokinetic and telepathic powers",
+          "url": "https://en.wikipedia.org/wiki/Eleven_(Stranger_Things)",
+          "rev": 1389706539,
+          "quote": "She is portrayed by Millie Bobby Brown in the series and voiced by Brooklyn Davey Norstedt in the spin-off. Eleven has psychokinetic and telepathic powers."
+        },
+        {
+          "field": "q",
+          "claim": "She escapes from Hawkins Laboratory in season one",
+          "url": "https://en.wikipedia.org/wiki/Eleven_(Stranger_Things)",
+          "rev": 1389706539,
+          "quote": "In the first season, Eleven escapes from Hawkins Laboratory, though its agents are searching for her."
+        },
+        {
+          "field": "a",
+          "claim": "The character is Eleven, protagonist of Netflix's Stranger Things",
+          "url": "https://en.wikipedia.org/wiki/Eleven_(Stranger_Things)",
+          "rev": 1389706539,
+          "quote": "Jane Hopper, better known as Eleven or \"El\", is a fictional and the protagonist in the Netflix science fiction horror television series Stranger Things"
+        },
+        {
+          "field": "a",
+          "claim": "Eleven's birth name is Jane Ives, so it is also a correct answer",
+          "url": "https://en.wikipedia.org/wiki/Eleven_(Stranger_Things)",
+          "rev": 1389706539,
+          "quote": "Born Jane Ives on June 7, 1971, Eleven is the daughter of Teresa \"Terry\" Ives."
+        },
+        {
+          "field": "a",
+          "claim": "Her name later changes from Jane Ives to Jane Hopper",
+          "url": "https://en.wikipedia.org/wiki/Eleven_(Stranger_Things)",
+          "rev": 1389706539,
+          "quote": "Eleven's name now changes from Jane Ives to Jane Hopper."
+        },
+        {
+          "field": "hint",
+          "claim": "Eleven is known for her fondness for Eggo waffles",
+          "url": "https://en.wikipedia.org/wiki/Eleven_(Stranger_Things)",
+          "rev": 1389706539,
+          "quote": "Time magazine noted that Eleven's fondness for waffles made her an unexpected cultural ambassador for the Eggo brand."
+        },
+        {
+          "field": "note",
+          "claim": "Her name is Jane Hopper",
+          "url": "https://en.wikipedia.org/wiki/Eleven_(Stranger_Things)",
+          "rev": 1389706539,
+          "quote": "Jane Hopper, better known as Eleven or \"El\", is a fictional and the protagonist in the Netflix science fiction horror television series Stranger Things"
+        },
+        {
+          "field": "note",
+          "claim": "The Duffer Brothers created Stranger Things for Netflix",
+          "url": "https://en.wikipedia.org/wiki/Stranger_Things",
+          "rev": 1389189836,
+          "quote": "Stranger Things is an American television series created by the Duffer Brothers for Netflix."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "fbf855f8b76a4215"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "nfx-0008",
+      "cat": "netflix-world",
+      "tier": 4,
+      "format": "plot",
+      "q": "In a German town, a child's disappearance pulls four families into a mystery, and a cave system beneath the local nuclear power plant hides a passage through time. Name the series.",
+      "a": "Dark",
+      "alt": [],
+      "options": [],
+      "hint": "It was Netflix's first original series made in Germany.",
+      "note": "Baran bo Odar and Jantje Friese created this Netflix original series, and its fictional town is called Winden.",
+      "subjects": [
+        "wd:Q28443710"
+      ],
+      "angle": "title from premise",
+      "time": {
+        "kind": "stable",
+        "why": "The premise of a finished series and a past first cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Four families in a German town are drawn in after a child's disappearance",
+          "url": "https://en.wikipedia.org/wiki/Dark_(TV_series)",
+          "rev": 1386789048,
+          "quote": "The story primarily follows four families from the fictional town of Winden, Germany, as they pursue the truth in the aftermath of a child's disappearance"
+        },
+        {
+          "field": "q",
+          "claim": "Netflix describes a German town where a disappearance affects four families",
+          "url": "https://media.netflix.com/en/press-releases/dark-the-first-netflix-original-series-produced-in-germany-commences-principal-photography",
+          "quote": "is set in a German town in present day where the disappearance of two young children exposes the double lives and fractured relationships among four families"
+        },
+        {
+          "field": "q",
+          "claim": "A wormhole lies in the cave system beneath the nuclear power plant",
+          "url": "https://en.wikipedia.org/wiki/Dark_(TV_series)",
+          "rev": 1386789048,
+          "quote": "when members of the show's central families become aware of a wormhole in the cave system beneath the local nuclear power plant"
+        },
+        {
+          "field": "a",
+          "claim": "The series is Dark",
+          "url": "https://en.wikipedia.org/wiki/Dark_(TV_series)",
+          "rev": 1386789048,
+          "quote": "Dark is a German science-fiction mystery thriller television series created by Baran bo Odar and Jantje Friese."
+        },
+        {
+          "field": "hint",
+          "claim": "Dark is Netflix's first German-language original series",
+          "url": "https://en.wikipedia.org/wiki/Dark_(TV_series)",
+          "rev": 1386789048,
+          "quote": "Dark debuted on 1 December 2017 on Netflix; it is the service's first German-language original series."
+        },
+        {
+          "field": "hint",
+          "claim": "Netflix called Dark its first German original series",
+          "url": "https://media.netflix.com/en/press-releases/dark-the-first-netflix-original-series-produced-in-germany-commences-principal-photography",
+          "quote": "Netflix and Wiedemann & Berg Television announced today the start of principal photography on Dark , the first German Netflix original series."
+        },
+        {
+          "field": "note",
+          "claim": "Dark is a Netflix original series",
+          "url": "https://media.netflix.com/en/press-releases/dark-the-first-netflix-original-series-produced-in-germany-commences-principal-photography",
+          "quote": "Netflix and Wiedemann & Berg Television announced today the start of principal photography on Dark , the first German Netflix original series."
+        },
+        {
+          "field": "note",
+          "claim": "Dark is a Netflix original series that debuted on Netflix",
+          "url": "https://en.wikipedia.org/wiki/Dark_(TV_series)",
+          "rev": 1386789048,
+          "quote": "Dark debuted on 1 December 2017 on Netflix; it is the service's first German-language original series."
+        },
+        {
+          "field": "note",
+          "claim": "Baran bo Odar and Jantje Friese created it",
+          "url": "https://en.wikipedia.org/wiki/Dark_(TV_series)",
+          "rev": 1386789048,
+          "quote": "Dark is a German science-fiction mystery thriller television series created by Baran bo Odar and Jantje Friese."
+        },
+        {
+          "field": "note",
+          "claim": "The fictional town is Winden",
+          "url": "https://en.wikipedia.org/wiki/Dark_(TV_series)",
+          "rev": 1386789048,
+          "quote": "The story primarily follows four families from the fictional town of Winden, Germany, as they pursue the truth in the aftermath of a child's disappearance"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "3bf4daf58278430b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "nfx-0009",
+      "cat": "netflix-world",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which 2018 Hindi romantic comedy about two people house-hunting in Mumbai was billed as the first mainstream Indian production to premiere on Netflix?",
+      "a": "Love per Square Foot",
+      "alt": [
+        "Love Per Square Foot"
+      ],
+      "options": [],
+      "hint": "Vicky Kaushal plays the male lead.",
+      "note": "A Netflix original directed by Anand Tiwari, it was released on Valentine's Day 2018.",
+      "subjects": [
+        "wd:Q48671942"
+      ],
+      "angle": "billed as the first mainstream Indian production on Netflix",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A past first and a past release date cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "It is a 2018 Hindi romantic comedy directed by Anand Tiwari",
+          "url": "https://en.wikipedia.org/wiki/Love_per_Square_Foot",
+          "rev": 1387446007,
+          "quote": "Love per Square Foot is a 2018 Indian Hindi-language romantic comedy film directed by Anand Tiwari"
+        },
+        {
+          "field": "q",
+          "claim": "Its two leads try to find a house in Mumbai",
+          "url": "https://en.wikipedia.org/wiki/Love_per_Square_Foot",
+          "rev": 1387446007,
+          "quote": "is about Sanjay and Kareena who try to find a house in Mumbai"
+        },
+        {
+          "field": "q",
+          "claim": "The film was releasing on Valentine's Day on a digital platform",
+          "url": "https://indianexpress.com/article/entertainment/web-series/love-per-square-foot-producer-ronnie-screwvala-5061967/",
+          "quote": "excited about his new film Love Per Square Foot releasing on Valentine’s Day on a digital platform"
+        },
+        {
+          "field": "q",
+          "claim": "That article was published in February 2018",
+          "url": "https://indianexpress.com/article/entertainment/web-series/love-per-square-foot-producer-ronnie-screwvala-5061967/",
+          "quote": "This is an archive article published on February 13, 2018"
+        },
+        {
+          "field": "a",
+          "claim": "Indian Express reported it as the first mainstream Indian production to premiere on Netflix",
+          "url": "https://indianexpress.com/article/entertainment/television/vicky-kaushal-netflix-comedy-indian-production-love-per-square-foot-4956684/",
+          "quote": "Love Per Square Foot is first mainstream Indian production to premiere on Netflix"
+        },
+        {
+          "field": "a",
+          "claim": "Indian Express called it the first mainstream production from India available to Netflix users worldwide",
+          "url": "https://indianexpress.com/article/entertainment/television/vicky-kaushal-netflix-comedy-indian-production-love-per-square-foot-4956684/",
+          "quote": "It is also the first mainstream production from India to be exclusively available to Netflix users in 190 countries simultaneously."
+        },
+        {
+          "field": "a",
+          "claim": "The launch statement touted it as the first mainstream production from India on Netflix",
+          "url": "https://www.firstpost.com/entertainment/netflix-teams-up-with-producer-ronnie-screwvala-for-film-starring-vicky-kaushal-angira-dhar-4229551.html",
+          "quote": "The film is being touted as the first mainstream production from India to be made available on the streaming site, read a statement."
+        },
+        {
+          "field": "a",
+          "claim": "Wikipedia describes it as the first mainstream production from India on Netflix",
+          "url": "https://en.wikipedia.org/wiki/Love_per_Square_Foot",
+          "rev": 1387446007,
+          "quote": "with Love Per Square Foot becoming the first mainstream production from India to be made available on the streaming site"
+        },
+        {
+          "field": "hint",
+          "claim": "Vicky Kaushal plays a lead role",
+          "url": "https://en.wikipedia.org/wiki/Love_per_Square_Foot",
+          "rev": 1387446007,
+          "quote": "The film, which stars Vicky Kaushal and Angira Dhar in the lead roles"
+        },
+        {
+          "field": "note",
+          "claim": "It is a Netflix Original film directed by Anand Tiwari",
+          "url": "https://indianexpress.com/article/entertainment/web-series/love-per-square-foot-producer-ronnie-screwvala-5061967/",
+          "quote": "The Netflix Original film marks the directorial debut of Anand Tiwari and features Vicky Kaushal and Angira Dhar."
+        },
+        {
+          "field": "note",
+          "claim": "Anand Tiwari directed it",
+          "url": "https://en.wikipedia.org/wiki/Love_per_Square_Foot",
+          "rev": 1387446007,
+          "quote": "Love per Square Foot is a 2018 Indian Hindi-language romantic comedy film directed by Anand Tiwari"
+        },
+        {
+          "field": "note",
+          "claim": "It was released on Netflix on 14 February 2018, Valentine's Day",
+          "url": "https://en.wikipedia.org/wiki/Love_per_Square_Foot",
+          "rev": 1387446007,
+          "quote": "Love Per Square Foot released directly through the streaming platform on 14 February 2018, to coincide with the Valentine's Day."
+        },
+        {
+          "field": "note",
+          "claim": "Indian Express reported the Valentine's Day release in February 2018",
+          "url": "https://indianexpress.com/article/entertainment/web-series/love-per-square-foot-producer-ronnie-screwvala-5061967/",
+          "quote": "excited about his new film Love Per Square Foot releasing on Valentine’s Day on a digital platform"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "1b237ba78634cf06"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    }
+  ]
+}

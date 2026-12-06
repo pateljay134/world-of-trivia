@@ -349,7 +349,8 @@ async function runCommand(command, rest) {
     for (const p of out.problems) console.error(`- ${p}`);
   } else if (command === 'merge') {
     const out = await mergeRun({ root: ROOT, runId, today });
-    console.log(`${out.added} question(s) added to bank/, ${out.quoteFailures} held back for missing quotes. Next: npm run pack`);
+    for (const d of out.nearDuplicates) console.log(`HELD  near-duplicate of a question in another topic: ${d}`);
+    console.log(`${out.added} question(s) added to bank/, ${out.quoteFailures} held back for missing quotes, ${out.nearDuplicates.length} held back as near-duplicates. Next: npm run pack`);
   }
 }
 

@@ -1,0 +1,1068 @@
+{
+  "category": "filmi-music",
+  "next": 11,
+  "questions": [
+    {
+      "id": "mus-0001",
+      "cat": "filmi-music",
+      "tier": 1,
+      "format": "qa",
+      "q": "The friendship anthem 'Yeh Dosti' comes from which 1975 film?",
+      "a": "Sholay",
+      "alt": [],
+      "options": [],
+      "hint": "On screen, Dharmendra's and Amitabh Bachchan's characters sing it to each other.",
+      "note": "R. D. Burman composed the film's music, and Anand Bakshi wrote the lyrics.",
+      "subjects": [
+        "wd:Q949228",
+        "song:yeh-dosti"
+      ],
+      "angle": "film of a song",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The film a 1975 song comes from cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "'Yeh Dosti' is Sholay's song about the friendship of Jai and Veeru.",
+          "url": "https://www.bbc.com/culture/story/20150813-sholay-the-star-wars-of-bollywood",
+          "quote": "Sholay’s biggest song, Yeh Dosti (This Friendship), is an ode to Jai and Veeru’s bond in which the outlaws serenade each other."
+        },
+        {
+          "field": "q",
+          "claim": "'Yeh Dosti' has been called a friendship anthem.",
+          "url": "https://en.wikipedia.org/wiki/Sholay",
+          "rev": 1389126947,
+          "quote": "\"Yeh Dosti\" has been called the ultimate friendship anthem."
+        },
+        {
+          "field": "q",
+          "claim": "Sholay is a 1975 Hindi film.",
+          "url": "https://en.wikipedia.org/wiki/Sholay",
+          "rev": 1389126947,
+          "quote": "is a 1975 Indian Hindi-language action-adventure film directed by Ramesh Sippy"
+        },
+        {
+          "field": "q",
+          "claim": "Sholay was released in 1975.",
+          "url": "https://www.hindustantimes.com/entertainment/sholay-completes-35-years/story-gZIxKfIxNvLThEiQ05KYWP.html",
+          "quote": "The film, which was released on August 15, 1975, opened to lukewarm response"
+        },
+        {
+          "field": "a",
+          "claim": "'Yeh Dosti' is a song from Sholay.",
+          "url": "https://www.bbc.com/culture/story/20150813-sholay-the-star-wars-of-bollywood",
+          "quote": "Sholay’s biggest song, Yeh Dosti (This Friendship), is an ode to Jai and Veeru’s bond in which the outlaws serenade each other."
+        },
+        {
+          "field": "hint",
+          "claim": "Dharmendra plays Veeru and Amitabh Bachchan plays Jai.",
+          "url": "https://en.wikipedia.org/wiki/Sholay",
+          "rev": 1389126947,
+          "quote": "The film follows two criminals, Veeru (Dharmendra) and Jai (Amitabh Bachchan)"
+        },
+        {
+          "field": "hint",
+          "claim": "In the song, Jai and Veeru sing to each other.",
+          "url": "https://www.bbc.com/culture/story/20150813-sholay-the-star-wars-of-bollywood",
+          "quote": "Sholay’s biggest song, Yeh Dosti (This Friendship), is an ode to Jai and Veeru’s bond in which the outlaws serenade each other."
+        },
+        {
+          "field": "note",
+          "claim": "R. D. Burman composed the music and Anand Bakshi wrote the lyrics.",
+          "url": "https://en.wikipedia.org/wiki/Sholay",
+          "rev": 1389126947,
+          "quote": "R. D. Burman composed the film's music, and the lyrics were written by Anand Bakshi."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "05b5273795f64b80"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "mus-0002",
+      "cat": "filmi-music",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which singer, a sister of Lata Mangeshkar, did Guinness World Records honour in 2011 for the most studio recordings?",
+      "a": "Asha Bhosle",
+      "alt": [
+        "Asha Bhonsle",
+        "Asha"
+      ],
+      "options": [],
+      "hint": "She received both the Dadasaheb Phalke Award and the Padma Vibhushan.",
+      "note": "Guinness announced the honour at The Asian Awards in London.",
+      "subjects": [
+        "wd:Q38393"
+      ],
+      "angle": "singer (Guinness record)",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A recognition made in 2011, with the year stated in the question."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "In 2011 Guinness acknowledged Bhosle as the most recorded artist.",
+          "url": "https://en.wikipedia.org/wiki/Asha_Bhosle",
+          "rev": 1388728387,
+          "quote": "In 2011, the Guinness Book of World Records officially acknowledged Bhosle, at The Asian Awards, as the most recorded artist in the history of music."
+        },
+        {
+          "field": "q",
+          "claim": "Her Guinness certificate was for the most studio recordings.",
+          "url": "https://en.wikipedia.org/wiki/Asha_Bhosle",
+          "rev": 1388728387,
+          "quote": "She was awarded a certificate for \"the most studio recordings (singles)"
+        },
+        {
+          "field": "q",
+          "claim": "The Guinness record was reported in October 2011.",
+          "url": "https://timesofindia.indiatimes.com/entertainment/music/news-and-interviews/Asha-makes-it-to-Guiness-World-Record--/articleshow/10454006.cms",
+          "quote": "This story is from October 23, 2011 Asha makes it to Guiness World Record..."
+        },
+        {
+          "field": "q",
+          "claim": "Guinness recognised her for the most studio recordings.",
+          "url": "https://www.thehindu.com/entertainment/music/asha-bhosle-the-voice-of-bollywood-for-eight-decades/article70853623.ece",
+          "quote": "The Guinness World Records recognised her for the most studio recordings."
+        },
+        {
+          "field": "q",
+          "claim": "She was a younger sister of Lata Mangeshkar.",
+          "url": "https://en.wikipedia.org/wiki/Asha_Bhosle",
+          "rev": 1388728387,
+          "quote": "Bhosle was the younger sister of playback singer Lata Mangeshkar and belonged to the prominent Mangeshkar family."
+        },
+        {
+          "field": "q",
+          "claim": "She was a younger sister of Lata Mangeshkar.",
+          "url": "https://www.thehindu.com/entertainment/music/asha-bhosle-the-voice-of-bollywood-for-eight-decades/article70853623.ece",
+          "quote": "Bhosle, the younger sister of the late legendary singer Lata Mangeshkar"
+        },
+        {
+          "field": "a",
+          "claim": "The record for most studio recordings belongs to Asha Bhosle.",
+          "url": "https://timesofindia.indiatimes.com/entertainment/music/news-and-interviews/Asha-makes-it-to-Guiness-World-Record--/articleshow/10454006.cms",
+          "quote": "The recordfor most studio recordings recorded by an artist belongs to Asha Bhosle fromIndia"
+        },
+        {
+          "field": "hint",
+          "claim": "She received the Dadasaheb Phalke Award and the Padma Vibhushan.",
+          "url": "https://www.thehindu.com/entertainment/music/asha-bhosle-the-voice-of-bollywood-for-eight-decades/article70853623.ece",
+          "quote": "She received the Dadasaheb Phalke Award and the Padma Vibhushan."
+        },
+        {
+          "field": "hint",
+          "claim": "She received the Dadasaheb Phalke Award and the Padma Vibhushan.",
+          "url": "https://en.wikipedia.org/wiki/Asha_Bhosle",
+          "rev": 1388728387,
+          "quote": "In 2000, she was honoured with the Dadasaheb Phalke Award, India's highest award in the field of cinema. In 2008, she was honoured by the Government of India with the Padma Vibhushan"
+        },
+        {
+          "field": "note",
+          "claim": "The announcement came at The Asian Awards in London.",
+          "url": "https://timesofindia.indiatimes.com/entertainment/music/news-and-interviews/Asha-makes-it-to-Guiness-World-Record--/articleshow/10454006.cms",
+          "quote": "At the recent Asian Awards that took place in London,where Asha Bhosle was conferred with the Lifetime Achievement Award"
+        },
+        {
+          "field": "note",
+          "claim": "Guinness acknowledged her at The Asian Awards.",
+          "url": "https://en.wikipedia.org/wiki/Asha_Bhosle",
+          "rev": 1388728387,
+          "quote": "In 2011, the Guinness Book of World Records officially acknowledged Bhosle, at The Asian Awards, as the most recorded artist in the history of music."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "55db865502051b24"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "mus-0003",
+      "cat": "filmi-music",
+      "tier": 2,
+      "format": "qa",
+      "q": "Jubin Nautiyal and Asees Kaur sang 'Raataan Lambiyan' for which Sidharth Malhotra film?",
+      "a": "Shershaah",
+      "alt": [
+        "Shershah",
+        "Sher Shah"
+      ],
+      "options": [],
+      "hint": "It is based on the life of Captain Vikram Batra.",
+      "note": "It premiered on Amazon Prime Video, with Sidharth Malhotra playing both Vikram Batra and his twin brother Vishal.",
+      "subjects": [
+        "wd:Q65065643",
+        "song:raataan-lambiyan"
+      ],
+      "angle": "film of a song",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The singers and film of a released song cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Jubin Nautiyal and Asees Kaur sang 'Raataan Lambiyan' on the Shershaah album.",
+          "url": "https://en.wikipedia.org/wiki/Shershaah_(soundtrack)",
+          "rev": 1388067988,
+          "quote": "Jubin Nautiyal recorded the first track from the album \"Raataan Lambiyan\", with the co-singer Asees Kaur"
+        },
+        {
+          "field": "q",
+          "claim": "The film stars Sidharth Malhotra.",
+          "url": "https://en.wikipedia.org/wiki/Shershaah_(soundtrack)",
+          "rev": 1388067988,
+          "quote": "Based on the life of Param Vir Chakra-awardee Captain Vikram Batra, the film stars Sidharth Malhotra and Kiara Advani in leading roles."
+        },
+        {
+          "field": "a",
+          "claim": "The album is the soundtrack of the film Shershaah.",
+          "url": "https://en.wikipedia.org/wiki/Shershaah_(soundtrack)",
+          "rev": 1388067988,
+          "quote": "Shershaah is the soundtrack album to the 2021 Hindi film of the same name directed by Vishnuvardhan."
+        },
+        {
+          "field": "a",
+          "claim": "'Raataan Lambiyan' is part of the Shershaah soundtrack.",
+          "url": "https://en.wikipedia.org/wiki/Shershaah_(soundtrack)",
+          "rev": 1388067988,
+          "quote": "In 2022, Ormax Media chose Shershaah as the \"top Hindi soundtrack of 2021\" while \"Raataan Lambiyan\" (at first position)"
+        },
+        {
+          "field": "hint",
+          "claim": "The film is based on the life of Captain Vikram Batra.",
+          "url": "https://en.wikipedia.org/wiki/Shershaah_(soundtrack)",
+          "rev": 1388067988,
+          "quote": "Based on the life of Param Vir Chakra-awardee Captain Vikram Batra, the film stars Sidharth Malhotra and Kiara Advani in leading roles."
+        },
+        {
+          "field": "note",
+          "claim": "The film premiered on Amazon Prime Video.",
+          "url": "https://en.wikipedia.org/wiki/Shershaah",
+          "rev": 1386026513,
+          "quote": "The film then premiered on 12 August 2021 on Amazon Prime Video."
+        },
+        {
+          "field": "note",
+          "claim": "Sidharth Malhotra plays both Vikram Batra and Vishal Batra.",
+          "url": "https://en.wikipedia.org/wiki/Shershaah",
+          "rev": 1386026513,
+          "quote": "Sidharth Malhotra stars in a dual role as Vikram Batra and Vishal Batra, with Kiara Advani as his girlfriend Dimple Cheema."
+        },
+        {
+          "field": "note",
+          "claim": "Vishal is Vikram Batra's twin brother.",
+          "url": "https://en.wikipedia.org/wiki/Shershaah",
+          "rev": 1386026513,
+          "quote": "He was eventually selected to portray the double role of Batra and his identical twin brother Vishal."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "39aa6e6da10c95fb"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "mus-0004",
+      "cat": "filmi-music",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Gully Boy song won Divine and Ankur Tewari the Filmfare award for best lyrics?",
+      "a": "Apna Time Aayega",
+      "alt": [
+        "Apna Time Aaega",
+        "Apna Time Ayega"
+      ],
+      "options": [],
+      "hint": "Ranveer Singh sings it himself, as the rapper Murad.",
+      "note": "Filmfare wrote that its hook line had become part of everyday slang.",
+      "subjects": [
+        "wd:Q48671143",
+        "song:apna-time-aayega"
+      ],
+      "angle": "song (award)",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A Filmfare award already presented cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Divine and Ankur Tewari won Filmfare's Best Lyrics for Gully Boy's 'Apna Time Aayega'.",
+          "url": "https://www.filmfare.com/awards/filmfare-awards-2020/winners",
+          "quote": "Best Lyrics Divine And Ankur Tewari Movie - Gully Boy Song - Apna Time Aayega"
+        },
+        {
+          "field": "q",
+          "claim": "Divine and Ankur Tewari won the Best Lyrics award for the Gully Boy song.",
+          "url": "https://www.hindustantimes.com/bollywood/teri-mitti-lyricist-manoj-muntashir-vows-to-never-attend-award-shows-after-apna-time-aaega-wins-filmfare/story-8DHwWLT2m6ATmoevvr1P3O.html",
+          "quote": "After Divine and Ankur Tewari won the Best Lyrics award for Gully Boy song Apna Time Aaega"
+        },
+        {
+          "field": "a",
+          "claim": "The Filmfare lyrics award went to 'Apna Time Aayega'.",
+          "url": "https://en.wikipedia.org/wiki/Gully_Boy",
+          "rev": 1388006522,
+          "quote": "the Filmfare Award for Best Lyricist went to the rap song \"Apna Time Aayega\""
+        },
+        {
+          "field": "a",
+          "claim": "The winning song was 'Apna Time Aayega'.",
+          "url": "https://www.filmfare.com/awards/filmfare-awards-2020/winners",
+          "quote": "Best Lyrics Divine And Ankur Tewari Movie - Gully Boy Song - Apna Time Aayega"
+        },
+        {
+          "field": "hint",
+          "claim": "Ranveer Singh sang the song himself.",
+          "url": "https://www.hindustantimes.com/bollywood/teri-mitti-lyricist-manoj-muntashir-vows-to-never-attend-award-shows-after-apna-time-aaega-wins-filmfare/story-8DHwWLT2m6ATmoevvr1P3O.html",
+          "quote": "The song was sung by Ranveer himself."
+        },
+        {
+          "field": "hint",
+          "claim": "Ranveer Singh plays Murad, who makes it big as a rapper.",
+          "url": "https://www.hindustantimes.com/bollywood/teri-mitti-lyricist-manoj-muntashir-vows-to-never-attend-award-shows-after-apna-time-aaega-wins-filmfare/story-8DHwWLT2m6ATmoevvr1P3O.html",
+          "quote": "It marked a pivotal moment in the story of Murad (Ranveer Singh) after he finally makes it big as a rapper"
+        },
+        {
+          "field": "note",
+          "claim": "Filmfare said its hook line became everyday slang.",
+          "url": "https://www.filmfare.com/awards/filmfare-awards-2020/winners",
+          "quote": "Its hook line has become part of everyday slang of today."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a9ac73aa21b35e14"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "mus-0005",
+      "cat": "filmi-music",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which composer created Arijit Singh's 'Channa Mereya' for Karan Johar's Ae Dil Hai Mushkil?",
+      "a": "Pritam Chakraborty",
+      "alt": [
+        "Pritam"
+      ],
+      "options": [],
+      "hint": "He also composed the music of Barfi! and Yeh Jawaani Hai Deewani.",
+      "note": "Amitabh Bhattacharya wrote the lyrics, and Karan Johar approved the song the moment he heard it.",
+      "subjects": [
+        "wd:Q3633978",
+        "wd:Q29349996",
+        "wd:Q21646028"
+      ],
+      "angle": "composer",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The composer of a released song cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "'Channa Mereya' is a song from Ae Dil Hai Mushkil.",
+          "url": "https://en.wikipedia.org/wiki/Channa_Mereya",
+          "rev": 1378913947,
+          "quote": "Channa Mereya (transl. My Moon) is a Bollywood song from the film Ae Dil Hai Mushkil."
+        },
+        {
+          "field": "q",
+          "claim": "Arijit Singh sang 'Channa Mereya'.",
+          "url": "https://en.wikipedia.org/wiki/Channa_Mereya",
+          "rev": 1378913947,
+          "quote": "The song is penned by Amitabh Bhattacharya, composed by Pritam and sung by Arijit Singh."
+        },
+        {
+          "field": "q",
+          "claim": "Karan Johar directed the film.",
+          "url": "https://en.wikipedia.org/wiki/Channa_Mereya",
+          "rev": 1378913947,
+          "quote": "Karan Johar, director of the film, approved \"Channa Mereya\" the moment he heard the song"
+        },
+        {
+          "field": "a",
+          "claim": "Pritam composed 'Channa Mereya'.",
+          "url": "https://en.wikipedia.org/wiki/Channa_Mereya",
+          "rev": 1378913947,
+          "quote": "The song is penned by Amitabh Bhattacharya, composed by Pritam and sung by Arijit Singh."
+        },
+        {
+          "field": "a",
+          "claim": "Pritam composed the Ae Dil Hai Mushkil soundtrack.",
+          "url": "https://en.wikipedia.org/wiki/Pritam_Chakraborty",
+          "rev": 1389171209,
+          "quote": "He also composed the soundtracks of Dishoom, Ae Dil Hai Mushkil and Dangal."
+        },
+        {
+          "field": "hint",
+          "claim": "Pritam composed for Barfi!.",
+          "url": "https://en.wikipedia.org/wiki/Pritam_Chakraborty",
+          "rev": 1389171209,
+          "quote": "the romantic drama Barfi! with Anurag Basu marked his first venture as a background score composer"
+        },
+        {
+          "field": "hint",
+          "claim": "Pritam composed the music of Yeh Jawaani Hai Deewani.",
+          "url": "https://en.wikipedia.org/wiki/Pritam_Chakraborty",
+          "rev": 1389171209,
+          "quote": "In 2013, he composed music for films such as Race 2, Murder 3, Yeh Jawaani Hai Deewani, Dhoom 3"
+        },
+        {
+          "field": "note",
+          "claim": "Amitabh Bhattacharya wrote the lyrics.",
+          "url": "https://en.wikipedia.org/wiki/Channa_Mereya",
+          "rev": 1378913947,
+          "quote": "The song is penned by Amitabh Bhattacharya, composed by Pritam and sung by Arijit Singh."
+        },
+        {
+          "field": "note",
+          "claim": "Karan Johar approved the song as soon as he heard it.",
+          "url": "https://en.wikipedia.org/wiki/Channa_Mereya",
+          "rev": 1378913947,
+          "quote": "Karan Johar, director of the film, approved \"Channa Mereya\" the moment he heard the song"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "90cf939a36989991"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "mus-0006",
+      "cat": "filmi-music",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which German composer made his Indian film debut co-scoring Nitesh Tiwari's Ramayana (2026) with A. R. Rahman?",
+      "a": "Hans Zimmer",
+      "alt": [],
+      "options": [],
+      "hint": "He scored The Lion King and Inception.",
+      "note": "The film adapts Valmiki's Ramayana, with Ranbir Kapoor as Ram and Yash as Ravana.",
+      "subjects": [
+        "wd:Q76364",
+        "wd:Q135196186"
+      ],
+      "angle": "composer (Indian film debut)",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The composers of a film released on 5 November 2026, and a debut in the past, cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Zimmer is a German film composer.",
+          "url": "https://en.wikipedia.org/wiki/Hans_Zimmer",
+          "rev": 1389066345,
+          "quote": "Hans Florian Zimmer (born 12 September 1957) is a German film composer and music producer."
+        },
+        {
+          "field": "q",
+          "claim": "Ramayana is a 2026 Hindi film directed by Nitesh Tiwari.",
+          "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+          "rev": 1389867859,
+          "quote": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari"
+        },
+        {
+          "field": "q",
+          "claim": "The film released in cinemas on 5 November 2026.",
+          "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+          "rev": 1389867859,
+          "quote": "It was theatrically released on 5 November 2026."
+        },
+        {
+          "field": "q",
+          "claim": "The film's release date was 5 November 2026.",
+          "url": "https://www.bollywoodhungama.com/movie/ramayana-part-i/critic-review/ramayana-part-i-movie-review/ramayana-is-not-merely-a-film-its-an-experience/",
+          "quote": "Ramayana – Part I Release date: 05 November, 2026"
+        },
+        {
+          "field": "q",
+          "claim": "Zimmer and Rahman composed the score, Zimmer's debut in Indian films.",
+          "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+          "rev": 1389867859,
+          "quote": "Hans Zimmer and A. R. Rahman collaborated to compose the score, marking Zimmer's debut work in the Indian film industry."
+        },
+        {
+          "field": "q",
+          "claim": "Ramayana was Zimmer's debut in the Indian film industry.",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/ranbir-kapoor-ramayana-hans-zimmer-india-debut-ar-rahman-report-sai-pallavi-yash-101712296514599.html",
+          "quote": "Hans Zimmer is gearing up to make his debut in the Indian film industry with Ramayana."
+        },
+        {
+          "field": "q",
+          "claim": "Zimmer collaborated with A. R. Rahman, marking his Indian debut.",
+          "url": "https://en.wikipedia.org/wiki/Hans_Zimmer",
+          "rev": 1389066345,
+          "quote": "collaborating with Academy award winner A.R. Rahman, contributing to the main title credits and other tracks, marking his debut in the Indian film industry."
+        },
+        {
+          "field": "a",
+          "claim": "Hans Zimmer and A. R. Rahman composed the music.",
+          "url": "https://www.thehindu.com/entertainment/movies/ramayana-part-1-to-release-worldwide-on-november-5-advance-bookings-to-open-on-dussehra/article71574072.ece",
+          "quote": "The music is composed by Oscar-winning composer Hans Zimmer and A R Rahman"
+        },
+        {
+          "field": "a",
+          "claim": "The background score is by Zimmer and Rahman.",
+          "url": "https://www.bollywoodhungama.com/movie/ramayana-part-i/critic-review/ramayana-part-i-movie-review/ramayana-is-not-merely-a-film-its-an-experience/",
+          "quote": "The background score by Hans Zimmer and A R Rahman is terrific."
+        },
+        {
+          "field": "a",
+          "claim": "Zimmer and Rahman collaborated on the music and score.",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/ramayana-part-1-review-yash-ranbir-kapoor-sai-pallavis-spectacular-film-breathes-new-life-into-an-epic-we-know-by-heart-101793853147143.html",
+          "quote": "the much publicised collaboration of Hollywood legend Hans Zimmer and Indian titan AR Rahman for the music and background score"
+        },
+        {
+          "field": "hint",
+          "claim": "Zimmer is known for The Lion King and Inception.",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/ranbir-kapoor-ramayana-hans-zimmer-india-debut-ar-rahman-report-sai-pallavi-yash-101712296514599.html",
+          "quote": "Hans is known for his work in The Lion King, Man of Steel, Interstellar , Dark Knight Trilogy and Inception, among others."
+        },
+        {
+          "field": "note",
+          "claim": "The film is based on Valmiki's Ramayana.",
+          "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+          "rev": 1389867859,
+          "quote": "the film is based on the eponymous Hindu epic Ramayana by Valmiki"
+        },
+        {
+          "field": "note",
+          "claim": "Ranbir Kapoor plays Ram and Yash plays Ravana.",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/ranbir-kapoor-ramayana-hans-zimmer-india-debut-ar-rahman-report-sai-pallavi-yash-101712296514599.html",
+          "quote": "which features Ranbir Kapoor as lord Ram, Sai Pallavi as Sita, Sunny Deol as Hanuman and Yash as Ravana"
+        },
+        {
+          "field": "note",
+          "claim": "Ranbir Kapoor plays Ram in the released film.",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/ramayana-part-1-review-yash-ranbir-kapoor-sai-pallavis-spectacular-film-breathes-new-life-into-an-epic-we-know-by-heart-101793853147143.html",
+          "quote": "Ranbir Kapoor as Ram is a mixed bag."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "34ed22eced03c6ab"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "mus-0007",
+      "cat": "filmi-music",
+      "tier": 4,
+      "format": "qa",
+      "q": "Often called Indian cinema's first rap song, 'Rail Gaadi' in Aashirwad (1968) was sung by which legendary actor?",
+      "a": "Ashok Kumar",
+      "alt": [
+        "Dadamoni",
+        "Dada Moni",
+        "Dada Muni"
+      ],
+      "options": [],
+      "hint": "He starred alongside his two brothers in Chalti Ka Naam Gaadi.",
+      "note": "Poet Harindranath Chattopadhyay wrote 'Rail Gaadi' and often recited it on All India Radio.",
+      "subjects": [
+        "wd:Q3899724",
+        "wd:Q4662718",
+        "song:rail-gaadi"
+      ],
+      "angle": "actor who sang (first rap song)",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A 'first' about a 1968 song is a fixed fact about the past."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Aashirwad is a 1968 film.",
+          "url": "https://en.wikipedia.org/wiki/Aashirwad_(film)",
+          "rev": 1384719901,
+          "quote": "Aashirwad (transl. Blessing) is a 1968 Bollywood film, directed by Hrishikesh Mukherjee."
+        },
+        {
+          "field": "q",
+          "claim": "'Rail Gaadi' from the 1968 film Aashirwad is called the first Indian rap song.",
+          "url": "https://timesofindia.indiatimes.com/videos/entertainment/hindi/did-you-know-ashok-kumar-crooned-the-first-rap-song-of-bollywood-deets-inside/videoshow/94859920.cms",
+          "quote": "‘Rail Gaadi’ song from the 1968 film 'Aashirwad' was the first Indian rap song"
+        },
+        {
+          "field": "q",
+          "claim": "'Rail Gaadi' is considered the first rap song of Indian cinema, sung by Kumar himself.",
+          "url": "https://en.wikipedia.org/wiki/Ashok_Kumar",
+          "rev": 1388299839,
+          "quote": "One of its song \"Rail Gaadi Chhuk Chhuk Chhuk Chhuk\" sung by Kumar himself is considered the first rap song of Indian cinema."
+        },
+        {
+          "field": "a",
+          "claim": "The singer was the legendary actor Ashok Kumar.",
+          "url": "https://timesofindia.indiatimes.com/videos/entertainment/hindi/did-you-know-ashok-kumar-crooned-the-first-rap-song-of-bollywood-deets-inside/videoshow/94859920.cms",
+          "quote": "Well, none other than our very own Dada Muni, the legendary actor Ashok Kumar."
+        },
+        {
+          "field": "a",
+          "claim": "Ashok Kumar performed 'Rail Gaadi' in Aashirwad.",
+          "url": "https://en.wikipedia.org/wiki/Aashirwad_(film)",
+          "rev": 1384719901,
+          "quote": "its also inclusion of a rap-like song performed by Ashok Kumar, \"Rail Gaadi\" & \"Nav Chali\"."
+        },
+        {
+          "field": "hint",
+          "claim": "His brothers Anoop Kumar and Kishore Kumar co-starred with him in Chalti Ka Naam Gaadi.",
+          "url": "https://en.wikipedia.org/wiki/Ashok_Kumar",
+          "rev": 1388299839,
+          "quote": "Satyen Bose's musical comedy Chalti Ka Naam Gaadi, which also had his brothers Anoop Kumar and Kishore Kumar in the lead."
+        },
+        {
+          "field": "note",
+          "claim": "Harindranath Chattopadhyay often recited his poem Rail Gaadi on All India Radio.",
+          "url": "https://en.wikipedia.org/wiki/Harindranath_Chattopadhyay",
+          "rev": 1385501602,
+          "quote": "Harindranath Chattopadhyay often recited his poem Rail Gaadi on All India Radio (Akashavani). The song was memorably sung by Ashok Kumar in the film Aashirwad."
+        },
+        {
+          "field": "note",
+          "claim": "Harindranath Chattopadhyay wrote the song.",
+          "url": "https://en.wikipedia.org/wiki/Aashirwad_(film)",
+          "rev": 1384719901,
+          "quote": "Harindranath Chattopadhyay wrote the song \"Rail Gaadi...\""
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "d5e180c49cced995"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "mus-0008",
+      "cat": "filmi-music",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which ruler of Awadh wrote 'Babul Mora Naihar Chhooto Hi Jaaye', the thumri K. L. Saigal sang live in Street Singer?",
+      "a": "Wajid Ali Shah",
+      "alt": [
+        "Nawab Wajid Ali Shah"
+      ],
+      "options": [],
+      "hint": "The British exiled him from Lucknow to Calcutta.",
+      "note": "He wrote it as a lament, likening his exile to a bride leaving her father's home.",
+      "subjects": [
+        "wd:Q3635804",
+        "wd:Q4838087",
+        "wd:Q18385794"
+      ],
+      "angle": "lyricist (poet-king)",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The author of a 19th-century thumri cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Saigal sang it live in front of the camera in Street Singer.",
+          "url": "https://en.wikipedia.org/wiki/K._L._Saigal",
+          "rev": 1378823476,
+          "quote": "in Street Singer, Saigal rendered the song \"Babul Mora Naihar Chhooto Jaye\" live in front of the camera, even though playback was becoming the preferred method of singing songs in films."
+        },
+        {
+          "field": "q",
+          "claim": "The song is a thumri, and Saigal sang it in Street Singer.",
+          "url": "https://en.wikipedia.org/wiki/Street_Singer_(film)",
+          "rev": 1387034667,
+          "quote": "his rendition of Wajid Ali Shah’s Bhairavi thumri \"Babul Mora Naihar Chhooto Jaye\" is considered a classic"
+        },
+        {
+          "field": "a",
+          "claim": "It was written by Nawab Wajid Ali Shah of Awadh.",
+          "url": "https://en.wikipedia.org/wiki/Babul_Mora_Naihar_Chhooto_Hi_Jaaye",
+          "rev": 1387980463,
+          "quote": "written by Nawab Wajid Ali Shah, the 19th-century Nawab of Awadh"
+        },
+        {
+          "field": "a",
+          "claim": "The song is Nawab Wajid Ali Shah's lament.",
+          "url": "https://www.thehindu.com/features/friday-review/music/melody-lane/article2032061.ece",
+          "quote": "Nawab Wajid Ali Shah's Bhairavi lament “Babul Mora Naihar Chhooto Hi Jaye”"
+        },
+        {
+          "field": "hint",
+          "claim": "The British exiled him from Lucknow.",
+          "url": "https://en.wikipedia.org/wiki/Babul_Mora_Naihar_Chhooto_Hi_Jaaye",
+          "rev": 1387980463,
+          "quote": "as a lament when he was exiled from his beloved Lucknow by the British Raj before the failed Rebellion of 1857"
+        },
+        {
+          "field": "hint",
+          "claim": "He was banished from Lucknow to Calcutta.",
+          "url": "https://en.wikipedia.org/wiki/Babul_Mora_Naihar_Chhooto_Hi_Jaaye",
+          "rev": 1387980463,
+          "quote": "his own banishment from his beloved Lucknow to far away Calcutta, where he spent the rest of his years"
+        },
+        {
+          "field": "note",
+          "claim": "He wrote it as a lament for his exile.",
+          "url": "https://en.wikipedia.org/wiki/Babul_Mora_Naihar_Chhooto_Hi_Jaaye",
+          "rev": 1387980463,
+          "quote": "as a lament when he was exiled from his beloved Lucknow by the British Raj before the failed Rebellion of 1857"
+        },
+        {
+          "field": "note",
+          "claim": "He used a bride's farewell from her father's home as a metaphor for his banishment.",
+          "url": "https://en.wikipedia.org/wiki/Babul_Mora_Naihar_Chhooto_Hi_Jaaye",
+          "rev": 1387980463,
+          "quote": "He uses the bidaai (bride's farewell) of a bride from her father's (babul) home as a metaphor for his own banishment"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a8b0b431e4b54a50"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "mus-0009",
+      "cat": "filmi-music",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which composer created 'Lag Jaa Gale' for the 1964 mystery film Woh Kaun Thi?",
+      "a": "Madan Mohan",
+      "alt": [
+        "Madan Mohan Kohli"
+      ],
+      "options": [],
+      "hint": "His unused tunes were revived for Shah Rukh Khan's Veer-Zaara.",
+      "note": "Raja Mehdi Ali Khan wrote the lyrics, and the tune is set in Raga Pahari.",
+      "subjects": [
+        "wd:Q422999",
+        "wd:Q55424334",
+        "wd:Q1550549"
+      ],
+      "angle": "composer",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "The composer of a 1964 song cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "'Lag Jaa Gale' was written for the 1964 film Woh Kaun Thi?.",
+          "url": "https://en.wikipedia.org/wiki/Lag_Jaa_Gale",
+          "rev": 1388021116,
+          "quote": "is a Hindi song with music by Madan Mohan Kohli and lyrics by Raja Mehdi Ali Khan, written for the 1964 Hindi film Woh Kaun Thi?"
+        },
+        {
+          "field": "q",
+          "claim": "'Lag Jaa Gale' is from Woh Kaun Thi (1964).",
+          "url": "https://www.hindustantimes.com/music/lata-mangeshkar-birthday-the-legendary-singer-lists-her-six-favourite-songs/story-aXiOUeA3CxTUEEp1InREuL.html",
+          "quote": "Lag jaa gale; Woh Kaun Thi (1964) This haunting track starring Sadhna"
+        },
+        {
+          "field": "q",
+          "claim": "Woh Kaun Thi? is a 1964 mystery thriller.",
+          "url": "https://en.wikipedia.org/wiki/Woh_Kaun_Thi%3F",
+          "rev": 1389127137,
+          "quote": "is a 1964 Indian Hindi-language mystery thriller film directed by Raj Khosla"
+        },
+        {
+          "field": "q",
+          "claim": "The song is from the mystery thriller Woh Kaun Thi.",
+          "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/kailas-menon-on-lata-mangeshkar-i-believe-the-song-lag-ja-gale-is-one-of-the-best-recordings-in-indian-cinema/articleshow/89386579.cms",
+          "quote": "The song ‘Lag Ja Gale’ was from the mystery thriller movie ‘Woh Kaun Thi’"
+        },
+        {
+          "field": "a",
+          "claim": "Madan Mohan composed the music of 'Lag Jaa Gale'.",
+          "url": "https://en.wikipedia.org/wiki/Lag_Jaa_Gale",
+          "rev": 1388021116,
+          "quote": "is a Hindi song with music by Madan Mohan Kohli and lyrics by Raja Mehdi Ali Khan, written for the 1964 Hindi film Woh Kaun Thi?"
+        },
+        {
+          "field": "a",
+          "claim": "Madan Mohan composed the film's music.",
+          "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/kailas-menon-on-lata-mangeshkar-i-believe-the-song-lag-ja-gale-is-one-of-the-best-recordings-in-indian-cinema/articleshow/89386579.cms",
+          "quote": "The music composition of the film was done by Madan Mohan"
+        },
+        {
+          "field": "a",
+          "claim": "Madan Mohan's Woh Kaun Thi? soundtrack included 'Lag Jaa Gale'.",
+          "url": "https://en.wikipedia.org/wiki/Madan_Mohan_(composer)",
+          "rev": 1389901717,
+          "quote": "The film's soundtrack featured three solo performances by Mangeshkar, namely \"Naina Barse Rim Jhim\", \"Lag Jaa Gale\", and \"Jo Humne Daastaan Apni Sunayi\" and a duet."
+        },
+        {
+          "field": "hint",
+          "claim": "His unused tunes were recreated for Veer-Zaara, starring Shah Rukh Khan.",
+          "url": "https://en.wikipedia.org/wiki/Madan_Mohan_(composer)",
+          "rev": 1389901717,
+          "quote": "In 2004, Madan's unused tunes were recreated by his son, Sanjeev Kohli, for the Yash Chopra film Veer-Zaara, starring Shah Rukh Khan, Preity Zinta, and Rani Mukerji."
+        },
+        {
+          "field": "note",
+          "claim": "Raja Mehdi Ali Khan wrote the lyrics.",
+          "url": "https://en.wikipedia.org/wiki/Lag_Jaa_Gale",
+          "rev": 1388021116,
+          "quote": "is a Hindi song with music by Madan Mohan Kohli and lyrics by Raja Mehdi Ali Khan, written for the 1964 Hindi film Woh Kaun Thi?"
+        },
+        {
+          "field": "note",
+          "claim": "The song is set in Raga Pahari.",
+          "url": "https://en.wikipedia.org/wiki/Lag_Jaa_Gale",
+          "rev": 1388021116,
+          "quote": "The music is set in Raga Pahari."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "3c179ff3bed0586b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "mus-0010",
+      "cat": "filmi-music",
+      "tier": 3,
+      "format": "qa",
+      "q": "Ajay Devgn's Baadshaho recreated the qawwali 'Mere Rashke Qamar', originally composed and sung by which legend?",
+      "a": "Nusrat Fateh Ali Khan",
+      "alt": [
+        "Nusrat",
+        "Ustad Nusrat Fateh Ali Khan",
+        "NFAK"
+      ],
+      "options": [],
+      "hint": "In Lahore he was called Shahenshah-e-Qawwali, the Emperor of Qawwali.",
+      "note": "The film version blends his original vocals with new ones by his nephew Rahat Fateh Ali Khan.",
+      "subjects": [
+        "wd:Q299073",
+        "wd:Q33170323",
+        "wd:Q20201985"
+      ],
+      "angle": "original artist of a recreated song",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Who first composed and sang a 1988 qawwali cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Baadshaho stars Ajay Devgn.",
+          "url": "https://en.wikipedia.org/wiki/Baadshaho",
+          "rev": 1384844182,
+          "quote": "It stars Ajay Devgn, Emraan Hashmi, Ileana D'Cruz, Vidyut Jammwal, Esha Gupta, Sanjay Mishra, and Priyanshu Chatterjee."
+        },
+        {
+          "field": "q",
+          "claim": "'Mere Rashke Qamar' was recreated for Baadshaho.",
+          "url": "https://en.wikipedia.org/wiki/Baadshaho",
+          "rev": 1384844182,
+          "quote": "The songs \"Mere Rashke Qamar\" and \"Socha Hai\" (\"Kehdoon Tumhe\" from the 1975 film Deewaar) were recreations for the film by lyricist Manoj Muntashir and composer Tanishk Bagchi"
+        },
+        {
+          "field": "q",
+          "claim": "'Mere Rashke Qamar' is a ghazal-qawwali.",
+          "url": "https://en.wikipedia.org/wiki/Mere_Rashke_Qamar",
+          "rev": 1369396470,
+          "quote": "is a ghazal-qawwali written by Urdu poet Fana Buland Shehri and originally composed by Nusrat Fateh Ali Khan."
+        },
+        {
+          "field": "a",
+          "claim": "Nusrat Fateh Ali Khan composed it and first performed it.",
+          "url": "https://en.wikipedia.org/wiki/Mere_Rashke_Qamar",
+          "rev": 1369396470,
+          "quote": "originally composed by Nusrat Fateh Ali Khan. It was first performed in 1988 by Khan and popularized by him"
+        },
+        {
+          "field": "a",
+          "claim": "Nusrat composed 'Mere Rashke Qamar'.",
+          "url": "https://en.wikipedia.org/wiki/Nusrat_Fateh_Ali_Khan",
+          "rev": 1389797431,
+          "quote": "Among these works was Mere Rashke Qamar, a ghazal-qawwali with lyrics by Urdu poet Fana Bulandshahri and composed by Nusrat."
+        },
+        {
+          "field": "a",
+          "claim": "The ghazal 'Mere Rashke Qamar', recreated for Baadshaho, was originally sung by Nusrat Fateh Ali Khan.",
+          "url": "https://www.firstpost.com/entertainment/bollywood/baadshahos-new-song-mere-rashke-qamar-recreates-nusrat-fateh-ali-khans-timeless-melody-3812295.html",
+          "quote": "originally sung by Nusrat Fateh Ali Khan, has been recreated by vocalist Rahat Fateh Ali Khan and music composer Tanishk Bagchi."
+        },
+        {
+          "field": "a",
+          "claim": "Baadshaho producer Bhushan Kumar chose 'Mere Rashke Qamar' as a Nusrat Fateh Ali Khan composition.",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/music/news/rahat-fateh-ali-khan-pays-musical-homage-to-his-uncle-nusrat/articleshow/59683480.cms",
+          "quote": "When we were discussing a track that brings out the chemistry between Ajay and Ileana’s characters, I was sure it had to be Nusrat saab’s composition."
+        },
+        {
+          "field": "a",
+          "claim": "Nusrat Fateh Ali Khan's original 'Mere Rashke Qamar' qawwali was first recorded in 1988.",
+          "url": "https://www.thehindu.com/entertainment/music/in-a-nusrat-state-of-mind/article19840661.ece",
+          "quote": "Tired of the overdose, I went back to Khan's original 18-minute qawwali , first recorded in 1988."
+        },
+        {
+          "field": "hint",
+          "claim": "In Lahore he was called 'Emperor of Qawwali' (Shahenshah-e-Qawwali), one of the names he was given in different cities.",
+          "url": "https://en.wikipedia.org/wiki/Nusrat_Fateh_Ali_Khan",
+          "rev": 1389797431,
+          "quote": "'Pavarotti of the East' in Paris, 'Emperor of Qawwali' (Shahenshah – e – Qawwali) in Lahore"
+        },
+        {
+          "field": "note",
+          "claim": "The film version uses Nusrat's original voice with Rahat's new vocals.",
+          "url": "https://en.wikipedia.org/wiki/Mere_Rashke_Qamar",
+          "rev": 1369396470,
+          "quote": "It features original version of Nusrat Fateh Ali Khan's voice with new version of Rahat Fateh Ali Khan's voice."
+        },
+        {
+          "field": "note",
+          "claim": "Rahat Fateh Ali Khan is Nusrat's nephew.",
+          "url": "https://en.wikipedia.org/wiki/Mere_Rashke_Qamar",
+          "rev": 1369396470,
+          "quote": "later also performed by his nephew Rahat Fateh Ali Khan at different concerts"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "f55af2b296d13889"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    }
+  ]
+}

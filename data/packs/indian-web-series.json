@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "cat": "indian-web-series",
+  "count": 10,
+  "questions": [
+    {
+      "id": "iws-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Pankaj Tripathi plays Akhandanand Tripathi, the carpet-exporting crime boss known as Kaleen Bhaiya, in which Prime Video series?",
+      "a": "Mirzapur",
+      "alt": [
+        "Mirzapur (TV series)"
+      ],
+      "hint": "Its title is also the name of a district in Uttar Pradesh's Purvanchal region.",
+      "note": "The first season premiered on Amazon Prime Video in November 2018, with Divyendu Sharma as Kaleen Bhaiya's son, Munna.",
+      "subjects": [
+        "wd:Q58815840",
+        "wd:Q12071488"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Mirzapur_(TV_series)"
+    },
+    {
+      "id": "iws-0002",
+      "tier": 2,
+      "format": "qa",
+      "q": "Hansal Mehta's 2020 series Scam 1992, starring Pratik Gandhi, premiered on which streaming platform?",
+      "a": "SonyLIV",
+      "alt": [
+        "Sony LIV",
+        "SonyLiv",
+        "Sony Liv"
+      ],
+      "hint": "The company that owns it also owns the TV channel that airs Kaun Banega Crorepati.",
+      "note": "It premiered on 9 October 2020 and is adapted from Sucheta Dalal and Debashish Basu's book The Scam.",
+      "subjects": [
+        "wd:Q100709273",
+        "wd:Q17021043"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://indianexpress.com/article/entertainment/web-series/scam-1992-trailer-web-series-on-harshad-mehta-promises-to-be-an-intriguing-affair-6663177/"
+    },
+    {
+      "id": "iws-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which TVF series about students preparing for the IIT entrance exam was released in black and white?",
+      "a": "Kota Factory",
+      "alt": [],
+      "hint": "Jitendra Kumar plays Jeetu Bhaiya in it.",
+      "note": "Season 1 premiered on YouTube and TVFPlay in April 2019; Netflix took over from season 2, released in September 2021.",
+      "subjects": [
+        "wd:Q65060813"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kota_Factory"
+    },
+    {
+      "id": "iws-0004",
+      "tier": 3,
+      "format": "plot",
+      "q": "Two Delhi wedding planners stage lavish, expensive weddings, and in each episode, as tradition jostles with modern aspirations, the secrets and lies hidden behind the celebrations come to light.",
+      "a": "Made in Heaven",
+      "alt": [
+        "Made in Heaven (TV series)"
+      ],
+      "hint": "Zoya Akhtar and Reema Kagti created it.",
+      "note": "Prime Video premiered the series on 8 March 2019, with Sobhita Dhulipala and Arjun Mathur as the planners.",
+      "subjects": [
+        "wd:Q62059534"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Made_in_Heaven_(TV_series)"
+    },
+    {
+      "id": "iws-0005",
+      "tier": 3,
+      "format": "qa",
+      "q": "Shahid Kapoor made his streaming debut as an artist who turns to counterfeiting in which 2023 Prime Video series?",
+      "a": "Farzi",
+      "alt": [
+        "Farzi: An Original Story About Copying"
+      ],
+      "hint": "Raj & DK, the duo behind The Family Man, created it.",
+      "note": "Shahid plays Sunny, and the title translates as 'Fake'. It premiered on 10 February 2023.",
+      "subjects": [
+        "wd:Q18354811",
+        "wd:Q319491"
+      ],
+      "added": "2026-12-06",
+      "src": "https://indianexpress.com/article/entertainment/web-series/i-feel-farzi-is-the-best-digital-debut-says-shahid-kapoor-8431948/"
+    },
+    {
+      "id": "iws-0006",
+      "tier": 4,
+      "format": "qa",
+      "q": "Jim Sarbh plays scientist Homi J. Bhabha in which 2022 series about the launch of India's atomic and space programmes?",
+      "a": "Rocket Boys",
+      "alt": [],
+      "hint": "Ishwak Singh plays Vikram Sarabhai opposite him.",
+      "note": "Abhay Pannu directed it for SonyLIV, which premiered it in February 2022.",
+      "subjects": [
+        "wd:Q110878443",
+        "wd:Q23883361"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.thehindu.com/entertainment/movies/rocket-boys-review-sonyliv-series-hits-it-out-of-the-orbit/article38382560.ece"
+    },
+    {
+      "id": "iws-0007",
+      "tier": 5,
+      "format": "qa",
+      "q": "Sushmita Sen's 2020 Disney+ Hotstar series Aarya is adapted from which Dutch TV series?",
+      "a": "Penoza",
+      "alt": [],
+      "hint": "The same Dutch show was remade in the US as Red Widow.",
+      "note": "Ram Madhvani co-created the Indian version, which marked Sushmita Sen's comeback and her digital debut.",
+      "subjects": [
+        "wd:Q96371360",
+        "tv:penoza",
+        "wd:Q2152147",
+        "wd:Q255076"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Aarya_(TV_series)"
+    },
+    {
+      "id": "iws-0008",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which 2014 Indian web series follows a couple who face the prospect of marriage after three years of long-distance dating?",
+      "a": "Permanent Roommates",
+      "alt": [],
+      "hint": "The Viral Fever made it, with Sumeet Vyas and Nidhi Singh as the couple.",
+      "note": "It premiered on YouTube in 2014; season 2 moved to TVF Play and season 3 to Prime Video.",
+      "subjects": [
+        "wd:Q24521502"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Permanent_Roommates"
+    },
+    {
+      "id": "iws-0009",
+      "tier": 1,
+      "format": "plot",
+      "q": "With few job options, an engineering graduate from the city takes a low-paid secretary's post in a remote Uttar Pradesh village, where he must navigate the challenges of rural life.",
+      "a": "Panchayat",
+      "alt": [
+        "Panchayat (TV series)"
+      ],
+      "hint": "Its fictional village is called Phulera.",
+      "note": "TVF made it for Amazon Prime Video, which premiered it on 3 April 2020.",
+      "subjects": [
+        "wd:Q96398312"
+      ],
+      "added": "2026-12-06",
+      "src": "https://indianexpress.com/article/entertainment/web-series/panchayat-trailer-jitendra-kumar-and-neena-gupta-reunite-for-amazon-prime-video-series-watch-video-6338803/"
+    },
+    {
+      "id": "iws-0010",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which 2015 TVF series follows four friends who quit their jobs to build their own start-up?",
+      "a": "TVF Pitchers",
+      "alt": [
+        "Pitchers"
+      ],
+      "hint": "Naveen Kasturia and Arunabh Kumar star in it.",
+      "note": "It premiered on TVF's own platform, TVFPlay, before reaching YouTube; season 2 moved to ZEE5 in December 2022.",
+      "subjects": [
+        "wd:Q20900170"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/TVF_Pitchers"
+    }
+  ]
+}

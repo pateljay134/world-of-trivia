@@ -1,0 +1,961 @@
+{
+  "category": "science-space",
+  "next": 11,
+  "questions": [
+    {
+      "id": "sci-0001",
+      "cat": "science-space",
+      "tier": 1,
+      "format": "qa",
+      "q": "On 12 April 1961, which pilot made history as the first person to journey into outer space?",
+      "a": "Yuri Gagarin",
+      "alt": [
+        "Gagarin",
+        "Yury Gagarin",
+        "Yuri Alekseyevich Gagarin"
+      ],
+      "options": [],
+      "hint": "He was a Soviet cosmonaut who flew aboard Vostok 1.",
+      "note": "Since 2011, the United Nations has marked 12 April each year as the International Day of Human Space Flight.",
+      "subjects": [
+        "wd:Q7327"
+      ],
+      "angle": "first human in space",
+      "time": {
+        "kind": "stable",
+        "why": "A 1961 first; the event is history and cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Gagarin's spaceflight took place on 12 April 1961.",
+          "url": "https://en.wikipedia.org/wiki/Yuri_Gagarin",
+          "rev": 1389440485,
+          "quote": "Gagarin completed one orbit of Earth on 12 April 1961"
+        },
+        {
+          "field": "q",
+          "claim": "The first human spaceflight, by Yuri Gagarin, was on 12 April 1961.",
+          "url": "https://www.un.org/en/observances/human-spaceflight-day",
+          "quote": "12 April 1961 was the date of the first human space flight, carried out by Yuri Gagarin, a Soviet citizen."
+        },
+        {
+          "field": "a",
+          "claim": "Yuri Gagarin, a pilot, was the first person to journey into outer space.",
+          "url": "https://en.wikipedia.org/wiki/Yuri_Gagarin",
+          "rev": 1389440485,
+          "quote": "was a Soviet pilot and cosmonaut who became the first person to journey into outer space during the first successful crewed spaceflight"
+        },
+        {
+          "field": "a",
+          "claim": "On 12 April 1961 Yuri Gagarin became the first human to orbit Earth.",
+          "url": "https://www.un.org/en/observances/human-spaceflight-day",
+          "quote": "On 12 April 1961, Yuri Gagarin became the first human to orbit the Earth"
+        },
+        {
+          "field": "hint",
+          "claim": "Gagarin was a Soviet cosmonaut.",
+          "url": "https://en.wikipedia.org/wiki/Yuri_Gagarin",
+          "rev": 1389440485,
+          "quote": "was a Soviet pilot and cosmonaut who became the first person to journey into outer space during the first successful crewed spaceflight"
+        },
+        {
+          "field": "hint",
+          "claim": "His spacecraft was Vostok 1.",
+          "url": "https://en.wikipedia.org/wiki/Yuri_Gagarin",
+          "rev": 1389440485,
+          "quote": "Travelling on Vostok 1"
+        },
+        {
+          "field": "note",
+          "claim": "In 2011 the UN General Assembly declared 12 April the International Day of Human Space Flight.",
+          "url": "https://www.un.org/en/observances/human-spaceflight-day",
+          "quote": "The General Assembly, in its resolution A/RES/65/271 of 7 April 2011, declared 12 April as the International Day of Human Space Flight"
+        },
+        {
+          "field": "note",
+          "claim": "The UN declared 12 April the International Day of Human Space Flight in 2011.",
+          "url": "https://en.wikipedia.org/wiki/Yuri_Gagarin",
+          "rev": 1389440485,
+          "quote": "In 2011, it was declared the International Day of Human Space Flight by the United Nations."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "9476f314deaa24eb"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "sci-0002",
+      "cat": "science-space",
+      "tier": 2,
+      "format": "qa",
+      "q": "Phobos and Deimos are the moons of which planet?",
+      "a": "Mars",
+      "alt": [],
+      "options": [],
+      "hint": "It is the fourth planet from the Sun.",
+      "note": "American astronomer Asaph Hall discovered both in August 1877; they are named after the twin figures of fear and terror in Greek mythology.",
+      "subjects": [
+        "wd:Q111",
+        "wd:Q7547",
+        "wd:Q7548"
+      ],
+      "angle": "planet that two named moons orbit",
+      "time": {
+        "kind": "stable",
+        "why": "Phobos and Deimos have been known as the moons of Mars since 1877."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Mars has two moons, Phobos and Deimos.",
+          "url": "https://science.nasa.gov/mars/moons/",
+          "quote": "Mars has two moons, Phobos and Deimos"
+        },
+        {
+          "field": "a",
+          "claim": "Phobos and Deimos are the moons of Mars.",
+          "url": "https://en.wikipedia.org/wiki/Moons_of_Mars",
+          "rev": 1386823204,
+          "quote": "The two moons of Mars are Phobos and Deimos"
+        },
+        {
+          "field": "hint",
+          "claim": "Mars is the fourth planet from the Sun.",
+          "url": "https://en.wikipedia.org/wiki/Mars",
+          "rev": 1389651264,
+          "quote": "Mars is the fourth planet from the Sun"
+        },
+        {
+          "field": "hint",
+          "claim": "Mars is the fourth planet from the Sun.",
+          "url": "https://science.nasa.gov/mars/moons/",
+          "quote": "Mars is the fourth planet from the Sun, and the seventh largest."
+        },
+        {
+          "field": "note",
+          "claim": "Asaph Hall, an American astronomer, discovered both moons in August 1877.",
+          "url": "https://en.wikipedia.org/wiki/Moons_of_Mars",
+          "rev": 1386823204,
+          "quote": "Both were discovered by American astronomer Asaph Hall in August 1877"
+        },
+        {
+          "field": "note",
+          "claim": "The moons were discovered in August 1877 by Asaph Hall.",
+          "url": "https://science.nasa.gov/mars/moons/",
+          "quote": "Discovered August 1877 Moons 2 Discoverer Asaph Hall"
+        },
+        {
+          "field": "note",
+          "claim": "They are named after Greek mythological twins, Phobos (fear) and Deimos (terror).",
+          "url": "https://en.wikipedia.org/wiki/Moons_of_Mars",
+          "rev": 1386823204,
+          "quote": "named after the Greek mythological twin characters Phobos (fear and panic) and Deimos (terror and dread)"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "da43c82a825c648a"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "sci-0003",
+      "cat": "science-space",
+      "tier": 2,
+      "format": "qa",
+      "q": "An intense greenhouse effect, driven by a dense carbon dioxide atmosphere, makes which planet the hottest in the solar system?",
+      "a": "Venus",
+      "alt": [],
+      "options": [],
+      "hint": "It is often seen shining as the 'morning star' or 'evening star'.",
+      "note": "Its surface is hot enough to melt lead, and its clouds are made of sulfuric acid.",
+      "subjects": [
+        "wd:Q313"
+      ],
+      "angle": "hottest planet",
+      "time": {
+        "kind": "stable",
+        "why": "Venus's atmosphere and surface heat do not change on human timescales."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Venus's dense atmosphere is mostly carbon dioxide, causing an intense greenhouse effect.",
+          "url": "https://en.wikipedia.org/wiki/Venus",
+          "rev": 1389832699,
+          "quote": "its dense atmosphere is 96.5% carbon dioxide, causing an intense greenhouse effect"
+        },
+        {
+          "field": "a",
+          "claim": "Venus is the hottest planet in the solar system.",
+          "url": "https://science.nasa.gov/venus/",
+          "quote": "Venus is the second planet from the Sun, and the sixth largest planet. It’s the hottest planet in our solar system."
+        },
+        {
+          "field": "a",
+          "claim": "Its surface temperature makes it the hottest planet in the solar system.",
+          "url": "https://en.wikipedia.org/wiki/Venus",
+          "rev": 1389832699,
+          "quote": "making it the hottest planet in the solar system"
+        },
+        {
+          "field": "hint",
+          "claim": "Seen from Earth, Venus looks like a star-like point of light.",
+          "url": "https://en.wikipedia.org/wiki/Venus",
+          "rev": 1389832699,
+          "quote": "From Earth, Venus is visible as a star-like point of light"
+        },
+        {
+          "field": "hint",
+          "claim": "It shines as the 'morning star' or 'evening star'.",
+          "url": "https://en.wikipedia.org/wiki/Venus",
+          "rev": 1389832699,
+          "quote": "as either the brightest \"morning star\" or \"evening star\""
+        },
+        {
+          "field": "note",
+          "claim": "Venus's surface is hot enough to melt lead.",
+          "url": "https://science.nasa.gov/venus/",
+          "quote": "It has a surface hot enough to melt lead."
+        },
+        {
+          "field": "note",
+          "claim": "Venus has a thick cloud layer of sulfuric acid.",
+          "url": "https://en.wikipedia.org/wiki/Venus",
+          "rev": 1389832699,
+          "quote": "has a thick cloud layer of sulfuric acid that spans the whole planet"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "3187a9e965e86535"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "sci-0004",
+      "cat": "science-space",
+      "tier": 3,
+      "format": "qa",
+      "q": "While Neil Armstrong and Buzz Aldrin landed on the Moon in 1969, who piloted Apollo 11's command module in lunar orbit?",
+      "a": "Michael Collins",
+      "alt": [
+        "Collins"
+      ],
+      "options": [],
+      "hint": "He was born in Rome.",
+      "note": "His command module was named Columbia, and he later became director of the National Air and Space Museum.",
+      "subjects": [
+        "wd:Q104859",
+        "wd:Q43653"
+      ],
+      "angle": "Apollo 11 crew role",
+      "time": {
+        "kind": "stable",
+        "why": "A 1969 mission; the crew roles are history."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "In 1969 Collins flew the Apollo 11 command module around the Moon.",
+          "url": "https://en.wikipedia.org/wiki/Michael_Collins_(astronaut)",
+          "rev": 1388628176,
+          "quote": "flew the Apollo 11 command module Columbia around the Moon in 1969"
+        },
+        {
+          "field": "q",
+          "claim": "His crewmates were Neil Armstrong and Buzz Aldrin.",
+          "url": "https://en.wikipedia.org/wiki/Michael_Collins_(astronaut)",
+          "rev": 1388628176,
+          "quote": "while his crewmates, Neil Armstrong and Buzz Aldrin"
+        },
+        {
+          "field": "q",
+          "claim": "Armstrong and Aldrin made the first crewed landing on the Moon.",
+          "url": "https://en.wikipedia.org/wiki/Michael_Collins_(astronaut)",
+          "rev": 1388628176,
+          "quote": "made the first crewed landing on the surface"
+        },
+        {
+          "field": "q",
+          "claim": "Apollo 11 launched in July 1969.",
+          "url": "https://www.nasa.gov/mission/apollo-11/",
+          "quote": "Launch July 16, 1969"
+        },
+        {
+          "field": "a",
+          "claim": "Michael Collins was Apollo 11's command module pilot.",
+          "url": "https://www.nasa.gov/mission/apollo-11/",
+          "quote": "Collins served as command module pilot on Apollo 11."
+        },
+        {
+          "field": "a",
+          "claim": "Michael Collins crewed the command module while Armstrong and Aldrin were on the Moon.",
+          "url": "https://www.nasa.gov/mission/apollo-11/",
+          "quote": "approaches for a rendezvous with the Apollo Command Module manned by Michael Collins"
+        },
+        {
+          "field": "hint",
+          "claim": "Collins was born in Rome.",
+          "url": "https://en.wikipedia.org/wiki/Michael_Collins_(astronaut)",
+          "rev": 1388628176,
+          "quote": "Born in Rome, where his father was serving as the U.S. military attaché"
+        },
+        {
+          "field": "note",
+          "claim": "The command module was named Columbia.",
+          "url": "https://en.wikipedia.org/wiki/Michael_Collins_(astronaut)",
+          "rev": 1388628176,
+          "quote": "flew the Apollo 11 command module Columbia around the Moon in 1969"
+        },
+        {
+          "field": "note",
+          "claim": "He later became director of the National Air and Space Museum.",
+          "url": "https://en.wikipedia.org/wiki/Michael_Collins_(astronaut)",
+          "rev": 1388628176,
+          "quote": "A year later, he became the director of the National Air and Space Museum"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "05f979814888a2ab"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "sci-0005",
+      "cat": "science-space",
+      "tier": 3,
+      "format": "qa",
+      "q": "Alan Shepard, commander of Apollo 14 in 1971, played which sport on the surface of the Moon?",
+      "a": "Golf",
+      "alt": [],
+      "options": [],
+      "hint": "He joked that one of his shots went 'miles and miles and miles'.",
+      "note": "He swung a six-iron club head fixed to the handle of a lunar sample scoop.",
+      "subjects": [
+        "wd:Q174979",
+        "wd:Q178871",
+        "wd:Q5377"
+      ],
+      "angle": "sport played on the Moon",
+      "time": {
+        "kind": "stable",
+        "why": "A 1971 event; history does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "In 1971 Shepard commanded the Apollo 14 mission.",
+          "url": "https://en.wikipedia.org/wiki/Alan_Shepard",
+          "rev": 1388954712,
+          "quote": "in 1971, Shepard commanded the Apollo 14 mission, piloting the Apollo Lunar Module Antares"
+        },
+        {
+          "field": "q",
+          "claim": "Apollo 14, with Shepard in its crew, launched on 31 January 1971.",
+          "url": "https://www.nasa.gov/mission/apollo-14/",
+          "quote": "crew Alan B. Shepard Jr., Edgar D. Mitchell, Stuart A. Roosa Launch Jan. 31, 1971"
+        },
+        {
+          "field": "a",
+          "claim": "Shepard hit golf balls on the lunar surface.",
+          "url": "https://en.wikipedia.org/wiki/Alan_Shepard",
+          "rev": 1388954712,
+          "quote": "he hit two golf balls on the lunar surface"
+        },
+        {
+          "field": "hint",
+          "claim": "He joked that his second shot went 'miles and miles and miles'.",
+          "url": "https://en.wikipedia.org/wiki/Alan_Shepard",
+          "rev": 1388954712,
+          "quote": "driving the second, as he jokingly put it, \"miles and miles and miles\""
+        },
+        {
+          "field": "note",
+          "claim": "He used a six-iron head attached to a lunar sample scoop handle.",
+          "url": "https://en.wikipedia.org/wiki/Alan_Shepard",
+          "rev": 1388954712,
+          "quote": "Shepard used a Wilson six-iron head attached to a lunar sample scoop handle to drive golf balls"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "27ac0014fa39aafc"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "sci-0006",
+      "cat": "science-space",
+      "tier": 4,
+      "format": "qa",
+      "q": "Who won the very first Nobel Prize in Physics, in 1901?",
+      "a": "Wilhelm Röntgen",
+      "alt": [
+        "Röntgen",
+        "Roentgen",
+        "Rontgen",
+        "Wilhelm Roentgen",
+        "Wilhelm Rontgen",
+        "Wilhelm Conrad Röntgen"
+      ],
+      "options": [],
+      "hint": "He discovered X-rays.",
+      "note": "Shy of public speaking, he declined to give a Nobel lecture; the element roentgenium is named in his honour.",
+      "subjects": [
+        "wd:Q35149",
+        "wd:Q38104"
+      ],
+      "angle": "first Nobel Prize in Physics winner",
+      "time": {
+        "kind": "stable",
+        "why": "The 1901 prize is history; its winner cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "The first Nobel Prize in Physics went to Wilhelm Röntgen.",
+          "url": "https://en.wikipedia.org/wiki/Nobel_Prize_in_Physics",
+          "rev": 1386184588,
+          "quote": "The first Nobel Prize in Physics was awarded to German physicist Wilhelm Röntgen"
+        },
+        {
+          "field": "q",
+          "claim": "In 1901 Röntgen became the first recipient of the Nobel Prize in Physics.",
+          "url": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen",
+          "rev": 1386101770,
+          "quote": "In 1901, Röntgen became the first recipient of the Nobel Prize in Physics"
+        },
+        {
+          "field": "a",
+          "claim": "The 1901 Nobel Prize in Physics was awarded to Wilhelm Conrad Röntgen.",
+          "url": "https://www.nobelprize.org/prizes/physics/1901/summary/",
+          "quote": "The Nobel Prize in Physics 1901 was awarded to Wilhelm Conrad Röntgen"
+        },
+        {
+          "field": "q",
+          "claim": "Physics prizes have been awarded since 1901, so the 1901 prize was the first.",
+          "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-physics/",
+          "quote": "Nobel Prizes in Physics have been awarded since 1901."
+        },
+        {
+          "field": "hint",
+          "claim": "Röntgen discovered X-rays.",
+          "url": "https://www.nobelprize.org/prizes/physics/1901/rontgen/biographical/",
+          "quote": "Röntgen’s name, however, is chiefly associated with his discovery of the rays that he called X-rays."
+        },
+        {
+          "field": "hint",
+          "claim": "His prize recognised the discovery of X-rays.",
+          "url": "https://en.wikipedia.org/wiki/Nobel_Prize_in_Physics",
+          "rev": 1386184588,
+          "quote": "by the discovery of X-rays"
+        },
+        {
+          "field": "note",
+          "claim": "He declined to give a Nobel lecture because he was shy of public speaking.",
+          "url": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen",
+          "rev": 1386101770,
+          "quote": "Shy in public speaking, he declined to give a Nobel lecture."
+        },
+        {
+          "field": "note",
+          "claim": "The element roentgenium is named after him.",
+          "url": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen",
+          "rev": 1386101770,
+          "quote": "The element roentgenium is named in his honor."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "2dfd9e2335077cfb"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "sci-0007",
+      "cat": "science-space",
+      "tier": 5,
+      "format": "qa",
+      "q": "A World War II hunt for synthetic rubber produced which bouncy, stretchy toy, later used on Apollo 8 to hold tools down?",
+      "a": "Silly Putty",
+      "alt": [],
+      "options": [],
+      "hint": "It is sold inside an egg-shaped plastic container.",
+      "note": "Credit for inventing it is disputed, and it entered the National Toy Hall of Fame in 2001.",
+      "subjects": [
+        "wd:Q1529908",
+        "wd:Q184201"
+      ],
+      "angle": "wartime invention taken into space",
+      "time": {
+        "kind": "stable",
+        "why": "Apollo 8 and the toy's wartime origin are history."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "It was created during research into a rubber substitute.",
+          "url": "https://en.wikipedia.org/wiki/Silly_Putty",
+          "rev": 1380235623,
+          "quote": "It was originally created during research into a potential rubber substitute"
+        },
+        {
+          "field": "q",
+          "claim": "The research was for the United States in World War II.",
+          "url": "https://en.wikipedia.org/wiki/Silly_Putty",
+          "rev": 1380235623,
+          "quote": "for use by the United States in World War II"
+        },
+        {
+          "field": "q",
+          "claim": "During World War II, chemists looked for a synthetic substitute for rubber.",
+          "url": "https://www.museumofplay.org/toys/silly-putty/",
+          "quote": "When the Japanese invasion of Asia threatened America’s rubber supply during World War II, chemists at General Electric began looking for a synthetic substitute."
+        },
+        {
+          "field": "q",
+          "claim": "The material was stretchy and bounced.",
+          "url": "https://www.museumofplay.org/toys/silly-putty/",
+          "quote": "James Wright stumbled upon an odd concoction: a stretchy material that withstood decay and bounced 25 percent higher than rubber."
+        },
+        {
+          "field": "q",
+          "claim": "Apollo 8 astronauts used it to stick down tools in zero gravity.",
+          "url": "https://www.museumofplay.org/toys/silly-putty/",
+          "quote": "Astronauts even took it aboard Apollo 8 to stick down tools in zero gravity!"
+        },
+        {
+          "field": "q",
+          "claim": "The Apollo 8 astronauts took it into lunar orbit.",
+          "url": "https://en.wikipedia.org/wiki/Silly_Putty",
+          "rev": 1380235623,
+          "quote": "In 1968, it was taken into lunar orbit by the Apollo 8 astronauts."
+        },
+        {
+          "field": "a",
+          "claim": "The toy is Silly Putty, created while looking for a rubber replacement in World War II.",
+          "url": "https://www.museumofplay.org/toys/silly-putty/",
+          "quote": "Chemist James Wright created Silly Putty while looking for a rubber replacement during World War II"
+        },
+        {
+          "field": "hint",
+          "claim": "Silly Putty is sold in an egg-shaped plastic container.",
+          "url": "https://en.wikipedia.org/wiki/Silly_Putty",
+          "rev": 1380235623,
+          "quote": "Silly Putty is sold as a 13 g (0.46 oz) piece of clay inside an egg-shaped plastic container."
+        },
+        {
+          "field": "note",
+          "claim": "Credit for inventing Silly Putty is disputed.",
+          "url": "https://en.wikipedia.org/wiki/Silly_Putty",
+          "rev": 1380235623,
+          "quote": "Credit for the invention of Silly Putty is disputed"
+        },
+        {
+          "field": "note",
+          "claim": "It was inducted into the National Toy Hall of Fame in 2001.",
+          "url": "https://en.wikipedia.org/wiki/Silly_Putty",
+          "rev": 1380235623,
+          "quote": "Silly Putty was inducted into the National Toy Hall of Fame on May 28, 2001."
+        },
+        {
+          "field": "note",
+          "claim": "The National Toy Hall of Fame inducted it in 2001.",
+          "url": "https://www.museumofplay.org/toys/silly-putty/",
+          "quote": "Silly Putty Inducted Year: 2001"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e5d2229e5a705446"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "sci-0008",
+      "cat": "science-space",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which planet's English name comes from an old Germanic word meaning 'the ground'?",
+      "a": "Earth",
+      "alt": [
+        "The Earth",
+        "Planet Earth"
+      ],
+      "options": [],
+      "hint": "It is the largest of the four rocky planets nearest the Sun.",
+      "note": "Every other planet in our solar system is named after a Greek or Roman god or goddess.",
+      "subjects": [
+        "wd:Q2"
+      ],
+      "angle": "origin of a planet's name",
+      "time": {
+        "kind": "stable",
+        "why": "The origin of a word does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "The name Earth is a Germanic word meaning 'the ground'.",
+          "url": "https://science.nasa.gov/earth/facts/",
+          "quote": "However, the name Earth is a Germanic word, which simply means “the ground.”"
+        },
+        {
+          "field": "q",
+          "claim": "The name comes from the Old English word eorþe.",
+          "url": "https://en.wikipedia.org/wiki/Planet",
+          "rev": 1389250396,
+          "quote": "The name originates from the Old English word eorþe"
+        },
+        {
+          "field": "q",
+          "claim": "Eorþe was the word for ground.",
+          "url": "https://en.wikipedia.org/wiki/Planet",
+          "rev": 1389250396,
+          "quote": "which was the word for \"ground\" and \"dirt\" as well as the world itself"
+        },
+        {
+          "field": "q",
+          "claim": "The word Earth is Germanic, with cognates in every Germanic language.",
+          "url": "https://en.wikipedia.org/wiki/Earth",
+          "rev": 1389882560,
+          "quote": "It has cognates in every Germanic language"
+        },
+        {
+          "field": "q",
+          "claim": "The early word's senses included 'the ground'.",
+          "url": "https://en.wikipedia.org/wiki/Earth",
+          "rev": 1389882560,
+          "quote": "the ground, its soil, dry land, the human world"
+        },
+        {
+          "field": "hint",
+          "claim": "Of the four rocky planets, Earth is the largest.",
+          "url": "https://en.wikipedia.org/wiki/Earth",
+          "rev": 1389882560,
+          "quote": "Of the four rocky planets , it is the largest and most massive."
+        },
+        {
+          "field": "hint",
+          "claim": "Earth is the biggest of the four planets closest to the Sun, all of which are made of rock and metal.",
+          "url": "https://science.nasa.gov/earth/facts/",
+          "quote": "Earth is the biggest of the four planets closest to the Sun, all of which are made of rock and metal."
+        },
+        {
+          "field": "note",
+          "claim": "All planets except Earth were named after Greek and Roman gods and goddesses.",
+          "url": "https://science.nasa.gov/earth/facts/",
+          "quote": "All of the planets, except for Earth, were named after Greek and Roman gods and goddesses."
+        },
+        {
+          "field": "note",
+          "claim": "Earth's English name does not come from Greco-Roman mythology.",
+          "url": "https://en.wikipedia.org/wiki/Planet",
+          "rev": 1389250396,
+          "quote": "Earth's name in English is not derived from Greco-Roman mythology."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "af47ed4be5b3883f"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "sci-0009",
+      "cat": "science-space",
+      "tier": 2,
+      "format": "qa",
+      "q": "Chemist Dmitri Mendeleev gave one element he predicted the name 'eka-silicon'. Which ancient language does the prefix 'eka' come from?",
+      "a": "Sanskrit",
+      "alt": [],
+      "options": [],
+      "hint": "In that language, 'eka', 'dvi' and 'tri' mean one, two and three.",
+      "note": "Eka-silicon turned out to be germanium, and Mendeleev was a friend of the Sanskrit scholar Otto von Böhtlingk.",
+      "subjects": [
+        "wd:Q9106",
+        "wd:Q11059",
+        "wd:Q867"
+      ],
+      "angle": "language behind a scientific prefix",
+      "time": {
+        "kind": "stable",
+        "why": "Mendeleev's 19th-century naming is history."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Mendeleev's predicted element was called eka-silicon.",
+          "url": "https://en.wikipedia.org/wiki/Mendeleev%27s_predicted_elements",
+          "rev": 1369207073,
+          "quote": "germanium was called eka-silicon until its discovery in 1886"
+        },
+        {
+          "field": "a",
+          "claim": "Mendeleev took the prefixes eka-, dvi- and tri- from the Sanskrit names of the digits 1, 2 and 3.",
+          "url": "https://en.wikipedia.org/wiki/Mendeleev%27s_predicted_elements",
+          "rev": 1369207073,
+          "quote": "Dmitri Mendeleev used the prefixes eka- , dvi- or dwi-, and tri-, from the Sanskrit names of digits 1, 2, and 3"
+        },
+        {
+          "field": "a",
+          "claim": "Mendeleev used the prefixes eka, dvi and tri.",
+          "url": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+          "rev": 1389725284,
+          "quote": "he used the prefixes of eka, dvi, and tri"
+        },
+        {
+          "field": "hint",
+          "claim": "In Sanskrit, eka, dvi and tri mean one, two and three.",
+          "url": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+          "rev": 1389725284,
+          "quote": "Sanskrit one, two, three"
+        },
+        {
+          "field": "note",
+          "claim": "Eka-silicon was the name used for germanium before it was discovered.",
+          "url": "https://en.wikipedia.org/wiki/Mendeleev%27s_predicted_elements",
+          "rev": 1369207073,
+          "quote": "germanium was called eka-silicon until its discovery in 1886"
+        },
+        {
+          "field": "note",
+          "claim": "Mendeleev was a friend of the Sanskrit scholar Otto von Böhtlingk.",
+          "url": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+          "rev": 1389725284,
+          "quote": "Mendeleev was a friend and colleague of the Sanskritist Otto von Böhtlingk"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "45d5fe24555577e2"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "sci-0010",
+      "cat": "science-space",
+      "tier": 4,
+      "format": "qa",
+      "q": "Halley's Comet last passed through the inner Solar System in 1986. In which year do astronomers expect it to return?",
+      "a": "2061",
+      "alt": [],
+      "options": [],
+      "hint": "It comes back roughly every 74 to 79 years.",
+      "note": "During its 1986 visit, Europe's Giotto spacecraft flew past the comet and photographed its nucleus.",
+      "subjects": [
+        "wd:Q23054"
+      ],
+      "angle": "year of next return",
+      "time": {
+        "kind": "stable",
+        "why": "The 1986 visit is history and the comet's orbit fixes its next return in 2061."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Halley last passed through the inner Solar System in 1986.",
+          "url": "https://en.wikipedia.org/wiki/Halley%27s_Comet",
+          "rev": 1388103385,
+          "quote": "It last appeared in the inner parts of the Solar System in 1986"
+        },
+        {
+          "field": "q",
+          "claim": "On 9 February 1986 Halley reached its closest point to the Sun, well inside the orbit of Venus.",
+          "url": "https://science.nasa.gov/solar-system/comets/1p-halley/",
+          "quote": "At perihelion on Feb. 9, 1986, Halley was only 0.5871 AU (87.8 million km: 54.6 million miles) from the Sun, well inside the orbit of Venus."
+        },
+        {
+          "field": "q",
+          "claim": "Its latest visit to the inner Solar System was in 1986.",
+          "url": "https://en.wikipedia.org/wiki/Halley%27s_Comet",
+          "rev": 1388103385,
+          "quote": "In March 1986, during its latest visit to the inner Solar System"
+        },
+        {
+          "field": "a",
+          "claim": "Halley last appeared in 1986 and will next appear in mid-2061.",
+          "url": "https://en.wikipedia.org/wiki/Halley%27s_Comet",
+          "rev": 1388103385,
+          "quote": "It last appeared in the inner parts of the Solar System in 1986 and will next appear in mid-2061."
+        },
+        {
+          "field": "a",
+          "claim": "Halley will return in 2061.",
+          "url": "https://science.nasa.gov/solar-system/comets/1p-halley/",
+          "quote": "It will return in 2061 on its regular 76-year journey around the Sun."
+        },
+        {
+          "field": "a",
+          "claim": "Halley's next perihelion is predicted for 28 July 2061.",
+          "url": "https://en.wikipedia.org/wiki/Halley%27s_Comet",
+          "rev": 1388103385,
+          "quote": "The next perihelion of Halley's Comet is predicted for 28 July 2061"
+        },
+        {
+          "field": "hint",
+          "claim": "Halley appears roughly every 74 to 79 years.",
+          "url": "https://en.wikipedia.org/wiki/Halley%27s_Comet",
+          "rev": 1388103385,
+          "quote": "appearing roughly every 74–79 years"
+        },
+        {
+          "field": "hint",
+          "claim": "Its period has ranged from about 74 to 79 years.",
+          "url": "https://science.nasa.gov/solar-system/comets/1p-halley/",
+          "quote": "Halley's period has been as short as 74.42 years (1835-1910) and as long as 79.25 years (451-530)"
+        },
+        {
+          "field": "note",
+          "claim": "In 1986 Europe's Giotto spacecraft encountered and photographed Halley's nucleus.",
+          "url": "https://science.nasa.gov/solar-system/comets/1p-halley/",
+          "quote": "In 1986, the European spacecraft Giotto became one of the first spacecraft to encounter and photograph the nucleus of a comet"
+        },
+        {
+          "field": "note",
+          "claim": "The spacecraft visit came during the comet's March 1986 pass.",
+          "url": "https://en.wikipedia.org/wiki/Halley%27s_Comet",
+          "rev": 1388103385,
+          "quote": "In March 1986, during its latest visit to the inner Solar System"
+        },
+        {
+          "field": "note",
+          "claim": "Halley was observed in detail by a spacecraft during that visit.",
+          "url": "https://en.wikipedia.org/wiki/Halley%27s_Comet",
+          "rev": 1388103385,
+          "quote": "Halley's Comet became the first comet to be observed in detail by a spacecraft"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "534babad2682a872"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    }
+  ]
+}

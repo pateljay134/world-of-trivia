@@ -1,0 +1,1063 @@
+{
+  "category": "kannada-cinema",
+  "next": 11,
+  "questions": [
+    {
+      "id": "kan-0001",
+      "cat": "kannada-cinema",
+      "tier": 1,
+      "format": "qa",
+      "q": "Who is the writer, director and lead actor of the 2022 Kannada film Kantara?",
+      "a": "Rishab Shetty",
+      "alt": [
+        "Rishabh Shetty"
+      ],
+      "options": [],
+      "hint": "In the film he plays Shiva, a Kambala athlete.",
+      "note": "The role won him the Best Actor award at the 70th National Film Awards.",
+      "subjects": [
+        "wd:Q23761826",
+        "wd:Q114322727"
+      ],
+      "angle": "writer-director-star",
+      "industry": "kn",
+      "time": {
+        "kind": "stable",
+        "why": "The credits of a released film and an award already given cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Kantara was first released in theatres, in Kannada, in 2022",
+          "url": "https://en.wikipedia.org/wiki/Kantara_(2022_film)",
+          "rev": 1387702314,
+          "quote": "Kantara was released in theatres in Kannada on 30 September 2022"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: Kantara, a Kannada film, released on 30 September 2022",
+          "url": "https://timesofindia.indiatimes.com/entertainment/kannada/movie-reviews/kantara/movie-review/94547153.cms",
+          "quote": "Kantara UA 2 hrs 30 mins Released: 30 Sep, 2022 Kannada"
+        },
+        {
+          "field": "a",
+          "claim": "Rishab Shetty wrote and directed Kantara",
+          "url": "https://en.wikipedia.org/wiki/Kantara_(2022_film)",
+          "rev": 1387702314,
+          "quote": "mythological action drama film written and directed by Rishab Shetty"
+        },
+        {
+          "field": "a",
+          "claim": "Rishab Shetty plays the lead roles, including Kaadubettu Shiva",
+          "url": "https://en.wikipedia.org/wiki/Kantara_(2022_film)",
+          "rev": 1387702314,
+          "quote": "The film stars Rishab Shetty in a dual roles as Kaadubettu Shiva and Annappa"
+        },
+        {
+          "field": "hint",
+          "claim": "Shiva is a Kambala athlete",
+          "url": "https://en.wikipedia.org/wiki/Kantara_(2022_film)",
+          "rev": 1387702314,
+          "quote": "He encounters opposition from Kaadubettu Shiva, a Kambala athlete and son of the missing Annappa."
+        },
+        {
+          "field": "note",
+          "claim": "Rishab Shetty won Best Actor at the 70th National Film Awards",
+          "url": "https://en.wikipedia.org/wiki/Kantara_(2022_film)",
+          "rev": 1387702314,
+          "quote": "At the 70th National Film Awards, Rishab Shetty won the Best Actor Award"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: Best Actor at the 70th National Film Awards for Kantara",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/70th-national-film-awards-announcement-live-updates-when-and-where-to-watch-best-actor-12th-fail-vikrant-massey-101723795445961.html",
+          "quote": "70th National Film Awards announcement live updates: Rishabh Shetty wins Best Actor for Kantara."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "56a35df77c6ba585"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "kan-0002",
+      "cat": "kannada-cinema",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Kannada film series follows Rocky, a Mumbai-based mercenary born in poverty, played by Yash?",
+      "a": "KGF",
+      "alt": [
+        "K.G.F",
+        "K.G.F.",
+        "KGF: Chapter 1",
+        "KGF: Chapter 2",
+        "K.G.F: Chapter 1",
+        "K.G.F: Chapter 2"
+      ],
+      "options": [],
+      "hint": "Prashanth Neel wrote and directed it.",
+      "note": "The series takes its name from the Kolar Gold Fields, where most of it is set.",
+      "subjects": [
+        "wd:Q111973464",
+        "wd:Q15721444"
+      ],
+      "angle": "film series from its lead character",
+      "industry": "kn",
+      "time": {
+        "kind": "stable",
+        "why": "The cast and setting of released films cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Yash plays Rocky, a Mumbai-based mercenary born in poverty",
+          "url": "https://en.wikipedia.org/wiki/KGF_(film_series)",
+          "rev": 1389691142,
+          "quote": "Raja Krishnappa Bairya alias Rocky (Yash), a Mumbai-based high ranking mercenary born in poverty"
+        },
+        {
+          "field": "a",
+          "claim": "KGF is a Kannada-language film series",
+          "url": "https://en.wikipedia.org/wiki/KGF_(film_series)",
+          "rev": 1389691142,
+          "quote": "KGF is an Indian Kannada-language period action film series set mostly in the Kolar Gold Fields, which gives the series its name"
+        },
+        {
+          "field": "hint",
+          "claim": "Prashanth Neel wrote and directed KGF: Chapter 1",
+          "url": "https://en.wikipedia.org/wiki/KGF:_Chapter_1",
+          "rev": 1389689548,
+          "quote": "period action film written and directed by Prashanth Neel"
+        },
+        {
+          "field": "hint",
+          "claim": "Prashanth Neel created the series",
+          "url": "https://en.wikipedia.org/wiki/KGF_(film_series)",
+          "rev": 1389691142,
+          "quote": "created by Prashanth Neel"
+        },
+        {
+          "field": "note",
+          "claim": "The series is named after the Kolar Gold Fields, where most of it is set",
+          "url": "https://en.wikipedia.org/wiki/KGF_(film_series)",
+          "rev": 1389691142,
+          "quote": "KGF is an Indian Kannada-language period action film series set mostly in the Kolar Gold Fields, which gives the series its name"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "7544380cc046365e"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "kan-0003",
+      "cat": "kannada-cinema",
+      "tier": 2,
+      "format": "plot",
+      "q": "A reclusive factory worker in Mysore, living an isolated and aggressive life, takes in a Labrador puppy that escaped a cruel breeding facility. When she is diagnosed with terminal cancer, he sets off on a road trip so she can see the snow that excites her whenever it appears on television.",
+      "a": "777 Charlie",
+      "alt": [
+        "Charlie 777"
+      ],
+      "options": [],
+      "hint": "Its human lead is Rakshit Shetty.",
+      "note": "Written and directed by Kiranraj K., the 2022 film casts a Labrador named Charlie in the title role.",
+      "subjects": [
+        "wd:Q97401953"
+      ],
+      "angle": "plot",
+      "industry": "kn",
+      "time": {
+        "kind": "stable",
+        "why": "The plot and credits of a released film cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "A Labrador puppy escapes a cruel breeding facility",
+          "url": "https://en.wikipedia.org/wiki/777_Charlie",
+          "rev": 1387654873,
+          "quote": "A young Labrador Retriever puppy escapes from a cruel commercial breeding facility"
+        },
+        {
+          "field": "q",
+          "claim": "The puppy arrives in Mysore",
+          "url": "https://en.wikipedia.org/wiki/777_Charlie",
+          "rev": 1387654873,
+          "quote": "the puppy arrives in the Chinmaya colony of Mysore"
+        },
+        {
+          "field": "q",
+          "claim": "The hero is a reclusive factory worker",
+          "url": "https://en.wikipedia.org/wiki/777_Charlie",
+          "rev": 1387654873,
+          "quote": "the residence of a reclusive factory worker named Dharma"
+        },
+        {
+          "field": "q",
+          "claim": "He lives an isolated, aggressive life",
+          "url": "https://en.wikipedia.org/wiki/777_Charlie",
+          "rev": 1387654873,
+          "quote": "Dharma lives an isolated, aggressive, and monotonous life"
+        },
+        {
+          "field": "q",
+          "claim": "He takes the puppy in as a foster",
+          "url": "https://en.wikipedia.org/wiki/777_Charlie",
+          "rev": 1387654873,
+          "quote": "advises Dharma to foster the puppy temporarily until an adopter is found"
+        },
+        {
+          "field": "q",
+          "claim": "The dog is diagnosed with terminal cancer",
+          "url": "https://en.wikipedia.org/wiki/777_Charlie",
+          "rev": 1387654873,
+          "quote": "she is suffering from terminal hemangiosarcoma of the spleen, a aggressive form of cancer"
+        },
+        {
+          "field": "q",
+          "claim": "Seeing her excitement at snow on television, he sets off on a road trip",
+          "url": "https://en.wikipedia.org/wiki/777_Charlie",
+          "rev": 1387654873,
+          "quote": "Noticing her intense excitement whenever snow appears on television, he packs his belongings and embarks on a road trip"
+        },
+        {
+          "field": "a",
+          "claim": "The film is 777 Charlie, about a man and a dog",
+          "url": "https://indianexpress.com/article/entertainment/regional/rakshit-shetty-777-charlie-gets-ott-release-date-8015388/",
+          "quote": "July 7, 2022 777 Charlie revolves around the relationship shared between a man and a dog. The film garnered positive reviews upon its release in June."
+        },
+        {
+          "field": "a",
+          "claim": "777 Charlie is a Kannada film",
+          "url": "https://en.wikipedia.org/wiki/777_Charlie",
+          "rev": 1387654873,
+          "quote": "777 Charlie is a 2022 Indian Kannada-language adventure drama film"
+        },
+        {
+          "field": "hint",
+          "claim": "Rakshit Shetty stars alongside the dog",
+          "url": "https://en.wikipedia.org/wiki/777_Charlie",
+          "rev": 1387654873,
+          "quote": "It stars Charlie, a Labrador dog in the title role, and Rakshit Shetty"
+        },
+        {
+          "field": "note",
+          "claim": "Kiranraj K. wrote and directed it",
+          "url": "https://en.wikipedia.org/wiki/777_Charlie",
+          "rev": 1387654873,
+          "quote": "adventure drama film written and directed by Kiranraj K."
+        },
+        {
+          "field": "note",
+          "claim": "A Labrador named Charlie plays the title role",
+          "url": "https://en.wikipedia.org/wiki/777_Charlie",
+          "rev": 1387654873,
+          "quote": "It stars Charlie, a Labrador dog in the title role, and Rakshit Shetty"
+        },
+        {
+          "field": "note",
+          "claim": "Its first theatrical release was in June 2022",
+          "url": "https://en.wikipedia.org/wiki/777_Charlie",
+          "rev": 1387654873,
+          "quote": "777 Charlie had a limited theatrical release on 2 June 2022, and released in cinemas worldwide on 10 June 2022."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: released in June 2022",
+          "url": "https://indianexpress.com/article/entertainment/regional/rakshit-shetty-777-charlie-gets-ott-release-date-8015388/",
+          "quote": "July 7, 2022 777 Charlie revolves around the relationship shared between a man and a dog. The film garnered positive reviews upon its release in June."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e9cc3ddd0671867e"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "kan-0004",
+      "cat": "kannada-cinema",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which actress made her film debut playing Saanvi in the 2016 Kannada romantic comedy Kirik Party?",
+      "a": "Rashmika Mandanna",
+      "alt": [
+        "Rashmika",
+        "Rashmika Mandana"
+      ],
+      "options": [],
+      "hint": "She was the lead actress opposite Allu Arjun in Pushpa: The Rise.",
+      "note": "The role won her the SIIMA Award for Best Debut Actress.",
+      "subjects": [
+        "wd:Q28088964",
+        "wd:Q27962674"
+      ],
+      "angle": "debut film role",
+      "industry": "kn",
+      "time": {
+        "kind": "stable",
+        "why": "An actor's debut film and a past award cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Kirik Party is a 2016 Kannada romantic comedy",
+          "url": "https://en.wikipedia.org/wiki/Kirik_Party",
+          "rev": 1389122391,
+          "quote": "Kirik Party is a 2016 Indian Kannada-language romantic comedy drama"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: Kirik Party released on 30 December 2016",
+          "url": "https://timesofindia.indiatimes.com/entertainment/kannada/movie-reviews/kirik-party/movie-review/56250634.cms",
+          "quote": "Kirik Party U 2 hrs 45 mins Released: 30 Dec, 2016"
+        },
+        {
+          "field": "a",
+          "claim": "Rashmika Mandanna made her acting debut in Kirik Party",
+          "url": "https://en.wikipedia.org/wiki/Rashmika_Mandanna",
+          "rev": 1389690644,
+          "quote": "Mandanna made her acting debut with the Kannada romantic comedy Kirik Party (2016)"
+        },
+        {
+          "field": "a",
+          "claim": "Second source: Kirik Party was her debut film",
+          "url": "https://indianexpress.com/article/entertainment/telugu/rashmika-mandanna-birthday-rise-of-the-actor-after-allu-arjun-pushpa-bollywood-debut-7853296/",
+          "quote": "Rashmika Mandanna made a home in the hearts of Kannadigas with her debut film Kirik Party, which was a huge success."
+        },
+        {
+          "field": "q",
+          "claim": "She played Saanvi",
+          "url": "https://en.wikipedia.org/wiki/Rashmika_Mandanna",
+          "rev": 1389690644,
+          "quote": "Playing Saanvi, a shy college student aspiring to become an engineer"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: Rashmika Mandanna as Saanvi",
+          "url": "https://timesofindia.indiatimes.com/entertainment/kannada/movie-reviews/kirik-party/movie-review/56250634.cms",
+          "quote": "Rashmika Mandanna as Saanvi is easily that pin-up girl in college"
+        },
+        {
+          "field": "hint",
+          "claim": "She was the lead actress of Pushpa: The Rise",
+          "url": "https://en.wikipedia.org/wiki/Pushpa:_The_Rise",
+          "rev": 1388482477,
+          "quote": "Rashmika Mandanna was cast as the film's lead actress"
+        },
+        {
+          "field": "hint",
+          "claim": "Pushpa: The Rise stars Allu Arjun with Rashmika Mandanna",
+          "url": "https://en.wikipedia.org/wiki/Pushpa:_The_Rise",
+          "rev": 1388482477,
+          "quote": "it stars Allu Arjun, alongside an ensemble cast of Rashmika Mandanna"
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: Allu Arjun's Pushpa The Rise starred Rashmika Mandanna",
+          "url": "https://indianexpress.com/article/entertainment/telugu/rashmika-mandanna-birthday-rise-of-the-actor-after-allu-arjun-pushpa-bollywood-debut-7853296/",
+          "quote": "Allu Arjun’s Pushpa The Rise, starring Rashmika Mandanna"
+        },
+        {
+          "field": "note",
+          "claim": "Her performance won the SIIMA Award for Best Debut Actress",
+          "url": "https://en.wikipedia.org/wiki/Rashmika_Mandanna",
+          "rev": 1389690644,
+          "quote": "her performance earned her the South Indian International Movie Award (SIIMA) for Best Debut Actress"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: SIIMA Best Debutant Female for Kirik Party",
+          "url": "https://timesofindia.indiatimes.com/entertainment/kannada/movies/news/kirik-party-sweeps-6-awards-at-siima/articleshow/59396718.cms",
+          "quote": "Rashmika Mandanna for Best Debutant Female"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "88192c993d4cfaff"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "kan-0005",
+      "cat": "kannada-cinema",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which music composer directed the 2025 Kannada film Veera Chandrahasa, which tells its story in the form of Yakshagana?",
+      "a": "Ravi Basrur",
+      "alt": [
+        "Basrur"
+      ],
+      "options": [],
+      "hint": "His film scores include Salaar: Part 1 – Ceasefire and Marco.",
+      "note": "He also composed the film's soundtrack, and Shiva Rajkumar makes a special appearance.",
+      "subjects": [
+        "wd:Q28967586",
+        "wd:Q134114138"
+      ],
+      "angle": "director",
+      "industry": "kn",
+      "time": {
+        "kind": "stable",
+        "why": "The director of a released film cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Music composer Ravi Basrur directed Veera Chandrahasa, told in the form of Yakshagana",
+          "url": "https://www.thehindu.com/entertainment/movies/veera-chandrahasa-movie-review-ravi-basrur-yakshagana-shivarajkumar/article69468148.ece",
+          "quote": "Directed by music composer Ravi Basrur, ‘Veera Chandrahasa’ has the novelty of a mythological tale narrated in the form of Yakshagana"
+        },
+        {
+          "field": "a",
+          "claim": "Veera Chandrahasa is a 2025 Kannada film directed by Ravi Basrur",
+          "url": "https://en.wikipedia.org/wiki/Veera_Chandrahasa",
+          "rev": 1388085443,
+          "quote": "is a 2025 Indian Kannada-language drama film directed by Ravi Basrur."
+        },
+        {
+          "field": "q",
+          "claim": "It was released in theatres in April 2025",
+          "url": "https://en.wikipedia.org/wiki/Veera_Chandrahasa",
+          "rev": 1388085443,
+          "quote": "Veera Chandrahasa was released theatrically on 18 April 2025."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: The Hindu reviewed it on release in April 2025",
+          "url": "https://www.thehindu.com/entertainment/movies/veera-chandrahasa-movie-review-ravi-basrur-yakshagana-shivarajkumar/article69468148.ece",
+          "quote": "Published - April 19, 2025"
+        },
+        {
+          "field": "q",
+          "claim": "The film draws on the Yakshagana tradition",
+          "url": "https://en.wikipedia.org/wiki/Veera_Chandrahasa",
+          "rev": 1388085443,
+          "quote": "The film draws heavily from Kannada folklore and the Yakshagana tradition."
+        },
+        {
+          "field": "hint",
+          "claim": "His scores include Salaar: Part 1 – Ceasefire and Marco",
+          "url": "https://en.wikipedia.org/wiki/Ravi_Basrur",
+          "rev": 1389541439,
+          "quote": "His most famous works as a composer are K.G.F: Chapter 1, K.G.F: Chapter 2, Salaar: Part 1 – Ceasefire and Marco."
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: composer famous for Salaar",
+          "url": "https://www.thehindu.com/entertainment/movies/veera-chandrahasa-movie-review-ravi-basrur-yakshagana-shivarajkumar/article69468148.ece",
+          "quote": "Music composer Ravi Basrur, famous for KGF and Salaar, has donned the hat of a director in Veera Chandrahasa."
+        },
+        {
+          "field": "note",
+          "claim": "Ravi Basrur composed the soundtrack",
+          "url": "https://en.wikipedia.org/wiki/Veera_Chandrahasa",
+          "rev": 1388085443,
+          "quote": "The soundtrack was composed by Ravi Basrur."
+        },
+        {
+          "field": "note",
+          "claim": "Shiva Rajkumar makes a special appearance",
+          "url": "https://en.wikipedia.org/wiki/Veera_Chandrahasa",
+          "rev": 1388085443,
+          "quote": "Shiva Rajkumar as Shiva Puttaswamy (Special appearance)"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: Shiva Rajkumar is in the cast",
+          "url": "https://www.thehindu.com/entertainment/movies/veera-chandrahasa-movie-review-ravi-basrur-yakshagana-shivarajkumar/article69468148.ece",
+          "quote": "Cast: Sthithil Shetty, Prasanna Shettigar, Nagashree GS, Dr Shiva Rajkumar"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "7d332d2fe6ecf16b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "kan-0006",
+      "cat": "kannada-cinema",
+      "tier": 4,
+      "format": "plot",
+      "q": "In a quiet coastal village, a carefree young man's innocent crush spirals into rumours that he is possessed by a ghost. As the villagers try to drive the spirit away, a series of strange and hilarious events turns village life upside down.",
+      "a": "Su From So",
+      "alt": [
+        "Su from So",
+        "Sulochana from Someshwara"
+      ],
+      "options": [],
+      "hint": "Raj B. Shetty co-produced it and also acts in it.",
+      "note": "Released in 2025, it was J. P. Thuminad's first film as director; the title is short for 'Sulochana from Someshwara'.",
+      "subjects": [
+        "wd:Q135486084"
+      ],
+      "angle": "plot",
+      "industry": "kn",
+      "time": {
+        "kind": "stable",
+        "why": "The plot and credits of a released film cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "A carefree young man in a coastal village; his crush spirals into rumours of ghost possession",
+          "url": "https://en.wikipedia.org/wiki/Su_From_So",
+          "rev": 1389122801,
+          "quote": "Set in the coastal village of Marlur linked to Someshwara, the story follows Ashoka, a carefree young man whose innocent crush spirals into rumours of possession by a ghost named Sulochana"
+        },
+        {
+          "field": "q",
+          "claim": "Village life is upended by comic supernatural events",
+          "url": "https://en.wikipedia.org/wiki/Su_From_So",
+          "rev": 1389122801,
+          "quote": "upending village life through a cascade of comedic supernatural events"
+        },
+        {
+          "field": "q",
+          "claim": "In a quiet village, strange and hilarious events follow as people try to drive away the ghost",
+          "url": "https://www.thehindu.com/entertainment/movies/su-from-so-movie-review-raj-b-shetty-jp-thuminad-refreshing-hilarious-comedy-kannada-movie/article69854341.ece",
+          "quote": "In a quiet village, everyone’s convinced that a youngster is possessed. A series of strange and hilarious events unfold as people try to drive away the ghost."
+        },
+        {
+          "field": "a",
+          "claim": "The film is Su From So, a Kannada comedy",
+          "url": "https://en.wikipedia.org/wiki/Su_From_So",
+          "rev": 1389122801,
+          "quote": "Su From So is a 2025 Indian Kannada language comedy drama film"
+        },
+        {
+          "field": "hint",
+          "claim": "Raj B. Shetty is one of the producers",
+          "url": "https://en.wikipedia.org/wiki/Su_From_So",
+          "rev": 1389122801,
+          "quote": "is produced by Shashidhar Shetty Baroda, Ravi Rai Kalasa, and Raj B. Shetty under Lighter Buddha Films"
+        },
+        {
+          "field": "hint",
+          "claim": "Raj B. Shetty is in the cast",
+          "url": "https://en.wikipedia.org/wiki/Su_From_So",
+          "rev": 1389122801,
+          "quote": "It stars Shaneel Gautham, J. P. Thuminad, Sandhya Arakere, Prakash Thuminad, Deepak Rai Panaje, Mime Ramdas and Raj B. Shetty."
+        },
+        {
+          "field": "note",
+          "claim": "It was released in theatres in July 2025",
+          "url": "https://en.wikipedia.org/wiki/Su_From_So",
+          "rev": 1389122801,
+          "quote": "The film was released theatrically on 25 July 2025."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: released 25 July 2025",
+          "url": "https://timesofindia.indiatimes.com/entertainment/kannada/movie-reviews/su-from-so-overloaded-with-laughs-grounded-in-meaning/movie-review/122900644.cms",
+          "quote": "Su From So UA 2 hrs 17 mins Released: 25 Jul, 2025"
+        },
+        {
+          "field": "note",
+          "claim": "It was J. P. Thuminad's directorial debut",
+          "url": "https://en.wikipedia.org/wiki/Su_From_So",
+          "rev": 1389122801,
+          "quote": "is a 2025 Indian Kannada language comedy drama film written and directed by J. P. Thuminad in his directorial debut"
+        },
+        {
+          "field": "note",
+          "claim": "Second source: directed by debutant JP Thuminad",
+          "url": "https://www.thehindu.com/entertainment/movies/su-from-so-movie-review-raj-b-shetty-jp-thuminad-refreshing-hilarious-comedy-kannada-movie/article69854341.ece",
+          "quote": "directed by debutant JP Thuminad and backed by actor-director Raj B Shetty"
+        },
+        {
+          "field": "note",
+          "claim": "The title comes from the spirit Sulochana from Someshwara",
+          "url": "https://www.thehindu.com/entertainment/movies/su-from-so-movie-review-raj-b-shetty-jp-thuminad-refreshing-hilarious-comedy-kannada-movie/article69854341.ece",
+          "quote": "drive away a spirit, named Sulochana, from Someshwara (hence the title)"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e596bebc19c55900"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "kan-0007",
+      "cat": "kannada-cinema",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which 1972 Puttanna Kanagal film made Vishnuvardhan a star with his role as the angry young Ramachari?",
+      "a": "Naagarahaavu",
+      "alt": [
+        "Nagarahavu",
+        "Naagarahavu",
+        "Nagarahaavu"
+      ],
+      "options": [],
+      "hint": "Its song 'Baare Baare' was the first Indian film song shot fully in slow motion.",
+      "note": "Puttanna Kanagal gave the actor, then known as Kumar, his screen name after the Hoysala king Vishnuvardhana.",
+      "subjects": [
+        "wd:Q10981828",
+        "wd:Q2097394"
+      ],
+      "angle": "star-making role",
+      "industry": "kn",
+      "time": {
+        "kind": "stable",
+        "why": "Facts about a 1972 film and its release cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Naagarahaavu is a 1972 Kannada film directed by Puttanna Kanagal",
+          "url": "https://en.wikipedia.org/wiki/Naagarahaavu",
+          "rev": 1389296430,
+          "quote": "Naagarahaavu ( transl. Cobra) is a 1972 Indian Kannada-language film directed by Puttanna Kanagal"
+        },
+        {
+          "field": "q",
+          "claim": "It was released in December 1972",
+          "url": "https://en.wikipedia.org/wiki/Naagarahaavu",
+          "rev": 1389296430,
+          "quote": "The film was released on 29 December 1972 to widespread critical acclaim"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: the 1972 film Naagarahaavu",
+          "url": "https://timesofindia.indiatimes.com/entertainment/kannada/movies/did-you-know/did-you-know-kannada-song-baare-baare-chandada-cheluvina-taare-from-naagarahaavu-was-the-first-slow-motion-song-of-indian-cinema/articleshow/75735112.cms",
+          "quote": "from the 1972 film ‘ Naagarahaavu ’"
+        },
+        {
+          "field": "q",
+          "claim": "The film paved the way for Vishnuvardhan's stardom",
+          "url": "https://en.wikipedia.org/wiki/Naagarahaavu",
+          "rev": 1389296430,
+          "quote": "paved the way for the stardom of Vishnuvardhan, Ambareesh and Aarathi"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: it paved the way for Vishnuvardhan's stardom",
+          "url": "https://www.thehindu.com/todays-paper/tp-features/tp-metroplus/enspNaagarahaavu-1972/article15391457.ece",
+          "quote": "It paved way for the stardom of Vishnuvardhan"
+        },
+        {
+          "field": "q",
+          "claim": "Vishnuvardhan attained stardom with Naagarahaavu in 1972",
+          "url": "https://en.wikipedia.org/wiki/Vishnuvardhan_(actor)",
+          "rev": 1388654799,
+          "quote": "In 1972, he attained stardom after starring in Puttanna Kanagal's Naagarahaavu"
+        },
+        {
+          "field": "q",
+          "claim": "Vishnuvardhan plays Ramachari",
+          "url": "https://en.wikipedia.org/wiki/Naagarahaavu",
+          "rev": 1389296430,
+          "quote": "Chamayya, who is childless treats Ramachari (Vishnuvardhan) as his son."
+        },
+        {
+          "field": "q",
+          "claim": "Ramachari is known for his anger",
+          "url": "https://en.wikipedia.org/wiki/Naagarahaavu",
+          "rev": 1389296430,
+          "quote": "He takes it upon himself to guide Ramachari on the right path despite Ramachari's legendary anger."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: Vishnuvardhan as the angry young man",
+          "url": "https://www.thehindu.com/todays-paper/tp-features/tp-metroplus/enspNaagarahaavu-1972/article15391457.ece",
+          "quote": "Vishnuvardhan as the angry young man"
+        },
+        {
+          "field": "hint",
+          "claim": "Baare Baare was the first Indian film song fully shot in slow motion",
+          "url": "https://en.wikipedia.org/wiki/Naagarahaavu",
+          "rev": 1389296430,
+          "quote": "\"Baare Baare\" was the first song in an Indian film to be fully shot in slow motion."
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: Baare Baare from Naagarahaavu was the first slow-motion song of Indian cinema",
+          "url": "https://timesofindia.indiatimes.com/entertainment/kannada/movies/did-you-know/did-you-know-kannada-song-baare-baare-chandada-cheluvina-taare-from-naagarahaavu-was-the-first-slow-motion-song-of-indian-cinema/articleshow/75735112.cms",
+          "quote": "Kannada song ‘Baare Baare Chandada Cheluvina Taare’ from ‘Naagarahaavu’ was the first slow-motion song of Indian cinema"
+        },
+        {
+          "field": "note",
+          "claim": "Puttanna chose an actor then known as Kumar",
+          "url": "https://www.thehindu.com/todays-paper/tp-features/tp-metroplus/enspNaagarahaavu-1972/article15391457.ece",
+          "quote": "Puttanna conducted screen tests. He chose an obscure artiste Kumar"
+        },
+        {
+          "field": "note",
+          "claim": "He renamed Kumar after the Hoysala king Vishnuvardhana",
+          "url": "https://www.thehindu.com/todays-paper/tp-features/tp-metroplus/enspNaagarahaavu-1972/article15391457.ece",
+          "quote": "He renamed Kumar after the renowned King Vishnuvardhana of Hoysala dynasty."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "b1ef0d27eb42be73"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "kan-0008",
+      "cat": "kannada-cinema",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Kannada screen legend, hailed as 'Nata Saarvabhouma' or Emperor of Actors, received the 1995 Dadasaheb Phalke Award?",
+      "a": "Dr. Rajkumar",
+      "alt": [
+        "Rajkumar",
+        "Dr Rajkumar",
+        "Raj Kumar"
+      ],
+      "options": [],
+      "hint": "Fans call him 'Annavru', meaning elder brother.",
+      "note": "He was also a celebrated singer, nicknamed 'Gaana Gandharva' (celestial singer).",
+      "subjects": [
+        "wd:Q984634",
+        "wd:Q2167384"
+      ],
+      "angle": "award and title",
+      "industry": "kn",
+      "time": {
+        "kind": "stable",
+        "why": "The 1995 award and a long-held title cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "He is popularly called Nata Saarvabhouma, Emperor of Actors",
+          "url": "https://en.wikipedia.org/wiki/Dr._Rajkumar",
+          "rev": 1388105825,
+          "quote": "he is popularly called as Nata Saarvabhouma (Emperor of Actors)"
+        },
+        {
+          "field": "q",
+          "claim": "He received the Dadasaheb Phalke Award for 1995",
+          "url": "https://en.wikipedia.org/wiki/Dr._Rajkumar",
+          "rev": 1388105825,
+          "quote": "He is a recipient of the Padma Bhushan (1983) and the Dadasaheb Phalke Award (1995) for lifetime contribution to Indian cinema"
+        },
+        {
+          "field": "a",
+          "claim": "Second source (India Today report, 1996): Raj Kumar received the 1995 Dada Saheb Phalke Award; reports of the time spell his name 'Raj Kumar'",
+          "url": "https://www.indiatoday.in/magazine/signposts/story/19960831-raj-kumar-receives-1995-dada-saheb-phalke-award-833816-1996-08-30",
+          "quote": "Raj Kumar receives 1995 Dada Saheb Phalke Award"
+        },
+        {
+          "field": "hint",
+          "claim": "He is called Annavru, meaning elder brother",
+          "url": "https://en.wikipedia.org/wiki/Dr._Rajkumar",
+          "rev": 1388105825,
+          "quote": "Kannada Kanteerava and Rajanna/Annavru (Elder brother, Raj)"
+        },
+        {
+          "field": "note",
+          "claim": "He is called Gaana Gandharva, celestial singer",
+          "url": "https://en.wikipedia.org/wiki/Dr._Rajkumar",
+          "rev": 1388105825,
+          "quote": "Gaana Gandharva (Celestial singer)"
+        },
+        {
+          "field": "note",
+          "claim": "He also excelled as a singer",
+          "url": "https://www.thehindu.com/entertainment/movies/legendary-kannada-actor-rajkumar-who-also-excelled-as-a-singer/article65487495.ece",
+          "quote": "Legendary Kannada actor Rajkumar, who also excelled as a singer"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "3087c1b1961fbcbd"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "kan-0009",
+      "cat": "kannada-cinema",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which 2006 Kannada romance, directed by Yogaraj Bhat and starring Ganesh, features the song 'Anisuthide'?",
+      "a": "Mungaru Male",
+      "alt": [
+        "Mungaaru Male",
+        "Mungaru Maley"
+      ],
+      "options": [],
+      "hint": "Pooja Gandhi and Anant Nag are also in the cast.",
+      "note": "Its success earned Ganesh the nickname 'Golden Star'.",
+      "subjects": [
+        "wd:Q6935994"
+      ],
+      "angle": "film from its hit song",
+      "industry": "kn",
+      "time": {
+        "kind": "stable",
+        "why": "The credits and songs of a 2006 film cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "It is a 2006 Kannada romantic drama directed by Yogaraj Bhat",
+          "url": "https://en.wikipedia.org/wiki/Mungaru_Male",
+          "rev": 1389122520,
+          "quote": "is a 2006 Indian Kannada-language romantic drama film co-written and directed by Yogaraj Bhat"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: Mungaru Male is a 2006 film starring Ganesh",
+          "url": "https://timesofindia.indiatimes.com/entertainment/kannada/movies/news/mungaru-male-gave-me-everything-ganesh/articleshow/67287960.cms",
+          "quote": "The Golden Star credits everything that he is today to the success of his 2006 film Mungaru Male; in fact, he earned the sobriquet after the film."
+        },
+        {
+          "field": "q",
+          "claim": "Third source: a 2006 movie",
+          "url": "https://timesofindia.indiatimes.com/entertainment/kannada/movies/did-you-know/did-you-know-mungaru-male-was-the-first-film-to-cross-rs-50-crore-at-the-box-office-as-well-as-run-for-a-year-in-a-multiplex/articleshow/75402151.cms",
+          "quote": "was one of the masterpieces in the Kannada film industry. This 2006 movie"
+        },
+        {
+          "field": "q",
+          "claim": "The soundtrack includes the song Anisuthide",
+          "url": "https://en.wikipedia.org/wiki/Mungaru_Male",
+          "rev": 1389122520,
+          "quote": "it topped the charts with the song \"Anisuthide\" receiving significant radio and TV air time"
+        },
+        {
+          "field": "a",
+          "claim": "The film is Mungaru Male, starring Ganesh",
+          "url": "https://timesofindia.indiatimes.com/entertainment/kannada/movies/news/mungaru-male-gave-me-everything-ganesh/articleshow/67287960.cms",
+          "quote": "The Golden Star credits everything that he is today to the success of his 2006 film Mungaru Male; in fact, he earned the sobriquet after the film."
+        },
+        {
+          "field": "hint",
+          "claim": "It stars Ganesh, Pooja Gandhi and Anant Nag",
+          "url": "https://en.wikipedia.org/wiki/Mungaru_Male",
+          "rev": 1389122520,
+          "quote": "It stars Ganesh, Pooja Gandhi and Anant Nag."
+        },
+        {
+          "field": "note",
+          "claim": "Ganesh earned the Golden Star nickname after the film",
+          "url": "https://timesofindia.indiatimes.com/entertainment/kannada/movies/news/mungaru-male-gave-me-everything-ganesh/articleshow/67287960.cms",
+          "quote": "The Golden Star credits everything that he is today to the success of his 2006 film Mungaru Male; in fact, he earned the sobriquet after the film."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "c672222c7b3bf274"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "kan-0010",
+      "cat": "kannada-cinema",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which 1934 film, directed by Y. V. Rao, was the first talkie in the Kannada language?",
+      "a": "Sati Sulochana",
+      "alt": [
+        "Sathi Sulochana"
+      ],
+      "options": [],
+      "hint": "Its heroine appears in later versions of the Ramayana as the wife of Indrajit and daughter-in-law of Ravana.",
+      "note": "It opened in March 1934 at the Paramount cinema near the City Market in Bangalore.",
+      "subjects": [
+        "wd:Q7426204"
+      ],
+      "angle": "first Kannada talkie",
+      "industry": "kn",
+      "time": {
+        "kind": "stable",
+        "why": "A first from 1934 cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "It is a 1934 Kannada film directed by Y. V. Rao",
+          "url": "https://en.wikipedia.org/wiki/Sati_Sulochana",
+          "rev": 1388064780,
+          "quote": "is a 1934 Indian Kannada-language film directed by Y. V. Rao."
+        },
+        {
+          "field": "q",
+          "claim": "Released in 1934, it is the first Kannada talkie",
+          "url": "https://en.wikipedia.org/wiki/Sati_Sulochana",
+          "rev": 1388064780,
+          "quote": "The film was released on 3 March 1934 and is the first talkie film in Kannada language."
+        },
+        {
+          "field": "a",
+          "claim": "Second source: Sathi Sulochana, released March 1934, was the first Kannada talking picture",
+          "url": "https://www.thehindu.com/todays-paper/tp-features/tp-fridayreview/first-film-to-talk-in-kannada/article28578207.ece",
+          "quote": "\"Sathi Sulochana\" was released in Bangalore during March 1934 at Paramount cinema near the City Market. As the first Kannada-talking picture"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: the first Kannada talking picture came in 1934",
+          "url": "https://www.thehindu.com/todays-paper/tp-features/tp-fridayreview/first-film-to-talk-in-kannada/article28578207.ece",
+          "quote": "THE FIRST Kannada-talking picture appeared on the film horizon during 1934"
+        },
+        {
+          "field": "hint",
+          "claim": "The film's heroine is Sulochana, the wife of Indrajit and daughter-in-law of Ravana",
+          "url": "https://en.wikipedia.org/wiki/Sati_Sulochana",
+          "rev": 1388064780,
+          "quote": "Sati Sulochana is based on the character Sulochana from the Ramayana. She is the wife of Indrajit and the daughter-in-law of Ravana"
+        },
+        {
+          "field": "hint",
+          "claim": "Sulochana is not in Valmiki's Ramayana; she appears in later versions of the epic",
+          "url": "https://en.wikipedia.org/wiki/Sulochana_(wife_of_Indrajit)",
+          "rev": 1354977433,
+          "quote": "Sulochana finds no mention in the Valmiki Ramayana, and appears in later versions of the epic."
+        },
+        {
+          "field": "hint",
+          "claim": "In later versions of the epic, Sulochana is named as Indrajit's wife",
+          "url": "https://en.wikipedia.org/wiki/Indrajit",
+          "rev": 1388658676,
+          "quote": "His wife is not mentioned in the original epic; however in later versions of the epic, Sulochana—the daughter of the King of the serpents Shesha Naga—is mentioned as his wife."
+        },
+        {
+          "field": "note",
+          "claim": "It opened in March 1934 at the Paramount cinema near Bangalore's City Market",
+          "url": "https://en.wikipedia.org/wiki/Sati_Sulochana",
+          "rev": 1388064780,
+          "quote": "The film was released on 3 March 1934 at Paramount cinema theatre (later called as Parimala talkies) near the City Market of Bangalore."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: released in Bangalore in March 1934 at the Paramount cinema near the City Market",
+          "url": "https://www.thehindu.com/todays-paper/tp-features/tp-fridayreview/first-film-to-talk-in-kannada/article28578207.ece",
+          "quote": "\"Sathi Sulochana\" was released in Bangalore during March 1934 at Paramount cinema near the City Market. As the first Kannada-talking picture"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave3",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "731a4d86e30934be"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave3"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "cat": "netflix-world",
+  "count": 9,
+  "questions": [
+    {
+      "id": "nfx-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Netflix's Squid Game, in which debt-ridden players compete in children's games for a huge cash prize, was made in which country?",
+      "a": "South Korea",
+      "alt": [
+        "Korea",
+        "Republic of Korea"
+      ],
+      "hint": "The prize money is counted in the currency called the won.",
+      "note": "A Netflix original created by Hwang Dong-hyuk, its first season was released on 17 September 2021.",
+      "subjects": [
+        "wd:Q106582931"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Squid_Game"
+    },
+    {
+      "id": "nfx-0002",
+      "tier": 2,
+      "format": "qa",
+      "q": "In the Spanish series Money Heist, the robbers wear red jumpsuits and masks showing the face of which artist?",
+      "a": "Salvador Dalí",
+      "alt": [
+        "Dalí",
+        "Dali",
+        "Salvador Dali"
+      ],
+      "hint": "He painted The Persistence of Memory, famous for its melting pocket watches.",
+      "note": "Made for Spain's Antena 3, the show was bought by Netflix, which began streaming it in December 2017 and then commissioned new episodes itself.",
+      "subjects": [
+        "wd:Q29647346",
+        "wd:Q5577"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Money_Heist"
+    },
+    {
+      "id": "nfx-0003",
+      "tier": 3,
+      "format": "qa",
+      "q": "Netflix's 2018 interactive film Bandersnatch lets the audience make choices for a young video game programmer. It is part of which TV series?",
+      "a": "Black Mirror",
+      "alt": [],
+      "hint": "Its episode \"Nosedive\" imagines a world where people rate each other on their smartphones.",
+      "note": "Charlie Brooker's series began on Britain's Channel 4 and moved to Netflix, which released Bandersnatch on 28 December 2018.",
+      "subjects": [
+        "wd:Q558112",
+        "wd:Q60178661"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Black_Mirror:_Bandersnatch"
+    },
+    {
+      "id": "nfx-0004",
+      "tier": 4,
+      "format": "qa",
+      "q": "In Netflix's British spy thriller Black Doves, which actress plays Helen, a woman hiding a secret identity as a spy?",
+      "a": "Keira Knightley",
+      "alt": [
+        "Knightley"
+      ],
+      "hint": "She played Elizabeth Swann in the Pirates of the Caribbean films.",
+      "note": "Joe Barton created the series for Netflix, and Ben Whishaw and Sarah Lancashire co-star.",
+      "subjects": [
+        "wd:Q123153922",
+        "wd:Q42581"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Black_Doves"
+    },
+    {
+      "id": "nfx-0005",
+      "tier": 4,
+      "format": "plot",
+      "q": "In Paris, the son of a Senegalese immigrant, inspired by a book about a gentleman thief that his father gave him, sets out to clear his father's name after a wealthy employer framed the father for stealing a diamond necklace. Name the series.",
+      "a": "Lupin",
+      "alt": [],
+      "hint": "Omar Sy plays the lead role.",
+      "note": "Netflix ordered this French series from Gaumont; its hero takes his cue from Maurice Leblanc's master thief Arsène Lupin.",
+      "subjects": [
+        "wd:Q104082429"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Lupin_(French_TV_series)"
+    },
+    {
+      "id": "nfx-0006",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Netflix series stars Saif Ali Khan as a Mumbai police officer and Nawazuddin Siddiqui as the gangster Ganesh Gaitonde?",
+      "a": "Sacred Games",
+      "alt": [],
+      "hint": "It is adapted from Vikram Chandra's novel of the same name.",
+      "note": "Released in July 2018, it was Netflix's first original series from India; Vikramaditya Motwane and Anurag Kashyap directed its first season.",
+      "subjects": [
+        "wd:Q48727094"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.bbc.co.uk/news/entertainment-arts-44736542"
+    },
+    {
+      "id": "nfx-0007",
+      "tier": 2,
+      "format": "qa",
+      "q": "Millie Bobby Brown plays which Stranger Things character, a girl with psychic powers who escapes from Hawkins Laboratory?",
+      "a": "Eleven",
+      "alt": [
+        "El",
+        "Jane Hopper",
+        "11",
+        "Jane Ives"
+      ],
+      "hint": "She has a soft spot for Eggo waffles.",
+      "note": "Her real name is Jane, and the Duffer Brothers created Stranger Things for Netflix.",
+      "subjects": [
+        "wd:Q27955792",
+        "wd:Q19798734"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Eleven_(Stranger_Things)"
+    },
+    {
+      "id": "nfx-0008",
+      "tier": 4,
+      "format": "plot",
+      "q": "In a German town, a child's disappearance pulls four families into a mystery, and a cave system beneath the local nuclear power plant hides a passage through time. Name the series.",
+      "a": "Dark",
+      "alt": [],
+      "hint": "It was Netflix's first original series made in Germany.",
+      "note": "Baran bo Odar and Jantje Friese created this Netflix original series, and its fictional town is called Winden.",
+      "subjects": [
+        "wd:Q28443710"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Dark_(TV_series)"
+    },
+    {
+      "id": "nfx-0009",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which 2018 Hindi romantic comedy about two people house-hunting in Mumbai was billed as the first mainstream Indian production to premiere on Netflix?",
+      "a": "Love per Square Foot",
+      "alt": [
+        "Love Per Square Foot"
+      ],
+      "hint": "Vicky Kaushal plays the male lead.",
+      "note": "A Netflix original directed by Anand Tiwari, it was released on Valentine's Day 2018.",
+      "subjects": [
+        "wd:Q48671942"
+      ],
+      "added": "2026-12-06",
+      "src": "https://indianexpress.com/article/entertainment/television/vicky-kaushal-netflix-comedy-indian-production-love-per-square-foot-4956684/"
+    }
+  ]
+}

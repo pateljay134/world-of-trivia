@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "cat": "filmi-music",
+  "count": 10,
+  "questions": [
+    {
+      "id": "mus-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "The friendship anthem 'Yeh Dosti' comes from which 1975 film?",
+      "a": "Sholay",
+      "alt": [],
+      "hint": "On screen, Dharmendra's and Amitabh Bachchan's characters sing it to each other.",
+      "note": "R. D. Burman composed the film's music, and Anand Bakshi wrote the lyrics.",
+      "subjects": [
+        "wd:Q949228",
+        "song:yeh-dosti"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.bbc.com/culture/story/20150813-sholay-the-star-wars-of-bollywood"
+    },
+    {
+      "id": "mus-0002",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which singer, a sister of Lata Mangeshkar, did Guinness World Records honour in 2011 for the most studio recordings?",
+      "a": "Asha Bhosle",
+      "alt": [
+        "Asha Bhonsle",
+        "Asha"
+      ],
+      "hint": "She received both the Dadasaheb Phalke Award and the Padma Vibhushan.",
+      "note": "Guinness announced the honour at The Asian Awards in London.",
+      "subjects": [
+        "wd:Q38393"
+      ],
+      "added": "2026-12-06",
+      "src": "https://timesofindia.indiatimes.com/entertainment/music/news-and-interviews/Asha-makes-it-to-Guiness-World-Record--/articleshow/10454006.cms"
+    },
+    {
+      "id": "mus-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "Jubin Nautiyal and Asees Kaur sang 'Raataan Lambiyan' for which Sidharth Malhotra film?",
+      "a": "Shershaah",
+      "alt": [
+        "Shershah",
+        "Sher Shah"
+      ],
+      "hint": "It is based on the life of Captain Vikram Batra.",
+      "note": "It premiered on Amazon Prime Video, with Sidharth Malhotra playing both Vikram Batra and his twin brother Vishal.",
+      "subjects": [
+        "wd:Q65065643",
+        "song:raataan-lambiyan"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Shershaah_(soundtrack)"
+    },
+    {
+      "id": "mus-0004",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Gully Boy song won Divine and Ankur Tewari the Filmfare award for best lyrics?",
+      "a": "Apna Time Aayega",
+      "alt": [
+        "Apna Time Aaega",
+        "Apna Time Ayega"
+      ],
+      "hint": "Ranveer Singh sings it himself, as the rapper Murad.",
+      "note": "Filmfare wrote that its hook line had become part of everyday slang.",
+      "subjects": [
+        "wd:Q48671143",
+        "song:apna-time-aayega"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Gully_Boy"
+    },
+    {
+      "id": "mus-0005",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which composer created Arijit Singh's 'Channa Mereya' for Karan Johar's Ae Dil Hai Mushkil?",
+      "a": "Pritam Chakraborty",
+      "alt": [
+        "Pritam"
+      ],
+      "hint": "He also composed the music of Barfi! and Yeh Jawaani Hai Deewani.",
+      "note": "Amitabh Bhattacharya wrote the lyrics, and Karan Johar approved the song the moment he heard it.",
+      "subjects": [
+        "wd:Q3633978",
+        "wd:Q29349996",
+        "wd:Q21646028"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Channa_Mereya"
+    },
+    {
+      "id": "mus-0006",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which German composer made his Indian film debut co-scoring Nitesh Tiwari's Ramayana (2026) with A. R. Rahman?",
+      "a": "Hans Zimmer",
+      "alt": [],
+      "hint": "He scored The Lion King and Inception.",
+      "note": "The film adapts Valmiki's Ramayana, with Ranbir Kapoor as Ram and Yash as Ravana.",
+      "subjects": [
+        "wd:Q76364",
+        "wd:Q135196186"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.thehindu.com/entertainment/movies/ramayana-part-1-to-release-worldwide-on-november-5-advance-bookings-to-open-on-dussehra/article71574072.ece"
+    },
+    {
+      "id": "mus-0007",
+      "tier": 4,
+      "format": "qa",
+      "q": "Often called Indian cinema's first rap song, 'Rail Gaadi' in Aashirwad (1968) was sung by which legendary actor?",
+      "a": "Ashok Kumar",
+      "alt": [
+        "Dadamoni",
+        "Dada Moni",
+        "Dada Muni"
+      ],
+      "hint": "He starred alongside his two brothers in Chalti Ka Naam Gaadi.",
+      "note": "Poet Harindranath Chattopadhyay wrote 'Rail Gaadi' and often recited it on All India Radio.",
+      "subjects": [
+        "wd:Q3899724",
+        "wd:Q4662718",
+        "song:rail-gaadi"
+      ],
+      "added": "2026-12-06",
+      "src": "https://timesofindia.indiatimes.com/videos/entertainment/hindi/did-you-know-ashok-kumar-crooned-the-first-rap-song-of-bollywood-deets-inside/videoshow/94859920.cms"
+    },
+    {
+      "id": "mus-0008",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which ruler of Awadh wrote 'Babul Mora Naihar Chhooto Hi Jaaye', the thumri K. L. Saigal sang live in Street Singer?",
+      "a": "Wajid Ali Shah",
+      "alt": [
+        "Nawab Wajid Ali Shah"
+      ],
+      "hint": "The British exiled him from Lucknow to Calcutta.",
+      "note": "He wrote it as a lament, likening his exile to a bride leaving her father's home.",
+      "subjects": [
+        "wd:Q3635804",
+        "wd:Q4838087",
+        "wd:Q18385794"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Babul_Mora_Naihar_Chhooto_Hi_Jaaye"
+    },
+    {
+      "id": "mus-0009",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which composer created 'Lag Jaa Gale' for the 1964 mystery film Woh Kaun Thi?",
+      "a": "Madan Mohan",
+      "alt": [
+        "Madan Mohan Kohli"
+      ],
+      "hint": "His unused tunes were revived for Shah Rukh Khan's Veer-Zaara.",
+      "note": "Raja Mehdi Ali Khan wrote the lyrics, and the tune is set in Raga Pahari.",
+      "subjects": [
+        "wd:Q422999",
+        "wd:Q55424334",
+        "wd:Q1550549"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Lag_Jaa_Gale"
+    },
+    {
+      "id": "mus-0010",
+      "tier": 3,
+      "format": "qa",
+      "q": "Ajay Devgn's Baadshaho recreated the qawwali 'Mere Rashke Qamar', originally composed and sung by which legend?",
+      "a": "Nusrat Fateh Ali Khan",
+      "alt": [
+        "Nusrat",
+        "Ustad Nusrat Fateh Ali Khan",
+        "NFAK"
+      ],
+      "hint": "In Lahore he was called Shahenshah-e-Qawwali, the Emperor of Qawwali.",
+      "note": "The film version blends his original vocals with new ones by his nephew Rahat Fateh Ali Khan.",
+      "subjects": [
+        "wd:Q299073",
+        "wd:Q33170323",
+        "wd:Q20201985"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Mere_Rashke_Qamar"
+    }
+  ]
+}
