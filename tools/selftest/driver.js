@@ -182,6 +182,44 @@
     location.hash = '#/saves';
     await wait('a saved game', function () { return one('.save-card'); });
   };
+  scenarios['pose-rules'] = async function () {
+    await startIndiaMix();
+    button('Rules', '.game-bar').click();
+    await wait('the rules', function () { return one('.rules-list li'); });
+  };
+  scenarios['rules'] = async function () {
+    await step('start India Mix and open Rules', async function () {
+      await scenarios['pose-rules']();
+      return all('.rules-list li').length + ' lines';
+    });
+    await step('the rules match the India Mix defaults', async function () {
+      var text = all('.rules-list li').map(function (li) { return li.textContent; }).join(' | ');
+      ['Right or Wrong', 'Round 1: tiles are worth 100 to 500 points.', 'Round 2: tiles are worth 200 to 1000 points.',
+        'A wrong answer costs nothing.', 'a right steal earns half the points', 'A wrong steal costs nothing.',
+        'halves the tile', '30 seconds', 'Teams take turns', 'Final question', 'Undo'].forEach(function (want) {
+        expect('rules mention "' + want + '"', text.indexOf(want) !== -1, text);
+      });
+    });
+    await step('game keys are ignored while Rules is open', async function () {
+      document.dispatchEvent(new KeyboardEvent('keydown', { key: 'p', code: 'KeyP', bubbles: true }));
+      await sleep(100);
+      expect('not paused', !one('.pause-card'));
+    });
+    await step('Close shuts Rules', async function () {
+      button('Close', '.rules-card').click();
+      await wait('rules closed', function () { return !one('.rules-card') && !document.body.classList.contains('has-modal'); });
+    });
+  };
+  scenarios['preview-link'] = async function () {
+    await step('an old #/preview link opens the quick start', async function () {
+      location.hash = '#/preview/bollywood-blast/1';
+      await wait('the Bollywood Blast ready sheet', function () {
+        var title = one('.ready-title h2');
+        return title && location.hash === '#/new/bollywood-blast' && title.textContent;
+      });
+      return location.hash + ', ' + one('.ready-title h2').textContent;
+    });
+  };
 
   async function run() {
     var ok = true;

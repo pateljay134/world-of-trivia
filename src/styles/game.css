@@ -416,6 +416,20 @@
   gap: 10px;
 }
 
+.rules-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.rules-list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding-left: 1.2em;
+  font-size: 1.05rem;
+}
+
 @media (max-width: 760px) {
   .clue-top {
     flex-direction: column-reverse;

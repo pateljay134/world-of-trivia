@@ -17,6 +17,7 @@ import { createCelebrate } from '../../fx/celebrate.js';
 import { keepAwake, releaseAwake } from '../wake.js';
 import { canFullscreen, toggleFullscreen } from '../fullscreen.js';
 import { newIssueURL } from '../links.js';
+import { openModal, closeModal } from '../components/modal.js';
 import { prefs, savePrefs } from '../../data/prefs.js';
 
 const sfx = createSfx();
@@ -126,6 +127,7 @@ function typing(target) {
 
 function onKey(e) {
   if (!game.save || !game.state || window.location.hash.indexOf('#/play/') !== 0 || typing(e.target) || e.altKey) return;
+  if (document.body.classList.contains('has-modal')) return;
   const s = game.state;
   const ok = allowed(game.save, s);
   const key = e.key.toLowerCase();
@@ -212,6 +214,31 @@ function roundText(s) {
   return t('board.round', { n: s.round + 1, total });
 }
 
+// How this game scores, worded from its own rules, so the host can show the room.
+function openRules() {
+  const cfg = game.save.config;
+  const r = cfg.rules;
+  const lines = [t('rules.judge')];
+  cfg.rounds.forEach((round, i) => lines.push(t('rules.round', { n: i + 1, low: rowPoints(round, 0), high: rowPoints(round, round.rows - 1) })));
+  lines.push(t('rules.right'));
+  lines.push(r.negative ? t('rules.wrongCosts') : t('rules.wrongFree'));
+  if (r.steal > 0) {
+    lines.push(r.steal >= 1 ? t('rules.stealFull') : t('rules.stealHalf'));
+    lines.push(r.stealPenalty ? t('rules.stealWrongCosts') : t('rules.stealWrongFree'));
+  } else lines.push(t('rules.noSteal'));
+  lines.push(r.hintFactor < 1 ? t('rules.hintHalf') : t('rules.hintFree'));
+  if (cfg.rounds.some((round) => round.doubles > 0)) lines.push(t('rules.doubles'));
+  lines.push(r.timer.open > 0 ? t('rules.timer', { n: r.timer.open }) : t('rules.noTimer'));
+  lines.push(r.turns === 'winner' ? t('rules.turnsWinner') : t('rules.turnsRotate'));
+  if (cfg.final && cfg.final.on && game.save.finalQ) {
+    const floor = finalFloor(cfg);
+    lines.push(floor > 0 ? t('rules.final', { n: floor }) : t('rules.finalZero'));
+  }
+  lines.push(t('rules.undo'));
+  openModal(h('div', { class: 'rules-card' }, h('h2', { text: t('rules.title') }), h('ul', { class: 'rules-list' }, lines.map((line) => h('li', { text: line }))),
+    h('div', { class: 'row-actions' }, btn(t('ready.close'), () => closeModal(), { primary: true }))), { label: t('rules.title') });
+}
+
 function gameBar(s) {
   const ok = allowed(game.save, s);
   return h(
@@ -224,6 +251,7 @@ function gameBar(s) {
       { class: 'game-actions' },
       s.phase !== 'results' ? btn(s.paused ? t('play.resume') : t('play.pause'), () => dispatch({ t: s.paused ? 'resume' : 'pause' }), { small: true, keys: 'P' }) : null,
       btn(t('play.undo'), () => undo(), { small: true, keys: 'U', disabled: !game.save.events.length }),
+      btn(t('rules.button'), () => openRules(), { small: true }),
       btn(prefs.sound !== false ? t('play.soundOn') : t('play.soundOff'), toggleSound, { small: true, keys: 'M' }),
       canFullscreen() ? btn(t('play.fullscreen'), () => toggleFullscreen(), { small: true, keys: 'F' }) : null,
       s.phase === 'board' && ok.has('round.next') ? btn(t('play.endRound'), () => {
