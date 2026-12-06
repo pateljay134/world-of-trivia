@@ -217,6 +217,8 @@ Personal details (local file paths) are removed from quotes.
 - Also (2026-12-06, on models): "For this, we might not need Opus for this game research, I am not sure which model
   would be the best, but see if you can use some other model to perform better at this." Then: "If opus is best for
   such thing, sure we can keep opus". Kept on Opus 5.5, with less effort for the easier stages (see `DECISIONS.md`).
+- Also (2026-12-06, on stuck runs): "For agents if you think they are stuck, Check which has been stuck, and try to
+  pause/unpause or try to rerun it. Make sure progress done for the running agents so far is not lost."
 - Status: in progress: the bulk pipeline is built (`docs/pipeline.md`, "Bulk runs"). Its first probe gave 13 Gujarati
   questions at about 25k tokens each, against 1.24M in wave 4; a 5-topic pilot is running.
 

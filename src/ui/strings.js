@@ -23,7 +23,6 @@ const EN = {
   'home.new': 'New game',
   'home.how': 'How to play',
   'home.topics': 'Topics',
-  'home.topicsHelp': 'Every topic and how many verified questions it has so far. Open a group to see its sections and their topics. "Coming soon" topics are still being checked.',
   'home.groupCount': '{topics} topics, {n} questions',
 
   'new.title': 'New game',
@@ -170,7 +169,7 @@ const EN = {
   'custom.namePlaceholder': 'Game night',
   'custom.defaultName': 'Game night, {date}',
   'custom.topics': 'Topics',
-  'custom.topicsHelp': 'Pick whole sections or single topics. With 3 or more sections picked, each becomes one column with questions from all of its picked topics; with fewer, each topic is its own column. Topics marked "sample cards" are still waiting for verified questions.',
+  'custom.topicsHelp': 'Pick whole sections or single topics. With 3 or more sections picked, each becomes one column with questions from all of its picked topics; with fewer, each topic is its own column.',
   'custom.pickedCount': '{n} topics picked, {cols} columns',
   'custom.sectionAll': 'All {n} topics',
   'custom.sectionSome': '{n} of {all} topics',

@@ -49,6 +49,9 @@
 
   var scenarios = {
     'play-basic': async function () {
+      // Double-points tiles are placed at random, so each expected score follows the tile that opened.
+      var first = 100;
+      var hinted = 150;
       await step('open the India Mix quick start', async function () {
         location.hash = '#/new/india-mix';
         await wait('the ready sheet', function () { return one('.ready'); });
@@ -61,17 +64,19 @@
       await step('open a 100 tile, reveal, mark the picking team right', async function () {
         all('.game .board-col')[0].querySelector('.tile').click();
         await wait('the question card', function () { return one('.clue-card'); });
+        if (one('.clue-card .tag.double')) first = 200;
         button('Reveal answer').click();
         await wait('the answer', function () { return one('.answer'); });
         button('Right', '.mark-row').click();
         await wait('back to the board', function () { return !one('.game-overlay') && one('.game .board'); });
         var s = scores();
-        expect('first team has 100', s[0].pts === '100', JSON.stringify(s));
+        expect('first team has the 100 tile (200 if double)', s[0].pts === String(first), JSON.stringify(s));
         return JSON.stringify(s);
       });
       await step('300 tile with a hint, picking team wrong: the tile ends, no steal', async function () {
         all('.game .board-col')[1].querySelectorAll('.tile')[2].click();
         await wait('the question card', function () { return one('.clue-card'); });
+        if (one('.clue-card .tag.double')) hinted = 300;
         button('Hint').click();
         await wait('the hint', function () { return one('.hint-box'); });
         button('Reveal answer').click();
@@ -82,7 +87,7 @@
         await wait('back to the board', function () { return !one('.game-overlay'); });
         expect('no steal picker', !one('.steal-pick'));
         var s = scores();
-        expect('scores unchanged', s[0].pts === '100' && s[1].pts === '0' && s[2].pts === '0', JSON.stringify(s));
+        expect('scores unchanged', s[0].pts === String(first) && s[1].pts === '0' && s[2].pts === '0', JSON.stringify(s));
         return JSON.stringify(s);
       });
       await step('undo the wrong mark, then mark it right instead', async function () {
@@ -91,7 +96,7 @@
         button('Right', '.mark-row').click();
         await wait('back to the board', function () { return !one('.game-overlay'); });
         var s = scores();
-        expect('Peacocks got 150 (300 halved by the hint)', s[1].pts === '150', JSON.stringify(s));
+        expect('Peacocks got the tile halved by the hint (150, or 300 if double)', s[1].pts === String(hinted), JSON.stringify(s));
         return JSON.stringify(s);
       });
       await step('pause and resume', async function () {
@@ -109,7 +114,7 @@
         button('Continue', '.save-card').click();
         await wait('the board', function () { return one('.game .board'); });
         var s = scores();
-        expect('scores kept', s[0].pts === '100' && s[1].pts === '150', JSON.stringify(s));
+        expect('scores kept', s[0].pts === String(first) && s[1].pts === String(hinted), JSON.stringify(s));
         return JSON.stringify(s);
       });
     },

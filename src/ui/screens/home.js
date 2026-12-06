@@ -90,7 +90,7 @@ export function home() {
     h(
       'section',
       { class: 'section' },
-      h('div', { class: 'section-head' }, h('h2', { text: t('home.topics') }), h('p', { class: 'muted', text: t('home.topicsHelp') })),
+      h('div', { class: 'section-head' }, h('h2', { text: t('home.topics') })),
       topicGroups()
     )
   );

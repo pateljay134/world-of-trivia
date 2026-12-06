@@ -160,3 +160,12 @@ Feedback on what has been built, numbered, with the date, the words, what change
   opens its tree right below its row: the group's sections, each with its topic cards, and each section folds on its
   own; clicking the card again closes it.
 - Status: fixed
+
+## 17. No note above the home topics
+- Given: 2026-12-06, on the home page
+- Words: "Why do we have this note ```Every topic and how many verified questions it has so far. Open a group to see its
+  sections and their topics. "Coming soon" topics are still being checked.``` Users do not need to check how many
+  questions, whether they are verified or coming soon things. They can understand just by looking at it."
+- Change: the note is gone, and so is the custom setup's line about topics still waiting for verified questions. The
+  cards keep their counts and "Coming soon".
+- Status: in progress
