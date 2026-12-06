@@ -1,6 +1,6 @@
 {
   "category": "chess",
-  "next": 4,
+  "next": 13,
   "questions": [
     {
       "id": "chs-0001",
@@ -320,6 +320,969 @@
       },
       "added": "2026-12-06",
       "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "chs-0004",
+      "cat": "chess",
+      "tier": 1,
+      "format": "qa",
+      "q": "In December 2024, which 18-year-old became the youngest undisputed world chess champion?",
+      "a": "Gukesh Dommaraju",
+      "alt": [
+        "D. Gukesh",
+        "D Gukesh",
+        "Gukesh D",
+        "Gukesh",
+        "Dommaraju Gukesh"
+      ],
+      "options": [],
+      "hint": "He was born in Chennai.",
+      "note": "He beat the defending champion, Ding Liren of China, in a title match played in Singapore.",
+      "subjects": [
+        "wd:Q56026072",
+        "wd:Q118112582"
+      ],
+      "angle": "record: youngest undisputed world champion",
+      "time": {
+        "kind": "stable",
+        "why": "Result of the December 2024 title match, a past event; the question is tied to that year."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Gukesh became the youngest undisputed World Champion by winning the 2024 World Chess Championship at 18.",
+          "url": "https://en.wikipedia.org/wiki/Gukesh_Dommaraju",
+          "rev": 1389903793,
+          "quote": "Gukesh is the youngest undisputed World Champion, after winning the 2024 World Chess Championship at the age of 18 years and 195 days."
+        },
+        {
+          "field": "q",
+          "claim": "He won the title in December 2024 by beating Ding Liren.",
+          "url": "https://en.wikipedia.org/wiki/Gukesh_Dommaraju",
+          "rev": 1389903793,
+          "quote": "In December 2024, he successfully challenged Ding Liren to become the World Champion."
+        },
+        {
+          "field": "a",
+          "claim": "BBC: Gukesh became the youngest world champion at 18.",
+          "url": "https://www.bbc.com/news/articles/c23vn7x4012o",
+          "quote": "Indian teenager Gukesh Dommaraju shocked the world of chess on Thursday when he became the youngest world champion at the age of just 18."
+        },
+        {
+          "field": "a",
+          "claim": "The Hindu: Gukesh became the youngest world champion ever after beating Ding Liren.",
+          "url": "https://www.thehindu.com/sport/other-sports/gukesh-vs-ding-world-chess-championship-game-14-live-updates-december-12-2024/article68976533.ece",
+          "quote": "Grand Master D. Gukesh became the youngest world chess champion ever after defeating Ding Liren of China in the final game of their match."
+        },
+        {
+          "field": "q",
+          "claim": "The Hindu dates the winning game to 12 December 2024, in Singapore.",
+          "url": "https://www.thehindu.com/sport/other-sports/gukesh-vs-ding-world-chess-championship-game-14-live-updates-december-12-2024/article68976533.ece",
+          "quote": "in Singapore, on Thursday (December 12, 2024)"
+        },
+        {
+          "field": "q",
+          "claim": "The Hindu: he was 18 at the time.",
+          "url": "https://www.thehindu.com/sport/other-sports/gukesh-vs-ding-world-chess-championship-game-14-live-updates-december-12-2024/article68976533.ece",
+          "quote": "The 18-year-old from Chennai"
+        },
+        {
+          "field": "hint",
+          "claim": "Gukesh was born in Chennai.",
+          "url": "https://en.wikipedia.org/wiki/Gukesh_Dommaraju",
+          "rev": 1389903793,
+          "quote": "was born on 29 May 2006 in Chennai"
+        },
+        {
+          "field": "hint",
+          "claim": "BBC describes him as Chennai-born.",
+          "url": "https://www.bbc.com/news/articles/c23vn7x4012o",
+          "quote": "The Chennai-born prodigy defeated defending champion, China's Ding Liren, in a dramatic match staged in Singapore which he had entered as the challenger."
+        },
+        {
+          "field": "note",
+          "claim": "He beat defending champion Ding Liren of China in a match staged in Singapore.",
+          "url": "https://www.bbc.com/news/articles/c23vn7x4012o",
+          "quote": "The Chennai-born prodigy defeated defending champion, China's Ding Liren, in a dramatic match staged in Singapore which he had entered as the challenger."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "9b7f002843bf0e45"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "chs-0005",
+      "cat": "chess",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which chess piece moves in an L shape and can jump over other pieces?",
+      "a": "Knight",
+      "alt": [
+        "Horse",
+        "Ghoda"
+      ],
+      "options": [],
+      "hint": "In the starting position it stands between a rook and a bishop.",
+      "note": "Because of its L-shaped move, a knight always lands on a square of the opposite colour.",
+      "subjects": [
+        "wd:Q136"
+      ],
+      "angle": "rules: how a piece moves",
+      "time": {
+        "kind": "stable",
+        "why": "A basic rule of chess that does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The knight's move forms the shape of a capital L.",
+          "url": "https://en.wikipedia.org/wiki/Knight_(chess)",
+          "rev": 1389571691,
+          "quote": "with both forming the shape of a capital L"
+        },
+        {
+          "field": "a",
+          "claim": "The knight can jump over pieces when it moves.",
+          "url": "https://en.wikipedia.org/wiki/Knight_(chess)",
+          "rev": 1389571691,
+          "quote": "When moving, the knight can jump over pieces to reach its destination."
+        },
+        {
+          "field": "a",
+          "claim": "The knight moves two squares one way and one the other, jumping over pieces.",
+          "url": "https://en.wikipedia.org/wiki/Knight_(chess)",
+          "rev": 1389571691,
+          "quote": "It moves two squares vertically and one square horizontally, or two squares horizontally and one square vertically, jumping over other pieces."
+        },
+        {
+          "field": "a",
+          "claim": "FIDE Laws of Chess define the knight's move.",
+          "url": "https://handbook.fide.com/chapter/E012023",
+          "quote": "3.6 The knight may move to one of the squares nearest to that on which it stands but not on the same rank, file or diagonal."
+        },
+        {
+          "field": "hint",
+          "claim": "Each knight starts between a rook and a bishop.",
+          "url": "https://en.wikipedia.org/wiki/Knight_(chess)",
+          "rev": 1389571691,
+          "quote": "Each player starts the game with two knights on the b- and g-files, each located between a rook and a bishop."
+        },
+        {
+          "field": "note",
+          "claim": "A knight switches between light and dark squares on every move.",
+          "url": "https://en.wikipedia.org/wiki/Knight_(chess)",
+          "rev": 1389571691,
+          "quote": "Consequently, a knight alternates between light and dark squares with each move."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "707343ff7bc8a3b3"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "chs-0006",
+      "cat": "chess",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Indian teenager reached the 2023 Chess World Cup final in Baku, only to lose to Magnus Carlsen?",
+      "a": "R Praggnanandhaa",
+      "alt": [
+        "Praggnanandhaa",
+        "Rameshbabu Praggnanandhaa",
+        "Praggnanandhaa Rameshbabu",
+        "R. Praggnanandhaa",
+        "Pragg",
+        "Pragnanandha"
+      ],
+      "options": [],
+      "hint": "His elder sister Vaishali is also a grandmaster.",
+      "note": "Carlsen won the final on tiebreaks, but the run earned Pragg a place in the 2024 Candidates Tournament.",
+      "subjects": [
+        "wd:Q26703041",
+        "wd:Q107128110"
+      ],
+      "angle": "runner-up at a world event",
+      "time": {
+        "kind": "stable",
+        "why": "Result of the 2023 World Cup, a past event."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The 2023 Chess World Cup was held in Baku, Azerbaijan.",
+          "url": "https://en.wikipedia.org/wiki/Chess_World_Cup_2023",
+          "rev": 1371263859,
+          "quote": "took place in Baku, Azerbaijan, from 30 July to 24 August 2023"
+        },
+        {
+          "field": "a",
+          "claim": "Carlsen won and Praggnanandhaa was runner-up; both qualified for the 2024 Candidates.",
+          "url": "https://en.wikipedia.org/wiki/Chess_World_Cup_2023",
+          "rev": 1371263859,
+          "quote": "The winner, runner-up and third-place finisher of the tournament (Magnus Carlsen, R Praggnanandhaa and Fabiano Caruana) earned the right to the play in the 2024 Candidates Tournament."
+        },
+        {
+          "field": "a",
+          "claim": "Al Jazeera: Carlsen beat Praggnanandhaa to win the World Cup.",
+          "url": "https://www.aljazeera.com/news/2023/8/24/chess-magnus-carlsen-beats-indias-praggnanandhaa-to-win-fide-world-cup",
+          "quote": "Magnus Carlsen of Norway has won the Chess World Cup by defeating India’s Rameshbabu Praggnanandhaa."
+        },
+        {
+          "field": "q",
+          "claim": "Al Jazeera: the 18-year-old lost the final in Baku.",
+          "url": "https://www.aljazeera.com/news/2023/8/24/chess-magnus-carlsen-beats-indias-praggnanandhaa-to-win-fide-world-cup",
+          "quote": "defeated the 18-year-old Indian on Thursday in a final played over three days in Baku, Azerbaijan."
+        },
+        {
+          "field": "q",
+          "claim": "Times of India: Carlsen beat Praggnanandhaa in the 2023 World Cup final on tie-breaks.",
+          "url": "https://timesofindia.indiatimes.com/sports/chess/praggnanandhaa-vs-magnus-carlsen-chess-world-cup-final-2023-tie-breaker-live-updates/liveblog/103016352.cms",
+          "quote": "Chess World Cup 2023 Final Highlights, Praggnanandhaa vs Carlsen: Carlsen beats Praggnanandhaa in tie-breaks to win the title"
+        },
+        {
+          "field": "a",
+          "claim": "Praggnanandhaa placed second at the 2023 World Cup.",
+          "url": "https://en.wikipedia.org/wiki/R_Praggnanandhaa",
+          "rev": 1388060122,
+          "quote": "he placed second in the 2023 Chess World Cup"
+        },
+        {
+          "field": "q",
+          "claim": "He is Indian and was born in August 2005, so a teenager in August 2023.",
+          "url": "https://en.wikipedia.org/wiki/R_Praggnanandhaa",
+          "rev": 1388060122,
+          "quote": "Rameshbabu Praggnanandhaa (born 10 August 2005), commonly known as Pragg, is an Indian chess grandmaster."
+        },
+        {
+          "field": "hint",
+          "claim": "His older sister Vaishali is also a grandmaster.",
+          "url": "https://en.wikipedia.org/wiki/R_Praggnanandhaa",
+          "rev": 1388060122,
+          "quote": "Praggnanandhaa and his older sister Vaishali are the first brother and sister to earn grandmaster titles"
+        },
+        {
+          "field": "hint",
+          "claim": "BBC: the siblings are the first grandmaster brother-sister pair.",
+          "url": "https://www.bbc.com/news/world-asia-india-67516871",
+          "quote": "It also makes the Chennai siblings the first Grandmaster brother-sister pair in history."
+        },
+        {
+          "field": "note",
+          "claim": "Carlsen won the final on tie-breaks.",
+          "url": "https://timesofindia.indiatimes.com/sports/chess/praggnanandhaa-vs-magnus-carlsen-chess-world-cup-final-2023-tie-breaker-live-updates/liveblog/103016352.cms",
+          "quote": "Chess World Cup 2023 Final Highlights, Praggnanandhaa vs Carlsen: Carlsen beats Praggnanandhaa in tie-breaks to win the title"
+        },
+        {
+          "field": "note",
+          "claim": "The result qualified him for the 2024 Candidates.",
+          "url": "https://timesofindia.indiatimes.com/sports/chess/praggnanandhaa-vs-magnus-carlsen-chess-world-cup-final-2023-tie-breaker-live-updates/liveblog/103016352.cms",
+          "quote": "The results in the ongoing tournament also helped Praggnanandhaa qualify for Candidates 2024 tournament"
+        },
+        {
+          "field": "note",
+          "claim": "The runner-up earned a place in the 2024 Candidates Tournament.",
+          "url": "https://en.wikipedia.org/wiki/Chess_World_Cup_2023",
+          "rev": 1371263859,
+          "quote": "The winner, runner-up and third-place finisher of the tournament (Magnus Carlsen, R Praggnanandhaa and Fabiano Caruana) earned the right to the play in the 2024 Candidates Tournament."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "c821f609006b4281"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "chs-0007",
+      "cat": "chess",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Indian grandmaster won the Women's World Rapid Chess Championship in 2019 and again in 2024?",
+      "a": "Koneru Humpy",
+      "alt": [
+        "Humpy Koneru",
+        "Humpy",
+        "Koneru Hampi"
+      ],
+      "options": [],
+      "hint": "She was born in Gudivada, Andhra Pradesh.",
+      "note": "In 2002 she became the youngest woman up to then to earn the grandmaster title.",
+      "subjects": [
+        "wd:Q255044"
+      ],
+      "angle": "world rapid titles",
+      "time": {
+        "kind": "stable",
+        "why": "Both titles are past results tied to named years."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Koneru Humpy won the Women's World Rapid Championship in 2019 and 2024.",
+          "url": "https://en.wikipedia.org/wiki/Koneru_Humpy",
+          "rev": 1388757737,
+          "quote": "Koneru won the Women's World Rapid Chess Championship in 2019 and 2024."
+        },
+        {
+          "field": "a",
+          "claim": "She is a two-time Women's World Rapid Champion.",
+          "url": "https://en.wikipedia.org/wiki/Koneru_Humpy",
+          "rev": 1388757737,
+          "quote": "two-time Women's World Rapid Chess Champion"
+        },
+        {
+          "field": "a",
+          "claim": "Sportstar: Humpy won the 2024 World Rapid Championship.",
+          "url": "https://sportstar.thehindu.com/chess/koneru-humpy-wins-world-rapid-championship-2024-new-york-gold-medal-result-report-news/article69038295.ece",
+          "quote": "India’s Koneru Humpy beat Indonesia’s Irine Kharisma Sukandar in Round 11 to win FIDE World Rapid Championship 2024"
+        },
+        {
+          "field": "q",
+          "claim": "Sportstar: the 2024 title was her second, after winning in 2019.",
+          "url": "https://sportstar.thehindu.com/chess/koneru-humpy-wins-world-rapid-championship-2024-new-york-gold-medal-result-report-news/article69038295.ece",
+          "quote": "This is Humpy’s second World Rapid title after claiming the top spot in 2019 in Moscow."
+        },
+        {
+          "field": "q",
+          "claim": "She is an Indian grandmaster.",
+          "url": "https://en.wikipedia.org/wiki/Koneru_Humpy",
+          "rev": 1388757737,
+          "quote": "Koneru Humpy (born 31 March 1987) is an Indian chess grandmaster."
+        },
+        {
+          "field": "hint",
+          "claim": "She was born in Gudivada, Andhra Pradesh.",
+          "url": "https://en.wikipedia.org/wiki/Koneru_Humpy",
+          "rev": 1388757737,
+          "quote": "Koneru Humpy was born in a Telugu family on 31 March 1987 in Gudivada, Andhra Pradesh."
+        },
+        {
+          "field": "note",
+          "claim": "In 2002 she became the youngest female grandmaster.",
+          "url": "https://en.wikipedia.org/wiki/Koneru_Humpy",
+          "rev": 1388757737,
+          "quote": "In 2002, she became the youngest female player—and the first Indian female player—to achieve the title of Grandmaster"
+        },
+        {
+          "field": "note",
+          "claim": "The record was later surpassed, so it held 'up to then'.",
+          "url": "https://en.wikipedia.org/wiki/Koneru_Humpy",
+          "rev": 1388757737,
+          "quote": "a record since surpassed only by Hou Yifan"
+        },
+        {
+          "field": "note",
+          "claim": "Times of India (2002): Humpy became the youngest woman to earn the GM title.",
+          "url": "https://timesofindia.indiatimes.com/humpy-emerges-winner-at-elekes/articleshow/11312648.cms",
+          "quote": "Humpy on Monday became the youngest woman in the world to get men''s GM title"
+        },
+        {
+          "field": "note",
+          "claim": "The Times of India report is dated May 2002.",
+          "url": "https://timesofindia.indiatimes.com/humpy-emerges-winner-at-elekes/articleshow/11312648.cms",
+          "quote": "May 29, 2002"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "da46582cdff7d2e7"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "chs-0008",
+      "cat": "chess",
+      "tier": 3,
+      "format": "qa",
+      "q": "In 2000, Vladimir Kramnik took the classical world chess title from which champion, who had held a world crown since 1985?",
+      "a": "Garry Kasparov",
+      "alt": [
+        "Kasparov",
+        "Gary Kasparov",
+        "Garri Kasparov"
+      ],
+      "options": [],
+      "hint": "He famously played matches against IBM's Deep Blue computer.",
+      "note": "The 2000 match was played in London, and Kramnik won it with two wins, 13 draws and no losses.",
+      "subjects": [
+        "wd:Q28614",
+        "wd:Q1345226"
+      ],
+      "angle": "champion who lost the title",
+      "time": {
+        "kind": "stable",
+        "why": "Result of the 2000 title match, a past event."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "TWIC: Kramnik took the crown Kasparov had held since 1985.",
+          "url": "https://theweekinchess.com/html/twic313.html",
+          "quote": "On Thursday 2nd November Vladimir Kramnik won the Braingames World Chess Championships taking the crown that Garry Kasparov has held since 1985."
+        },
+        {
+          "field": "q",
+          "claim": "The TWIC report is dated November 2000.",
+          "url": "https://theweekinchess.com/html/twic313.html",
+          "quote": "THE WEEK IN CHESS 313 6th November 2000 by Mark Crowther"
+        },
+        {
+          "field": "a",
+          "claim": "Kasparov held the classical world title until losing to Kramnik in 2000.",
+          "url": "https://en.wikipedia.org/wiki/Garry_Kasparov",
+          "rev": 1389076992,
+          "quote": "He continued to hold the \"Classical\" world title until his defeat by Vladimir Kramnik in 2000."
+        },
+        {
+          "field": "q",
+          "claim": "Kasparov became world champion in 1985.",
+          "url": "https://en.wikipedia.org/wiki/Garry_Kasparov",
+          "rev": 1389076992,
+          "quote": "Kasparov became the youngest undisputed world champion in 1985 at age 22 by defeating then-champion Anatoly Karpov"
+        },
+        {
+          "field": "hint",
+          "claim": "Kasparov played IBM's Deep Blue.",
+          "url": "https://en.wikipedia.org/wiki/Garry_Kasparov",
+          "rev": 1389076992,
+          "quote": "Kasparov played in a pair of six-game chess matches with IBM supercomputer Deep Blue."
+        },
+        {
+          "field": "hint",
+          "claim": "He lost a famous match to Deep Blue.",
+          "url": "https://en.wikipedia.org/wiki/Garry_Kasparov",
+          "rev": 1389076992,
+          "quote": "when he was defeated by the IBM supercomputer Deep Blue in a highly publicised match"
+        },
+        {
+          "field": "note",
+          "claim": "Kramnik won with two wins, 13 draws and no losses.",
+          "url": "https://en.wikipedia.org/wiki/Classical_World_Chess_Championship_2000",
+          "rev": 1388988812,
+          "quote": "Kramnik won the match with two wins, 13 draws and no losses."
+        },
+        {
+          "field": "note",
+          "claim": "The match was held in London.",
+          "url": "https://en.wikipedia.org/wiki/Classical_World_Chess_Championship_2000",
+          "rev": 1388988812,
+          "quote": "in London, United Kingdom. Garry Kasparov, the defending champion, played Vladimir Kramnik."
+        },
+        {
+          "field": "note",
+          "claim": "TWIC gives the score as two wins and 13 draws.",
+          "url": "https://theweekinchess.com/html/twic313.html",
+          "quote": "victory by the score of +2=13"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "f0896b886191e483"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "chs-0009",
+      "cat": "chess",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Indian won the 2025 FIDE Women's World Cup in Batumi, Georgia, earning the grandmaster title with it?",
+      "a": "Divya Deshmukh",
+      "alt": [
+        "Divya"
+      ],
+      "options": [],
+      "hint": "She was born in Nagpur.",
+      "note": "The 19-year-old became India's 88th grandmaster and its fourth woman grandmaster.",
+      "subjects": [
+        "wd:Q28479871",
+        "wd:Q131143916"
+      ],
+      "angle": "winner of a world event",
+      "time": {
+        "kind": "stable",
+        "why": "Result of the 2025 Women's World Cup, a past event."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Deshmukh won the 2025 Women's World Cup and qualified for the GM title.",
+          "url": "https://en.wikipedia.org/wiki/Divya_Deshmukh",
+          "rev": 1388660137,
+          "quote": "Deshmukh won the Women's Chess World Cup 2025 and qualified for the Grandmaster title"
+        },
+        {
+          "field": "a",
+          "claim": "The Hindu: Divya Deshmukh won the Women's World Cup and became a grandmaster.",
+          "url": "https://www.thehindu.com/sport/other-sports/fide-womens-world-cup-divya-deshmukh-beats-koneru-humpy-in-tiebreaker-becomes-grandmaster/article69865003.ece",
+          "quote": "FIDE Women’s World Cup: Divya Deshmukh is the first Indian woman champion, becomes Grandmaster"
+        },
+        {
+          "field": "q",
+          "claim": "The 2025 Women's World Cup was held in Batumi, Georgia.",
+          "url": "https://en.wikipedia.org/wiki/Women%27s_Chess_World_Cup_2025",
+          "rev": 1383030654,
+          "quote": "took place in Batumi, Georgia from 5 July to 29 July 2025"
+        },
+        {
+          "field": "q",
+          "claim": "Winning the event made her eligible for the GM title.",
+          "url": "https://en.wikipedia.org/wiki/Women%27s_Chess_World_Cup_2025",
+          "rev": 1383030654,
+          "quote": "became eligible for the Grandmaster title as a result of the tournament victory"
+        },
+        {
+          "field": "q",
+          "claim": "The Hindu: the final was in Batumi, Georgia, in July 2025.",
+          "url": "https://www.thehindu.com/sport/other-sports/fide-womens-world-cup-divya-deshmukh-beats-koneru-humpy-in-tiebreaker-becomes-grandmaster/article69865003.ece",
+          "quote": "World Cup final at Batumi, Georgia, on Monday (July 28, 2025)"
+        },
+        {
+          "field": "hint",
+          "claim": "She was born in Nagpur.",
+          "url": "https://en.wikipedia.org/wiki/Divya_Deshmukh",
+          "rev": 1388660137,
+          "quote": "Deshmukh was born on 9 December 2005 in Nagpur"
+        },
+        {
+          "field": "hint",
+          "claim": "The Hindu: she is from Nagpur.",
+          "url": "https://www.thehindu.com/sport/other-sports/fide-womens-world-cup-divya-deshmukh-beats-koneru-humpy-in-tiebreaker-becomes-grandmaster/article69865003.ece",
+          "quote": "The 19-year-old from Nagpur recorded the greatest moment of her young career"
+        },
+        {
+          "field": "note",
+          "claim": "She became India's 88th grandmaster and fourth woman grandmaster.",
+          "url": "https://en.wikipedia.org/wiki/Divya_Deshmukh",
+          "rev": 1388660137,
+          "quote": "She became India's 88th grandmaster and the fourth Indian woman to become a grandmaster."
+        },
+        {
+          "field": "note",
+          "claim": "Times of India: the 19-year-old became India's 88th GM.",
+          "url": "https://timesofindia.indiatimes.com/sports/chess/chess-historic-19-year-old-divya-deshmukh-crowned-fide-womens-world-cup-champion-becomes-indias-88th-gm/articleshow/122952287.cms",
+          "quote": "19-year-old Divya Deshmukh crowned FIDE Women’s World Cup champion, becomes India’s 88th GM"
+        },
+        {
+          "field": "note",
+          "claim": "The Hindu: she is only the fourth Indian woman grandmaster.",
+          "url": "https://www.thehindu.com/sport/other-sports/fide-womens-world-cup-divya-deshmukh-beats-koneru-humpy-in-tiebreaker-becomes-grandmaster/article69865003.ece",
+          "quote": "only the fourth Indian woman to get that most coveted of titles in chess"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "30b98f906290f784"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "chs-0010",
+      "cat": "chess",
+      "tier": 5,
+      "format": "qa",
+      "q": "Besides winning the world chess title, which Soviet grandmaster worked as an electrical engineer and pioneered computer chess?",
+      "a": "Mikhail Botvinnik",
+      "alt": [
+        "Botvinnik",
+        "Mikhail Moiseyevich Botvinnik"
+      ],
+      "options": [],
+      "hint": "He is often described as the patriarch of the Soviet chess school.",
+      "note": "He won the title in 1948 at a five-player tournament held in The Hague and Moscow.",
+      "subjects": [
+        "wd:Q178865"
+      ],
+      "angle": "career outside chess",
+      "time": {
+        "kind": "stable",
+        "why": "Biographical facts about a historical figure."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "He worked as an electrical engineer and pioneered computer chess.",
+          "url": "https://en.wikipedia.org/wiki/Mikhail_Botvinnik",
+          "rev": 1389001831,
+          "quote": "he also worked as an electrical engineer and computer scientist and was a pioneer in computer chess"
+        },
+        {
+          "field": "a",
+          "claim": "Engineering was a passion for Botvinnik alongside chess.",
+          "url": "https://en.wikipedia.org/wiki/Mikhail_Botvinnik",
+          "rev": 1389001831,
+          "quote": "Engineering was as much of a passion for Botvinnik as chess"
+        },
+        {
+          "field": "q",
+          "claim": "He was a Soviet grandmaster.",
+          "url": "https://en.wikipedia.org/wiki/Mikhail_Botvinnik",
+          "rev": 1389001831,
+          "quote": "was a Soviet and Russian chess grandmaster"
+        },
+        {
+          "field": "q",
+          "claim": "He became World Champion.",
+          "url": "https://en.wikipedia.org/wiki/Mikhail_Botvinnik",
+          "rev": 1389001831,
+          "quote": "becoming the sixth World Champion"
+        },
+        {
+          "field": "hint",
+          "claim": "He is often called the patriarch of the Soviet chess school.",
+          "url": "https://en.wikipedia.org/wiki/Mikhail_Botvinnik",
+          "rev": 1389001831,
+          "quote": "He is often described as the patriarch of the Soviet chess school"
+        },
+        {
+          "field": "note",
+          "claim": "Five players contested the 1948 championship.",
+          "url": "https://en.wikipedia.org/wiki/Mikhail_Botvinnik",
+          "rev": 1389001831,
+          "quote": "Botvinnik was one of five players to contest the 1948 World Chess Championship"
+        },
+        {
+          "field": "note",
+          "claim": "The 1948 event was held at The Hague and Moscow.",
+          "url": "https://en.wikipedia.org/wiki/Mikhail_Botvinnik",
+          "rev": 1389001831,
+          "quote": "which was held at The Hague and Moscow"
+        },
+        {
+          "field": "note",
+          "claim": "Botvinnik won the 1948 tournament.",
+          "url": "https://en.wikipedia.org/wiki/Mikhail_Botvinnik",
+          "rev": 1389001831,
+          "quote": "He won the 1948 tournament convincingly"
+        },
+        {
+          "field": "note",
+          "claim": "Mark Weeks' crosstable: 1948 title tournament, The Hague/Moscow, five players.",
+          "url": "https://www.mark-weeks.com/chess/48$c$wix.htm",
+          "quote": "World Chess Championship 1948 FIDE Title Tournament The Hague/Moscow, IV-V, 1948. 01 02 03 04 05 Total"
+        },
+        {
+          "field": "note",
+          "claim": "Botvinnik is ranked first in the 1948 crosstable.",
+          "url": "https://www.mark-weeks.com/chess/48$c$wix.htm",
+          "quote": "01 Botvinnik M"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "2f7396815a011726"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "chs-0011",
+      "cat": "chess",
+      "tier": 5,
+      "format": "qa",
+      "q": "The chess openings called 'Indian Defences' got their name from the games of which 19th-century player from Bengal?",
+      "a": "Moheschunder Bannerjee",
+      "alt": [
+        "Mahesh Chandra Banerjee",
+        "Mahesh Chandra Bannerjee",
+        "Moheschunder Bonnerjee",
+        "Bannerjee",
+        "Banerjee"
+      ],
+      "options": [],
+      "hint": "Many of his games survive through the writings of John Cochrane, who played him in Calcutta.",
+      "note": "Like other Indian players of his time, he favoured fianchetto openings, a natural legacy of traditional Indian chess.",
+      "subjects": [
+        "wd:Q12061935",
+        "wd:Q1067476"
+      ],
+      "angle": "name origin of an opening",
+      "time": {
+        "kind": "stable",
+        "why": "Historical origin of an opening name."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "The name Indian Defence was attributed to Moheschunder Bannerjee's openings against Cochrane.",
+          "url": "https://en.wikipedia.org/wiki/Indian_Defence",
+          "rev": 1382028523,
+          "quote": "the name was attributed to the openings used by the Indian player Moheschunder Bannerjee against John Cochrane"
+        },
+        {
+          "field": "a",
+          "claim": "Bannerjee's contributions include the openings now called Indian Defence.",
+          "url": "https://en.wikipedia.org/wiki/Moheschunder_Bannerjee",
+          "rev": 1264354942,
+          "quote": "Among his contributions to mainstream chess is the class of openings now called Indian Defence."
+        },
+        {
+          "field": "a",
+          "claim": "Edward Winter quotes an 1884 note: the Indian Defence was so called after the Indian player.",
+          "url": "https://www.chesshistory.com/winter/extra/earliest.html",
+          "quote": "so called on account of its introduction by the celebrated Indian Chess Player"
+        },
+        {
+          "field": "a",
+          "claim": "The 1884 note names Moheschunder Bonnerjee and his games against Cochrane.",
+          "url": "https://www.chesshistory.com/winter/extra/earliest.html",
+          "quote": "Moheschunder Bonnerjee, in his games against Cochrane."
+        },
+        {
+          "field": "q",
+          "claim": "The term appeared in an 1884 publication, placing him in the 19th century.",
+          "url": "https://www.chesshistory.com/winter/extra/earliest.html",
+          "quote": "22 October 1884, page 172"
+        },
+        {
+          "field": "q",
+          "claim": "He was from Bengal; Cochrane played him between 1848 and 1860.",
+          "url": "https://en.wikipedia.org/wiki/Moheschunder_Bannerjee",
+          "rev": 1264354942,
+          "quote": "was a chess player from Bengal, many hundred of whose games survive through the writings of John Cochrane, who regularly played Bannerjee between 1848 and 1860"
+        },
+        {
+          "field": "hint",
+          "claim": "His games survive through John Cochrane's writings.",
+          "url": "https://en.wikipedia.org/wiki/Moheschunder_Bannerjee",
+          "rev": 1264354942,
+          "quote": "was a chess player from Bengal, many hundred of whose games survive through the writings of John Cochrane, who regularly played Bannerjee between 1848 and 1860"
+        },
+        {
+          "field": "hint",
+          "claim": "Cochrane played him while posted in Calcutta.",
+          "url": "https://en.wikipedia.org/wiki/Moheschunder_Bannerjee",
+          "rev": 1264354942,
+          "quote": "during Cochrane's tenure at the Calcutta bar"
+        },
+        {
+          "field": "note",
+          "claim": "Like other Indian players of the time, he favoured fianchetto openings.",
+          "url": "https://en.wikipedia.org/wiki/Moheschunder_Bannerjee",
+          "rev": 1264354942,
+          "quote": "Moheshchunder, like other Indian players of the time, favoured fianchettoed openings"
+        },
+        {
+          "field": "note",
+          "claim": "Fianchetto play was a natural legacy of Indian chess.",
+          "url": "https://en.wikipedia.org/wiki/Indian_Defence",
+          "rev": 1382028523,
+          "quote": "to whom the fianchetto developments were a natural legacy from their own game"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "0b4d33459ee71c8c"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "chs-0012",
+      "cat": "chess",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which piece of chess equipment did former world champion Bobby Fischer redesign, applying for a US patent on it in 1988?",
+      "a": "Chess clock",
+      "alt": [
+        "Digital chess clock",
+        "Fischer clock",
+        "Clock",
+        "Game clock"
+      ],
+      "options": [],
+      "hint": "Under FIDE's rules, it has a 'flag' that can fall.",
+      "note": "Clocks based on his design soon became standard in major chess tournaments.",
+      "subjects": [
+        "wd:Q831765",
+        "wd:Q41314"
+      ],
+      "angle": "invention / patent",
+      "time": {
+        "kind": "stable",
+        "why": "A 1988 patent filing, a past event."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Bobby Fischer was a world chess champion.",
+          "url": "https://en.wikipedia.org/wiki/Bobby_Fischer",
+          "rev": 1389771392,
+          "quote": "was an American chess grandmaster and the eleventh World Chess Champion"
+        },
+        {
+          "field": "a",
+          "claim": "In 1988 Fischer filed a patent for a new type of chess clock.",
+          "url": "https://en.wikipedia.org/wiki/Bobby_Fischer",
+          "rev": 1389771392,
+          "quote": "In 1988, Fischer filed for patent US4884255 for a new type of chess clock"
+        },
+        {
+          "field": "a",
+          "claim": "Google Patents: US4884255 is titled 'Digital chess clock'.",
+          "url": "https://patents.google.com/patent/US4884255A/en",
+          "quote": "US4884255A - Digital chess clock - Google Patents"
+        },
+        {
+          "field": "q",
+          "claim": "The inventor is Robert J. Fischer.",
+          "url": "https://patents.google.com/patent/US4884255A/en",
+          "quote": "Inventor Robert J. Fischer"
+        },
+        {
+          "field": "q",
+          "claim": "The patent was filed in 1988.",
+          "url": "https://patents.google.com/patent/US4884255A/en",
+          "quote": "Filing date 1988-08-05"
+        },
+        {
+          "field": "hint",
+          "claim": "FIDE's Laws of Chess say each of the chess clock's time displays has a 'flag'.",
+          "url": "https://handbook.fide.com/chapter/E012023",
+          "quote": "‘Clock’ in the Laws of Chess means one of the two time displays. Each time display has a ‘flag’."
+        },
+        {
+          "field": "hint",
+          "claim": "FIDE's Laws of Chess describe a flag falling, which means a player's allotted time has run out.",
+          "url": "https://handbook.fide.com/chapter/E012023",
+          "quote": "‘Flag-fall’ means the expiration of the allotted time for a player."
+        },
+        {
+          "field": "hint",
+          "claim": "FIDE's Laws of Chess refer to a flag falling during a game.",
+          "url": "https://handbook.fide.com/chapter/E012023",
+          "quote": "Immediately after a flag falls, the requirements of Article 6.3.1 must be checked."
+        },
+        {
+          "field": "hint",
+          "claim": "Chess clocks carry a flag that falls when a player's time has expired.",
+          "url": "https://en.wikipedia.org/wiki/Chess_clock",
+          "rev": 1389770182,
+          "quote": "Analog clocks are equipped with a \"flag\" that falls to indicate the exact moment the player's time has expired."
+        },
+        {
+          "field": "note",
+          "claim": "Fischer-style clocks soon became standard in major tournaments.",
+          "url": "https://en.wikipedia.org/wiki/Bobby_Fischer",
+          "rev": 1389771392,
+          "quote": "Clocks based on the \"Fischer clock\" soon became standard in major chess tournaments."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "b72b68b25a4ec4f8"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
     }
   ]
 }

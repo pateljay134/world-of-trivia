@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cat": "festivals-india",
-  "count": 8,
+  "count": 15,
   "questions": [
     {
       "id": "fes-0001",
@@ -169,6 +169,162 @@
       ],
       "added": "2026-12-05",
       "src": "https://en.wikipedia.org/wiki/Ratha_Yatra_(Puri)"
+    },
+    {
+      "id": "fes-0009",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Indian state is the home of Garba, the Navratri dance performed in circles around a lamp-lit clay pot?",
+      "a": "Gujarat",
+      "alt": [],
+      "hint": "Its capital city is Gandhinagar.",
+      "note": "UNESCO added the 'Garba of Gujarat' to its intangible cultural heritage list in 2023.",
+      "subjects": [
+        "wd:Q882985",
+        "wd:Q1061",
+        "wd:Q10269"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Garba_(dance)"
+    },
+    {
+      "id": "fes-0010",
+      "tier": 2,
+      "format": "qa",
+      "q": "Two days after Diwali, sisters invite their brothers for a meal and mark their foreheads with tilak. Name this festival.",
+      "a": "Bhai Dooj",
+      "alt": [
+        "Bhai Duj",
+        "Bhaiya Dooj",
+        "Bhai Tika",
+        "Bhai Tilak",
+        "Bhau Beej",
+        "Bhaubeej",
+        "Bhai Beej",
+        "Bhai Phota",
+        "Bhai Phonta",
+        "Bhratri Dwitiya",
+        "Yama Dwitiya"
+      ],
+      "hint": "One legend says the god of death visited his sister Yamuna on this day.",
+      "note": "West Bengal calls it Bhai Phota and Maharashtra calls it Bhau Beej.",
+      "subjects": [
+        "wd:Q31023",
+        "wd:Q10244"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Bhai_Dooj"
+    },
+    {
+      "id": "fes-0011",
+      "tier": 3,
+      "format": "qa",
+      "q": "During Diwali in Goa, paper effigies stuffed with grass and firecrackers are burnt early in the morning. Which demon do they show?",
+      "a": "Narakasura",
+      "alt": [
+        "Narakasur",
+        "Narkasur",
+        "Narkasura",
+        "Naraka"
+      ],
+      "hint": "Hindu literature says he was slain by Krishna and Satyabhama.",
+      "note": "The day is known as Naraka Chaturdashi; Goans also crush a bitter kareet berry underfoot to mark his defeat.",
+      "subjects": [
+        "wd:Q3181891",
+        "wd:Q2722469",
+        "wd:Q1171"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Naraka_Chaturdashi"
+    },
+    {
+      "id": "fes-0012",
+      "tier": 3,
+      "format": "qa",
+      "q": "On the fourth day of Diwali, Krishna's devotees offer him a 'mountain of food'. Name this festival.",
+      "a": "Govardhan Puja",
+      "alt": [
+        "Annakut",
+        "Annakoot",
+        "Annakut Puja",
+        "Govardhan Pooja",
+        "Govardhana Puja"
+      ],
+      "hint": "The Bhagavata Purana tells of Krishna lifting a hill to shelter villagers from torrential rains.",
+      "note": "The day is also called Annakut, and Hindu temples present 'mountains of sweets' to visitors.",
+      "subjects": [
+        "wd:Q5588583",
+        "wd:Q10244"
+      ],
+      "added": "2026-12-06",
+      "src": "https://timesofindia.indiatimes.com/life-style/events/govardhan-puja-vidhi-2018-how-to-do-govardhan-puja-at-home-basic-rituals-to-perform/articleshow/66540767.cms"
+    },
+    {
+      "id": "fes-0013",
+      "tier": 4,
+      "format": "qa",
+      "q": "On Dhanteras, people in Ayurvedic and health professions offer prayers or havans to which Hindu god of healing?",
+      "a": "Dhanvantari",
+      "alt": [
+        "Dhanwantari",
+        "Dhanvantri",
+        "Dhanwantri",
+        "Lord Dhanvantari"
+      ],
+      "hint": "The Vishnu Purana says he emerged from the churning of the ocean.",
+      "note": "Dhanteras is also known as Dhanvantari Jayanti, and the Puranas name him the god of Ayurveda.",
+      "subjects": [
+        "wd:Q202011",
+        "wd:Q26994"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Dhanteras"
+    },
+    {
+      "id": "fes-0014",
+      "tier": 5,
+      "format": "qa",
+      "q": "On Vishu, Malayalis wake up to a kani arrangement featuring golden blossoms from which tree?",
+      "a": "Cassia fistula",
+      "alt": [
+        "Golden shower tree",
+        "Golden shower",
+        "Indian laburnum",
+        "Kanikonna",
+        "Kani konna",
+        "Konna",
+        "Amaltas",
+        "Purging cassia"
+      ],
+      "hint": "It is Kerala's state flower and Thailand's national flower.",
+      "note": "Also called golden shower or kani konna, its blossoms are said to herald the arrival of Vishu.",
+      "subjects": [
+        "wd:Q161117",
+        "wd:Q2587220"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Vishu"
+    },
+    {
+      "id": "fes-0015",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Hyderabad locality's Ganesh Chaturthi idol grew one foot taller every year until it reached 60 feet?",
+      "a": "Khairatabad",
+      "alt": [
+        "Khairatabad Ganesh",
+        "Khairtabad",
+        "Khairathabad"
+      ],
+      "hint": "The idol is immersed in nearby Hussain Sagar lake.",
+      "note": "The tradition began with a one-foot idol in 1954, inspired by Bal Gangadhar Tilak.",
+      "subjects": [
+        "wd:Q17064752",
+        "wd:Q6399080",
+        "wd:Q929250"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Khairatabad_Ganesh"
     }
   ]
 }

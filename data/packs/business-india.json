@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "cat": "business-india",
+  "count": 10,
+  "questions": [
+    {
+      "id": "biz-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Hyderabad-born Satya Nadella has been chief executive of which technology company since 2014?",
+      "a": "Microsoft",
+      "alt": [
+        "Microsoft Corporation",
+        "Microsoft Corp."
+      ],
+      "hint": "Before taking the top job, he ran the company's cloud and enterprise group.",
+      "note": "Nadella joined Microsoft in 1992 and was named CEO in February 2014, succeeding Steve Ballmer.",
+      "subjects": [
+        "wd:Q7426870",
+        "wd:Q2283"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Satya_Nadella"
+    },
+    {
+      "id": "biz-0002",
+      "tier": 1,
+      "format": "qa",
+      "q": "Tata Group founder Jamsetji Tata gave his name to which steel city in Jharkhand?",
+      "a": "Jamshedpur",
+      "alt": [
+        "Tatanagar",
+        "Tata Nagar"
+      ],
+      "hint": "It stands where the Swarnarekha and Kharkai rivers meet.",
+      "note": "Viceroy Lord Chelmsford formally gave the city its name in 1919.",
+      "subjects": [
+        "wd:Q200054",
+        "wd:Q320109"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Jamsetji_Tata"
+    },
+    {
+      "id": "biz-0003",
+      "tier": 2,
+      "format": "qa",
+      "q": "In 1978, Kiran Mazumdar-Shaw started which company in the garage of her rented house in Bengaluru?",
+      "a": "Biocon",
+      "alt": [
+        "Biocon Limited",
+        "Biocon Ltd",
+        "Biocon India"
+      ],
+      "hint": "In its early years, it extracted the enzyme papain from papaya.",
+      "note": "Biocon grew from an industrial enzyme maker into a biopharmaceutical company with a research focus on diabetes, cancer and auto-immune diseases.",
+      "subjects": [
+        "wd:Q487694",
+        "wd:Q467215"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kiran_Mazumdar-Shaw"
+    },
+    {
+      "id": "biz-0004",
+      "tier": 2,
+      "format": "qa",
+      "q": "Economist Prannoy Roy and journalist Radhika Roy co-founded which Indian television news company?",
+      "a": "NDTV",
+      "alt": [
+        "New Delhi Television",
+        "New Delhi Television Ltd",
+        "New Delhi Television Limited"
+      ],
+      "hint": "Its early weekly show, The World This Week, aired on Doordarshan.",
+      "note": "NDTV began as a production house making news segments for Doordarshan, then launched its own channels, NDTV India in Hindi and NDTV 24x7 in English.",
+      "subjects": [
+        "wd:Q2985356",
+        "wd:Q12067653",
+        "wd:Q7280246"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/NDTV"
+    },
+    {
+      "id": "biz-0005",
+      "tier": 2,
+      "format": "qa",
+      "q": "In 1997, Sanjeev Bikhchandani launched which Indian job-search website?",
+      "a": "Naukri.com",
+      "alt": [
+        "Naukri",
+        "www.naukri.com"
+      ],
+      "hint": "The same company, Info Edge, later launched Jeevansathi.com and 99acres.com.",
+      "note": "Web addresses with the word 'job' were already taken, so Bikhchandani settled on the Hindi word 'naukri'.",
+      "subjects": [
+        "wd:Q17012148",
+        "wd:Q7418500",
+        "wd:Q96382142"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Info_Edge"
+    },
+    {
+      "id": "biz-0006",
+      "tier": 4,
+      "format": "qa",
+      "q": "Cartoonist R. K. Laxman drew Gattu, a mascot launched in 1954, for which Indian company?",
+      "a": "Asian Paints",
+      "alt": [
+        "Asian Paints Ltd",
+        "Asian Paints Limited"
+      ],
+      "hint": "It once advertised with the line 'Don't lose your temper, use Tractor Distemper'.",
+      "note": "Asian Paints dropped Gattu in the 2000s as it moved from a mass-market image towards a more premium one.",
+      "subjects": [
+        "wd:Q28171825",
+        "wd:Q3519488"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.business-standard.com/article/management/40-years-ago-and-now-gattu-s-antics-coloured-asian-paints-future-115021201710_1.html"
+    },
+    {
+      "id": "biz-0007",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which Jaipur-based textile and clothing label, founded by John and Faith Singh in 1970, set out to bring back Rajasthan's hand-block printing?",
+      "a": "Anokhi",
+      "alt": [],
+      "hint": "It runs a museum of hand printing in a restored haveli near Amber Fort.",
+      "note": "The name Anokhi is Hindi for 'remarkable' or 'unique'.",
+      "subjects": [
+        "wd:Q96372172"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Anokhi"
+    },
+    {
+      "id": "biz-0008",
+      "tier": 5,
+      "format": "qa",
+      "q": "On 8 June 1948, Air India began its first overseas service, Bombay to London. What was the aircraft named?",
+      "a": "Malabar Princess",
+      "alt": [
+        "The Malabar Princess"
+      ],
+      "hint": "Its name paired India's south-western coast with a royal title.",
+      "note": "The plane was a Lockheed Constellation L-749A, and the flight went via Cairo and Geneva.",
+      "subjects": [
+        "wd:Q69906",
+        "aircraft:malabar-princess-1948"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.airwaysmag.com/legacy-posts/air-indias-first-international-flight"
+    },
+    {
+      "id": "biz-0009",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which session do India's stock exchanges hold for one hour on Diwali, marking the start of the new Samvat year?",
+      "a": "Muhurat trading",
+      "alt": [
+        "Muhurat",
+        "Mahurat trading",
+        "Mohurat trading",
+        "Muhurat trading session"
+      ],
+      "hint": "Its name shares a word with the shot that marks the start of filming in Indian cinema.",
+      "note": "Brokerages decorate offices with rangoli and diyas to welcome Goddess Lakshmi, and investors place token orders, often buying shares for their children to hold long term.",
+      "subjects": [
+        "wd:Q6735005",
+        "wd:Q10244"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Muhurat_trading"
+    },
+    {
+      "id": "biz-0010",
+      "tier": 5,
+      "format": "qa",
+      "q": "In 2018, which public-sector company launched India's first methanol-based cooking fuel as a pilot project?",
+      "a": "Assam Petro-Chemicals",
+      "alt": [
+        "Assam Petrochemicals",
+        "Assam Petrochemicals Limited",
+        "Assam Petro-Chemicals Limited",
+        "APL"
+      ],
+      "hint": "Its methanol plant is at Namrup.",
+      "note": "NITI Aayog promoted the pilot as part of its 'methanol economy' plan, and the fuel was billed as a cheaper, cleaner substitute for LPG.",
+      "subjects": [
+        "wd:Q65090863"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Assam_Petro-Chemicals"
+    }
+  ]
+}

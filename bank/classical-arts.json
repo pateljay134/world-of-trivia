@@ -1,6 +1,6 @@
 {
   "category": "classical-arts",
-  "next": 8,
+  "next": 17,
   "questions": [
     {
       "id": "cls-0001",
@@ -652,6 +652,811 @@
       },
       "added": "2026-12-06",
       "batch": "2026-12-06-wave4"
+    },
+    {
+      "id": "cls-0008",
+      "cat": "classical-arts",
+      "tier": 1,
+      "format": "qa",
+      "q": "Kathakali, the classical dance-drama where noble characters wear green face make-up, comes from which Indian state?",
+      "a": "Kerala",
+      "alt": [
+        "Keralam"
+      ],
+      "options": [],
+      "hint": "Kalamandalam, the institution that revived it, stands in Thrissur district.",
+      "note": "Kathakali is a play of verses, called Attakatha, and was historically staged in royal courts and at temple festivals.",
+      "subjects": [
+        "wd:Q839500",
+        "wd:Q1186"
+      ],
+      "angle": "home state of a classical dance",
+      "time": {
+        "kind": "stable",
+        "why": "A dance form's place of origin does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Kathakali is a classical Indian dance and a form of theatre.",
+          "url": "https://en.wikipedia.org/wiki/Kathakali",
+          "rev": 1388017274,
+          "quote": "is a traditional form of Indian Classical Dance, and one of the most complex forms of Indian theatre"
+        },
+        {
+          "field": "q",
+          "claim": "In Kathakali, green make-up portrays noble characters.",
+          "url": "https://en.wikipedia.org/wiki/Kathakali",
+          "rev": 1388017274,
+          "quote": "Pachcha (green) with lips painted brilliant coral red portrays noble characters and sages such as Krishna, Vishnu, Rama"
+        },
+        {
+          "field": "a",
+          "claim": "Kathakali is native to Kerala.",
+          "url": "https://en.wikipedia.org/wiki/Kathakali",
+          "rev": 1388017274,
+          "quote": "It is native to the Malayalam-speaking state of Kerala and is almost entirely practiced by the Malayali people."
+        },
+        {
+          "field": "hint",
+          "claim": "Kalamandalam revived Kathakali from near-extinction.",
+          "url": "https://en.wikipedia.org/wiki/Kerala_Kalamandalam",
+          "rev": 1387704619,
+          "quote": "The inception of Kalamandalam gave a second life to three major classical performing arts of Kerala, bringing out Kathakali, Kudiyattam and Mohiniyattam from a state of near-extinction"
+        },
+        {
+          "field": "hint",
+          "claim": "Kalamandalam is in Thrissur district.",
+          "url": "https://en.wikipedia.org/wiki/Kerala_Kalamandalam",
+          "rev": 1387704619,
+          "quote": "The institution, on the banks of the Bharathapuzha river, is situated in the small town of Cheruthuruthi in Thrissur district."
+        },
+        {
+          "field": "note",
+          "claim": "Kathakali is a play of verses called Attakatha.",
+          "url": "https://en.wikipedia.org/wiki/Kathakali",
+          "rev": 1388017274,
+          "quote": "It is a play of verses. These verses are called Kathakali literature or Attakatha."
+        },
+        {
+          "field": "note",
+          "claim": "Kathakali was historically performed in royal courts and at temple festivals.",
+          "url": "https://en.wikipedia.org/wiki/Kathakali",
+          "rev": 1388017274,
+          "quote": "Historically, it was primarily performed in royal courts and during festivals in temples."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "157bd5f24b96e526"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "cls-0009",
+      "cat": "classical-arts",
+      "tier": 1,
+      "format": "qa",
+      "q": "Ustad Zakir Hussain played which percussion instrument of Hindustani classical music?",
+      "a": "Tabla",
+      "alt": [
+        "Tablas",
+        "Tabla drums"
+      ],
+      "options": [],
+      "hint": "It is a pair of hand drums.",
+      "note": "He was the son of the esteemed tabla player Alla Rakha.",
+      "subjects": [
+        "wd:Q144719",
+        "wd:Q213100"
+      ],
+      "angle": "instrument a maestro played",
+      "time": {
+        "kind": "stable",
+        "why": "Historical fact about the instrument he played."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Zakir Hussain was known by the honorific Ustad.",
+          "url": "https://en.wikipedia.org/wiki/Zakir_Hussain_(musician)",
+          "rev": 1387770556,
+          "quote": "Often prefixed by the honorific title of 'Ustad'"
+        },
+        {
+          "field": "q",
+          "claim": "The tabla is a percussion instrument of Hindustani classical music.",
+          "url": "https://en.wikipedia.org/wiki/Tabla",
+          "rev": 1388067797,
+          "quote": "it has been the principal percussion instrument in Hindustani classical music"
+        },
+        {
+          "field": "a",
+          "claim": "Zakir Hussain was a tabla player.",
+          "url": "https://en.wikipedia.org/wiki/Zakir_Hussain_(musician)",
+          "rev": 1387770556,
+          "quote": "was an Indian tabla player, composer, arranger, percussionist, music producer and film actor"
+        },
+        {
+          "field": "hint",
+          "claim": "The tabla is a pair of hand drums.",
+          "url": "https://en.wikipedia.org/wiki/Tabla",
+          "rev": 1388067797,
+          "quote": "A tabla is a pair of hand drums from the Indian subcontinent."
+        },
+        {
+          "field": "note",
+          "claim": "His father was the esteemed tabla player Alla Rakha.",
+          "url": "https://en.wikipedia.org/wiki/Zakir_Hussain_(musician)",
+          "rev": 1387770556,
+          "quote": "The eldest son of esteemed tabla player Alla Rakha"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "76d3e37da5bf7add"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "cls-0010",
+      "cat": "classical-arts",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which member of the Beatles became a sitar student of the Hindustani maestro Ravi Shankar?",
+      "a": "George Harrison",
+      "alt": [
+        "Harrison"
+      ],
+      "options": [],
+      "hint": "Nicknamed 'the quiet Beatle', he wrote 'Something' and 'Here Comes the Sun'.",
+      "note": "Harrison's sitar on 'Norwegian Wood' is credited with triggering what Shankar called 'The Great Sitar Explosion'.",
+      "subjects": [
+        "wd:Q2643",
+        "wd:Q103774"
+      ],
+      "angle": "Western musician who studied with an Indian maestro",
+      "time": {
+        "kind": "stable",
+        "why": "Historical fact from the 1960s."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Harrison asked Shankar to take him as a student and was accepted.",
+          "url": "https://en.wikipedia.org/wiki/George_Harrison",
+          "rev": 1389727692,
+          "quote": "In June 1966, Harrison met Shankar at the home of Mrs Angadi of the Asian Music Circle, asked to be his student, and was accepted."
+        },
+        {
+          "field": "q",
+          "claim": "Harrison studied sitar with Shankar.",
+          "url": "https://en.wikipedia.org/wiki/George_Harrison",
+          "rev": 1389727692,
+          "quote": "he returned to India to study sitar for six weeks with Shankar"
+        },
+        {
+          "field": "q",
+          "claim": "His teacher was sitar maestro Ravi Shankar.",
+          "url": "https://en.wikipedia.org/wiki/George_Harrison",
+          "rev": 1389727692,
+          "quote": "introduced him to Indian classical music and the work of sitar maestro Ravi Shankar"
+        },
+        {
+          "field": "q",
+          "claim": "Ravi Shankar was an exponent of Hindustani classical music.",
+          "url": "https://en.wikipedia.org/wiki/Ravi_Shankar",
+          "rev": 1388158375,
+          "quote": "A sitar virtuoso, he was, together with sarod virtuoso Ali Akbar Khan, among the most prominent exponents of Hindustani classical music"
+        },
+        {
+          "field": "a",
+          "claim": "George Harrison was a member of the Beatles.",
+          "url": "https://en.wikipedia.org/wiki/George_Harrison",
+          "rev": 1389727692,
+          "quote": "George Harrison (25 February 1943 – 29 November 2001) was an English musician who achieved international fame with the Beatles"
+        },
+        {
+          "field": "hint",
+          "claim": "Harrison was known as 'the quiet Beatle'.",
+          "url": "https://en.wikipedia.org/wiki/George_Harrison",
+          "rev": 1389727692,
+          "quote": "Known as \"the quiet Beatle\", Harrison played a significant role in shaping the band's musical direction"
+        },
+        {
+          "field": "hint",
+          "claim": "Harrison wrote 'Something' and 'Here Comes the Sun'.",
+          "url": "https://en.wikipedia.org/wiki/George_Harrison",
+          "rev": 1389727692,
+          "quote": "most Beatles albums contained at least one Harrison composition. These included \"Taxman\", \"Within You Without You\", \"While My Guitar Gently Weeps\", \"Something\" and \"Here Comes the Sun\"."
+        },
+        {
+          "field": "note",
+          "claim": "Lavezzoli credits Harrison's sitar on 'Norwegian Wood'.",
+          "url": "https://en.wikipedia.org/wiki/George_Harrison",
+          "rev": 1389727692,
+          "quote": "According to Lavezzoli, Harrison's introduction of the instrument on the Beatles' song \"Norwegian Wood\""
+        },
+        {
+          "field": "note",
+          "claim": "It triggered what Shankar called 'The Great Sitar Explosion'.",
+          "url": "https://en.wikipedia.org/wiki/George_Harrison",
+          "rev": 1389727692,
+          "quote": "opened the floodgates for Indian instrumentation in rock music, triggering what Shankar called 'The Great Sitar Explosion'"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "251355c44cb3a067"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "cls-0011",
+      "cat": "classical-arts",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Kirana gharana vocalist of Hindustani music was passionate about cars and had a deep knowledge of auto mechanics?",
+      "a": "Bhimsen Joshi",
+      "alt": [
+        "Pandit Bhimsen Joshi",
+        "Bhimsen Gururaj Joshi"
+      ],
+      "options": [],
+      "hint": "The 'Mile Sur Mera Tumhara' music video opens with him.",
+      "note": "He helped organise Pune's annual Sawai Gandharva Music Festival as homage to his guru, Sawai Gandharva.",
+      "subjects": [
+        "wd:Q121077",
+        "wd:Q3595117"
+      ],
+      "angle": "maestro identified by an interest outside music",
+      "time": {
+        "kind": "stable",
+        "why": "Biographical fact that cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Joshi belonged to the Kirana gharana of Hindustani music.",
+          "url": "https://en.wikipedia.org/wiki/Bhimsen_Joshi",
+          "rev": 1388117890,
+          "quote": "Joshi belongs to the Kirana gharana tradition of Hindustani Classical Music."
+        },
+        {
+          "field": "q",
+          "claim": "He was a vocalist in the Hindustani classical tradition.",
+          "url": "https://en.wikipedia.org/wiki/Bhimsen_Joshi",
+          "rev": 1388117890,
+          "quote": "He sang in the Hindustani classical tradition."
+        },
+        {
+          "field": "a",
+          "claim": "Joshi was passionate about cars and had a deep knowledge of auto mechanics.",
+          "url": "https://en.wikipedia.org/wiki/Bhimsen_Joshi",
+          "rev": 1388117890,
+          "quote": "Outside of music, Joshi was passionate about cars and had a deep knowledge of auto mechanics."
+        },
+        {
+          "field": "hint",
+          "claim": "The Mile Sur Mera Tumhara music video begins with Joshi.",
+          "url": "https://en.wikipedia.org/wiki/Bhimsen_Joshi",
+          "rev": 1388117890,
+          "quote": "Joshi was widely recognised in India due to his performance in the Mile Sur Mera Tumhara music video (1988), which begins with him"
+        },
+        {
+          "field": "note",
+          "claim": "He helped organise the annual Sawai Gandharva Music Festival as homage to his guru.",
+          "url": "https://en.wikipedia.org/wiki/Bhimsen_Joshi",
+          "rev": 1388117890,
+          "quote": "Joshi was instrumental in organising the Sawai Gandharva Music Festival annually, as homage to his guru, Sawai Gandharva."
+        },
+        {
+          "field": "note",
+          "claim": "The festival is held in Pune.",
+          "url": "https://en.wikipedia.org/wiki/Bhimsen_Joshi",
+          "rev": 1388117890,
+          "quote": "typically on the second weekend of December in Pune, Maharashtra"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "caa8ac747ff6018b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "cls-0012",
+      "cat": "classical-arts",
+      "tier": 2,
+      "format": "qa",
+      "q": "Birju Maharaj, a leading exponent of Lucknow's Kalka-Bindadin gharana, was a master of which classical dance form?",
+      "a": "Kathak",
+      "alt": [
+        "Kathak dance"
+      ],
+      "options": [],
+      "hint": "It stresses rhythmic footwork, with small ghungroo bells on the dancers' ankles.",
+      "note": "He came from the renowned Maharaj family of dancers: his father and guru was Acchan Maharaj, and his uncles were Shambhu and Lachhu Maharaj.",
+      "subjects": [
+        "wd:Q2723731",
+        "wd:Q949256"
+      ],
+      "angle": "dance form of a maestro",
+      "time": {
+        "kind": "stable",
+        "why": "Biographical fact that cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Birju Maharaj was a leading exponent of the Lucknow Kalka-Bindadin gharana.",
+          "url": "https://en.wikipedia.org/wiki/Birju_Maharaj",
+          "rev": 1388118287,
+          "quote": "a leading exponent and teacher of the Lucknow \"Kalka-Bindadin\" Gharana of Kathak dance in India"
+        },
+        {
+          "field": "a",
+          "claim": "His gharana is a gharana of Kathak dance.",
+          "url": "https://en.wikipedia.org/wiki/Birju_Maharaj",
+          "rev": 1388118287,
+          "quote": "a leading exponent and teacher of the Lucknow \"Kalka-Bindadin\" Gharana of Kathak dance in India"
+        },
+        {
+          "field": "q",
+          "claim": "Kathak is a classical dance form.",
+          "url": "https://en.wikipedia.org/wiki/Kathak",
+          "rev": 1388017267,
+          "quote": "Kathak is one of the eight major forms of Indian classical dance."
+        },
+        {
+          "field": "hint",
+          "claim": "Kathak stresses rhythmic footwork with ghungroo bells on the ankles.",
+          "url": "https://en.wikipedia.org/wiki/Kathak",
+          "rev": 1388017267,
+          "quote": "the Kathak dance form emphasizes rhythmic foot movements, with the ankles adorned with small bells (Ghungroo)"
+        },
+        {
+          "field": "note",
+          "claim": "His father and guru was Acchan Maharaj; his uncles were Shambhu and Lachhu Maharaj, of the renowned Maharaj family.",
+          "url": "https://en.wikipedia.org/wiki/Birju_Maharaj",
+          "rev": 1388118287,
+          "quote": "He was a descendant of the renowned Maharaj family of Kathak dancers, which includes his two uncles, Shambhu Maharaj and Lachhu Maharaj, and his father and guru, Acchan Maharaj."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "c9bdff6eddce1e89"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "cls-0013",
+      "cat": "classical-arts",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which tree's wood, hollowed out, usually forms the body of the mridangam drum used in Carnatic music?",
+      "a": "Jackfruit",
+      "alt": [
+        "Jackfruit tree",
+        "Jack tree",
+        "Jackfruit wood",
+        "Kathal"
+      ],
+      "options": [],
+      "hint": "Its fruit is the state fruit of Kerala and Tamil Nadu.",
+      "note": "The drum's heads are covered with goat, cow or buffalo skin and laced to each other with leather straps.",
+      "subjects": [
+        "wd:Q744831",
+        "wd:Q45757"
+      ],
+      "angle": "material an instrument is made from",
+      "time": {
+        "kind": "stable",
+        "why": "Long-established way the drum is built."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The mridangam is used in Carnatic music.",
+          "url": "https://en.wikipedia.org/wiki/Mridangam",
+          "rev": 1388683821,
+          "quote": "It is the primary rhythmic accompaniment in a Carnatic music ensemble."
+        },
+        {
+          "field": "a",
+          "claim": "The mridangam's body is usually made from a hollowed piece of jackfruit wood.",
+          "url": "https://en.wikipedia.org/wiki/Mridangam",
+          "rev": 1388683821,
+          "quote": "The mridangam is a double-sided drum whose body is usually made using a hollowed piece of jackfruit wood about an inch thick."
+        },
+        {
+          "field": "hint",
+          "claim": "Jackfruit is the state fruit of Kerala and Tamil Nadu.",
+          "url": "https://en.wikipedia.org/wiki/Jackfruit",
+          "rev": 1387469341,
+          "quote": "It is the state fruit of the Indian states of Kerala and Tamil Nadu."
+        },
+        {
+          "field": "note",
+          "claim": "The heads are covered with goat, cow or buffalo skin laced with leather straps.",
+          "url": "https://en.wikipedia.org/wiki/Mridangam",
+          "rev": 1388683821,
+          "quote": "The two mouths or apertures of the drum are covered with a goat, cow or buffalo skin and laced to each other with leather straps along the length of the drum."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "8a2e3ec7bed71f52"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "cls-0014",
+      "cat": "classical-arts",
+      "tier": 5,
+      "format": "qa",
+      "q": "Assam's Sattriya classical dance began in the Ankiya Nat plays created by which saint-scholar?",
+      "a": "Sankardev",
+      "alt": [
+        "Srimanta Sankardev",
+        "Sankardeva",
+        "Srimanta Sankaradeva",
+        "Sankaradeva",
+        "Shankardev"
+      ],
+      "options": [],
+      "hint": "He also devised the Borgeet form of music.",
+      "note": "Sattriya is part of the traditions of the sattras, communities of devotees of the Ekasarana Dharma that Sankardev established.",
+      "subjects": [
+        "wd:Q3116915",
+        "wd:Q2724537"
+      ],
+      "angle": "creator of a dance tradition",
+      "time": {
+        "kind": "stable",
+        "why": "Historical origin of a dance form."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Sattriya is a classical dance.",
+          "url": "https://en.wikipedia.org/wiki/Sattriya",
+          "rev": 1375205898,
+          "quote": "Sattriya, or Sattriya Nritya, is a major Indian classical dance."
+        },
+        {
+          "field": "q",
+          "claim": "Sattriya comes from Assam's sattras.",
+          "url": "https://en.wikipedia.org/wiki/Sattriya",
+          "rev": 1375205898,
+          "quote": "Sattriya Nritya moved from the sanctum of Assam's sattras / monasteries to the metropolitan stage"
+        },
+        {
+          "field": "a",
+          "claim": "Sattriya began as part of the Ankiya Nat plays created by Sankardev.",
+          "url": "https://en.wikipedia.org/wiki/Sattriya",
+          "rev": 1375205898,
+          "quote": "It was initially created as part of Bhaona which are performances of Ankiya Nat, one-act plays, originally created by Sankardev, a 15th-16th century polymath from Assam."
+        },
+        {
+          "field": "q",
+          "claim": "Sankardev was a saint-scholar.",
+          "url": "https://en.wikipedia.org/wiki/Sankardev",
+          "rev": 1389045254,
+          "quote": "a saint-scholar, poet, playwright, dancer, actor, musician"
+        },
+        {
+          "field": "hint",
+          "claim": "Sankardev devised the Borgeet form of music.",
+          "url": "https://en.wikipedia.org/wiki/Sankardev",
+          "rev": 1389045254,
+          "quote": "He is credited with building on past cultural relics and devising new forms of music (Borgeet), theatrical performance (Ankia Naat, Bhaona), dance (Sattriya)"
+        },
+        {
+          "field": "note",
+          "claim": "Sattriya is part of the traditions of the sattras, communities of devotees of the Ekasarana Dharma established by Sankardev.",
+          "url": "https://en.wikipedia.org/wiki/Sattriya",
+          "rev": 1375205898,
+          "quote": "These dances are part of the living traditions today of Sattra, which are communities of live-in devotees belonging to the Ekasarana Dharma, a Hindu sect established by Sankardev."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "17657642f0df89cc"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "cls-0015",
+      "cat": "classical-arts",
+      "tier": 5,
+      "format": "qa",
+      "q": "Carnatic composer Tyagaraja is honoured every year at the Tyagaraja Aradhana, held mainly in which Tamil Nadu town?",
+      "a": "Thiruvaiyaru",
+      "alt": [
+        "Tiruvaiyaru",
+        "Tiruvayyaru",
+        "Thiruvaiyar"
+      ],
+      "options": [],
+      "hint": "It lies in Thanjavur district.",
+      "note": "Musicians perform his Pancharatna Kritis at the festival, held beside his memorial in the town.",
+      "subjects": [
+        "wd:Q3595866",
+        "wd:Q2229514",
+        "wd:Q2044389"
+      ],
+      "angle": "venue of a music festival",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "An annual festival's venue could in principle change; recheck yearly."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Tyagaraja was a composer of Carnatic music.",
+          "url": "https://en.wikipedia.org/wiki/Tyagaraja",
+          "rev": 1388083001,
+          "quote": "was a composer of Carnatic Music, a form of Indian Classical Music"
+        },
+        {
+          "field": "q",
+          "claim": "The Tyagaraja Aradhana is an annual tribute to Tyagaraja.",
+          "url": "https://en.wikipedia.org/wiki/Tyagaraja_Aradhana",
+          "rev": 1387764798,
+          "quote": "Thyagaraja Aradhana is an annual aradhana (a Sanskrit term meaning act of glorifying God or a person) of Telugu saint composer Tyagaraja."
+        },
+        {
+          "field": "a",
+          "claim": "The festival is held mainly in Thiruvaiyaru, Tamil Nadu.",
+          "url": "https://en.wikipedia.org/wiki/Tyagaraja_Aradhana",
+          "rev": 1387764798,
+          "quote": "primarily in Tiruvaiyaru in Thanjavur district of Tamil Nadu"
+        },
+        {
+          "field": "a",
+          "claim": "The Aradhana is held at the saint's memorial in Thiruvaiyaru.",
+          "url": "https://en.wikipedia.org/wiki/Tyagaraja_Aradhana",
+          "rev": 1387764798,
+          "quote": "The Aradhana is held in the precincts of the samadhi (memorial) of the saint located at Thiruvaiyaru village, Thanjavur district, Tamil Nadu, India."
+        },
+        {
+          "field": "hint",
+          "claim": "Thiruvaiyaru is a town in Thanjavur district.",
+          "url": "https://en.wikipedia.org/wiki/Thiruvaiyaru",
+          "rev": 1380552880,
+          "quote": "is a town in Thanjavur District in the Indian state of Tamil Nadu"
+        },
+        {
+          "field": "note",
+          "claim": "Musicians render the saint's Pancharatna Kritis at the Aradhana.",
+          "url": "https://en.wikipedia.org/wiki/Tyagaraja_Aradhana",
+          "rev": 1387764798,
+          "quote": "where the musicians render the saint's Pancharatna Kritis"
+        },
+        {
+          "field": "note",
+          "claim": "The festival is held beside his memorial in the town.",
+          "url": "https://en.wikipedia.org/wiki/Tyagaraja_Aradhana",
+          "rev": 1387764798,
+          "quote": "The Aradhana is held in the precincts of the samadhi (memorial) of the saint located at Thiruvaiyaru village, Thanjavur district, Tamil Nadu, India."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "9fd16c4576cb40bb"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "cls-0016",
+      "cat": "classical-arts",
+      "tier": 4,
+      "format": "qa",
+      "q": "'The cry of the swan' is the meaning of which Carnatic raga, also borrowed into Hindustani music?",
+      "a": "Hamsadhvani",
+      "alt": [
+        "Hamsadhwani",
+        "Hansadhwani",
+        "Hamsadwani",
+        "Hansadhvani"
+      ],
+      "options": [],
+      "hint": "Muthuswami Dikshitar's kriti 'Vatapi Ganapatim' is composed in it.",
+      "note": "Ramaswami Dikshitar, Muthuswami's father, is popularly credited with creating it; Aman Ali Khan of the Bhendibazaar gharana is credited with taking it into Hindustani music.",
+      "subjects": [
+        "wd:Q3523606"
+      ],
+      "angle": "meaning of a raga's name",
+      "time": {
+        "kind": "stable",
+        "why": "The meaning of a raga's name does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "A Carnatic raga's name means 'the cry of the swan'.",
+          "url": "https://en.wikipedia.org/wiki/Hamsadhvani",
+          "rev": 1371162059,
+          "quote": "Hamsadhvani (meaning \"the cry of the swan\"), is a rāga in Carnatic music"
+        },
+        {
+          "field": "a",
+          "claim": "That raga is Hamsadhvani.",
+          "url": "https://en.wikipedia.org/wiki/Hamsadhvani",
+          "rev": 1371162059,
+          "quote": "Hamsadhvani (meaning \"the cry of the swan\"), is a rāga in Carnatic music"
+        },
+        {
+          "field": "q",
+          "claim": "Hamsadhvani was borrowed into Hindustani music from Carnatic music.",
+          "url": "https://en.wikipedia.org/wiki/Hamsadhvani",
+          "rev": 1371162059,
+          "quote": "Hamsadhvani is also extensively used in Hindustani music and is borrowed into it from Carnatic music."
+        },
+        {
+          "field": "hint",
+          "claim": "Vatapi Ganapatim is a kriti by Muthuswami Dikshitar.",
+          "url": "https://en.wikipedia.org/wiki/Vatapi_Ganapatim",
+          "rev": 1344215972,
+          "quote": "is a Sanskrit kriti song by the South Indian, Hindu poet-composer Muthuswami Dikshitar"
+        },
+        {
+          "field": "hint",
+          "claim": "Vatapi Ganapatim is composed in Hamsadhvani.",
+          "url": "https://en.wikipedia.org/wiki/Vatapi_Ganapatim",
+          "rev": 1344215972,
+          "quote": "The hymn is composed in Hamsadhvani raga (musical mode)"
+        },
+        {
+          "field": "note",
+          "claim": "Ramaswami Dikshitar is popularly credited with creating the raga.",
+          "url": "https://en.wikipedia.org/wiki/Ramaswami_Dikshitar",
+          "rev": 1389535314,
+          "quote": "He is popularly considered the creator of the raga, Hamsadhvani."
+        },
+        {
+          "field": "note",
+          "claim": "Hamsadhvani is said to have been created by Ramaswami Dikshitar, father of Muthuswami Dikshitar (second, non-Wikipedia source: The Hindu, Charulatha Mani, 2013).",
+          "url": "https://www.thehindu.com/news/cities/chennai/a-bright-start/article4465608.ece",
+          "quote": "Hamsadhwani has its roots in the Carnatic form, and is said to have been created by Ramaswamy Dikshitar, father of Muthuswamy Dikshitar."
+        },
+        {
+          "field": "note",
+          "claim": "Muthuswami Dikshitar was Ramaswami Dikshitar's son.",
+          "url": "https://en.wikipedia.org/wiki/Ramaswami_Dikshitar",
+          "rev": 1389535314,
+          "quote": "His son Muthuswami Dikshitar's acclaimed work, Vatapi Ganapatim was composed using the same raga."
+        },
+        {
+          "field": "note",
+          "claim": "Aman Ali Khan of the Bhendibazaar gharana brought Hamsadhvani into Hindustani music.",
+          "url": "https://en.wikipedia.org/wiki/Hamsadhvani",
+          "rev": 1371162059,
+          "quote": "brought into Hindustani music by Aman Ali Khan of the Bhendibazaar gharana"
+        },
+        {
+          "field": "note",
+          "claim": "The credit for taking Hamsadhvani into Hindustani music goes to Ustad Aman Ali Khan of the Bhendibazaar gharana (second, non-Wikipedia source: The Hindu, 2013).",
+          "url": "https://www.thehindu.com/news/cities/chennai/a-bright-start/article4465608.ece",
+          "quote": "The credit in taking this raga into the Hindustani system of music goes to Ustad Aman Ali Khan of the Bhendibazaar gharana."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "06926d99a593356c"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
     }
   ]
 }

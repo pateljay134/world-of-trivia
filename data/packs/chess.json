@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cat": "chess",
-  "count": 3,
+  "count": 12,
   "questions": [
     {
       "id": "chs-0001",
@@ -58,6 +58,187 @@
       ],
       "added": "2026-12-06",
       "src": "https://www.bbc.com/news/magazine-14013115"
+    },
+    {
+      "id": "chs-0004",
+      "tier": 1,
+      "format": "qa",
+      "q": "In December 2024, which 18-year-old became the youngest undisputed world chess champion?",
+      "a": "Gukesh Dommaraju",
+      "alt": [
+        "D. Gukesh",
+        "D Gukesh",
+        "Gukesh D",
+        "Gukesh",
+        "Dommaraju Gukesh"
+      ],
+      "hint": "He was born in Chennai.",
+      "note": "He beat the defending champion, Ding Liren of China, in a title match played in Singapore.",
+      "subjects": [
+        "wd:Q56026072",
+        "wd:Q118112582"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Gukesh_Dommaraju"
+    },
+    {
+      "id": "chs-0005",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which chess piece moves in an L shape and can jump over other pieces?",
+      "a": "Knight",
+      "alt": [
+        "Horse",
+        "Ghoda"
+      ],
+      "hint": "In the starting position it stands between a rook and a bishop.",
+      "note": "Because of its L-shaped move, a knight always lands on a square of the opposite colour.",
+      "subjects": [
+        "wd:Q136"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Knight_(chess)"
+    },
+    {
+      "id": "chs-0006",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Indian teenager reached the 2023 Chess World Cup final in Baku, only to lose to Magnus Carlsen?",
+      "a": "R Praggnanandhaa",
+      "alt": [
+        "Praggnanandhaa",
+        "Rameshbabu Praggnanandhaa",
+        "Praggnanandhaa Rameshbabu",
+        "R. Praggnanandhaa",
+        "Pragg",
+        "Pragnanandha"
+      ],
+      "hint": "His elder sister Vaishali is also a grandmaster.",
+      "note": "Carlsen won the final on tiebreaks, but the run earned Pragg a place in the 2024 Candidates Tournament.",
+      "subjects": [
+        "wd:Q26703041",
+        "wd:Q107128110"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Chess_World_Cup_2023"
+    },
+    {
+      "id": "chs-0007",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Indian grandmaster won the Women's World Rapid Chess Championship in 2019 and again in 2024?",
+      "a": "Koneru Humpy",
+      "alt": [
+        "Humpy Koneru",
+        "Humpy",
+        "Koneru Hampi"
+      ],
+      "hint": "She was born in Gudivada, Andhra Pradesh.",
+      "note": "In 2002 she became the youngest woman up to then to earn the grandmaster title.",
+      "subjects": [
+        "wd:Q255044"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Koneru_Humpy"
+    },
+    {
+      "id": "chs-0008",
+      "tier": 3,
+      "format": "qa",
+      "q": "In 2000, Vladimir Kramnik took the classical world chess title from which champion, who had held a world crown since 1985?",
+      "a": "Garry Kasparov",
+      "alt": [
+        "Kasparov",
+        "Gary Kasparov",
+        "Garri Kasparov"
+      ],
+      "hint": "He famously played matches against IBM's Deep Blue computer.",
+      "note": "The 2000 match was played in London, and Kramnik won it with two wins, 13 draws and no losses.",
+      "subjects": [
+        "wd:Q28614",
+        "wd:Q1345226"
+      ],
+      "added": "2026-12-06",
+      "src": "https://theweekinchess.com/html/twic313.html"
+    },
+    {
+      "id": "chs-0009",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Indian won the 2025 FIDE Women's World Cup in Batumi, Georgia, earning the grandmaster title with it?",
+      "a": "Divya Deshmukh",
+      "alt": [
+        "Divya"
+      ],
+      "hint": "She was born in Nagpur.",
+      "note": "The 19-year-old became India's 88th grandmaster and its fourth woman grandmaster.",
+      "subjects": [
+        "wd:Q28479871",
+        "wd:Q131143916"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Divya_Deshmukh"
+    },
+    {
+      "id": "chs-0010",
+      "tier": 5,
+      "format": "qa",
+      "q": "Besides winning the world chess title, which Soviet grandmaster worked as an electrical engineer and pioneered computer chess?",
+      "a": "Mikhail Botvinnik",
+      "alt": [
+        "Botvinnik",
+        "Mikhail Moiseyevich Botvinnik"
+      ],
+      "hint": "He is often described as the patriarch of the Soviet chess school.",
+      "note": "He won the title in 1948 at a five-player tournament held in The Hague and Moscow.",
+      "subjects": [
+        "wd:Q178865"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Mikhail_Botvinnik"
+    },
+    {
+      "id": "chs-0011",
+      "tier": 5,
+      "format": "qa",
+      "q": "The chess openings called 'Indian Defences' got their name from the games of which 19th-century player from Bengal?",
+      "a": "Moheschunder Bannerjee",
+      "alt": [
+        "Mahesh Chandra Banerjee",
+        "Mahesh Chandra Bannerjee",
+        "Moheschunder Bonnerjee",
+        "Bannerjee",
+        "Banerjee"
+      ],
+      "hint": "Many of his games survive through the writings of John Cochrane, who played him in Calcutta.",
+      "note": "Like other Indian players of his time, he favoured fianchetto openings, a natural legacy of traditional Indian chess.",
+      "subjects": [
+        "wd:Q12061935",
+        "wd:Q1067476"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Indian_Defence"
+    },
+    {
+      "id": "chs-0012",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which piece of chess equipment did former world champion Bobby Fischer redesign, applying for a US patent on it in 1988?",
+      "a": "Chess clock",
+      "alt": [
+        "Digital chess clock",
+        "Fischer clock",
+        "Clock",
+        "Game clock"
+      ],
+      "hint": "Under FIDE's rules, it has a 'flag' that can fall.",
+      "note": "Clocks based on his design soon became standard in major chess tournaments.",
+      "subjects": [
+        "wd:Q831765",
+        "wd:Q41314"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Bobby_Fischer"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cat": "telugu-cinema",
-  "count": 8,
+  "count": 17,
   "questions": [
     {
       "id": "tel-0001",
@@ -146,6 +146,170 @@
       ],
       "added": "2026-12-06",
       "src": "https://en.wikipedia.org/wiki/Kuberaa"
+    },
+    {
+      "id": "tel-0009",
+      "tier": 1,
+      "format": "qa",
+      "q": "Telugu cinema, also known as Tollywood, is based in which Indian city?",
+      "a": "Hyderabad",
+      "alt": [
+        "Film Nagar, Hyderabad"
+      ],
+      "hint": "Ramoji Film City sits on its outskirts.",
+      "note": "The industry is centred on Film Nagar; it was first based in Madras before shifting here.",
+      "subjects": [
+        "industry:telugu-cinema",
+        "place:hyderabad"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Telugu_cinema"
+    },
+    {
+      "id": "tel-0010",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which actor played the title role in S. S. Rajamouli's Baahubali films?",
+      "a": "Prabhas",
+      "alt": [],
+      "hint": "He starred in the horror comedy The RajaSaab, directed by Maruthi.",
+      "note": "He played a dual role: Amarendra Baahubali and Mahendra Baahubali.",
+      "subjects": [
+        "person:prabhas",
+        "film:baahubali-the-beginning"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Prabhas"
+    },
+    {
+      "id": "tel-0011",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which 2017 Telugu film starring Vijay Deverakonda was remade in Hindi as Kabir Singh?",
+      "a": "Arjun Reddy",
+      "alt": [],
+      "hint": "Its director later made the Hindi film Animal.",
+      "note": "Sandeep Reddy Vanga directed both versions; Shahid Kapoor played the lead in Kabir Singh.",
+      "subjects": [
+        "film:arjun-reddy-2017",
+        "film:kabir-singh"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Arjun_Reddy"
+    },
+    {
+      "id": "tel-0012",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which Hindi film star made his Telugu debut as the crime lord Omi Bhau in They Call Him OG?",
+      "a": "Emraan Hashmi",
+      "alt": [
+        "Imran Hashmi"
+      ],
+      "hint": "His Hindi films include Jannat and Aashiq Banaya Aapne.",
+      "note": "Sujeeth wrote and directed the crime drama, released in September 2025.",
+      "subjects": [
+        "person:emraan-hashmi",
+        "film:they-call-him-og"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/They_Call_Him_OG"
+    },
+    {
+      "id": "tel-0013",
+      "tier": 3,
+      "format": "plot",
+      "q": "In this 2019 Telugu film, a talented but failed cricketer returns to the game in his mid-thirties, hoping to play for India and to grant his son's wish for a national team shirt.",
+      "a": "Jersey",
+      "alt": [],
+      "hint": "Nani plays the cricketer.",
+      "note": "Director Gowtam Tinnanuri later remade it in Hindi under the same title.",
+      "subjects": [
+        "film:jersey-2019"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Jersey_(2019_film)"
+    },
+    {
+      "id": "tel-0014",
+      "tier": 4,
+      "format": "qa",
+      "q": "Ram Gopal Varma made his debut as a director with which 1989 Telugu film starring Nagarjuna?",
+      "a": "Shiva",
+      "alt": [
+        "Siva"
+      ],
+      "hint": "Varma later remade it in Hindi under the same title.",
+      "note": "Its cycle-chain fight became so popular that people told Varma they had broken a cycle chain after seeing it.",
+      "subjects": [
+        "film:shiva-1989",
+        "person:ram-gopal-varma"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.dnaindia.com/entertainment/report-ram-gopal-varma-to-direct-sequel-of-his-debut-film-shiva-2124601"
+    },
+    {
+      "id": "tel-0015",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which 1957 Telugu classic, adapted from the folk tale Sasirekha Parinayam, features the song 'Vivaha Bhojanambu', with Ghatotkacha gobbling laddoos?",
+      "a": "Mayabazar",
+      "alt": [
+        "Maya Bazar",
+        "Mayabazaar"
+      ],
+      "hint": "S. V. Ranga Rao plays Ghatotkacha in it.",
+      "note": "It was shot simultaneously in Telugu and Tamil, and the song's laddoo-gobbling shots took four days to film.",
+      "subjects": [
+        "film:mayabazar-1957",
+        "song:vivaha-bhojanambu"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Mayabazar"
+    },
+    {
+      "id": "tel-0016",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which director wrote and directed both Sankranthiki Vasthunam and Mana Shankara Vara Prasad Garu?",
+      "a": "Anil Ravipudi",
+      "alt": [
+        "Ravipudi"
+      ],
+      "hint": "He also directed the comedy F2: Fun and Frustration.",
+      "note": "Venkatesh appears in both films; the first title means 'We are coming for Sankranthi'.",
+      "subjects": [
+        "person:anil-ravipudi",
+        "film:sankranthiki-vasthunam",
+        "film:mana-shankara-vara-prasad-garu"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Mana_Shankara_Vara_Prasad_Garu"
+    },
+    {
+      "id": "tel-0017",
+      "tier": 2,
+      "format": "qa",
+      "q": "The RRR song 'Naatu Naatu' won Best Original Song at the 2023 Oscars. Who composed it?",
+      "a": "M. M. Keeravani",
+      "alt": [
+        "Keeravani",
+        "MM Keeravani",
+        "M. M. Kreem",
+        "Maragathamani",
+        "Marakathamani"
+      ],
+      "hint": "He is a frequent collaborator of directors S. S. Rajamouli and Mahesh Bhatt.",
+      "note": "Chandrabose wrote the lyrics, and the song also won a Golden Globe.",
+      "subjects": [
+        "person:m-m-keeravani",
+        "song:naatu-naatu",
+        "film:rrr"
+      ],
+      "added": "2026-12-06",
+      "src": "https://indianexpress.com/article/entertainment/telugu/rrr-oscars-2023-naatu-naatu-wins-best-original-song-ss-rajamouli-8487068/"
     }
   ]
 }

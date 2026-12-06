@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "cat": "ads-jingles",
+  "count": 7,
+  "questions": [
+    {
+      "id": "ads-0001",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which dairy brand's 'Utterly Butterly' campaign gave India a polka-dotted girl mascot in the 1960s?",
+      "a": "Amul",
+      "alt": [
+        "Amul butter"
+      ],
+      "hint": "Her ads are known for witty jokes about the news.",
+      "note": "Adman Sylvester da Cunha created her with art director Eustace Fernandes after his agency won the Amul butter account.",
+      "subjects": [
+        "wd:Q2721482",
+        "wd:Q4748929"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Amul_girl"
+    },
+    {
+      "id": "ads-0002",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which detergent's 1980s TV ads showed a girl in a white frock twirling to the jingle 'Washing powder ...'?",
+      "a": "Nirma",
+      "alt": [
+        "Nirma washing powder"
+      ],
+      "hint": "Its founder once sold packets from his bicycle on his way to the office.",
+      "note": "Founder Karsanbhai Patel named it after his daughter Nirupama. By 1985 it was among India's most popular detergents.",
+      "subjects": [
+        "wd:Q12435810",
+        "wd:Q2727190"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Nirma"
+    },
+    {
+      "id": "ads-0003",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which soap's 1970s ads showed a girl frolicking under a waterfall?",
+      "a": "Liril",
+      "alt": [],
+      "hint": "It was marketed as a lime soap.",
+      "note": "Karen Lunel was the original Liril girl; Preity Zinta and Deepika Padukone later played the part.",
+      "subjects": [
+        "wd:Q6557648"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Liril"
+    },
+    {
+      "id": "ads-0004",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which adman, also a film lyricist, wrote Coca-Cola's early-2000s 'Thanda Matlab Coca-Cola' campaign starring Aamir Khan?",
+      "a": "Prasoon Joshi",
+      "alt": [],
+      "hint": "He later chaired India's Central Board of Film Certification.",
+      "note": "Joshi wrote it as National Creative Director of McCann Erickson.",
+      "subjects": [
+        "wd:Q7238560",
+        "wd:Q2813",
+        "wd:Q9557"
+      ],
+      "added": "2026-12-06",
+      "src": "https://web.archive.org/web/20070616185003/http://www.india-today.com/btoday/20040523/cover2.html"
+    },
+    {
+      "id": "ads-0005",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which actress played Lalitaji, the thrifty housewife in Surf detergent's 1980s TV ads?",
+      "a": "Kavita Chaudhary",
+      "alt": [
+        "Kavita Choudhary",
+        "Kavita Chaudhry"
+      ],
+      "hint": "She later played IPS officer Kalyani Singh in Doordarshan's Udaan.",
+      "note": "Alyque Padamsee's team at Lintas created Lalitaji, whose line was 'Surf ki kharidari mein hi samajhdari hai'.",
+      "subjects": [
+        "wd:Q24883116",
+        "brand:surf"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.thehindu.com/features/metroplus/surfs-lalitaji-campaign-was-a-landmark-initiative-that-introduced-middle-class-consumers-to-the-assertive-houseproud-homemaker/article6533082.ece"
+    },
+    {
+      "id": "ads-0006",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which soft-drink concentrate's 1980s Doordarshan jingle ended with the words 'I love you ...'?",
+      "a": "Rasna",
+      "alt": [],
+      "hint": "Hrithik Roshan and Kapil Dev have been among its brand ambassadors.",
+      "note": "The girl in the original ads was Ankita Jhaveri, who went on to act in South Indian films.",
+      "subjects": [
+        "brand:rasna"
+      ],
+      "added": "2026-12-06",
+      "src": "https://web.archive.org/web/20130509075521/http://articles.economictimes.indiatimes.com/2011-04-13/news/29413727_1_rasna-piruz-khambatta-drink-brands"
+    },
+    {
+      "id": "ads-0007",
+      "tier": 2,
+      "format": "qa",
+      "q": "In 2003 ads, a pug followed a boy everywhere under the line 'Wherever you go, our network follows'. Which mobile brand?",
+      "a": "Hutch",
+      "alt": [
+        "Hutchison Essar",
+        "Hutchison",
+        "Hutch Essar"
+      ],
+      "hint": "In 2007 Vodafone bought a controlling stake in the company and rebranded the network.",
+      "note": "The pug was called Cheeka; Mahesh V. and Rajeev Rao of Ogilvy & Mather created the campaign.",
+      "subjects": [
+        "wd:Q5089275",
+        "brand:hutch"
+      ],
+      "added": "2026-12-06",
+      "src": "https://web.archive.org/web/20070616185003/http://www.india-today.com/btoday/20040523/cover2.html"
+    }
+  ]
+}

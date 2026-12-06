@@ -1,6 +1,6 @@
 {
   "category": "emoji-movies",
-  "next": 8,
+  "next": 18,
   "questions": [
     {
       "id": "emo-0001",
@@ -789,6 +789,998 @@
       },
       "added": "2026-12-06",
       "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "emo-0008",
+      "cat": "emoji-movies",
+      "tier": 1,
+      "format": "emoji",
+      "q": "Which Hindi film do these emoji spell out? 👨‍🎓 👨‍🎓 👨‍🎓 🤪 ⚙️",
+      "a": "3 Idiots",
+      "alt": [
+        "Three Idiots"
+      ],
+      "options": [],
+      "hint": "Rajkumar Hirani directed it, with Kareena Kapoor and Boman Irani in supporting roles.",
+      "note": "The 👨‍🎓 students are the 🤪 'idiots' of the title, played by Aamir Khan, R. Madhavan and Sharman Joshi; ⚙️ they study at an Indian engineering college.",
+      "subjects": [
+        "wd:Q229633"
+      ],
+      "angle": "emoji: title words and setting",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Title, cast and plot of a released film do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "3 Idiots is a Hindi-language film",
+          "url": "https://en.wikipedia.org/wiki/3_Idiots",
+          "rev": 1389692680,
+          "quote": "3 Idiots is a 2009 Indian Hindi-language coming-of-age comedy-drama film written, edited and directed by Rajkumar Hirani"
+        },
+        {
+          "field": "a",
+          "claim": "The film is 3 Idiots",
+          "url": "https://en.wikipedia.org/wiki/3_Idiots",
+          "rev": 1389692680,
+          "quote": "3 Idiots is a 2009 Indian Hindi-language coming-of-age comedy-drama film written, edited and directed by Rajkumar Hirani"
+        },
+        {
+          "field": "hint",
+          "claim": "Rajkumar Hirani directed it",
+          "url": "https://en.wikipedia.org/wiki/3_Idiots",
+          "rev": 1389692680,
+          "quote": "3 Idiots is a 2009 Indian Hindi-language coming-of-age comedy-drama film written, edited and directed by Rajkumar Hirani"
+        },
+        {
+          "field": "hint",
+          "claim": "Kareena Kapoor and Boman Irani play supporting roles",
+          "url": "https://en.wikipedia.org/wiki/3_Idiots",
+          "rev": 1389692680,
+          "quote": "while Kareena Kapoor, Boman Irani, Mona Singh and Omi Vaidya play supporting roles"
+        },
+        {
+          "field": "note",
+          "claim": "Aamir Khan, R. Madhavan and Sharman Joshi play the title roles",
+          "url": "https://en.wikipedia.org/wiki/3_Idiots",
+          "rev": 1389692680,
+          "quote": "The film stars Aamir Khan, R. Madhavan and Sharman Joshi in the title roles"
+        },
+        {
+          "field": "note",
+          "claim": "The friends are students at an Indian engineering college",
+          "url": "https://en.wikipedia.org/wiki/3_Idiots",
+          "rev": 1389692680,
+          "quote": "the story follows the friendship of three students at an Indian engineering college"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "c1952ae0462e57aa"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "emo-0009",
+      "cat": "emoji-movies",
+      "tier": 1,
+      "format": "emoji",
+      "q": "Name the Hindi sports film these emoji describe: 👨 👧 👧 ✂️ 🤼‍♀️",
+      "a": "Dangal",
+      "alt": [],
+      "options": [],
+      "hint": "Aamir Khan plays Mahavir Singh Phogat.",
+      "note": "👨 👧 👧 Mahavir and his eldest daughters, Geeta and Babita; ✂️ he enforces short haircuts; 🤼‍♀️ he trains the girls in wrestling. The title means 'wrestling bout'.",
+      "subjects": [
+        "wd:Q20762668"
+      ],
+      "angle": "emoji: plot",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Title, cast and plot of a released film do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Dangal is a Hindi-language sports film",
+          "url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+          "rev": 1389804617,
+          "quote": "Dangal (transl. 'wrestling bout') is a 2016 Indian Hindi-language biographical sports drama film"
+        },
+        {
+          "field": "a",
+          "claim": "The film is Dangal",
+          "url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+          "rev": 1389804617,
+          "quote": "Dangal (transl. 'wrestling bout') is a 2016 Indian Hindi-language biographical sports drama film"
+        },
+        {
+          "field": "note",
+          "claim": "The title means 'wrestling bout'",
+          "url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+          "rev": 1389804617,
+          "quote": "Dangal (transl. 'wrestling bout') is a 2016 Indian Hindi-language biographical sports drama film"
+        },
+        {
+          "field": "hint",
+          "claim": "Aamir Khan plays Mahavir Singh Phogat",
+          "url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+          "rev": 1389804617,
+          "quote": "Aamir Khan as Mahavir Singh Phogat"
+        },
+        {
+          "field": "note",
+          "claim": "Mahavir's eldest daughters are Geeta and Babita",
+          "url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+          "rev": 1389804617,
+          "quote": "his eldest daughters, Geeta and Babita, beat up boys who insult them"
+        },
+        {
+          "field": "note",
+          "claim": "He enforces short haircuts",
+          "url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+          "rev": 1389804617,
+          "quote": "enforces short haircuts and dietary changes"
+        },
+        {
+          "field": "note",
+          "claim": "He trains the girls in wrestling",
+          "url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+          "rev": 1389804617,
+          "quote": "Mahavir begins training them rigorously in wrestling"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "b216e761fe34b167"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "emo-0010",
+      "cat": "emoji-movies",
+      "tier": 2,
+      "format": "emoji",
+      "q": "Decode these emoji to name a Hindi comedy: 🏠 5️⃣ 🛳️ 🕵️",
+      "a": "Housefull 5",
+      "alt": [
+        "Housefull 5A",
+        "Housefull 5B"
+      ],
+      "options": [],
+      "hint": "Tarun Mansukhani directed an ensemble cast including Akshay Kumar, Abhishek Bachchan and Riteish Deshmukh.",
+      "note": "🏠 + 5️⃣ = Housefull 5, the fifth film in the series; 🛳️ it is set aboard a luxury cruise ship; 🕵️ it is a murder mystery comedy. It came out in two versions, 5A and 5B, each with a different climax.",
+      "subjects": [
+        "wd:Q125918989"
+      ],
+      "angle": "emoji: title and setting",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Title, cast and plot of a released film do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Housefull 5 is a Hindi-language comedy",
+          "url": "https://en.wikipedia.org/wiki/Housefull_5",
+          "rev": 1388717629,
+          "quote": "Housefull 5 is a 2025 Indian Hindi-language comedy thriller film co-written and directed by Tarun Mansukhani"
+        },
+        {
+          "field": "a",
+          "claim": "The film is Housefull 5",
+          "url": "https://en.wikipedia.org/wiki/Housefull_5",
+          "rev": 1388717629,
+          "quote": "Housefull 5 is a 2025 Indian Hindi-language comedy thriller film co-written and directed by Tarun Mansukhani"
+        },
+        {
+          "field": "hint",
+          "claim": "Tarun Mansukhani directed it",
+          "url": "https://en.wikipedia.org/wiki/Housefull_5",
+          "rev": 1388717629,
+          "quote": "Housefull 5 is a 2025 Indian Hindi-language comedy thriller film co-written and directed by Tarun Mansukhani"
+        },
+        {
+          "field": "hint",
+          "claim": "The ensemble cast includes Akshay Kumar, Abhishek Bachchan and Riteish Deshmukh",
+          "url": "https://en.wikipedia.org/wiki/Housefull_5",
+          "rev": 1388717629,
+          "quote": "The film features an ensemble cast including Akshay Kumar, Abhishek Bachchan, Riteish Deshmukh"
+        },
+        {
+          "field": "note",
+          "claim": "It is the fifth film in the Housefull series",
+          "url": "https://en.wikipedia.org/wiki/Housefull_5",
+          "rev": 1388717629,
+          "quote": "It marks the fifth instalment of the Housefull franchise."
+        },
+        {
+          "field": "note",
+          "claim": "It is the fifth film in the Housefull series",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/housefull-5-gets-u/a-certificate-after-cbfc-trims-champagne-comming-sensual-visuals-and-dialogues-both-housefull-5a-and-5b-versions-cleared/articleshow/121521477.cms",
+          "quote": "The fifth installment of the hit Housefull franchise is all set for a theatrical release on June 6"
+        },
+        {
+          "field": "note",
+          "claim": "It is a murder mystery comedy set aboard a luxury cruise ship",
+          "url": "https://en.wikipedia.org/wiki/Housefull_5",
+          "rev": 1388717629,
+          "quote": "A murder mystery comedy, the film follows multiple imposters who claim to be the son of a recently deceased billionaire as they compete for his fortune while aboard a luxury cruise ship."
+        },
+        {
+          "field": "note",
+          "claim": "It came out in two versions, 5A and 5B, with different climaxes",
+          "url": "https://en.wikipedia.org/wiki/Housefull_5",
+          "rev": 1388717629,
+          "quote": "the film features two distinct versions, each showcasing a different climax sequence: Housefull 5A and Housefull 5B"
+        },
+        {
+          "field": "note",
+          "claim": "Two versions, 5A and 5B, were certified",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/housefull-5-gets-u/a-certificate-after-cbfc-trims-champagne-comming-sensual-visuals-and-dialogues-both-housefull-5a-and-5b-versions-cleared/articleshow/121521477.cms",
+          "quote": "the CBFC has certified two versions of the film—Housefull 5A and Housefull 5B—on May 28"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "5b99ddc77c80aee8"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "emo-0011",
+      "cat": "emoji-movies",
+      "tier": 4,
+      "format": "emoji",
+      "q": "Which Hindi film's title and story do these emoji show? 🪁 ✂️ 🗣️ 🏏",
+      "a": "Kai Po Che!",
+      "alt": [
+        "Kai Po Che",
+        "Kai Po Chhe",
+        "Kai Po Che!: Brothers... For Life"
+      ],
+      "options": [],
+      "hint": "It is adapted from Chetan Bhagat's novel The 3 Mistakes of My Life.",
+      "note": "🪁 ✂️ 🗣️ The title is a Gujarati phrase meaning 'I have cut', yelled when one kite cuts off another; 🏏 the friends open a sports shop and cricket training academy.",
+      "subjects": [
+        "wd:Q6347476"
+      ],
+      "angle": "emoji: title meaning and plot",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Title, source novel and plot of a released film do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Kai Po Che! is a Hindi-language film",
+          "url": "https://en.wikipedia.org/wiki/Kai_Po_Che!",
+          "rev": 1388151239,
+          "quote": "Kai Po Che!: Brothers... For Life (transl. I have cut the kite) is a 2013 Indian Hindi-language sports drama film directed by Abhishek Kapoor"
+        },
+        {
+          "field": "a",
+          "claim": "The film is Kai Po Che!",
+          "url": "https://en.wikipedia.org/wiki/Kai_Po_Che!",
+          "rev": 1388151239,
+          "quote": "Kai Po Che!: Brothers... For Life (transl. I have cut the kite) is a 2013 Indian Hindi-language sports drama film directed by Abhishek Kapoor"
+        },
+        {
+          "field": "hint",
+          "claim": "It is adapted from Chetan Bhagat's novel The 3 Mistakes of My Life",
+          "url": "https://en.wikipedia.org/wiki/Kai_Po_Che!",
+          "rev": 1388151239,
+          "quote": "Adapted from Chetan Bhagat's 2008 novel The 3 Mistakes of My Life"
+        },
+        {
+          "field": "note",
+          "claim": "The title is a Gujarati phrase meaning 'I have cut'",
+          "url": "https://en.wikipedia.org/wiki/Kai_Po_Che!",
+          "rev": 1388151239,
+          "quote": "The title is originally a Gujarati phrase that means \"I have cut\""
+        },
+        {
+          "field": "note",
+          "claim": "The phrase is yelled when one kite cuts off another",
+          "url": "https://en.wikipedia.org/wiki/Kai_Po_Che!",
+          "rev": 1388151239,
+          "quote": "where one of the competitors uses his kite to cut off another competitor's kite and yells the phrase"
+        },
+        {
+          "field": "note",
+          "claim": "The friends open a sports shop and cricket training academy",
+          "url": "https://en.wikipedia.org/wiki/Kai_Po_Che!",
+          "rev": 1388151239,
+          "quote": "Together, they open up a sports shop cum cricket training academy."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "ce5d88abc7989e34"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "emo-0012",
+      "cat": "emoji-movies",
+      "tier": 3,
+      "format": "emoji",
+      "q": "Name the 2015 Hindi thriller these emoji describe: 📺 🎬 🗓️ 🚔",
+      "a": "Drishyam",
+      "alt": [],
+      "options": [],
+      "hint": "Ajay Devgn and Tabu star in this remake of a Malayalam film.",
+      "note": "📺 Vijay runs a cable TV business in Goa; 🎬 he borrows ideas from the films he loves; 🗓️ his family's alibi rests on a trip, with the dates changed so witnesses back them; 🚔 questioned one by one by the police, they stick to it.",
+      "subjects": [
+        "wd:Q19824636"
+      ],
+      "angle": "emoji: plot",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Release year, cast and plot of a released film do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Drishyam is a 2015 Hindi-language crime thriller",
+          "url": "https://en.wikipedia.org/wiki/Drishyam_(2015_film)",
+          "rev": 1381776752,
+          "quote": "Drishyam (transl. Visual) is a 2015 Indian Hindi-language crime thriller film directed by Nishikant Kamat"
+        },
+        {
+          "field": "q",
+          "claim": "The Indian Express reviewed Drishyam on 31 July 2015",
+          "url": "https://indianexpress.com/article/entertainment/movie-review/drishyam-movie-review-ajay-devgn-tabu/",
+          "quote": "Drishyam review: This Ajay Devgn film could have been better if it had been tighter Premium This is an archive article published on July 31, 2015"
+        },
+        {
+          "field": "a",
+          "claim": "The film is Drishyam",
+          "url": "https://en.wikipedia.org/wiki/Drishyam_(2015_film)",
+          "rev": 1381776752,
+          "quote": "Drishyam (transl. Visual) is a 2015 Indian Hindi-language crime thriller film directed by Nishikant Kamat"
+        },
+        {
+          "field": "hint",
+          "claim": "Ajay Devgn and Tabu star in this remake of a Malayalam film",
+          "url": "https://en.wikipedia.org/wiki/Drishyam_(2015_film)",
+          "rev": 1381776752,
+          "quote": "A remake of the eponymous 2013 Malayalam film of the same name, the film stars Ajay Devgn, Tabu"
+        },
+        {
+          "field": "note",
+          "claim": "Vijay runs a cable TV business in Goa",
+          "url": "https://en.wikipedia.org/wiki/Drishyam_(2015_film)",
+          "rev": 1381776752,
+          "quote": "He is now a businessman running a cable TV service in Goa, the Mirage Cable Company."
+        },
+        {
+          "field": "note",
+          "claim": "He runs a cable business in Goa and loves films",
+          "url": "https://indianexpress.com/article/entertainment/movie-review/drishyam-movie-review-ajay-devgn-tabu/",
+          "quote": "He runs a cable outfit in a sleepy Goa village, with the help of a young assistant, and watches films with an obsessive passion"
+        },
+        {
+          "field": "note",
+          "claim": "He borrows ideas from the films he watches",
+          "url": "https://en.wikipedia.org/wiki/Drishyam_(2015_film)",
+          "rev": 1381776752,
+          "quote": "His only interest, apart from his family, is watching films. He has often helped people with ideas he learned from films."
+        },
+        {
+          "field": "note",
+          "claim": "The family's alibi rests on a trip",
+          "url": "https://en.wikipedia.org/wiki/Drishyam_(2015_film)",
+          "rev": 1381776752,
+          "quote": "creates an airtight alibi for the family by taking a trip to Panaji"
+        },
+        {
+          "field": "note",
+          "claim": "The dates are changed so witnesses back the alibi",
+          "url": "https://en.wikipedia.org/wiki/Drishyam_(2015_film)",
+          "rev": 1381776752,
+          "quote": "with just the dates changed so the witnesses will corroborate their presence"
+        },
+        {
+          "field": "note",
+          "claim": "Questioned one by one by the police, the family stick to the alibi",
+          "url": "https://en.wikipedia.org/wiki/Drishyam_(2015_film)",
+          "rev": 1381776752,
+          "quote": "Vijay coaches his family on how to explain their alibis to the police. When questioned individually, the family stick to their alibis."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "87ac67ab6f2cecfb"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "emo-0013",
+      "cat": "emoji-movies",
+      "tier": 4,
+      "format": "emoji",
+      "q": "Name the Hindi horror comedy these emoji describe: 📰 🐻 💘 🧛",
+      "a": "Thamma",
+      "alt": [],
+      "options": [],
+      "hint": "Ayushmann Khurrana and Rashmika Mandanna star.",
+      "note": "📰 Alok is a struggling journalist; 🐻 a woman named Tadaka rescues him from a bear; 💘 he is instantly smitten; 🧛 he turns into a vampiric creature called a Betal.",
+      "subjects": [
+        "wd:Q135906916"
+      ],
+      "angle": "emoji: plot",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Title, cast and plot of a released film do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "It is a Hindi-language comedy horror film",
+          "url": "https://en.wikipedia.org/wiki/Thamma",
+          "rev": 1389056852,
+          "quote": "is a 2025 Indian Hindi-language romantic comedy horror film directed by Aditya Sarpotdar"
+        },
+        {
+          "field": "a",
+          "claim": "The film is Thamma",
+          "url": "https://en.wikipedia.org/wiki/Thamma",
+          "rev": 1389056852,
+          "quote": "Thamma was theatrically released on 21 October 2025, coinciding with Diwali"
+        },
+        {
+          "field": "hint",
+          "claim": "Ayushmann Khurrana and Rashmika Mandanna star",
+          "url": "https://en.wikipedia.org/wiki/Thamma",
+          "rev": 1389056852,
+          "quote": "It stars Ayushmann Khurrana, Rashmika Mandanna, Nawazuddin Siddiqui and Paresh Rawal."
+        },
+        {
+          "field": "note",
+          "claim": "Alok is a struggling journalist",
+          "url": "https://en.wikipedia.org/wiki/Thamma",
+          "rev": 1389056852,
+          "quote": "Alok Goyal is a struggling journalist."
+        },
+        {
+          "field": "note",
+          "claim": "Tadaka rescues Alok from a bear",
+          "url": "https://en.wikipedia.org/wiki/Thamma",
+          "rev": 1389056852,
+          "quote": "Just as the bear corners Alok, a woman named Tadaka rescues him."
+        },
+        {
+          "field": "note",
+          "claim": "Alok is instantly smitten with her",
+          "url": "https://en.wikipedia.org/wiki/Thamma",
+          "rev": 1389056852,
+          "quote": "he instantly gets smitten by her"
+        },
+        {
+          "field": "note",
+          "claim": "The journalist turns into a vampiric creature called a Betal",
+          "url": "https://en.wikipedia.org/wiki/Thamma",
+          "rev": 1389056852,
+          "quote": "The film follows a journalist who, after encountering a mysterious woman, turns into a vampiric creature called Betal"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "2274d453a2f16b45"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "emo-0014",
+      "cat": "emoji-movies",
+      "tier": 4,
+      "format": "emoji",
+      "q": "Name the 2015 Hindi romance these emoji describe: 🏖️ 🤐 💼 🎭",
+      "a": "Tamasha",
+      "alt": [],
+      "options": [],
+      "hint": "Imtiaz Ali wrote and directed it; Deepika Padukone co-stars.",
+      "note": "🏖️ Ved and Tara meet on holiday in Corsica; 🤐 they agree to keep their real identities secret; 💼 later Ved turns out to be a product manager; 🎭 the title means 'Scene/Drama', and the film opens as an onstage skit.",
+      "subjects": [
+        "wd:Q18387836"
+      ],
+      "angle": "emoji: plot and title meaning",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Release year, cast and plot of a released film do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Tamasha is a 2015 Hindi-language romantic drama",
+          "url": "https://en.wikipedia.org/wiki/Tamasha_(2015_film)",
+          "rev": 1389519024,
+          "quote": "Tamasha (transl. Scene/Drama) is a 2015 Indian Hindi-language coming-of-age romantic drama film written and directed by Imtiaz Ali"
+        },
+        {
+          "field": "q",
+          "claim": "Tamasha was released on 27 November 2015",
+          "url": "https://www.bollywoodhungama.com/movie/tamasha-2/critic-review/tamasha-2-movie-review/",
+          "quote": "Tamasha Release date: 27 November, 2015"
+        },
+        {
+          "field": "a",
+          "claim": "The film is Tamasha",
+          "url": "https://en.wikipedia.org/wiki/Tamasha_(2015_film)",
+          "rev": 1389519024,
+          "quote": "Tamasha (transl. Scene/Drama) is a 2015 Indian Hindi-language coming-of-age romantic drama film written and directed by Imtiaz Ali"
+        },
+        {
+          "field": "hint",
+          "claim": "Imtiaz Ali wrote and directed it",
+          "url": "https://en.wikipedia.org/wiki/Tamasha_(2015_film)",
+          "rev": 1389519024,
+          "quote": "Tamasha (transl. Scene/Drama) is a 2015 Indian Hindi-language coming-of-age romantic drama film written and directed by Imtiaz Ali"
+        },
+        {
+          "field": "hint",
+          "claim": "Deepika Padukone stars",
+          "url": "https://en.wikipedia.org/wiki/Tamasha_(2015_film)",
+          "rev": 1389519024,
+          "quote": "It stars Ranbir Kapoor and Deepika Padukone."
+        },
+        {
+          "field": "note",
+          "claim": "Ved and Tara meet on holiday in Corsica",
+          "url": "https://en.wikipedia.org/wiki/Tamasha_(2015_film)",
+          "rev": 1389519024,
+          "quote": "The film then shifts to a time where Tara meets an adult Ved while both are on a holiday in Corsica."
+        },
+        {
+          "field": "note",
+          "claim": "They agree to keep their real identities secret",
+          "url": "https://en.wikipedia.org/wiki/Tamasha_(2015_film)",
+          "rev": 1389519024,
+          "quote": "they produce an amusing verbal pact to keep their real identities undisclosed"
+        },
+        {
+          "field": "note",
+          "claim": "They agree not to share personal details",
+          "url": "https://www.bollywoodhungama.com/movie/tamasha-2/critic-review/tamasha-2-movie-review/",
+          "quote": "When Ved and Tara meet, they get into an agreement that they will refrain from asking each other's personal details"
+        },
+        {
+          "field": "note",
+          "claim": "Ved turns out to be a product manager",
+          "url": "https://en.wikipedia.org/wiki/Tamasha_(2015_film)",
+          "rev": 1389519024,
+          "quote": "She finally meets Ved and learns he is now a product manager."
+        },
+        {
+          "field": "note",
+          "claim": "The title means 'Scene/Drama'",
+          "url": "https://en.wikipedia.org/wiki/Tamasha_(2015_film)",
+          "rev": 1389519024,
+          "quote": "Tamasha (transl. Scene/Drama) is a 2015 Indian Hindi-language coming-of-age romantic drama film written and directed by Imtiaz Ali"
+        },
+        {
+          "field": "note",
+          "claim": "The film opens as an onstage skit",
+          "url": "https://en.wikipedia.org/wiki/Tamasha_(2015_film)",
+          "rev": 1389519024,
+          "quote": "The film begins as an onstage skit as part of a spectacle by Ved (Ranbir Kapoor) and Tara (Deepika Padukone)."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "ef6b2056f40eed48"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "emo-0015",
+      "cat": "emoji-movies",
+      "tier": 5,
+      "format": "emoji",
+      "q": "Name the Hindi survival thriller these emoji describe: 🤳 💑 🏊 🐊",
+      "a": "Tu Yaa Main",
+      "alt": [
+        "Tu Ya Main"
+      ],
+      "options": [],
+      "hint": "Adarsh Gourav and Shanaya Kapoor play the leads.",
+      "note": "🤳 💑 A Mumbai influencer couple 🏊 get stuck in an abandoned pool at a Goa resort 🐊 when a crocodile enters it. The title means 'You or me'.",
+      "subjects": [
+        "wd:Q138018477"
+      ],
+      "angle": "emoji: plot",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Title, cast and plot of a released film do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Tu Yaa Main is a Hindi-language survival thriller",
+          "url": "https://en.wikipedia.org/wiki/Tu_Yaa_Main",
+          "rev": 1388099565,
+          "quote": "Tu Yaa Main (transl. You or me) is a 2026 Indian Hindi-language survival thriller film directed by Bejoy Nambiar"
+        },
+        {
+          "field": "a",
+          "claim": "The film is Tu Yaa Main",
+          "url": "https://en.wikipedia.org/wiki/Tu_Yaa_Main",
+          "rev": 1388099565,
+          "quote": "Tu Yaa Main (transl. You or me) is a 2026 Indian Hindi-language survival thriller film directed by Bejoy Nambiar"
+        },
+        {
+          "field": "note",
+          "claim": "The title means 'You or me'",
+          "url": "https://en.wikipedia.org/wiki/Tu_Yaa_Main",
+          "rev": 1388099565,
+          "quote": "Tu Yaa Main (transl. You or me) is a 2026 Indian Hindi-language survival thriller film directed by Bejoy Nambiar"
+        },
+        {
+          "field": "hint",
+          "claim": "Adarsh Gourav and Shanaya Kapoor play the leads",
+          "url": "https://en.wikipedia.org/wiki/Tu_Yaa_Main",
+          "rev": 1388099565,
+          "quote": "Starring Adarsh Gourav and Shanaya Kapoor in the lead roles"
+        },
+        {
+          "field": "note",
+          "claim": "The leads are a Mumbai influencer couple",
+          "url": "https://en.wikipedia.org/wiki/Tu_Yaa_Main",
+          "rev": 1388099565,
+          "quote": "it follows a Mumbai-based influencer couple"
+        },
+        {
+          "field": "note",
+          "claim": "They are stuck in an abandoned pool at a Goa resort when a crocodile enters it",
+          "url": "https://en.wikipedia.org/wiki/Tu_Yaa_Main",
+          "rev": 1388099565,
+          "quote": "navigate their way out of an abandoned pool at a secluded resort in Goa when a crocodile enters the pool"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a5ba3e320171674d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "emo-0016",
+      "cat": "emoji-movies",
+      "tier": 1,
+      "format": "emoji",
+      "q": "Which Hindi film title do these emoji spell out? 🚽 ❤️ 📖",
+      "a": "Toilet: Ek Prem Katha",
+      "alt": [
+        "Toilet",
+        "Toilet Ek Prem Katha",
+        "Toilet: A Love Story"
+      ],
+      "options": [],
+      "hint": "Shree Narayan Singh directed it, and Akshay Kumar and Bhumi Pednekar star in it.",
+      "note": "🚽 Toilet, ❤️ Prem (love), 📖 Katha (story): the title means 'Toilet: A Love Story'. In the film, Jaya insists on having a toilet and leaves her husband Keshav for her parents' house.",
+      "subjects": [
+        "wd:Q28180128"
+      ],
+      "angle": "emoji: title translation",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Title, cast and plot of a released film do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Toilet: Ek Prem Katha is a Hindi-language film",
+          "url": "https://en.wikipedia.org/wiki/Toilet:_Ek_Prem_Katha",
+          "rev": 1388081910,
+          "quote": "Toilet: Ek Prem Katha (transl. Toilet: A Love Story) or simply Toilet, is a 2017 Indian Hindi-language comedy-drama film directed by Shree Narayan Singh"
+        },
+        {
+          "field": "a",
+          "claim": "The film is Toilet: Ek Prem Katha",
+          "url": "https://en.wikipedia.org/wiki/Toilet:_Ek_Prem_Katha",
+          "rev": 1388081910,
+          "quote": "Toilet: Ek Prem Katha (transl. Toilet: A Love Story) or simply Toilet, is a 2017 Indian Hindi-language comedy-drama film directed by Shree Narayan Singh"
+        },
+        {
+          "field": "note",
+          "claim": "The title means 'Toilet: A Love Story'",
+          "url": "https://en.wikipedia.org/wiki/Toilet:_Ek_Prem_Katha",
+          "rev": 1388081910,
+          "quote": "Toilet: Ek Prem Katha (transl. Toilet: A Love Story) or simply Toilet, is a 2017 Indian Hindi-language comedy-drama film directed by Shree Narayan Singh"
+        },
+        {
+          "field": "hint",
+          "claim": "Shree Narayan Singh directed it",
+          "url": "https://en.wikipedia.org/wiki/Toilet:_Ek_Prem_Katha",
+          "rev": 1388081910,
+          "quote": "Toilet: Ek Prem Katha (transl. Toilet: A Love Story) or simply Toilet, is a 2017 Indian Hindi-language comedy-drama film directed by Shree Narayan Singh"
+        },
+        {
+          "field": "hint",
+          "claim": "Akshay Kumar and Bhumi Pednekar star in the film",
+          "url": "https://en.wikipedia.org/wiki/Toilet:_Ek_Prem_Katha",
+          "rev": 1388081910,
+          "quote": "the film stars Akshay Kumar and Bhumi Pednekar"
+        },
+        {
+          "field": "note",
+          "claim": "Keshav marries Jaya, so he is her husband",
+          "url": "https://en.wikipedia.org/wiki/Toilet:_Ek_Prem_Katha",
+          "rev": 1388081910,
+          "quote": "Keshav meets Jaya, an educated college going girl, falls in love with her and eventually convinces her to marry him"
+        },
+        {
+          "field": "note",
+          "claim": "Jaya insists on having a toilet",
+          "url": "https://en.wikipedia.org/wiki/Toilet:_Ek_Prem_Katha",
+          "rev": 1388081910,
+          "quote": "Despite Keshav's repeated attempts to convince Jaya to give up her stubbornness about needing a toilet, Jaya remains steadfast"
+        },
+        {
+          "field": "note",
+          "claim": "Jaya leaves Keshav for her parents' house",
+          "url": "https://en.wikipedia.org/wiki/Toilet:_Ek_Prem_Katha",
+          "rev": 1388081910,
+          "quote": "Jaya leaves Keshav and moves back to her parents' house"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "258d61176cd0aac0"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "emo-0017",
+      "cat": "emoji-movies",
+      "tier": 1,
+      "format": "emoji",
+      "q": "These emoji tell the story of a 2026 Hindi epic film. Name it. 🏹 👑 🌳 🦌",
+      "a": "Ramayana",
+      "alt": [
+        "Ramayana: Part 1",
+        "Ramayana Part 1",
+        "Ramayana: Rise of a Legend",
+        "Ramayan"
+      ],
+      "options": [],
+      "hint": "Its ensemble cast includes Ranbir Kapoor, Yash and Sai Pallavi.",
+      "note": "In the film, adapted from Valmiki's Ramayana: 🏹 Rama lifts and breaks Shiva's bow, 👑 gives up his claim to the throne, 🌳 leaves for a 14-year exile in the forest, and 🦌 the rakshasa Maricha comes disguised as a deer.",
+      "subjects": [
+        "wd:Q135196186"
+      ],
+      "angle": "emoji: plot",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "Release year, cast and plot of a released film do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Ramayana is a 2026 Hindi-language epic film",
+          "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+          "rev": 1389867859,
+          "quote": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari"
+        },
+        {
+          "field": "q",
+          "claim": "It was released in theatres on 5 November 2026",
+          "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+          "rev": 1389867859,
+          "quote": "It was theatrically released on 5 November 2026"
+        },
+        {
+          "field": "q",
+          "claim": "The Hindu published its review of the film on 5 November 2026",
+          "url": "https://www.thehindu.com/entertainment/movies/ramayana-part-1-movie-review-ranbir-kapoor-and-yash-excel-as-ravana-outshines-rama-on-screen/article71669057.ece",
+          "quote": "Published - November 05, 2026 01:45 pm IST"
+        },
+        {
+          "field": "a",
+          "claim": "The film is Ramayana",
+          "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+          "rev": 1389867859,
+          "quote": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari"
+        },
+        {
+          "field": "a",
+          "claim": "The Hindu names the film Ramayana",
+          "url": "https://www.thehindu.com/entertainment/movies/ramayana-part-1-movie-review-ranbir-kapoor-and-yash-excel-as-ravana-outshines-rama-on-screen/article71669057.ece",
+          "quote": "Nitesh Tiwari’s ambitious two-part adaptation, Ramayana , is a cinematic leap of faith"
+        },
+        {
+          "field": "hint",
+          "claim": "The cast includes Ranbir Kapoor, Yash and Sai Pallavi",
+          "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+          "rev": 1389867859,
+          "quote": "The first part features an ensemble cast that includes Ranbir Kapoor, Yash (in his Hindi film debut), Sai Pallavi"
+        },
+        {
+          "field": "note",
+          "claim": "The film is adapted from Valmiki's Ramayana",
+          "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+          "rev": 1389867859,
+          "quote": "the film is based on the eponymous Hindu epic Ramayana by Valmiki"
+        },
+        {
+          "field": "note",
+          "claim": "In the film Rama lifts and breaks Shiva's bow",
+          "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+          "rev": 1389867859,
+          "quote": "Rama travels to Mithila, where he successfully lifts the Pinaka (Shiva's bow) during a royal swayamvara, although he breaks it while attempting to string it"
+        },
+        {
+          "field": "note",
+          "claim": "Rama gives up his claim to the throne",
+          "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+          "rev": 1389867859,
+          "quote": "Rama renounces his claim to the throne and departs for the wilderness along with Sita and Lakshmana"
+        },
+        {
+          "field": "note",
+          "claim": "Rama is sent into exile for 14 years",
+          "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+          "rev": 1389867859,
+          "quote": "Kaikeyi demands that her son, Bharata, succeed Dasharatha and Rama to be exiled for fourteen years."
+        },
+        {
+          "field": "note",
+          "claim": "The film shows Rama lifting Shiva's bow and accepting a 14-year exile",
+          "url": "https://www.thehindu.com/entertainment/movies/ramayana-part-1-movie-review-ranbir-kapoor-and-yash-excel-as-ravana-outshines-rama-on-screen/article71669057.ece",
+          "quote": "lifting Shiva’s bow, and silently accepting a 14-year exile to uphold his father’s honour"
+        },
+        {
+          "field": "note",
+          "claim": "The exile is spent in the forest",
+          "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+          "rev": 1389867859,
+          "quote": "Bharata visits Rama in the forest"
+        },
+        {
+          "field": "note",
+          "claim": "The rakshasa Maricha comes disguised as a deer",
+          "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+          "rev": 1389867859,
+          "quote": "The rakshasa Maricha approaches the trio's camp disguised as a beautiful deer"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "bb7f80025c326609"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
     }
   ]
 }

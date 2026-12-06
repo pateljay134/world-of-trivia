@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cat": "indian-food",
-  "count": 8,
+  "count": 15,
   "questions": [
     {
       "id": "fod-0001",
@@ -164,6 +164,140 @@
       ],
       "added": "2026-12-06",
       "src": "https://en.wikipedia.org/wiki/Pongal_(dish)"
+    },
+    {
+      "id": "fod-0009",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which deep-fried potato dumpling in a soft bread bun became the go-to snack of Mumbai's mill workers?",
+      "a": "Vada pav",
+      "alt": [
+        "Wada pav",
+        "Vada pao",
+        "Wada pao",
+        "Bombay burger"
+      ],
+      "hint": "It usually comes with a fried green chilli and a garlic chutney.",
+      "note": "Pav comes from the Portuguese word pão, meaning bread, and the snack is also nicknamed the Bombay burger.",
+      "subjects": [
+        "wd:Q2985347"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Vada_pav"
+    },
+    {
+      "id": "fod-0010",
+      "tier": 1,
+      "format": "qa",
+      "q": "In English, what do we call murgh makhani, chicken simmered in a creamy, spiced tomato gravy?",
+      "a": "Butter chicken",
+      "alt": [],
+      "hint": "It is similar to tikka masala, which uses a tomato paste.",
+      "note": "The marinated chicken is cooked in a tandoor, or grilled or pan-fried, before going into a mild sauce that includes butter.",
+      "subjects": [
+        "wd:Q1322549"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Butter_chicken"
+    },
+    {
+      "id": "fod-0011",
+      "tier": 2,
+      "format": "qa",
+      "q": "Iranians call it zoolbia and Nepalis call it jerry. What do Indians call this deep-fried, syrup-soaked sweet?",
+      "a": "Jalebi",
+      "alt": [
+        "Jilebi",
+        "Jalibi",
+        "Jilipi",
+        "Jilapi"
+      ],
+      "hint": "In North India it is eaten with curd or rabri.",
+      "note": "In Iran it is flavoured with saffron or rose water and often served with black tea.",
+      "subjects": [
+        "wd:Q59139"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Jalebi"
+    },
+    {
+      "id": "fod-0012",
+      "tier": 2,
+      "format": "qa",
+      "q": "Lentils, hard ghee-coated wheat rolls and a sweet crumble make up which classic Rajasthani meal?",
+      "a": "Dal baati churma",
+      "alt": [
+        "Dal bati churma",
+        "Daal baati churma",
+        "Daal bati churma"
+      ],
+      "hint": "The wheat rolls are shaped into balls about the size of a tennis ball.",
+      "note": "Folklore says churma began when a cook accidentally poured sugarcane juice into the baati during wartime.",
+      "subjects": [
+        "wd:Q2723206"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Dal_bati"
+    },
+    {
+      "id": "fod-0013",
+      "tier": 3,
+      "format": "qa",
+      "q": "Traditionally coated in asafoetida and sun-dried, what kind of animal is the Bombay duck?",
+      "a": "A fish (a lizardfish)",
+      "alt": [
+        "Fish",
+        "Lizardfish",
+        "Bummalo",
+        "Bombil"
+      ],
+      "hint": "It is caught in the waters off Maharashtra and Gujarat.",
+      "note": "Also called bummalo, it is a lizardfish; fried and crumbled, it became a popular condiment in Anglo-Indian cookery.",
+      "subjects": [
+        "wd:Q311730"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Bombay_duck"
+    },
+    {
+      "id": "fod-0014",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Mughlai curry is named 'two onions', for onions cooked into the gravy and added again as garnish?",
+      "a": "Dopiaza",
+      "alt": [
+        "Do pyaza",
+        "Do piyaza",
+        "Dopiyaza",
+        "Do pyaaza"
+      ],
+      "hint": "Abul Fazl recorded a recipe for it in the Ain-i-Akbari.",
+      "note": "A legend says a fictional courtier of Emperor Akbar, Mulla Do-Piyaza, created it by accidentally adding onions twice.",
+      "subjects": [
+        "wd:Q3496916"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Dopiaza"
+    },
+    {
+      "id": "fod-0015",
+      "tier": 4,
+      "format": "qa",
+      "q": "Rice, toor dal, vegetables, tamarind pulp and a spicy masala go into which Karnataka rice dish?",
+      "a": "Bisi bele bath",
+      "alt": [
+        "Bisi bele bhath",
+        "Bisi bele bhat",
+        "Bisibelebath",
+        "Bisi bele baath"
+      ],
+      "hint": "Its Kannada name literally means 'hot lentil rice'.",
+      "note": "It is said to have originated in the Mysore Palace and is served hot, sometimes with boondi or papad.",
+      "subjects": [
+        "wd:Q4918174"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Bisi_Bele_Bhat"
     }
   ]
 }

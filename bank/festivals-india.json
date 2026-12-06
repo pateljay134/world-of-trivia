@@ -1,6 +1,6 @@
 {
   "category": "festivals-india",
-  "next": 9,
+  "next": 16,
   "questions": [
     {
       "id": "fes-0001",
@@ -758,6 +758,707 @@
       },
       "added": "2026-12-05",
       "batch": "2026-12-05-calibration"
+    },
+    {
+      "id": "fes-0009",
+      "cat": "festivals-india",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which Indian state is the home of Garba, the Navratri dance performed in circles around a lamp-lit clay pot?",
+      "a": "Gujarat",
+      "alt": [],
+      "options": [],
+      "hint": "Its capital city is Gandhinagar.",
+      "note": "UNESCO added the 'Garba of Gujarat' to its intangible cultural heritage list in 2023.",
+      "subjects": [
+        "wd:Q882985",
+        "wd:Q1061",
+        "wd:Q10269"
+      ],
+      "angle": "state of origin",
+      "time": {
+        "kind": "stable",
+        "why": "Where a folk dance comes from and a past UNESCO inscription do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Garba is performed during Navaratri around an earthenware pot lit with an oil lamp.",
+          "url": "https://timesofindia.indiatimes.com/india/unesco-declares-gujarats-garba-as-intangible-cultural-heritage/articleshow/105786410.cms",
+          "quote": "Garba is a ritualistic and devotional dance that is performed on the occasion of the Hindu festival of Navaratri. The dance takes place around a perforated earthenware pot lit with an oil lamp"
+        },
+        {
+          "field": "q",
+          "claim": "Garba is a circle dance.",
+          "url": "https://en.wikipedia.org/wiki/Garba_(dance)",
+          "rev": 1389436953,
+          "quote": "It is a form of circle and social dance originating in Gujarat"
+        },
+        {
+          "field": "a",
+          "claim": "Garba originates in Gujarat.",
+          "url": "https://en.wikipedia.org/wiki/Garba_(dance)",
+          "rev": 1389436953,
+          "quote": "It is a form of circle and social dance originating in Gujarat"
+        },
+        {
+          "field": "a",
+          "claim": "Garba is the traditional dance form of Gujarat.",
+          "url": "https://timesofindia.indiatimes.com/india/unesco-declares-gujarats-garba-as-intangible-cultural-heritage/articleshow/105786410.cms",
+          "quote": "Garba, the famed traditional dance form of Gujarat has been declared as an Intangible Heritage"
+        },
+        {
+          "field": "hint",
+          "claim": "Gujarat's capital city is Gandhinagar.",
+          "url": "https://en.wikipedia.org/wiki/Gujarat",
+          "rev": 1389543483,
+          "quote": "Gujarat’s capital city is Gandhinagar"
+        },
+        {
+          "field": "note",
+          "claim": "UNESCO inscribed the Garba of Gujarat on its intangible heritage list in 2023.",
+          "url": "https://en.wikipedia.org/wiki/Garba_(dance)",
+          "rev": 1389436953,
+          "quote": "In December 2023, during its 18th session in Kasane, Botswana, UNESCO inscribed the \"Garba of Gujarat\" on the Representative List of the Intangible Culture Heritage of Humanity"
+        },
+        {
+          "field": "note",
+          "claim": "UNESCO's own page dates the inscription to 2023.",
+          "url": "https://ich.unesco.org/en/RL/01962",
+          "quote": "Inscribed in 2023 ( 18.COM ) on the Representative List of the Intangible Cultural Heritage of Humanity"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "05c9416986b13f75"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "fes-0010",
+      "cat": "festivals-india",
+      "tier": 2,
+      "format": "qa",
+      "q": "Two days after Diwali, sisters invite their brothers for a meal and mark their foreheads with tilak. Name this festival.",
+      "a": "Bhai Dooj",
+      "alt": [
+        "Bhai Duj",
+        "Bhaiya Dooj",
+        "Bhai Tika",
+        "Bhai Tilak",
+        "Bhau Beej",
+        "Bhaubeej",
+        "Bhai Beej",
+        "Bhai Phota",
+        "Bhai Phonta",
+        "Bhratri Dwitiya",
+        "Yama Dwitiya"
+      ],
+      "options": [],
+      "hint": "One legend says the god of death visited his sister Yamuna on this day.",
+      "note": "West Bengal calls it Bhai Phota and Maharashtra calls it Bhau Beej.",
+      "subjects": [
+        "wd:Q31023",
+        "wd:Q10244"
+      ],
+      "angle": "sibling customs",
+      "time": {
+        "kind": "stable",
+        "why": "A festival's customs and place in the calendar do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Bhai Dooj falls two days after Diwali.",
+          "url": "https://www.hindustantimes.com/more-lifestyle/bhai-dooj-2020-history-significance-and-celebrations-of-yama-dwitiya/story-pkZiSdu9S93YiCfkOSJp5M.html",
+          "quote": "which is 2 days after the Diwali celebration"
+        },
+        {
+          "field": "q",
+          "claim": "The main Bhai Dooj falls on the second day after Diwali.",
+          "url": "https://en.wikipedia.org/wiki/Bhai_Dooj",
+          "rev": 1385212701,
+          "quote": "The more famous one occurs on the second day after Diwali."
+        },
+        {
+          "field": "q",
+          "claim": "Sisters invite their brothers for a meal.",
+          "url": "https://en.wikipedia.org/wiki/Bhai_Dooj",
+          "rev": 1385212701,
+          "quote": "On the day of the festival, sisters invite their brothers for a sumptuous meal often including their favourite dishes/sweets."
+        },
+        {
+          "field": "q",
+          "claim": "Sisters apply tilak on their brothers' foreheads.",
+          "url": "https://indianexpress.com/article/religion/bhai-dooj-2018-date-in-india-when-is-bhai-dooj-in-2018-5428817/",
+          "quote": "Sisters apply tilak or vermilion on their brother’s forehead and pray for their long life."
+        },
+        {
+          "field": "a",
+          "claim": "The festival is Bhai Dooj.",
+          "url": "https://en.wikipedia.org/wiki/Bhai_Dooj",
+          "rev": 1385212701,
+          "quote": "Bhai Dooj is a Hindu festival celebrating the relationship between brothers and sisters."
+        },
+        {
+          "field": "hint",
+          "claim": "In the festival's legend, Yama, the god of death, visited his sister Yamuna.",
+          "url": "https://indianexpress.com/article/religion/bhai-dooj-2018-date-in-india-when-is-bhai-dooj-in-2018-5428817/",
+          "quote": "Once the God of Death, Yama, visited his sister Yamuna and since she was so thrilled, she welcomed her brother by applying tilak on his forehead."
+        },
+        {
+          "field": "hint",
+          "claim": "One name of the day comes from the legendary meeting of Yama and Yamuna.",
+          "url": "https://en.wikipedia.org/wiki/Bhai_Dooj",
+          "rev": 1385212701,
+          "quote": "after a legendary meeting between Yama the god of Death and his sister Yamuna"
+        },
+        {
+          "field": "note",
+          "claim": "It is Bhai Phota in West Bengal and Bhau Beej in Maharashtra.",
+          "url": "https://indianexpress.com/article/religion/bhai-dooj-2018-date-in-india-when-is-bhai-dooj-in-2018-5428817/",
+          "quote": "It is known by different names in different states, such as Bhai Phota in West Bengal, Bhau Beej in Maharashtra"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "ca6ba96bdbf19cb9"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "fes-0011",
+      "cat": "festivals-india",
+      "tier": 3,
+      "format": "qa",
+      "q": "During Diwali in Goa, paper effigies stuffed with grass and firecrackers are burnt early in the morning. Which demon do they show?",
+      "a": "Narakasura",
+      "alt": [
+        "Narakasur",
+        "Narkasur",
+        "Narkasura",
+        "Naraka"
+      ],
+      "options": [],
+      "hint": "Hindu literature says he was slain by Krishna and Satyabhama.",
+      "note": "The day is known as Naraka Chaturdashi; Goans also crush a bitter kareet berry underfoot to mark his defeat.",
+      "subjects": [
+        "wd:Q3181891",
+        "wd:Q2722469",
+        "wd:Q1171"
+      ],
+      "angle": "regional custom",
+      "time": {
+        "kind": "stable",
+        "why": "A traditional festival custom does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Goans make paper effigies of Narakasura filled with grass and firecrackers.",
+          "url": "https://en.wikipedia.org/wiki/Naraka_Chaturdashi",
+          "rev": 1385394304,
+          "quote": "In Goa, paper-made effigies of Narakasura, filled with grass and firecrackers symbolising evil, are made."
+        },
+        {
+          "field": "q",
+          "claim": "The effigies are burnt early in the morning.",
+          "url": "https://en.wikipedia.org/wiki/Naraka_Chaturdashi",
+          "rev": 1385394304,
+          "quote": "These effigies are burnt early in the morning, firecrackers are burst, and people return home to take a scented oil bath."
+        },
+        {
+          "field": "q",
+          "claim": "Naraka Chaturdashi is part of the five-day Diwali festival.",
+          "url": "https://en.wikipedia.org/wiki/Naraka_Chaturdashi",
+          "rev": 1385394304,
+          "quote": "It is the second day of the five-day long festival of Diwali (also known as Deepavali)."
+        },
+        {
+          "field": "hint",
+          "claim": "Hindu literature says Krishna and Satyabhama slew Narakasura.",
+          "url": "https://en.wikipedia.org/wiki/Naraka_Chaturdashi",
+          "rev": 1385394304,
+          "quote": "Hindu literature narrates that the asura (demon) Narakasura was slain on this day by Krishna and Satyabhama."
+        },
+        {
+          "field": "hint",
+          "claim": "Krishna is believed to have killed Narakasura.",
+          "url": "https://www.ndtv.com/india-news/happy-diwali-deepavali-kali-puja-naraka-chaturdashi-ramayana-legends-linked-to-diwali-2120984",
+          "quote": "It is believed that Lord Vishnu as incarnation of Lord Krishna, killed the demon Narakasura"
+        },
+        {
+          "field": "note",
+          "claim": "The day is called Naraka Chaturdashi.",
+          "url": "https://www.ndtv.com/india-news/happy-diwali-deepavali-kali-puja-naraka-chaturdashi-ramayana-legends-linked-to-diwali-2120984",
+          "quote": "A day before Diwali is remembered as Naraka Chaturdashi."
+        },
+        {
+          "field": "note",
+          "claim": "Goans crush a bitter kareet berry underfoot to mark Narakasura's killing.",
+          "url": "https://en.wikipedia.org/wiki/Naraka_Chaturdashi",
+          "rev": 1385394304,
+          "quote": "a kareet (bitter berry) is crushed under the feet in token of killing Narakasura"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "870b7e666d2c4f45"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "fes-0012",
+      "cat": "festivals-india",
+      "tier": 3,
+      "format": "qa",
+      "q": "On the fourth day of Diwali, Krishna's devotees offer him a 'mountain of food'. Name this festival.",
+      "a": "Govardhan Puja",
+      "alt": [
+        "Annakut",
+        "Annakoot",
+        "Annakut Puja",
+        "Govardhan Pooja",
+        "Govardhana Puja"
+      ],
+      "options": [],
+      "hint": "The Bhagavata Purana tells of Krishna lifting a hill to shelter villagers from torrential rains.",
+      "note": "The day is also called Annakut, and Hindu temples present 'mountains of sweets' to visitors.",
+      "subjects": [
+        "wd:Q5588583",
+        "wd:Q10244"
+      ],
+      "angle": "food offering",
+      "time": {
+        "kind": "stable",
+        "why": "A festival's offering and place in Diwali do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Govardhan Puja falls on the fourth day of Diwali.",
+          "url": "https://en.wikipedia.org/wiki/Govardhan_Puja",
+          "rev": 1385212688,
+          "quote": "is a Hindu festival celebrated on the first lunar day of the bright fortnight of the month of Kartika, on the fourth day of Diwali."
+        },
+        {
+          "field": "a",
+          "claim": "The fourth day of Diwali is Govardhan Puja.",
+          "url": "https://timesofindia.indiatimes.com/life-style/events/govardhan-puja-vidhi-2018-how-to-do-govardhan-puja-at-home-basic-rituals-to-perform/articleshow/66540767.cms",
+          "quote": "the fourth day is celebrated as the Govardhan Puja"
+        },
+        {
+          "field": "q",
+          "claim": "Annakut means mountain of food.",
+          "url": "https://en.wikipedia.org/wiki/Govardhan_Puja",
+          "rev": 1385212688,
+          "quote": "or Annakut (meaning a “mountain of food”)"
+        },
+        {
+          "field": "q",
+          "claim": "Devotees offer a wide variety of food to Krishna.",
+          "url": "https://en.wikipedia.org/wiki/Govardhan_Puja",
+          "rev": 1385212688,
+          "quote": "prepare and offer a wide variety of vegetarian food to Krishna as an expression of gratitude"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: the offering is called a mountain of food.",
+          "url": "https://timesofindia.indiatimes.com/life-style/events/govardhan-puja-vidhi-2018-how-to-do-govardhan-puja-at-home-basic-rituals-to-perform/articleshow/66540767.cms",
+          "quote": "Annkoot is also referred to as mountain of food."
+        },
+        {
+          "field": "hint",
+          "claim": "The day recalls the Bhagavata Purana story of Krishna lifting Govardhan Hill to shelter villagers from rain.",
+          "url": "https://en.wikipedia.org/wiki/Govardhan_Puja",
+          "rev": 1385212688,
+          "quote": "For Vaishnavas, this day commemorates the incident in the Bhagavata Purana when Krishna lifted Govardhan Hill to provide the villagers of Vrindavan shelter from torrential rains."
+        },
+        {
+          "field": "hint",
+          "claim": "Second source for the hill-lifting story.",
+          "url": "https://timesofindia.indiatimes.com/life-style/events/govardhan-puja-vidhi-2018-how-to-do-govardhan-puja-at-home-basic-rituals-to-perform/articleshow/66540767.cms",
+          "quote": "Lord Krishna lifted Govardhan hill on his little finger and saved people from the wrath of Lord Indra"
+        },
+        {
+          "field": "note",
+          "claim": "The festival is also called Annakut (Annakoot).",
+          "url": "https://timesofindia.indiatimes.com/life-style/events/govardhan-puja-vidhi-2018-how-to-do-govardhan-puja-at-home-basic-rituals-to-perform/articleshow/66540767.cms",
+          "quote": "This festival is also known as the Annakoot Puja in some parts of the country."
+        },
+        {
+          "field": "note",
+          "claim": "Temples present mountains of sweets to visitors that day.",
+          "url": "https://en.wikipedia.org/wiki/Diwali",
+          "rev": 1388103325,
+          "quote": "Hindu temples on this day prepare and present \"mountains of sweets\" to the faithful who have gathered for darshan (visit)."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "9177faa5124e001e"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "fes-0013",
+      "cat": "festivals-india",
+      "tier": 4,
+      "format": "qa",
+      "q": "On Dhanteras, people in Ayurvedic and health professions offer prayers or havans to which Hindu god of healing?",
+      "a": "Dhanvantari",
+      "alt": [
+        "Dhanwantari",
+        "Dhanvantri",
+        "Dhanwantri",
+        "Lord Dhanvantari"
+      ],
+      "options": [],
+      "hint": "The Vishnu Purana says he emerged from the churning of the ocean.",
+      "note": "Dhanteras is also known as Dhanvantari Jayanti, and the Puranas name him the god of Ayurveda.",
+      "subjects": [
+        "wd:Q202011",
+        "wd:Q26994"
+      ],
+      "angle": "deity honoured",
+      "time": {
+        "kind": "stable",
+        "why": "The deity linked to a festival does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "People in Ayurvedic and health professions pray or perform havans to Dhanvantari on Dhanteras.",
+          "url": "https://en.wikipedia.org/wiki/Diwali",
+          "rev": 1388103325,
+          "quote": "Some communities, particularly those active in Ayurvedic and health-related professions, pray or perform havan rituals to Dhanvantari on Dhanteras."
+        },
+        {
+          "field": "q",
+          "claim": "Dhanvantari is the god of health and healing.",
+          "url": "https://en.wikipedia.org/wiki/Diwali",
+          "rev": 1388103325,
+          "quote": "the Ayurvedic icon Dhanvantari, the god of health and healing"
+        },
+        {
+          "field": "q",
+          "claim": "Ayurveda faculties mark Dhanvantari Jayanti with activities.",
+          "url": "https://timesofindia.indiatimes.com/city/varanasi/Dhanteras-to-be-observed-as-National-Ayurveda-Day/articleshow/54599037.cms",
+          "quote": "The faculty of Ayurveda has been organizing series of activities, like the Shishyopnayan Sanskar, on the occasion of Dhanvantari Jayanti for last few years."
+        },
+        {
+          "field": "a",
+          "claim": "Dhanteras honours Dhanvantari.",
+          "url": "https://en.wikipedia.org/wiki/Dhanteras",
+          "rev": 1386878856,
+          "quote": "Dhanteras is a Hindu festival honoring the deity Dhanvantari and a celebration of wealth and health."
+        },
+        {
+          "field": "a",
+          "claim": "Dhanteras is popularly the day of Dhanvantari Jayanti.",
+          "url": "https://timesofindia.indiatimes.com/city/varanasi/Dhanteras-to-be-observed-as-National-Ayurveda-Day/articleshow/54599037.cms",
+          "quote": "observe Dhanvantari Jayanti, popularly known as Dhanteras"
+        },
+        {
+          "field": "hint",
+          "claim": "The Vishnu Purana says Dhanvantari emerged during the churning of the ocean.",
+          "url": "https://en.wikipedia.org/wiki/Dhanteras",
+          "rev": 1386878856,
+          "quote": "According to the Vishnu Purana, Dhanvantari, the physician of the gods, was among the many beings and treasures that emerged during the Samudra Manthana"
+        },
+        {
+          "field": "hint",
+          "claim": "Second source: he is believed to have emerged from the churning of the ocean.",
+          "url": "https://en.wikipedia.org/wiki/Diwali",
+          "rev": 1388103325,
+          "quote": "who is believed to have emerged from the \"churning of cosmic ocean\" on the same day as Lakshmi"
+        },
+        {
+          "field": "note",
+          "claim": "Dhanteras is also known as Dhanvantari Jayanti.",
+          "url": "https://timesofindia.indiatimes.com/city/varanasi/Dhanteras-to-be-observed-as-National-Ayurveda-Day/articleshow/54599037.cms",
+          "quote": "observe Dhanvantari Jayanti, popularly known as Dhanteras"
+        },
+        {
+          "field": "note",
+          "claim": "The Puranas call Dhanvantari the god of Ayurveda.",
+          "url": "https://en.wikipedia.org/wiki/Dhanvantari",
+          "rev": 1385400416,
+          "quote": "He is mentioned in the Puranas as the god of Ayurveda."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "942caebf62f57aff"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "fes-0014",
+      "cat": "festivals-india",
+      "tier": 5,
+      "format": "qa",
+      "q": "On Vishu, Malayalis wake up to a kani arrangement featuring golden blossoms from which tree?",
+      "a": "Cassia fistula",
+      "alt": [
+        "Golden shower tree",
+        "Golden shower",
+        "Indian laburnum",
+        "Kanikonna",
+        "Kani konna",
+        "Konna",
+        "Amaltas",
+        "Purging cassia"
+      ],
+      "options": [],
+      "hint": "It is Kerala's state flower and Thailand's national flower.",
+      "note": "Also called golden shower or kani konna, its blossoms are said to herald the arrival of Vishu.",
+      "subjects": [
+        "wd:Q161117",
+        "wd:Q2587220"
+      ],
+      "angle": "festival flower",
+      "time": {
+        "kind": "stable",
+        "why": "A traditional Vishu custom and long-standing official emblems."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The kani setting is the first thing seen on waking on Vishu.",
+          "url": "https://en.wikipedia.org/wiki/Vishu",
+          "rev": 1387768592,
+          "quote": "This setting is the first thing they see when they wake up on the Vishu day."
+        },
+        {
+          "field": "q",
+          "claim": "Vishukkani means that which is seen first on Vishu.",
+          "url": "https://en.wikipedia.org/wiki/Vishu",
+          "rev": 1387768592,
+          "quote": "The Malayalam word \"kani\" literally means \"that which is seen first,\" so \"Vishukkani\" means \"that which is seen first on Vishu.\""
+        },
+        {
+          "field": "q",
+          "claim": "Malayalis view golden blossoms on Vishu.",
+          "url": "https://en.wikipedia.org/wiki/Vishu",
+          "rev": 1387768592,
+          "quote": "In particular, Malayalis seek to view the golden blossoms of the Indian laburnum (Kani Konna)"
+        },
+        {
+          "field": "q",
+          "claim": "The kani includes kani konna blossoms.",
+          "url": "https://www.thehindu.com/features/metroplus/When-the-Laburnum-blooms%E2%80%A6/article14683111.ece",
+          "quote": "The kani includes kani konna, and a collection of agricultural produce"
+        },
+        {
+          "field": "a",
+          "claim": "The konna flowers in the Vishukkani are Cassia fistula.",
+          "url": "https://en.wikipedia.org/wiki/Vishu",
+          "rev": 1387768592,
+          "quote": "golden colour Konna flowers (Cassia fistula) which bloom in the season of Vishu"
+        },
+        {
+          "field": "a",
+          "claim": "Cassia fistula flowers are used to prepare the Kani for Vishu.",
+          "url": "https://en.wikipedia.org/wiki/Cassia_fistula",
+          "rev": 1387792961,
+          "quote": "The flowers are of ritual importance in preparation of Kani during the Vishu festival of Kerala which falls in the month of April."
+        },
+        {
+          "field": "hint",
+          "claim": "Cassia fistula is Thailand's national flower and Kerala's state flower.",
+          "url": "https://en.wikipedia.org/wiki/Cassia_fistula",
+          "rev": 1387792961,
+          "quote": "It is the national tree and flower of Thailand and the state flower of Kerala state in India."
+        },
+        {
+          "field": "note",
+          "claim": "Its common names include golden shower, Indian laburnum and kani konna.",
+          "url": "https://en.wikipedia.org/wiki/Cassia_fistula",
+          "rev": 1387792961,
+          "quote": "golden shower, purging cassia, Indian laburnum, kani konna, or pudding-pipe tree"
+        },
+        {
+          "field": "note",
+          "claim": "The blossoms herald the arrival of Vishu.",
+          "url": "https://www.thehindu.com/features/metroplus/When-the-Laburnum-blooms%E2%80%A6/article14683111.ece",
+          "quote": "Golden showers of the blossoms of the Indian laburnum (Kani Konna) herald the arrival of Vishu."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "3cc6af97dc0fed0b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "fes-0015",
+      "cat": "festivals-india",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which Hyderabad locality's Ganesh Chaturthi idol grew one foot taller every year until it reached 60 feet?",
+      "a": "Khairatabad",
+      "alt": [
+        "Khairatabad Ganesh",
+        "Khairtabad",
+        "Khairathabad"
+      ],
+      "options": [],
+      "hint": "The idol is immersed in nearby Hussain Sagar lake.",
+      "note": "The tradition began with a one-foot idol in 1954, inspired by Bal Gangadhar Tilak.",
+      "subjects": [
+        "wd:Q17064752",
+        "wd:Q6399080",
+        "wd:Q929250"
+      ],
+      "angle": "landmark idol",
+      "time": {
+        "kind": "stable",
+        "why": "The idol's growth from 1954 to 2014 is history."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The idol grew one foot every year until it reached 60 feet in 2014.",
+          "url": "https://en.wikipedia.org/wiki/Khairatabad_Ganesh",
+          "rev": 1387705175,
+          "quote": "The height of the constructed idol increased by one foot every year until 2014, where it reached 60 feet (18 m)."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: it grew a foot a year and was 60 feet by 2014.",
+          "url": "https://www.thenewsminute.com/article/how-1-foot-idol-set-1954-hyderabad-became-india-s-tallest-ganesh-idol-108620",
+          "quote": "the height of the idol grew by a foot every year. By 2014, the idol was 60 feet tall"
+        },
+        {
+          "field": "a",
+          "claim": "The idol is installed for Ganesh Chaturthi at Khairatabad in Hyderabad.",
+          "url": "https://en.wikipedia.org/wiki/Khairatabad_Ganesh",
+          "rev": 1387705175,
+          "quote": "installed during the annual festival of Ganesh Chaturthi at Khairatabad locality of Hyderabad, India"
+        },
+        {
+          "field": "a",
+          "claim": "The tradition started with a one-foot idol at Khairatabad.",
+          "url": "https://timesofindia.indiatimes.com/city/hyderabad/khairatabad-ganesh-growing-in-stature-every-yr-since-1954/articleshow/86080903.cms",
+          "quote": "my brother S Shankaraiah started with a one-foot idol at Khairatabad"
+        },
+        {
+          "field": "hint",
+          "claim": "The idol is immersed in Hussain Sagar lake.",
+          "url": "https://en.wikipedia.org/wiki/Khairatabad_Ganesh",
+          "rev": 1387705175,
+          "quote": "On the 11th day, the idol is immersed in the nearby Hussain Sagar lake."
+        },
+        {
+          "field": "hint",
+          "claim": "Second source for immersion in Hussain Sagar.",
+          "url": "https://timesofindia.indiatimes.com/city/hyderabad/khairatabad-ganesh-growing-in-stature-every-yr-since-1954/articleshow/86080903.cms",
+          "quote": "major challenges every year en route the immersion in Hussainsagar"
+        },
+        {
+          "field": "note",
+          "claim": "Inspired by Tilak, a one-foot idol was first set up in 1954.",
+          "url": "https://en.wikipedia.org/wiki/Khairatabad_Ganesh",
+          "rev": 1387705175,
+          "quote": "Inspired by Bal Gangadhar Tilak, Singari Shankaraiah Mudiraj first established a 1 foot (0.30 m) Ganesh idol in 1954 at a temple in Khairatabad."
+        },
+        {
+          "field": "note",
+          "claim": "Second source for the 1954 start.",
+          "url": "https://timesofindia.indiatimes.com/city/hyderabad/khairatabad-ganesh-growing-in-stature-every-yr-since-1954/articleshow/86080903.cms",
+          "quote": "HYDERABAD: It was a journey that began in 1954."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "1d7e725a13855fa9"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
     }
   ]
 }

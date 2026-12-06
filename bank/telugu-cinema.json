@@ -1,6 +1,6 @@
 {
   "category": "telugu-cinema",
-  "next": 9,
+  "next": 18,
   "questions": [
     {
       "id": "tel-0001",
@@ -900,6 +900,877 @@
       },
       "added": "2026-12-06",
       "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "tel-0009",
+      "cat": "telugu-cinema",
+      "tier": 1,
+      "format": "qa",
+      "q": "Telugu cinema, also known as Tollywood, is based in which Indian city?",
+      "a": "Hyderabad",
+      "alt": [
+        "Film Nagar, Hyderabad"
+      ],
+      "options": [],
+      "hint": "Ramoji Film City sits on its outskirts.",
+      "note": "The industry is centred on Film Nagar; it was first based in Madras before shifting here.",
+      "subjects": [
+        "industry:telugu-cinema",
+        "place:hyderabad"
+      ],
+      "angle": "industry base city",
+      "industry": "te",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "An industry's base can move; this one moved from Madras before."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Telugu cinema is also known as Tollywood",
+          "url": "https://en.wikipedia.org/wiki/Telugu_cinema",
+          "rev": 1388484383,
+          "quote": "Telugu cinema, also known as Tollywood, is the segment of Indian cinema dedicated to the production of motion pictures in the Telugu language"
+        },
+        {
+          "field": "a",
+          "claim": "Telugu cinema is based in Film Nagar, Hyderabad",
+          "url": "https://en.wikipedia.org/wiki/Telugu_cinema",
+          "rev": 1388484383,
+          "quote": "Based in Film Nagar, Hyderabad"
+        },
+        {
+          "field": "hint",
+          "claim": "Ramoji Film City is on the outskirts of Hyderabad",
+          "url": "https://en.wikipedia.org/wiki/Ramoji_Film_City",
+          "rev": 1387745554,
+          "quote": "Ramoji Film City, located in Abdullapurmet on the outskirts of Hyderabad"
+        },
+        {
+          "field": "note",
+          "claim": "The industry is centred on Film Nagar",
+          "url": "https://en.wikipedia.org/wiki/Telugu_cinema",
+          "rev": 1388484383,
+          "quote": "Based in Film Nagar, Hyderabad"
+        },
+        {
+          "field": "note",
+          "claim": "The industry was first based in Madras before shifting to Hyderabad",
+          "url": "https://en.wikipedia.org/wiki/Telugu_cinema",
+          "rev": 1388484383,
+          "quote": "The industry, initially based in Madras, Tamil Nadu, began shifting to Hyderabad"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "43b489a390141378"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "tel-0010",
+      "cat": "telugu-cinema",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which actor played the title role in S. S. Rajamouli's Baahubali films?",
+      "a": "Prabhas",
+      "alt": [],
+      "options": [],
+      "hint": "He starred in the horror comedy The RajaSaab, directed by Maruthi.",
+      "note": "He played a dual role: Amarendra Baahubali and Mahendra Baahubali.",
+      "subjects": [
+        "person:prabhas",
+        "film:baahubali-the-beginning"
+      ],
+      "angle": "lead actor (title role)",
+      "industry": "te",
+      "time": {
+        "kind": "stable",
+        "why": "Casting of released films does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "S. S. Rajamouli directed Baahubali: The Beginning, in which Prabhas played Baahubali",
+          "url": "https://en.wikipedia.org/wiki/Prabhas",
+          "rev": 1388684292,
+          "quote": "In 2015, Prabhas played a dual role as Shivudu/Mahendra Baahubali and Amarendra Baahubali in S.S. Rajamouli's epic action drama Baahubali: The Beginning (2015)."
+        },
+        {
+          "field": "a",
+          "claim": "Prabhas played the title role in the first film and its sequel",
+          "url": "https://en.wikipedia.org/wiki/Prabhas",
+          "rev": 1388684292,
+          "quote": "Prabhas reprised his role in its sequel, Baahubali 2: The Conclusion (2017)"
+        },
+        {
+          "field": "hint",
+          "claim": "Prabhas starred in the horror comedy The RajaSaab, directed by Maruthi",
+          "url": "https://en.wikipedia.org/wiki/Prabhas",
+          "rev": 1388684292,
+          "quote": "In January 2026, Prabhas starred in the horror-comedy fantasy film The RajaSaab, directed by Maruthi."
+        },
+        {
+          "field": "note",
+          "claim": "He played a dual role as Amarendra and Mahendra Baahubali",
+          "url": "https://en.wikipedia.org/wiki/Prabhas",
+          "rev": 1388684292,
+          "quote": "In 2015, Prabhas played a dual role as Shivudu/Mahendra Baahubali and Amarendra Baahubali in S.S. Rajamouli's epic action drama Baahubali: The Beginning (2015)."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "99c435607850a4e3"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "tel-0011",
+      "cat": "telugu-cinema",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which 2017 Telugu film starring Vijay Deverakonda was remade in Hindi as Kabir Singh?",
+      "a": "Arjun Reddy",
+      "alt": [],
+      "options": [],
+      "hint": "Its director later made the Hindi film Animal.",
+      "note": "Sandeep Reddy Vanga directed both versions; Shahid Kapoor played the lead in Kabir Singh.",
+      "subjects": [
+        "film:arjun-reddy-2017",
+        "film:kabir-singh"
+      ],
+      "angle": "Hindi remake",
+      "industry": "te",
+      "time": {
+        "kind": "stable",
+        "why": "Release year and remake history do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Arjun Reddy is a 2017 Telugu film directed by Sandeep Reddy Vanga",
+          "url": "https://en.wikipedia.org/wiki/Arjun_Reddy",
+          "rev": 1389241658,
+          "quote": "Arjun Reddy is a 2017 Indian Telugu-language romantic drama film written and directed by Sandeep Reddy Vanga"
+        },
+        {
+          "field": "q",
+          "claim": "Arjun Reddy released in 2017",
+          "url": "https://en.wikipedia.org/wiki/Arjun_Reddy",
+          "rev": 1389241658,
+          "quote": "Arjun Reddy was released worldwide on 25 August 2017"
+        },
+        {
+          "field": "q",
+          "claim": "Arjun Reddy was a 2017 release",
+          "url": "https://www.hindustantimes.com/movie-reviews/arjun-reddy-movie-review-intense-raw-and-unbelievably-honest-5-stars/story-kSroTBJoqiGlTBavkdlVeK.html",
+          "quote": "it’s Arjun Reddy in 2017, and these films assure there is light at the end of the tunnel"
+        },
+        {
+          "field": "q",
+          "claim": "Vijay Deverakonda stars in Arjun Reddy",
+          "url": "https://en.wikipedia.org/wiki/Arjun_Reddy",
+          "rev": 1389241658,
+          "quote": "The film stars Vijay Deverakonda and Shalini Pandey"
+        },
+        {
+          "field": "a",
+          "claim": "Arjun Reddy was remade in Hindi as Kabir Singh",
+          "url": "https://en.wikipedia.org/wiki/Arjun_Reddy",
+          "rev": 1389241658,
+          "quote": "Arjun Reddy was remade in Hindi by Vanga himself as Kabir Singh"
+        },
+        {
+          "field": "a",
+          "claim": "Kabir Singh is a remake of the Telugu film Arjun Reddy (2017)",
+          "url": "https://en.wikipedia.org/wiki/Kabir_Singh",
+          "rev": 1389189755,
+          "quote": "A remake of Vanga's own Telugu film Arjun Reddy (2017), it stars Shahid Kapoor as the titular protagonist"
+        },
+        {
+          "field": "hint",
+          "claim": "Sandeep Reddy Vanga directed the 2023 Hindi film Animal",
+          "url": "https://en.wikipedia.org/wiki/Animal_(2023_Indian_film)",
+          "rev": 1389605411,
+          "quote": "Animal is a 2023 Indian Hindi-language action drama film co-written, directed and edited by Sandeep Reddy Vanga"
+        },
+        {
+          "field": "note",
+          "claim": "Vanga directed the Hindi remake himself",
+          "url": "https://en.wikipedia.org/wiki/Arjun_Reddy",
+          "rev": 1389241658,
+          "quote": "Arjun Reddy was remade in Hindi by Vanga himself as Kabir Singh"
+        },
+        {
+          "field": "note",
+          "claim": "Shahid Kapoor plays the lead in Kabir Singh",
+          "url": "https://en.wikipedia.org/wiki/Kabir_Singh",
+          "rev": 1389189755,
+          "quote": "A remake of Vanga's own Telugu film Arjun Reddy (2017), it stars Shahid Kapoor as the titular protagonist"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a9db044be50d62d3"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "tel-0012",
+      "cat": "telugu-cinema",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which Hindi film star made his Telugu debut as the crime lord Omi Bhau in They Call Him OG?",
+      "a": "Emraan Hashmi",
+      "alt": [
+        "Imran Hashmi"
+      ],
+      "options": [],
+      "hint": "His Hindi films include Jannat and Aashiq Banaya Aapne.",
+      "note": "Sujeeth wrote and directed the crime drama, released in September 2025.",
+      "subjects": [
+        "person:emraan-hashmi",
+        "film:they-call-him-og"
+      ],
+      "angle": "Telugu debut as villain",
+      "industry": "te",
+      "time": {
+        "kind": "stable",
+        "why": "A past debut and release date do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Omi Bhau is a powerful crime lord in They Call Him OG",
+          "url": "https://en.wikipedia.org/wiki/They_Call_Him_OG",
+          "rev": 1388886809,
+          "quote": "a retired gangster who returns to Bombay in 1993 after a decade to face a powerful crime lord Omi Bhau"
+        },
+        {
+          "field": "q",
+          "claim": "They Call Him OG is a Telugu film written and directed by Sujeeth",
+          "url": "https://en.wikipedia.org/wiki/They_Call_Him_OG",
+          "rev": 1388886809,
+          "quote": "is a 2025 Indian Telugu-language crime action drama film written and directed by Sujeeth"
+        },
+        {
+          "field": "a",
+          "claim": "Emraan Hashmi played the antagonist, his Telugu debut",
+          "url": "https://en.wikipedia.org/wiki/They_Call_Him_OG",
+          "rev": 1388886809,
+          "quote": "Emraan Hashmi was cast as the antagonist, marking his debut in Telugu cinema."
+        },
+        {
+          "field": "a",
+          "claim": "OG was Emraan Hashmi's south cinema debut",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/emraan-hashmi-to-make-south-cinema-debut-with-pawan-kalyan-starrer-og/articleshow/101027952.cms",
+          "quote": "Actor Emraan Hashmi is set to make his south cinema debut with \"OG\""
+        },
+        {
+          "field": "a",
+          "claim": "Emraan Hashmi plays Omi",
+          "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movie-reviews/they-call-him-og/movie-review/124119218.cms",
+          "quote": "Emraan Hashmi makes a strong impact as the menacing Omi, though his character could have used more depth."
+        },
+        {
+          "field": "hint",
+          "claim": "Emraan Hashmi starred in the Hindi films Jannat and Aashiq Banaya Aapne",
+          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/emraan-hashmi-to-make-south-cinema-debut-with-pawan-kalyan-starrer-og/articleshow/101027952.cms",
+          "quote": "The Telugu movie will see Hashmi, star of Hindi films such as \"Murder\", \" Jannat \", and \" Aashiq Banaya Aapne \", play the antagonist opposite Kalyan."
+        },
+        {
+          "field": "note",
+          "claim": "Sujeeth wrote and directed the crime drama",
+          "url": "https://en.wikipedia.org/wiki/They_Call_Him_OG",
+          "rev": 1388886809,
+          "quote": "is a 2025 Indian Telugu-language crime action drama film written and directed by Sujeeth"
+        },
+        {
+          "field": "note",
+          "claim": "The film released in September 2025",
+          "url": "https://en.wikipedia.org/wiki/They_Call_Him_OG",
+          "rev": 1388886809,
+          "quote": "They Call Him OG was released worldwide in theatres on 25 September 2025"
+        },
+        {
+          "field": "note",
+          "claim": "The film released on 25 September 2025",
+          "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movie-reviews/they-call-him-og/movie-review/124119218.cms",
+          "quote": "Released: 25 Sep, 2025"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "8317cd3f9517213d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "tel-0013",
+      "cat": "telugu-cinema",
+      "tier": 3,
+      "format": "plot",
+      "q": "In this 2019 Telugu film, a talented but failed cricketer returns to the game in his mid-thirties, hoping to play for India and to grant his son's wish for a national team shirt.",
+      "a": "Jersey",
+      "alt": [],
+      "options": [],
+      "hint": "Nani plays the cricketer.",
+      "note": "Director Gowtam Tinnanuri later remade it in Hindi under the same title.",
+      "subjects": [
+        "film:jersey-2019"
+      ],
+      "angle": "plot",
+      "industry": "te",
+      "time": {
+        "kind": "stable",
+        "why": "Plot and release year of a released film do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Jersey is a 2019 Telugu film",
+          "url": "https://en.wikipedia.org/wiki/Jersey_(2019_film)",
+          "rev": 1387698886,
+          "quote": "Jersey is a 2019 Indian Telugu-language sports drama film written and directed by Gowtam Tinnanuri"
+        },
+        {
+          "field": "q",
+          "claim": "Jersey released in India on 19 April 2019",
+          "url": "https://en.wikipedia.org/wiki/Jersey_(2019_film)",
+          "rev": 1387698886,
+          "quote": "Jersey was released worldwide on 19 April 2019"
+        },
+        {
+          "field": "q",
+          "claim": "The Hindu's review of Jersey was published on 19 April 2019, its release day",
+          "url": "https://www.thehindu.com/entertainment/movies/jersey-review-this-nani-and-shraddha-srinath-starrer-directed-by-gowtam-tinnanuri-is-an-endearing-sports-drama/article26887442.ece",
+          "quote": "Published - April 19, 2019 03:37 pm IST"
+        },
+        {
+          "field": "q",
+          "claim": "A talented but failed cricketer returns to cricket in his mid-30s",
+          "url": "https://en.wikipedia.org/wiki/Jersey_(2019_film)",
+          "rev": 1387698886,
+          "quote": "The storyline follows Arjun (Nani), a talented but failed cricketer who decides to return to cricket in his mid-30s"
+        },
+        {
+          "field": "q",
+          "claim": "He wants to play for India and fulfil his son's wish for a national team jersey",
+          "url": "https://en.wikipedia.org/wiki/Jersey_(2019_film)",
+          "rev": 1387698886,
+          "quote": "driven by the desire to represent the Indian cricket team, and fulfill his son's wish for a national team jersey as a gift"
+        },
+        {
+          "field": "a",
+          "claim": "The film is Jersey",
+          "url": "https://en.wikipedia.org/wiki/Jersey_(2019_film)",
+          "rev": 1387698886,
+          "quote": "Jersey is a 2019 Indian Telugu-language sports drama film written and directed by Gowtam Tinnanuri"
+        },
+        {
+          "field": "hint",
+          "claim": "Nani plays the cricketer",
+          "url": "https://en.wikipedia.org/wiki/Jersey_(2019_film)",
+          "rev": 1387698886,
+          "quote": "The storyline follows Arjun (Nani), a talented but failed cricketer who decides to return to cricket in his mid-30s"
+        },
+        {
+          "field": "note",
+          "claim": "Gowtam Tinnanuri directed the film",
+          "url": "https://en.wikipedia.org/wiki/Jersey_(2019_film)",
+          "rev": 1387698886,
+          "quote": "Jersey is a 2019 Indian Telugu-language sports drama film written and directed by Gowtam Tinnanuri"
+        },
+        {
+          "field": "note",
+          "claim": "Tinnanuri directed the Hindi remake with the same title",
+          "url": "https://en.wikipedia.org/wiki/Jersey_(2019_film)",
+          "rev": 1387698886,
+          "quote": "In 2022, Tinnanuri also helmed the Hindi remake of the film, sharing the same title."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "37ee3fa37d57f824"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "tel-0014",
+      "cat": "telugu-cinema",
+      "tier": 4,
+      "format": "qa",
+      "q": "Ram Gopal Varma made his debut as a director with which 1989 Telugu film starring Nagarjuna?",
+      "a": "Shiva",
+      "alt": [
+        "Siva"
+      ],
+      "options": [],
+      "hint": "Varma later remade it in Hindi under the same title.",
+      "note": "Its cycle-chain fight became so popular that people told Varma they had broken a cycle chain after seeing it.",
+      "subjects": [
+        "film:shiva-1989",
+        "person:ram-gopal-varma"
+      ],
+      "angle": "director's debut film",
+      "industry": "te",
+      "time": {
+        "kind": "stable",
+        "why": "A past debut and release year do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Shiva is a 1989 Telugu film, Ram Gopal Varma's directorial debut",
+          "url": "https://en.wikipedia.org/wiki/Shiva_(1989_Telugu_film)",
+          "rev": 1389124825,
+          "quote": "Shiva (also spelt Siva) is a 1989 Indian Telugu-language crime action film directed by Ram Gopal Varma in his directoral debut"
+        },
+        {
+          "field": "a",
+          "claim": "Shiva was Ram Gopal Varma's debut film",
+          "url": "https://www.dnaindia.com/entertainment/report-ram-gopal-varma-to-direct-sequel-of-his-debut-film-shiva-2124601",
+          "quote": "Ram Gopal Varma to direct sequel of his debut film ‘Shiva’"
+        },
+        {
+          "field": "q",
+          "claim": "Shiva released in 1989",
+          "url": "https://www.thehindu.com/news/national/telangana/shiva-remastered-digitally/article6478894.ece",
+          "quote": "It is now 25 years since the earliest of Ram Gopal Varma’s hit films, Shiva was released in the year 1989."
+        },
+        {
+          "field": "q",
+          "claim": "Nagarjuna starred in Shiva",
+          "url": "https://www.thehindu.com/news/national/telangana/shiva-remastered-digitally/article6478894.ece",
+          "quote": "its star Akkineni Nagarjuna said a digitally restored and re-mastered version was ready to be screened"
+        },
+        {
+          "field": "hint",
+          "claim": "Varma remade it in Hindi under the same title",
+          "url": "https://en.wikipedia.org/wiki/Shiva_(1989_Telugu_film)",
+          "rev": 1389124825,
+          "quote": "Shiva was remade by Varma in Hindi under the same title in 1990"
+        },
+        {
+          "field": "note",
+          "claim": "The cycle-chain scene was so popular that people told Varma they broke a cycle chain after seeing it",
+          "url": "https://en.wikipedia.org/wiki/Shiva_(1989_Telugu_film)",
+          "rev": 1389124825,
+          "quote": "The cycle-chain scene became popular, with people telling Varma that they broke a cycle chain after seeing Shiva"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "6943abeea92ddb34"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "tel-0015",
+      "cat": "telugu-cinema",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which 1957 Telugu classic, adapted from the folk tale Sasirekha Parinayam, features the song 'Vivaha Bhojanambu', with Ghatotkacha gobbling laddoos?",
+      "a": "Mayabazar",
+      "alt": [
+        "Maya Bazar",
+        "Mayabazaar"
+      ],
+      "options": [],
+      "hint": "S. V. Ranga Rao plays Ghatotkacha in it.",
+      "note": "It was shot simultaneously in Telugu and Tamil, and the song's laddoo-gobbling shots took four days to film.",
+      "subjects": [
+        "film:mayabazar-1957",
+        "song:vivaha-bhojanambu"
+      ],
+      "angle": "classic film identified by its song",
+      "industry": "te",
+      "time": {
+        "kind": "stable",
+        "why": "Facts about a 1957 film do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Mayabazar's Telugu version released in 1957",
+          "url": "https://en.wikipedia.org/wiki/Mayabazar",
+          "rev": 1388031111,
+          "quote": "Mayabazar's Telugu version was released on 27 March 1957"
+        },
+        {
+          "field": "q",
+          "claim": "Mayabazar is a 1957 film",
+          "url": "https://www.thehindu.com/features/friday-review/mayabazar-1957/article7159111.ece",
+          "quote": "Mayabazar (1957) Starring N.T. Ramarao, A. Nageswara Rao, S.V. Rangarao"
+        },
+        {
+          "field": "q",
+          "claim": "The story adapts the folk tale Sasirekha Parinayam",
+          "url": "https://en.wikipedia.org/wiki/Mayabazar",
+          "rev": 1388031111,
+          "quote": "The story is an adaptation of the folk tale Sasirekha Parinayam, which is based on the characters of the Sanskrit epic Mahabharata."
+        },
+        {
+          "field": "q",
+          "claim": "The song Vivaha Bhojanambu shows Ghatotkacha gobbling laddoos",
+          "url": "https://en.wikipedia.org/wiki/Mayabazar",
+          "rev": 1388031111,
+          "quote": "The desired effect in the \"laddoo gobbling\" shots of Ghatotkacha in the song \"Vivaha Bhojanambu\" took four days to film."
+        },
+        {
+          "field": "a",
+          "claim": "The film is Mayabazar",
+          "url": "https://en.wikipedia.org/wiki/Mayabazar",
+          "rev": 1388031111,
+          "quote": "Mayabazar's Telugu version was released on 27 March 1957"
+        },
+        {
+          "field": "hint",
+          "claim": "S. V. Ranga Rao plays Ghatotkacha",
+          "url": "https://en.wikipedia.org/wiki/Mayabazar",
+          "rev": 1388031111,
+          "quote": "It revolves around the roles of Krishna (N. T. Rama Rao) and Ghatotkacha (S. V. Ranga Rao)"
+        },
+        {
+          "field": "note",
+          "claim": "It was shot simultaneously in Telugu and Tamil",
+          "url": "https://en.wikipedia.org/wiki/Mayabazar",
+          "rev": 1388031111,
+          "quote": "it was shot simultaneously in Telugu and Tamil, with a few differences in the cast"
+        },
+        {
+          "field": "note",
+          "claim": "The laddoo-gobbling shots took four days to film",
+          "url": "https://en.wikipedia.org/wiki/Mayabazar",
+          "rev": 1388031111,
+          "quote": "The desired effect in the \"laddoo gobbling\" shots of Ghatotkacha in the song \"Vivaha Bhojanambu\" took four days to film."
+        },
+        {
+          "field": "note",
+          "claim": "The laddoo-gobbling shots in Vivahabhojanambu took four days of shooting",
+          "url": "https://www.thehindu.com/features/friday-review/mayabazar-1957/article7159111.ece",
+          "quote": "It took four days of shoot, to get the right effect for the laddoo gobbling shots of Ghatotkacha in the song sequence, Vivahabhojanambu"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "c521edf220f5da73"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "tel-0016",
+      "cat": "telugu-cinema",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which director wrote and directed both Sankranthiki Vasthunam and Mana Shankara Vara Prasad Garu?",
+      "a": "Anil Ravipudi",
+      "alt": [
+        "Ravipudi"
+      ],
+      "options": [],
+      "hint": "He also directed the comedy F2: Fun and Frustration.",
+      "note": "Venkatesh appears in both films; the first title means 'We are coming for Sankranthi'.",
+      "subjects": [
+        "person:anil-ravipudi",
+        "film:sankranthiki-vasthunam",
+        "film:mana-shankara-vara-prasad-garu"
+      ],
+      "angle": "director",
+      "industry": "te",
+      "time": {
+        "kind": "stable",
+        "why": "Credits of released films do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Anil Ravipudi wrote and directed Sankranthiki Vasthunam",
+          "url": "https://en.wikipedia.org/wiki/Sankranthiki_Vasthunam",
+          "rev": 1388108752,
+          "quote": "is a 2025 Indian Telugu-language action comedy film written and directed by Anil Ravipudi"
+        },
+        {
+          "field": "a",
+          "claim": "Anil Ravipudi wrote and directed Mana Shankara Vara Prasad Garu",
+          "url": "https://en.wikipedia.org/wiki/Mana_Shankara_Vara_Prasad_Garu",
+          "rev": 1388107782,
+          "quote": "is a 2026 Indian Telugu-language action comedy film written and directed by Anil Ravipudi"
+        },
+        {
+          "field": "hint",
+          "claim": "Anil Ravipudi directed the comedy F2: Fun and Frustration",
+          "url": "https://en.wikipedia.org/wiki/Anil_Ravipudi",
+          "rev": 1387975698,
+          "quote": "He then directed two action comedies Supreme (2016) and Raja The Great (2017) and then the comedy F2: Fun and Frustration (2019)."
+        },
+        {
+          "field": "note",
+          "claim": "Venkatesh stars in Sankranthiki Vasthunam",
+          "url": "https://en.wikipedia.org/wiki/Sankranthiki_Vasthunam",
+          "rev": 1388108752,
+          "quote": "It stars Venkatesh, Aishwarya Rajesh, and Meenakshi Chaudhary."
+        },
+        {
+          "field": "note",
+          "claim": "Venkatesh appears in Mana Shankara Vara Prasad Garu",
+          "url": "https://en.wikipedia.org/wiki/Mana_Shankara_Vara_Prasad_Garu",
+          "rev": 1388107782,
+          "quote": "It stars Chiranjeevi in the titular role, alongside Venkatesh, Nayanthara and Catherine Tresa."
+        },
+        {
+          "field": "note",
+          "claim": "Sankranthiki Vasthunam translates as 'We are coming for Sankranthi'",
+          "url": "https://en.wikipedia.org/wiki/Sankranthiki_Vasthunam",
+          "rev": 1388108752,
+          "quote": "Sankranthiki Vasthunam (transl. We are coming for Sankranthi)"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "1b2f6a1ff0a7474d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "tel-0017",
+      "cat": "telugu-cinema",
+      "tier": 2,
+      "format": "qa",
+      "q": "The RRR song 'Naatu Naatu' won Best Original Song at the 2023 Oscars. Who composed it?",
+      "a": "M. M. Keeravani",
+      "alt": [
+        "Keeravani",
+        "MM Keeravani",
+        "M. M. Kreem",
+        "Maragathamani",
+        "Marakathamani"
+      ],
+      "options": [],
+      "hint": "He is a frequent collaborator of directors S. S. Rajamouli and Mahesh Bhatt.",
+      "note": "Chandrabose wrote the lyrics, and the song also won a Golden Globe.",
+      "subjects": [
+        "person:m-m-keeravani",
+        "song:naatu-naatu",
+        "film:rrr"
+      ],
+      "angle": "composer of an Oscar-winning song",
+      "industry": "te",
+      "time": {
+        "kind": "stable",
+        "why": "A past award win does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Naatu Naatu from RRR won the Oscar for Best Original Song",
+          "url": "https://en.wikipedia.org/wiki/M._M._Keeravani",
+          "rev": 1387447403,
+          "quote": "Keeravani won the Oscar for Best Original Song and the Golden Globe Award for Best Original Song for \"Naatu Naatu\" for the 2022 Indian film RRR."
+        },
+        {
+          "field": "q",
+          "claim": "Naatu Naatu won the Best Original Song Oscar at the 95th Academy Awards",
+          "url": "https://indianexpress.com/article/entertainment/telugu/rrr-oscars-2023-naatu-naatu-wins-best-original-song-ss-rajamouli-8487068/",
+          "quote": "RRR song “Naatu Naatu” has won the Oscar for Best Original Song at the 95th Academy Awards."
+        },
+        {
+          "field": "q",
+          "claim": "The win came at the 2023 Oscars",
+          "url": "https://indianexpress.com/article/entertainment/telugu/rrr-oscars-2023-naatu-naatu-wins-best-original-song-ss-rajamouli-8487068/",
+          "quote": "Oscars 2023: RRR’s ‘Naatu Naatu’ wins Best Original Song at the 95th Academy Awards"
+        },
+        {
+          "field": "q",
+          "claim": "The 95th Academy Awards took place in March 2023",
+          "url": "https://en.wikipedia.org/wiki/95th_Academy_Awards",
+          "rev": 1388136783,
+          "quote": "The 95th Academy Awards ceremony, presented by the Academy of Motion Picture Arts and Sciences (AMPAS), took place on March 12, 2023"
+        },
+        {
+          "field": "a",
+          "claim": "M. M. Keeravani composed Naatu Naatu",
+          "url": "https://indianexpress.com/article/entertainment/telugu/rrr-oscars-2023-naatu-naatu-wins-best-original-song-ss-rajamouli-8487068/",
+          "quote": "Composed by MM Keeravani, with lyrics by Chandrabose and vocals by Rahul Sipligunj and Kaala Bhairava"
+        },
+        {
+          "field": "a",
+          "claim": "Naatu Naatu was composed by M. M. Keeravani",
+          "url": "https://en.wikipedia.org/wiki/Naatu_Naatu",
+          "rev": 1389901395,
+          "quote": "is a 2021 Indian Telugu-language song composed by M. M. Keeravani, with lyrics by Chandrabose"
+        },
+        {
+          "field": "a",
+          "claim": "Wikipedia's infobox lists Maragathamani and M. M. Kreem as other names Keeravani is known by",
+          "url": "https://en.wikipedia.org/wiki/M._M._Keeravani",
+          "rev": 1387447403,
+          "quote": "Also known as Maragathamani M. M. Kreem"
+        },
+        {
+          "field": "a",
+          "claim": "Keeravani was credited as Maragathamani in his Tamil films",
+          "url": "https://en.wikipedia.org/wiki/Chandramukhi_2",
+          "rev": 1388119675,
+          "quote": "Keeravani used his original name in title credits after Vasu insisted him to do so though he was credited as Maragathamani in his previous Tamil ventures."
+        },
+        {
+          "field": "a",
+          "claim": "M. M. Keeravani composed film music under the pseudonym Maragathamani",
+          "url": "https://en.wikipedia.org/wiki/Nee_Pathi_Naan_Pathi",
+          "rev": 1372692969,
+          "quote": "The music was composed by M. M. Keeravani under the pseudonym Maragathamani."
+        },
+        {
+          "field": "a",
+          "claim": "Keeravani's full name includes Marakathamani",
+          "url": "https://en.wikipedia.org/wiki/M._M._Keeravani",
+          "rev": 1387447403,
+          "quote": "Koduri Marakathamani Keeravani (born 4 July 1961), professionally known as M. M. Keeravani"
+        },
+        {
+          "field": "hint",
+          "claim": "Keeravani frequently collaborates with S. S. Rajamouli and Mahesh Bhatt",
+          "url": "https://en.wikipedia.org/wiki/M._M._Keeravani",
+          "rev": 1387447403,
+          "quote": "He is also known for his frequent collaborations with filmmakers K. Raghavendra Rao, Mahesh Bhatt, and S. S. Rajamouli"
+        },
+        {
+          "field": "note",
+          "claim": "Chandrabose wrote the lyrics",
+          "url": "https://en.wikipedia.org/wiki/Naatu_Naatu",
+          "rev": 1389901395,
+          "quote": "is a 2021 Indian Telugu-language song composed by M. M. Keeravani, with lyrics by Chandrabose"
+        },
+        {
+          "field": "note",
+          "claim": "The song also won the Golden Globe for Best Original Song",
+          "url": "https://en.wikipedia.org/wiki/M._M._Keeravani",
+          "rev": 1387447403,
+          "quote": "Keeravani won the Oscar for Best Original Song and the Golden Globe Award for Best Original Song for \"Naatu Naatu\" for the 2022 Indian film RRR."
+        },
+        {
+          "field": "note",
+          "claim": "Naatu Naatu won the same category at the Golden Globes",
+          "url": "https://indianexpress.com/article/entertainment/telugu/rrr-oscars-2023-naatu-naatu-wins-best-original-song-ss-rajamouli-8487068/",
+          "quote": "Earlier this year, Naatu Naatu won in the same category at the Golden Globes."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "b1ef978499c22349"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
     }
   ]
 }

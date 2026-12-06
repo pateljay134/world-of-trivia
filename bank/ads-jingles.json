@@ -1,0 +1,731 @@
+{
+  "category": "ads-jingles",
+  "next": 8,
+  "questions": [
+    {
+      "id": "ads-0001",
+      "cat": "ads-jingles",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which dairy brand's 'Utterly Butterly' campaign gave India a polka-dotted girl mascot in the 1960s?",
+      "a": "Amul",
+      "alt": [
+        "Amul butter"
+      ],
+      "options": [],
+      "hint": "Her ads are known for witty jokes about the news.",
+      "note": "Adman Sylvester da Cunha created her with art director Eustace Fernandes after his agency won the Amul butter account.",
+      "subjects": [
+        "wd:Q2721482",
+        "wd:Q4748929"
+      ],
+      "angle": "brand from mascot and tagline",
+      "time": {
+        "kind": "stable",
+        "why": "When a mascot was created cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Amul girl campaign was created in 1966.",
+          "url": "https://en.wikipedia.org/wiki/Sylvester_da_Cunha",
+          "rev": 1389188938,
+          "quote": "The campaign was created in 1966, by which time da Cunha was ASP's managing director"
+        },
+        {
+          "field": "q",
+          "claim": "BBC: the Amul Girl campaign was designed in 1966, for Amul butter.",
+          "url": "https://www.bbc.com/news/world-asia-india-65981967",
+          "quote": "The ad guru is reported to have designed the \"Amul Girl\" ad campaign in 1966, after his advertising agency was given the account of Amul butter."
+        },
+        {
+          "field": "q",
+          "claim": "It was the 1966 'utterly butterly' campaign.",
+          "url": "https://www.hindustantimes.com/india-news/sylvester-dacunha-the-man-behind-iconic-amul-girl-campaign-dies-101687357319132.html",
+          "quote": "who designed the iconic 1966 Amul Girl 'utterly butterly' campaign"
+        },
+        {
+          "field": "q",
+          "claim": "The mascot is a girl in a polka-dotted dress.",
+          "url": "https://www.bbc.com/news/world-asia-india-65981967",
+          "quote": "The mascot - a mischievous girl with blue hair and a polka-dotted dress - first appeared on a few billboards in Mumbai"
+        },
+        {
+          "field": "q",
+          "claim": "The girl wears a polka-dotted frock.",
+          "url": "https://en.wikipedia.org/wiki/Amul_girl",
+          "rev": 1382681301,
+          "quote": "a young Indian girl dressed in a polka-dotted frock with blue hair"
+        },
+        {
+          "field": "a",
+          "claim": "The Amul girl is the mascot of the dairy brand Amul.",
+          "url": "https://en.wikipedia.org/wiki/Amul_girl",
+          "rev": 1382681301,
+          "quote": "is an advertising mascot used by the Indian dairy brand Amul"
+        },
+        {
+          "field": "hint",
+          "claim": "The Amul girl ads act as social commentary.",
+          "url": "https://www.bbc.com/news/world-asia-india-65981967",
+          "quote": "Over the years, the Amul girl has also played the role of a social commentator."
+        },
+        {
+          "field": "hint",
+          "claim": "The ads are known for their humour.",
+          "url": "https://en.wikipedia.org/wiki/Amul_girl",
+          "rev": 1382681301,
+          "quote": "The Amul girl advertising has often been described as one of the best Indian advertising concepts because of its humour."
+        },
+        {
+          "field": "note",
+          "claim": "Da Cunha created the ads with art director Eustace Fernandes.",
+          "url": "https://en.wikipedia.org/wiki/Sylvester_da_Cunha",
+          "rev": 1389188938,
+          "quote": "Da Cunha teamed up with illustrator and art director Eustace Fernandes to create the ads."
+        },
+        {
+          "field": "note",
+          "claim": "His agency had been given the Amul butter account.",
+          "url": "https://www.bbc.com/news/world-asia-india-65981967",
+          "quote": "The ad guru is reported to have designed the \"Amul Girl\" ad campaign in 1966, after his advertising agency was given the account of Amul butter."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "d1e24b42fc782764"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "ads-0002",
+      "cat": "ads-jingles",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which detergent's 1980s TV ads showed a girl in a white frock twirling to the jingle 'Washing powder ...'?",
+      "a": "Nirma",
+      "alt": [
+        "Nirma washing powder"
+      ],
+      "options": [],
+      "hint": "Its founder once sold packets from his bicycle on his way to the office.",
+      "note": "Founder Karsanbhai Patel named it after his daughter Nirupama. By 1985 it was among India's most popular detergents.",
+      "subjects": [
+        "wd:Q12435810",
+        "wd:Q2727190"
+      ],
+      "angle": "brand from jingle",
+      "time": {
+        "kind": "stable",
+        "why": "A 1980s ad campaign is a fixed historical fact."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The ad showed a girl in a white dress twirling to a catchy jingle.",
+          "url": "https://www.business-standard.com/article/management/40-years-ago-and-now-nirma-girl-endears-but-brand-s-seen-better-days-114110501447_1.html",
+          "quote": "A little girl in a frilly white dress twirls her way into a pack of detergent, to the tune of a catchy jingle."
+        },
+        {
+          "field": "q",
+          "claim": "The Nirma girl ads were TV ads of the 1980s.",
+          "url": "https://www.business-standard.com/article/management/40-years-ago-and-now-nirma-girl-endears-but-brand-s-seen-better-days-114110501447_1.html",
+          "quote": "the Nirma girl remains one of the most enduring images from the television ads of the eighties"
+        },
+        {
+          "field": "q",
+          "claim": "By 1985 Nirma was a top detergent, helped by the 'Washing Powder Nirma' TV ad.",
+          "url": "https://en.wikipedia.org/wiki/Nirma",
+          "rev": 1388041868,
+          "quote": "By 1985, Nirma washing powder had become one of the most popular household detergents in many parts of the country"
+        },
+        {
+          "field": "q",
+          "claim": "The TV ad was the 'Washing Powder Nirma' advertisement.",
+          "url": "https://en.wikipedia.org/wiki/Nirma",
+          "rev": 1388041868,
+          "quote": "which was aided in part by the popular \"Washing Powder Nirma\" television advertisement"
+        },
+        {
+          "field": "a",
+          "claim": "The brand is Nirma.",
+          "url": "https://en.wikipedia.org/wiki/Nirma",
+          "rev": 1388041868,
+          "quote": "which was aided in part by the popular \"Washing Powder Nirma\" television advertisement"
+        },
+        {
+          "field": "hint",
+          "claim": "The founder sold packets on his bicycle on the way to the office.",
+          "url": "https://en.wikipedia.org/wiki/Nirma",
+          "rev": 1388041868,
+          "quote": "He was able to sell about 15-20 packets a day on his way to the office on bicycle, some 15 km away."
+        },
+        {
+          "field": "note",
+          "claim": "Nirma was founded by Karsanbhai Patel.",
+          "url": "https://en.wikipedia.org/wiki/Nirma",
+          "rev": 1388041868,
+          "quote": "founded in 1969 by Karsanbhai Patel"
+        },
+        {
+          "field": "note",
+          "claim": "Patel named it after his daughter Nirupama.",
+          "url": "https://en.wikipedia.org/wiki/Nirma",
+          "rev": 1388041868,
+          "quote": "Patel named the powder Nirma, after his daughter Nirupama."
+        },
+        {
+          "field": "note",
+          "claim": "By 1985 Nirma was one of the most popular detergents.",
+          "url": "https://en.wikipedia.org/wiki/Nirma",
+          "rev": 1388041868,
+          "quote": "By 1985, Nirma washing powder had become one of the most popular household detergents in many parts of the country"
+        },
+        {
+          "field": "note",
+          "claim": "By 1985 Nirma had reached the top of the detergent chart.",
+          "url": "https://www.business-standard.com/article/management/40-years-ago-and-now-nirma-girl-endears-but-brand-s-seen-better-days-114110501447_1.html",
+          "quote": "By 1985, Nirma had twirled its way to the top of the detergent chart, usurping Surf, according to reports."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "2d9aaccf53f90b1c"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "ads-0003",
+      "cat": "ads-jingles",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which soap's 1970s ads showed a girl frolicking under a waterfall?",
+      "a": "Liril",
+      "alt": [],
+      "options": [],
+      "hint": "It was marketed as a lime soap.",
+      "note": "Karen Lunel was the original Liril girl; Preity Zinta and Deepika Padukone later played the part.",
+      "subjects": [
+        "wd:Q6557648"
+      ],
+      "angle": "brand from ad",
+      "time": {
+        "kind": "stable",
+        "why": "A 1970s ad campaign is a fixed historical fact."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Liril Girl was conceived in 1974.",
+          "url": "https://www.business-standard.com/article/management/40-years-ago-and-now-liril-girl-showed-how-to-target-a-state-of-mind-114101501095_1.html",
+          "quote": "The Liril Girl, conceived in 1974 by ad agency Lintas (now Lowe Lintas & Partners), and discontinued in 2009, is quite simply an audio-visual treat."
+        },
+        {
+          "field": "q",
+          "claim": "The original Liril ads date from 1975.",
+          "url": "https://en.wikipedia.org/wiki/Liril",
+          "rev": 1252570271,
+          "quote": "The original ads, featuring Karen Lunel , from 1975 and 1986 are now popular on the internet."
+        },
+        {
+          "field": "q",
+          "claim": "The ads showed a girl having fun under a waterfall.",
+          "url": "https://www.business-standard.com/article/management/40-years-ago-and-now-liril-girl-showed-how-to-target-a-state-of-mind-114101501095_1.html",
+          "quote": "A girl having fun under a waterfall with a Liril soap for company hardly changed during the campaign's 35-year run."
+        },
+        {
+          "field": "a",
+          "claim": "Liril is a soap brand.",
+          "url": "https://en.wikipedia.org/wiki/Liril",
+          "rev": 1252570271,
+          "quote": "Liril is a popular soap brand sold, to a large degree, in India"
+        },
+        {
+          "field": "hint",
+          "claim": "Liril was a lime soap.",
+          "url": "https://www.business-standard.com/article/management/40-years-ago-and-now-liril-girl-showed-how-to-target-a-state-of-mind-114101501095_1.html",
+          "quote": "Padamsee says Liril, as the first lime soap, notched up a share of 25 per cent"
+        },
+        {
+          "field": "note",
+          "claim": "Karen Lunel was the original model; Preity Zinta and Deepika Padukone followed.",
+          "url": "https://www.business-standard.com/article/management/40-years-ago-and-now-liril-girl-showed-how-to-target-a-state-of-mind-114101501095_1.html",
+          "quote": "from the original model Karen Lunel to actors Pooja Batra, Preity Zinta and Deepika Padukone"
+        },
+        {
+          "field": "note",
+          "claim": "Karen Lunel starred in the original ads.",
+          "url": "https://en.wikipedia.org/wiki/Liril",
+          "rev": 1252570271,
+          "quote": "The original ads, featuring Karen Lunel , from 1975 and 1986 are now popular on the internet."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "ac5b7d65a2416184"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "ads-0004",
+      "cat": "ads-jingles",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which adman, also a film lyricist, wrote Coca-Cola's early-2000s 'Thanda Matlab Coca-Cola' campaign starring Aamir Khan?",
+      "a": "Prasoon Joshi",
+      "alt": [],
+      "options": [],
+      "hint": "He later chaired India's Central Board of Film Certification.",
+      "note": "Joshi wrote it as National Creative Director of McCann Erickson.",
+      "subjects": [
+        "wd:Q7238560",
+        "wd:Q2813",
+        "wd:Q9557"
+      ],
+      "angle": "copywriter of a campaign",
+      "time": {
+        "kind": "stable",
+        "why": "Who wrote a 2000s ad campaign cannot change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Coca-Cola's slogan from 2002 was 'Thanda matlab Coca-Cola!'.",
+          "url": "https://en.wikipedia.org/wiki/List_of_Coca-Cola_slogans",
+          "rev": 1383496487,
+          "quote": "2002 – ठंडा मतलब Coca-Cola! ( Thanda matlab Coca-Cola! )"
+        },
+        {
+          "field": "q",
+          "claim": "The campaign featured Aamir Khan and swept ad awards.",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/coke-campaign-sweeps-ad-awards/articleshow/39795944.cms",
+          "quote": "The 'Thanda matlab Coca-Cola' campaign, featuring Aamir Khan in various hues, swept the 8th Triple A awards"
+        },
+        {
+          "field": "q",
+          "claim": "That report was published in March 2003.",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/coke-campaign-sweeps-ad-awards/articleshow/39795944.cms",
+          "quote": "This story is from March 9, 2003"
+        },
+        {
+          "field": "q",
+          "claim": "Prasoon Joshi is a lyricist.",
+          "url": "https://en.wikipedia.org/wiki/Prasoon_Joshi",
+          "rev": 1372779849,
+          "quote": "Indian poet, lyricist, screenwriter, producer"
+        },
+        {
+          "field": "a",
+          "claim": "Prasoon Joshi was the copywriter of the Thanda Matlab campaign.",
+          "url": "https://web.archive.org/web/20070616185003/http://www.india-today.com/btoday/20040523/cover2.html",
+          "quote": "says Prasoon Joshi, National Creative Director and the copywriter of this campaign"
+        },
+        {
+          "field": "a",
+          "claim": "Joshi's work includes the Thanda matlab Coca-Cola campaign with Aamir Khan.",
+          "url": "https://en.wikipedia.org/wiki/Prasoon_Joshi",
+          "rev": 1372779849,
+          "quote": "and the Cannes-winning Thanda matlab Coca-Cola campaign with Aamir Khan"
+        },
+        {
+          "field": "hint",
+          "claim": "Joshi chaired the Central Board of Film Certification.",
+          "url": "https://en.wikipedia.org/wiki/Prasoon_Joshi",
+          "rev": 1372779849,
+          "quote": "Chairperson of Central Board of Film Certification"
+        },
+        {
+          "field": "note",
+          "claim": "Joshi was National Creative Director at McCann Erickson for the campaign.",
+          "url": "https://web.archive.org/web/20070616185003/http://www.india-today.com/btoday/20040523/cover2.html",
+          "quote": "AGENCY: McCann Erickson, Mumbai CREATIVE TEAM: Prasoon Joshi (National Creative Director)"
+        },
+        {
+          "field": "note",
+          "claim": "Joshi joined McCann-Erickson as National Creative Director.",
+          "url": "https://en.wikipedia.org/wiki/Prasoon_Joshi",
+          "rev": 1372779849,
+          "quote": "In early 2002, he joined McCann-Erickson as Executive Vice-President and National Creative Director."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e11d198c45865c56"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "ads-0005",
+      "cat": "ads-jingles",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which actress played Lalitaji, the thrifty housewife in Surf detergent's 1980s TV ads?",
+      "a": "Kavita Chaudhary",
+      "alt": [
+        "Kavita Choudhary",
+        "Kavita Chaudhry"
+      ],
+      "options": [],
+      "hint": "She later played IPS officer Kalyani Singh in Doordarshan's Udaan.",
+      "note": "Alyque Padamsee's team at Lintas created Lalitaji, whose line was 'Surf ki kharidari mein hi samajhdari hai'.",
+      "subjects": [
+        "wd:Q24883116",
+        "brand:surf"
+      ],
+      "angle": "actor in an ad",
+      "time": {
+        "kind": "stable",
+        "why": "Who played a 1980s ad character cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "She played housewife Lalitaji in Surf ads in the late 1980s.",
+          "url": "https://en.wikipedia.org/wiki/Kavita_Chaudhary",
+          "rev": 1387703812,
+          "quote": "Chaudhary was also the famous face of HUL 's Surf detergent commercials in India, playing the character of housewife Lalita ji in the advertisement in the late 1980s."
+        },
+        {
+          "field": "a",
+          "claim": "Kavita Chaudhary played Lalitaji.",
+          "url": "https://www.thehindu.com/features/metroplus/surfs-lalitaji-campaign-was-a-landmark-initiative-that-introduced-middle-class-consumers-to-the-assertive-houseproud-homemaker/article6533082.ece",
+          "quote": "and Kavita Chaudhary, who played the iconic figure, was almost immediately offered the main role in Udaan"
+        },
+        {
+          "field": "q",
+          "claim": "Lalitaji appeared on screen in the 1970s and 1980s.",
+          "url": "https://www.thehindu.com/features/metroplus/surfs-lalitaji-campaign-was-a-landmark-initiative-that-introduced-middle-class-consumers-to-the-assertive-houseproud-homemaker/article6533082.ece",
+          "quote": "Keeping in mind that she appeared on screen in the 1970s and ’80s, Lalitaji was quite ahead of her times."
+        },
+        {
+          "field": "q",
+          "claim": "Lalitaji was a thrifty middle-class housewife.",
+          "url": "https://www.thehindu.com/features/metroplus/surfs-lalitaji-campaign-was-a-landmark-initiative-that-introduced-middle-class-consumers-to-the-assertive-houseproud-homemaker/article6533082.ece",
+          "quote": "It helped that Lalitaji’s character was a middle class housewife who wasn’t wasteful."
+        },
+        {
+          "field": "hint",
+          "claim": "She played IPS officer Kalyani Singh in Doordarshan's Udaan.",
+          "url": "https://en.wikipedia.org/wiki/Kavita_Chaudhary",
+          "rev": 1387703812,
+          "quote": "well known for her portrayal of IPS officer Kalyani Singh in the Doordarshan series Udaan"
+        },
+        {
+          "field": "hint",
+          "claim": "After Lalitaji she was offered the lead in Udaan.",
+          "url": "https://www.thehindu.com/features/metroplus/surfs-lalitaji-campaign-was-a-landmark-initiative-that-introduced-middle-class-consumers-to-the-assertive-houseproud-homemaker/article6533082.ece",
+          "quote": "and Kavita Chaudhary, who played the iconic figure, was almost immediately offered the main role in Udaan"
+        },
+        {
+          "field": "note",
+          "claim": "Alyque Padamsee's team at Lintas created Lalitaji.",
+          "url": "https://www.thehindu.com/features/metroplus/surfs-lalitaji-campaign-was-a-landmark-initiative-that-introduced-middle-class-consumers-to-the-assertive-houseproud-homemaker/article6533082.ece",
+          "quote": "Lintas’s Alyque Padamsee and his team created Lalitaji"
+        },
+        {
+          "field": "note",
+          "claim": "Lalitaji's line was 'Surf ki kharidari mein hi samajhdari hai'.",
+          "url": "https://www.thehindu.com/features/metroplus/surfs-lalitaji-campaign-was-a-landmark-initiative-that-introduced-middle-class-consumers-to-the-assertive-houseproud-homemaker/article6533082.ece",
+          "quote": "After all, like Lalitaji said, ‘Surf ki kharidari mein hi samajhdari hai’."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a1e92f5063730fb3"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "ads-0006",
+      "cat": "ads-jingles",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which soft-drink concentrate's 1980s Doordarshan jingle ended with the words 'I love you ...'?",
+      "a": "Rasna",
+      "alt": [],
+      "options": [],
+      "hint": "Hrithik Roshan and Kapil Dev have been among its brand ambassadors.",
+      "note": "The girl in the original ads was Ankita Jhaveri, who went on to act in South Indian films.",
+      "subjects": [
+        "brand:rasna"
+      ],
+      "angle": "brand from jingle",
+      "time": {
+        "kind": "stable",
+        "why": "A 1980s jingle is a fixed historical fact."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "In the 1980s the jingle played on Doordarshan.",
+          "url": "https://web.archive.org/web/20130509075521/http://articles.economictimes.indiatimes.com/2011-04-13/news/29413727_1_rasna-piruz-khambatta-drink-brands",
+          "quote": "In the 80s, anyone switching on to the national television channel Doordarshan"
+        },
+        {
+          "field": "q",
+          "claim": "The jingle ended with 'I love you Rasna'.",
+          "url": "https://web.archive.org/web/20130509075521/http://articles.economictimes.indiatimes.com/2011-04-13/news/29413727_1_rasna-piruz-khambatta-drink-brands",
+          "quote": "were greeted with a jingle that ended with 'I love you Rasna'"
+        },
+        {
+          "field": "a",
+          "claim": "The brand in the jingle is Rasna.",
+          "url": "https://web.archive.org/web/20130509075521/http://articles.economictimes.indiatimes.com/2011-04-13/news/29413727_1_rasna-piruz-khambatta-drink-brands",
+          "quote": "were greeted with a jingle that ended with 'I love you Rasna'"
+        },
+        {
+          "field": "q",
+          "claim": "Rasna has advertised on national TV since the 1980s with the tagline 'I love you Rasna'.",
+          "url": "https://en.wikipedia.org/wiki/Rasna_(drink)",
+          "rev": 1386876934,
+          "quote": "The company has used national television as a mode of advertising its products since the 1980s. Its tagline \"I love you Rasna\" is aimed at children."
+        },
+        {
+          "field": "q",
+          "claim": "Rasna is a soft drink concentrate.",
+          "url": "https://en.wikipedia.org/wiki/Rasna_(drink)",
+          "rev": 1386876934,
+          "quote": "brand of soft drink concentrate owned by Pioma Industries"
+        },
+        {
+          "field": "hint",
+          "claim": "Hrithik Roshan and Kapil Dev have been Rasna's brand ambassadors.",
+          "url": "https://en.wikipedia.org/wiki/Rasna_(drink)",
+          "rev": 1386876934,
+          "quote": "In the past, Karisma Kapoor , Hrithik Roshan , Anupam Kher , Paresh Rawal , Kapil Dev , Virender Sehwag and Genelia D'Souza have been Rasna's brand ambassadors"
+        },
+        {
+          "field": "note",
+          "claim": "In the original ad campaign the Rasna girl was played by Ankita Jhaveri, later an actress in South India.",
+          "url": "https://en.wikipedia.org/wiki/Rasna_(drink)",
+          "rev": 1386876934,
+          "quote": "In the original ad campaign, the Rasna girl was played by Ankita Jhaveri , now an actress in South India"
+        },
+        {
+          "field": "note",
+          "claim": "ThePrint: later ads had other Rasna girls, but Ankita Jhaveri was the original one (the 'OG').",
+          "url": "https://theprint.in/feature/the-rasna-girl-who-stole-hearts-one-80s-ad-at-a-time/431411/",
+          "quote": "And while later ads also see child actor Taruni Sachdev as the Rasna girl, with actor Karisma Kapoor for company, Ankita Jhaveri was the OG."
+        },
+        {
+          "field": "note",
+          "claim": "ThePrint: Ankita Jhaveri began playing the Rasna girl in one of the brand's earliest ads, shown on Doordarshan.",
+          "url": "https://theprint.in/feature/the-rasna-girl-who-stole-hearts-one-80s-ad-at-a-time/431411/",
+          "quote": "She began playing the Rasna girl in one of the brand’s earliest ads, aired on Doordarshan."
+        },
+        {
+          "field": "note",
+          "claim": "ThePrint: the child actor Ankita Jhaveri later became a known name in South Indian cinema.",
+          "url": "https://theprint.in/feature/the-rasna-girl-who-stole-hearts-one-80s-ad-at-a-time/431411/",
+          "quote": "child actor Ankita Jhaveri, now a well-known name in South Indian cinema"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "c3e487a061df5095"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "ads-0007",
+      "cat": "ads-jingles",
+      "tier": 2,
+      "format": "qa",
+      "q": "In 2003 ads, a pug followed a boy everywhere under the line 'Wherever you go, our network follows'. Which mobile brand?",
+      "a": "Hutch",
+      "alt": [
+        "Hutchison Essar",
+        "Hutchison",
+        "Hutch Essar"
+      ],
+      "options": [],
+      "hint": "In 2007 Vodafone bought a controlling stake in the company and rebranded the network.",
+      "note": "The pug was called Cheeka; Mahesh V. and Rajeev Rao of Ogilvy & Mather created the campaign.",
+      "subjects": [
+        "wd:Q5089275",
+        "brand:hutch"
+      ],
+      "angle": "brand from mascot and tagline",
+      "time": {
+        "kind": "stable",
+        "why": "A 2003 ad campaign and the 2007 Vodafone takeover are fixed historical facts."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The dog follows the boy, with the tagline 'Wherever you go, our network follows.'",
+          "url": "https://en.wikipedia.org/wiki/Cheeka_(dog)",
+          "rev": 1348052144,
+          "quote": "The dog follows the boy to unlikely locations, prompting the tagline , \"Wherever you go, our network follows.\""
+        },
+        {
+          "field": "q",
+          "claim": "The ads first appeared in 2003.",
+          "url": "https://en.wikipedia.org/wiki/Cheeka_(dog)",
+          "rev": 1348052144,
+          "quote": "The duo first appeared on TV , billboards , newspapers and bus shelters in 2003."
+        },
+        {
+          "field": "q",
+          "claim": "Business Today ranked the Hutch pug among the top ads of 2003.",
+          "url": "https://web.archive.org/web/20070616185003/http://www.india-today.com/btoday/20040523/cover2.html",
+          "quote": "the top 10 television campaigns and the top 10 print ads of 2003"
+        },
+        {
+          "field": "a",
+          "claim": "The pug represented Hutch's network, following a kid everywhere.",
+          "url": "https://web.archive.org/web/20070616185003/http://www.india-today.com/btoday/20040523/cover2.html",
+          "quote": "But the idea of a pug as Hutch's network (No. 1 in our print list and No. 4 in TV) following a reluctant kid everywhere, is pure entertainment"
+        },
+        {
+          "field": "a",
+          "claim": "The campaign was for Hutchison Essar's cellular service.",
+          "url": "https://en.wikipedia.org/wiki/Cheeka_(dog)",
+          "rev": 1348052144,
+          "quote": "Cheeka is a pug who appeared in the \"You & I\" advertising campaign of Hutchison Essar 's cellular service in India"
+        },
+        {
+          "field": "hint",
+          "claim": "In February 2007 Vodafone agreed to buy the controlling 67% interest in Hutchison Essar.",
+          "url": "https://en.wikipedia.org/wiki/Vodafone_India",
+          "rev": 1386210071,
+          "quote": "On 11 February 2007, Vodafone agreed to acquire the controlling interest of 67% held by Li Ka Shing Holdings in Hutchison Essar for US$11.1 billion"
+        },
+        {
+          "field": "hint",
+          "claim": "The Vodafone deal closed in May 2007.",
+          "url": "https://en.wikipedia.org/wiki/Vodafone_India",
+          "rev": 1386210071,
+          "quote": "The transaction closed on 8 May 2007."
+        },
+        {
+          "field": "hint",
+          "claim": "The network was rebranded in 2007, and Vodafone kept the pug in its ads.",
+          "url": "https://en.wikipedia.org/wiki/Vodafone_India",
+          "rev": 1386210071,
+          "quote": "The campaign was so successful that Vodafone continued to use the pug in its advertisements even after the 2007 rebranding."
+        },
+        {
+          "field": "hint",
+          "claim": "Economic Times (PTI): the rebranding followed Vodafone's acquisition of Hutchison's Indian business in May 2007.",
+          "url": "https://economictimes.indiatimes.com/industry/telecom/hutch-is-now-vodafone/articleshow/2383328.cms",
+          "quote": "The re-branding marks the completion of UK-based Vodafone's acquisition of Hong Kong-based Hutchison Telecommunication Ltd's Indian assets in May 2007."
+        },
+        {
+          "field": "hint",
+          "claim": "Economic Times (PTI): Hutch's move to the Vodafone brand was completed.",
+          "url": "https://economictimes.indiatimes.com/industry/telecom/hutch-is-now-vodafone/articleshow/2383328.cms",
+          "quote": "Hutch's migration to the Vodafone brand became complete on Wednesday, but the pug that made the mobile company ever so popular with the masses will remain."
+        },
+        {
+          "field": "hint",
+          "claim": "The Economic Times report is dated 19 September 2007.",
+          "url": "https://economictimes.indiatimes.com/industry/telecom/hutch-is-now-vodafone/articleshow/2383328.cms",
+          "quote": "Last Updated: Sep 19, 2007, 04:21:24 PM IST"
+        },
+        {
+          "field": "note",
+          "claim": "The dog's name was Cheeka.",
+          "url": "https://web.archive.org/web/20070616185003/http://www.india-today.com/btoday/20040523/cover2.html",
+          "quote": "dog (its name is cheeka) wasn't supposed to be"
+        },
+        {
+          "field": "note",
+          "claim": "Mahesh V. and Rajeev Rao of Ogilvy & Mather created the campaign.",
+          "url": "https://en.wikipedia.org/wiki/Cheeka_(dog)",
+          "rev": 1348052144,
+          "quote": "The campaign was created by Mahesh V. and Rajeev Rao , senior creative directors at Ogilvy & Mather , Mumbai."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "3dec4fb1cc6f2a33"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    }
+  ]
+}

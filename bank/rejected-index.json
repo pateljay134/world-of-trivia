@@ -215,6 +215,38 @@
         "fact-unsupported",
         "hint"
       ]
+    },
+    {
+      "fp": "1e705cfc27d0ed",
+      "cat": "ads-jingles",
+      "run": "2026-12-06-wave5",
+      "codes": [
+        "fact-unsupported"
+      ]
+    },
+    {
+      "fp": "19c62bec6476e1",
+      "cat": "ads-jingles",
+      "run": "2026-12-06-wave5",
+      "codes": [
+        "hint"
+      ]
+    },
+    {
+      "fp": "122fd29bd952f7",
+      "cat": "classical-arts",
+      "run": "2026-12-06-wave5",
+      "codes": [
+        "fact-unsupported"
+      ]
+    },
+    {
+      "fp": "100b8688da0dbe",
+      "cat": "space-isro",
+      "run": "2026-12-06-wave5",
+      "codes": [
+        "tier"
+      ]
     }
   ]
 }

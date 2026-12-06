@@ -1,6 +1,6 @@
 {
   "category": "space-isro",
-  "next": 8,
+  "next": 15,
   "questions": [
     {
       "id": "isr-0001",
@@ -820,6 +820,681 @@
       },
       "added": "2026-12-06",
       "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "isr-0008",
+      "cat": "space-isro",
+      "tier": 1,
+      "format": "qa",
+      "q": "In 1997, who became the first Indian-born woman to fly in space?",
+      "a": "Kalpana Chawla",
+      "alt": [
+        "Dr. Kalpana Chawla"
+      ],
+      "options": [],
+      "hint": "She was born in Karnal, Haryana.",
+      "note": "On that flight, STS-87 aboard Space Shuttle Columbia, she served as a mission specialist and robotic arm operator.",
+      "subjects": [
+        "wd:Q237879",
+        "wd:Q1426895"
+      ],
+      "angle": "first Indian-born woman in space",
+      "time": {
+        "kind": "stable",
+        "why": "A 1997 first is a fixed historical fact."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Kalpana Chawla was the first Indian-born woman to fly in space",
+          "url": "https://www.hindustantimes.com/india-news/kalpana-chawla-birthday-remembering-indian-origin-s-first-woman-astronaut-101679026074176.html",
+          "quote": "Kalpana Chawla — the name that leaves almost all Indians with pride— the first Indian-born woman to fly in space, was born in Karnal, Haryana on March 17, 1962."
+        },
+        {
+          "field": "a",
+          "claim": "After STS-87 launched she became the first woman of Indian origin in space",
+          "url": "https://en.wikipedia.org/wiki/Kalpana_Chawla",
+          "rev": 1389464537,
+          "quote": "After STS-87 launched, Chawla became the first woman of Indian origin to go to space;"
+        },
+        {
+          "field": "q",
+          "claim": "Her first spaceflight, STS-87, was in 1997",
+          "url": "https://en.wikipedia.org/wiki/Kalpana_Chawla",
+          "rev": 1389464537,
+          "quote": "Chawla participated in two spaceflights, STS-87 and STS-107, in 1997 and 2003, respectively."
+        },
+        {
+          "field": "q",
+          "claim": "Hindustan Times: she first flew in 1997",
+          "url": "https://www.hindustantimes.com/india-news/kalpana-chawla-birthday-remembering-indian-origin-s-first-woman-astronaut-101679026074176.html",
+          "quote": "Kalpana Chawla first flew on Space Shuttle Columbia in 1997, as a mission specialist and primary robotic arm operator."
+        },
+        {
+          "field": "hint",
+          "claim": "She was born in Karnal, Haryana",
+          "url": "https://en.wikipedia.org/wiki/Kalpana_Chawla",
+          "rev": 1389464537,
+          "quote": "Kalpana Chawla was born on March 17, 1962, in Karnal, Haryana, India."
+        },
+        {
+          "field": "note",
+          "claim": "On STS-87 she served as mission specialist and robotic arm operator",
+          "url": "https://en.wikipedia.org/wiki/Kalpana_Chawla",
+          "rev": 1389464537,
+          "quote": "In the mission, Chawla served as a mission specialist, robotic arm operator, and backup flight engineer during liftoff."
+        },
+        {
+          "field": "note",
+          "claim": "Her first flight was on Space Shuttle Columbia as mission specialist and robotic arm operator",
+          "url": "https://www.hindustantimes.com/india-news/kalpana-chawla-birthday-remembering-indian-origin-s-first-woman-astronaut-101679026074176.html",
+          "quote": "Kalpana Chawla first flew on Space Shuttle Columbia in 1997, as a mission specialist and primary robotic arm operator."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "b5b670aa0aeb9481"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "isr-0009",
+      "cat": "space-isro",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which physicist is often called the father of the Indian space programme?",
+      "a": "Vikram Sarabhai",
+      "alt": [
+        "Vikram Ambalal Sarabhai",
+        "Dr. Vikram Sarabhai",
+        "Sarabhai"
+      ],
+      "options": [],
+      "hint": "He founded the Physical Research Laboratory in Ahmedabad in 1947.",
+      "note": "ISRO's Vikram Sarabhai Space Centre in Thiruvananthapuram is named in his honour.",
+      "subjects": [
+        "wd:Q325470",
+        "wd:Q2722209"
+      ],
+      "angle": "founder epithet",
+      "time": {
+        "kind": "stable",
+        "why": "His historical role and title do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Sarabhai is often regarded as the father of the Indian space programme",
+          "url": "https://en.wikipedia.org/wiki/Vikram_Sarabhai",
+          "rev": 1388167508,
+          "quote": "Often regarded as the \"Father of Indian space program\", Sarabhai was honored with Padma Bhushan in 1966"
+        },
+        {
+          "field": "a",
+          "claim": "ISRO calls Sarabhai the father of the Indian space programme",
+          "url": "https://www.isro.gov.in/sarabhaiformer.html",
+          "quote": "Dr.Sarabhai is considered as the Father of the Indian space program;"
+        },
+        {
+          "field": "q",
+          "claim": "He was a physicist",
+          "url": "https://en.wikipedia.org/wiki/Vikram_Sarabhai",
+          "rev": 1388167508,
+          "quote": "was an Indian physicist and astronomer who initiated space research and helped to develop nuclear power in India."
+        },
+        {
+          "field": "hint",
+          "claim": "He founded the Physical Research Laboratory in 1947",
+          "url": "https://en.wikipedia.org/wiki/Vikram_Sarabhai",
+          "rev": 1388167508,
+          "quote": "the Physical Research Laboratory (PRL) was founded in 1947 by Vikram Sarabhai."
+        },
+        {
+          "field": "hint",
+          "claim": "ISRO: he founded PRL in Ahmedabad on 11 November 1947",
+          "url": "https://www.isro.gov.in/sarabhaiformer.html",
+          "quote": "Thus, Vikram Sarabhai founded the Physical Research Laboratory (PRL) in Ahmedabad on November 11, 1947."
+        },
+        {
+          "field": "note",
+          "claim": "The Vikram Sarabhai Space Centre was renamed in his honour",
+          "url": "https://en.wikipedia.org/wiki/Vikram_Sarabhai_Space_Centre",
+          "rev": 1380498687,
+          "quote": "It was renamed in honour of Vikram Sarabhai, often regarded as the father of the Indian space program."
+        },
+        {
+          "field": "note",
+          "claim": "The centre is in Thiruvananthapuram",
+          "url": "https://en.wikipedia.org/wiki/Vikram_Sarabhai_Space_Centre",
+          "rev": 1380498687,
+          "quote": "It is located in Thiruvananthapuram, in the Indian state of Kerala."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "959e98ceb8bda076"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "isr-0010",
+      "cat": "space-isro",
+      "tier": 3,
+      "format": "qa",
+      "q": "ISRO's spaceport on Sriharikota island is named after which former ISRO chairman?",
+      "a": "Satish Dhawan",
+      "alt": [
+        "Prof. Satish Dhawan",
+        "Dhawan"
+      ],
+      "options": [],
+      "hint": "He was also director of the Indian Institute of Science in Bangalore.",
+      "note": "The centre was first called the Sriharikota Range and still keeps that acronym in its full name, SDSC-SHAR.",
+      "subjects": [
+        "wd:Q325393",
+        "wd:Q640273"
+      ],
+      "angle": "spaceport namesake",
+      "time": {
+        "kind": "stable",
+        "why": "The centre's namesake is a settled historical fact."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "ISRO's spaceport is on Sriharikota island",
+          "url": "https://en.wikipedia.org/wiki/Satish_Dhawan_Space_Centre",
+          "rev": 1388064682,
+          "quote": "is the primary spaceport of ISRO, located in Sriharikota, an island in Tirupati district of Andhra Pradesh, India."
+        },
+        {
+          "field": "q",
+          "claim": "ISRO calls SDSC SHAR at Sriharikota the Spaceport of India",
+          "url": "https://www.isro.gov.in/SDSC.html",
+          "quote": "Satish Dhawan Space Centre (SDSC) SHAR, Sriharikota, the Spaceport of India, is responsible for providing Launch Base Infrastructure for the Indian Space Programme."
+        },
+        {
+          "field": "a",
+          "claim": "The centre was renamed as a tribute to former ISRO chairman Satish Dhawan",
+          "url": "https://en.wikipedia.org/wiki/Satish_Dhawan_Space_Centre",
+          "rev": 1388064682,
+          "quote": "the centre was renamed on 5 September 2002 as a tribute to ISRO's former chairman Satish Dhawan with retaining its original acronym and is referred as SDSC-SHAR."
+        },
+        {
+          "field": "a",
+          "claim": "Satish Dhawan chaired ISRO",
+          "url": "https://en.wikipedia.org/wiki/Satish_Dhawan",
+          "rev": 1371994696,
+          "quote": "He served as the chairman of ISRO from 1972 to 1984"
+        },
+        {
+          "field": "hint",
+          "claim": "He was director of the Indian Institute of Science, Bangalore",
+          "url": "https://en.wikipedia.org/wiki/Satish_Dhawan",
+          "rev": 1371994696,
+          "quote": "In 1951, Dhawan joined as faculty at the Indian Institute of Science (IISc), Bangalore and became its director in 1962."
+        },
+        {
+          "field": "note",
+          "claim": "It was originally called Sriharikota Range (SHAR)",
+          "url": "https://en.wikipedia.org/wiki/Satish_Dhawan_Space_Centre",
+          "rev": 1388064682,
+          "quote": "Originally called Sriharikota Range (SHAR)"
+        },
+        {
+          "field": "note",
+          "claim": "ISRO still uses SHAR in the centre's name",
+          "url": "https://www.isro.gov.in/SDSC.html",
+          "quote": "Satish Dhawan Space Centre (SDSC) SHAR, Sriharikota, the Spaceport of India, is responsible for providing Launch Base Infrastructure for the Indian Space Programme."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "df9898528da7f021"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "isr-0011",
+      "cat": "space-isro",
+      "tier": 4,
+      "format": "qa",
+      "q": "In 2016, IRNSS-1G became the seventh satellite of India's regional navigation system. What new name was the system then given?",
+      "a": "NavIC",
+      "alt": [
+        "NAVIC",
+        "Navic",
+        "Navigation with Indian Constellation"
+      ],
+      "options": [],
+      "hint": "Its name doubles as a word for 'sailor' in Indian languages.",
+      "note": "NavIC stands for Navigation with Indian Constellation; IRNSS-1G was launched by PSLV-C33 from Sriharikota on 28 April 2016.",
+      "subjects": [
+        "wd:Q94915",
+        "wd:Q19698208"
+      ],
+      "angle": "navigation system name",
+      "time": {
+        "kind": "stable",
+        "why": "The 2016 launch and the naming are fixed historical facts."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "IRNSS-1G was the seventh IRNSS satellite",
+          "url": "https://en.wikipedia.org/wiki/IRNSS-1G",
+          "rev": 1388012089,
+          "quote": "IRNSS-1G was the seventh and final of the Indian Regional Navigation Satellite System (IRNSS) series of satellites"
+        },
+        {
+          "field": "q",
+          "claim": "ISRO: IRNSS-1G is the seventh of seven IRNSS satellites",
+          "url": "https://www.isro.gov.in/IRNSS_1G.html",
+          "quote": "IRNSS-1G is the seventh navigation satellite of the seven satellites constituting the IRNSS space segment."
+        },
+        {
+          "field": "q",
+          "claim": "IRNSS-1G was launched in April 2016",
+          "url": "https://en.wikipedia.org/wiki/IRNSS-1G",
+          "rev": 1388012089,
+          "quote": "The satellite was launched successfully on 28 April 2016 at 07:20 UTC."
+        },
+        {
+          "field": "q",
+          "claim": "ISRO: launched by PSLV-C33 on April 28, 2016 from Sriharikota",
+          "url": "https://www.isro.gov.in/IRNSS_1G.html",
+          "quote": "IRNSS-1G was launched by PSLV-C33 into a sub Geosynchronous Transfer Orbit (sub GTO) on April 28, 2016 at 12:50 hrs (IST) from Satish Dhawan Space Centre (SDSC) SHAR, Sriharikota."
+        },
+        {
+          "field": "a",
+          "claim": "After IRNSS-1G the system was named NAVIC",
+          "url": "https://en.wikipedia.org/wiki/IRNSS-1G",
+          "rev": 1388012089,
+          "quote": "After the launch of IRNSS-1G the Indian government named the IRNSS system as NAVIC (Navigation with Indian Constellation)."
+        },
+        {
+          "field": "a",
+          "claim": "Hindustan Times: IRNSS will be known as NAVIC",
+          "url": "https://www.hindustantimes.com/india/a-gift-to-people-from-scientists-india-s-gps-named-navic/story-7klmnb7I7EHYNf6lnv09bK.html",
+          "quote": "India’s Regional Navigation Satellite System (IRNSS) will be known to the world as NAVIC"
+        },
+        {
+          "field": "q",
+          "claim": "Hindustan Times: IRNSS-1G was the seventh satellite of the system",
+          "url": "https://www.hindustantimes.com/india/a-gift-to-people-from-scientists-india-s-gps-named-navic/story-7klmnb7I7EHYNf6lnv09bK.html",
+          "quote": "after the successful launch of IRNSS-1G, the seventh and final satellite of the system."
+        },
+        {
+          "field": "hint",
+          "claim": "Navik means 'sailor' in Indian languages",
+          "url": "https://en.wikipedia.org/wiki/NavIC",
+          "rev": 1389580314,
+          "quote": "The Navigation with Indian Constellation or NavIC (also, nāvik 'sailor' or 'navigator' in Indian languages, formerly known as the Indian Regional Navigation Satellite System or IRNSS)"
+        },
+        {
+          "field": "note",
+          "claim": "NavIC stands for Navigation with Indian Constellation",
+          "url": "https://en.wikipedia.org/wiki/NavIC",
+          "rev": 1389580314,
+          "quote": "The Navigation with Indian Constellation or NavIC (also, nāvik 'sailor' or 'navigator' in Indian languages, formerly known as the Indian Regional Navigation Satellite System or IRNSS)"
+        },
+        {
+          "field": "note",
+          "claim": "PSLV-C33 launched IRNSS-1G from Sriharikota on 28 April 2016",
+          "url": "https://www.isro.gov.in/IRNSS_1G.html",
+          "quote": "IRNSS-1G was launched by PSLV-C33 into a sub Geosynchronous Transfer Orbit (sub GTO) on April 28, 2016 at 12:50 hrs (IST) from Satish Dhawan Space Centre (SDSC) SHAR, Sriharikota."
+        },
+        {
+          "field": "note",
+          "claim": "Launch date 28 April 2016 (second source)",
+          "url": "https://en.wikipedia.org/wiki/IRNSS-1G",
+          "rev": 1388012089,
+          "quote": "The satellite was launched successfully on 28 April 2016 at 07:20 UTC."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "453e2eaba0899972"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "isr-0012",
+      "cat": "space-isro",
+      "tier": 4,
+      "format": "qa",
+      "q": "In 1980, which satellite became the first to reach orbit on an Indian-built rocket, the SLV-3?",
+      "a": "Rohini",
+      "alt": [
+        "Rohini RS-1",
+        "RS-1",
+        "Rohini satellite"
+      ],
+      "options": [],
+      "hint": "An earlier series of ISRO sounding rockets carries the same name.",
+      "note": "Rohini RS-1 weighed just 35 kg and lifted off from Sriharikota on 18 July 1980.",
+      "subjects": [
+        "wd:Q2341480",
+        "wd:Q1752243"
+      ],
+      "angle": "first satellite on an Indian rocket",
+      "time": {
+        "kind": "stable",
+        "why": "A 1980 first is a fixed historical fact."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "SLV-3 placed the Rohini satellite RS-1 in orbit in July 1980",
+          "url": "https://www.isro.gov.in/SLV.html",
+          "quote": "SLV-3 was successfully launched on July 18, 1980 from Sriharikota Range (SHAR), when Rohini satellite, RS-1, was placed in orbit"
+        },
+        {
+          "field": "q",
+          "claim": "RS-1 was the first satellite launched by the indigenous SLV and India's first indigenous satellite launch",
+          "url": "https://en.wikipedia.org/wiki/Rohini_(satellite)",
+          "rev": 1367898173,
+          "quote": "It was the first satellite successfully launched by the indigenous launch vehicle SLV. This was India's first indigenous satellite launch"
+        },
+        {
+          "field": "q",
+          "claim": "SLV-3 was India's first satellite launch vehicle",
+          "url": "https://www.isro.gov.in/SLV.html",
+          "quote": "Satellite Launch Vehicle-3 (SLV-3) was India's first experimental satellite launch vehicle"
+        },
+        {
+          "field": "q",
+          "claim": "SLV-3's earlier 1979 flight was only partly successful, so RS-1 was the first to reach orbit",
+          "url": "https://www.isro.gov.in/SLV.html",
+          "quote": "The first experimental flight of SLV-3, in August 1979, was only partially successful."
+        },
+        {
+          "field": "q",
+          "claim": "RS-1 was launched on 18 July 1980",
+          "url": "https://en.wikipedia.org/wiki/Rohini_(satellite)",
+          "rev": 1367898173,
+          "quote": "It was also a 35 kg (77 lb) experimental spin stabilized satellite that used 16W of power and was successfully launched on 18 July 1980 from Satish Dhawan Space Centre"
+        },
+        {
+          "field": "hint",
+          "claim": "ISRO had an earlier series of sounding rockets with the same name",
+          "url": "https://en.wikipedia.org/wiki/Rohini_(satellite)",
+          "rev": 1367898173,
+          "quote": "There was an earlier series of ISRO sounding rockets with the same name, first launched 1967."
+        },
+        {
+          "field": "note",
+          "claim": "RS-1 weighed 35 kg",
+          "url": "https://www.isro.gov.in/RohiniSatellite_RS_1.html",
+          "quote": "RS-1 was a 35 kg experimental spin stabilized satellite designed with a power handling capability of 16W."
+        },
+        {
+          "field": "note",
+          "claim": "RS-1 weighed 35 kg and launched on 18 July 1980 (second source)",
+          "url": "https://en.wikipedia.org/wiki/Rohini_(satellite)",
+          "rev": 1367898173,
+          "quote": "It was also a 35 kg (77 lb) experimental spin stabilized satellite that used 16W of power and was successfully launched on 18 July 1980 from Satish Dhawan Space Centre"
+        },
+        {
+          "field": "note",
+          "claim": "Launched from Sriharikota on July 18, 1980",
+          "url": "https://www.isro.gov.in/SLV.html",
+          "quote": "SLV-3 was successfully launched on July 18, 1980 from Sriharikota Range (SHAR), when Rohini satellite, RS-1, was placed in orbit"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "2d2e83e25274c526"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "isr-0013",
+      "cat": "space-isro",
+      "tier": 5,
+      "format": "qa",
+      "q": "ISRO's remote-sensing satellite IRS-P6 rode into orbit on PSLV-C5 in 2003. By what other name is it known?",
+      "a": "Resourcesat-1",
+      "alt": [
+        "Resourcesat 1",
+        "ResourceSat-1",
+        "RESOURCESAT-1",
+        "Resourcesat"
+      ],
+      "options": [],
+      "hint": "Later IRS satellites were named after their field of use, like Oceansat and Cartosat.",
+      "note": "The 'P' in IRS-P6 marks a satellite launched by PSLV; PSLV-C5 flew on 17 October 2003.",
+      "subjects": [
+        "wd:Q3415149",
+        "wd:Q26706987"
+      ],
+      "angle": "satellite's other name",
+      "time": {
+        "kind": "stable",
+        "why": "A 2003 launch and the satellite's names are fixed."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Resourcesat-1 is also known as IRS-P6",
+          "url": "https://en.wikipedia.org/wiki/Resourcesat-1",
+          "rev": 1326582362,
+          "quote": "Resourcesat-1 (also known as IRS-P6) is an advanced remote sensing satellite built by Indian Space Research Organization (ISRO)."
+        },
+        {
+          "field": "a",
+          "claim": "ISRO: PSLV-C5 launched IRS-P6 (RESOURCESAT-1), a remote sensing satellite",
+          "url": "https://www.isro.gov.in/mission_PSLV_C5.html",
+          "quote": "In PSLV-C5 mission, the vehicle launches an Indian Remote Sensing Satellite, IRS-P6 (RESOURCESAT-1), weighing 1360 kg into an 817 km high polar Sun Synchronous Orbit (SSO)."
+        },
+        {
+          "field": "q",
+          "claim": "Resourcesat-1 was launched by PSLV-C5",
+          "url": "https://en.wikipedia.org/wiki/Resourcesat-1",
+          "rev": 1326582362,
+          "quote": "The 1360 kg Resourcesat-1 was launched into an 817 km high polar Sun-synchronous orbit by the eighth flight of India's Polar Satellite Launch Vehicle (PSLV-C5)."
+        },
+        {
+          "field": "q",
+          "claim": "PSLV-C5 launched on 17 October 2003",
+          "url": "https://en.wikipedia.org/wiki/PSLV-C5",
+          "rev": 1322354440,
+          "quote": "PSLV-C5 was launched at 04:52 hours Coordinated Universal Time (10:22 hours Indian Standard Time) on 17 October 2003 from Satish Dhawan Space Centre."
+        },
+        {
+          "field": "q",
+          "claim": "ISRO dates PSLV-C5 to Oct 17, 2003",
+          "url": "https://www.isro.gov.in/mission_PSLV_C5.html",
+          "quote": "Oct 17, 2003 PSLV-C5 is the eighth flight of ISRO's Polar Satellite Launch Vehicle, PSLV."
+        },
+        {
+          "field": "hint",
+          "claim": "Later IRS satellites were named by application, such as OceanSat and CartoSat",
+          "url": "https://en.wikipedia.org/wiki/Indian_Remote_Sensing_Programme",
+          "rev": 1373552287,
+          "quote": "The later versions are named based on their area of application, including OceanSat, CartoSat, ResourceSat."
+        },
+        {
+          "field": "note",
+          "claim": "P-series designations mark satellites launched by PSLV",
+          "url": "https://en.wikipedia.org/wiki/Indian_Remote_Sensing_Programme",
+          "rev": 1373552287,
+          "quote": "Some of the satellites have alternate designations based on the launch number and vehicle (P series for PSLV)."
+        },
+        {
+          "field": "note",
+          "claim": "PSLV-C5 flew on 17 October 2003",
+          "url": "https://en.wikipedia.org/wiki/PSLV-C5",
+          "rev": 1322354440,
+          "quote": "PSLV-C5 was launched at 04:52 hours Coordinated Universal Time (10:22 hours Indian Standard Time) on 17 October 2003 from Satish Dhawan Space Centre."
+        },
+        {
+          "field": "note",
+          "claim": "ISRO confirms the Oct 17, 2003 date",
+          "url": "https://www.isro.gov.in/mission_PSLV_C5.html",
+          "quote": "Oct 17, 2003 PSLV-C5 is the eighth flight of ISRO's Polar Satellite Launch Vehicle, PSLV."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a5bb331d40f7c2ba"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "isr-0014",
+      "cat": "space-isro",
+      "tier": 2,
+      "format": "qa",
+      "q": "Chandrayaan-3's rover had wheels designed to imprint ISRO's logo and India's national emblem on the Moon's soil. What was the rover called?",
+      "a": "Pragyan",
+      "alt": [
+        "Pragyan rover",
+        "Pragyaan"
+      ],
+      "options": [],
+      "hint": "Its name comes from the Sanskrit word for 'wisdom'.",
+      "note": "Its laser instrument, LIBS, confirmed sulphur in the lunar surface near the south pole.",
+      "subjects": [
+        "wd:Q63425869",
+        "wd:Q65049774"
+      ],
+      "angle": "rover name",
+      "time": {
+        "kind": "stable",
+        "why": "The rover's name and wheel design are fixed facts of a finished mission."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Pragyan rover's wheels carried ISRO's logo and the Emblem of India, meant to imprint them on the regolith",
+          "url": "https://en.wikipedia.org/wiki/Chandrayaan_programme",
+          "rev": 1387987705,
+          "quote": "there were no changes made in the Pragyan rover except for switching ISRO's logo with the Emblem of India on the left and right wheels, respectively, that would imprint them on the regolith."
+        },
+        {
+          "field": "q",
+          "claim": "Times of India: Pragyan was designed to leave an imprint of the national emblem and ISRO's logo on the lunar surface",
+          "url": "https://timesofindia.indiatimes.com/topic/pragyan-imprint",
+          "quote": "Pragyan is designed to leave an imprint of the national emblem and Isro’s logo on the lunar surface."
+        },
+        {
+          "field": "a",
+          "claim": "Chandrayaan-3 carried the Pragyan rover",
+          "url": "https://en.wikipedia.org/wiki/Pragyan_(Chandrayaan-3)",
+          "rev": 1388115184,
+          "quote": "Chandrayaan-3 launched on 14 July 2023, carrying new versions of Vikram and Pragyan"
+        },
+        {
+          "field": "hint",
+          "claim": "Pragyan comes from the Sanskrit for 'wisdom'",
+          "url": "https://en.wikipedia.org/wiki/Pragyan_(Chandrayaan-3)",
+          "rev": 1388115184,
+          "quote": "Pragyan (from Sanskrit: प्रज्ञान, romanized: prajñāna, lit. 'wisdom') is a lunar rover that forms part of Chandrayaan-3"
+        },
+        {
+          "field": "note",
+          "claim": "Pragyan's LIBS instrument confirmed sulphur in the lunar surface near the south pole",
+          "url": "https://en.wikipedia.org/wiki/Chandrayaan-3",
+          "rev": 1389226380,
+          "quote": "ISRO reported that the laser-induced breakdown spectroscope (LIBS) instrument on board the Pragyan rover has \"unambiguously\" confirmed the presence of sulfur in the lunar surface near the south pole"
+        },
+        {
+          "field": "note",
+          "claim": "ISRO: LIBS confirmed sulphur on the lunar surface",
+          "url": "https://www.isro.gov.in/Chandrayaan3.html",
+          "quote": "LIBS confirms the presence of Sulphur (S) on the lunar surface through unambiguous in-situ measurements."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "ec09923f1b9c32ae"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cat": "classical-arts",
-  "count": 7,
+  "count": 16,
   "questions": [
     {
       "id": "cls-0001",
@@ -132,6 +132,184 @@
       ],
       "added": "2026-12-06",
       "src": "https://en.wikipedia.org/wiki/Vilayat_Khan"
+    },
+    {
+      "id": "cls-0008",
+      "tier": 1,
+      "format": "qa",
+      "q": "Kathakali, the classical dance-drama where noble characters wear green face make-up, comes from which Indian state?",
+      "a": "Kerala",
+      "alt": [
+        "Keralam"
+      ],
+      "hint": "Kalamandalam, the institution that revived it, stands in Thrissur district.",
+      "note": "Kathakali is a play of verses, called Attakatha, and was historically staged in royal courts and at temple festivals.",
+      "subjects": [
+        "wd:Q839500",
+        "wd:Q1186"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kathakali"
+    },
+    {
+      "id": "cls-0009",
+      "tier": 1,
+      "format": "qa",
+      "q": "Ustad Zakir Hussain played which percussion instrument of Hindustani classical music?",
+      "a": "Tabla",
+      "alt": [
+        "Tablas",
+        "Tabla drums"
+      ],
+      "hint": "It is a pair of hand drums.",
+      "note": "He was the son of the esteemed tabla player Alla Rakha.",
+      "subjects": [
+        "wd:Q144719",
+        "wd:Q213100"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Zakir_Hussain_(musician)"
+    },
+    {
+      "id": "cls-0010",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which member of the Beatles became a sitar student of the Hindustani maestro Ravi Shankar?",
+      "a": "George Harrison",
+      "alt": [
+        "Harrison"
+      ],
+      "hint": "Nicknamed 'the quiet Beatle', he wrote 'Something' and 'Here Comes the Sun'.",
+      "note": "Harrison's sitar on 'Norwegian Wood' is credited with triggering what Shankar called 'The Great Sitar Explosion'.",
+      "subjects": [
+        "wd:Q2643",
+        "wd:Q103774"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/George_Harrison"
+    },
+    {
+      "id": "cls-0011",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which Kirana gharana vocalist of Hindustani music was passionate about cars and had a deep knowledge of auto mechanics?",
+      "a": "Bhimsen Joshi",
+      "alt": [
+        "Pandit Bhimsen Joshi",
+        "Bhimsen Gururaj Joshi"
+      ],
+      "hint": "The 'Mile Sur Mera Tumhara' music video opens with him.",
+      "note": "He helped organise Pune's annual Sawai Gandharva Music Festival as homage to his guru, Sawai Gandharva.",
+      "subjects": [
+        "wd:Q121077",
+        "wd:Q3595117"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Bhimsen_Joshi"
+    },
+    {
+      "id": "cls-0012",
+      "tier": 2,
+      "format": "qa",
+      "q": "Birju Maharaj, a leading exponent of Lucknow's Kalka-Bindadin gharana, was a master of which classical dance form?",
+      "a": "Kathak",
+      "alt": [
+        "Kathak dance"
+      ],
+      "hint": "It stresses rhythmic footwork, with small ghungroo bells on the dancers' ankles.",
+      "note": "He came from the renowned Maharaj family of dancers: his father and guru was Acchan Maharaj, and his uncles were Shambhu and Lachhu Maharaj.",
+      "subjects": [
+        "wd:Q2723731",
+        "wd:Q949256"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Birju_Maharaj"
+    },
+    {
+      "id": "cls-0013",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which tree's wood, hollowed out, usually forms the body of the mridangam drum used in Carnatic music?",
+      "a": "Jackfruit",
+      "alt": [
+        "Jackfruit tree",
+        "Jack tree",
+        "Jackfruit wood",
+        "Kathal"
+      ],
+      "hint": "Its fruit is the state fruit of Kerala and Tamil Nadu.",
+      "note": "The drum's heads are covered with goat, cow or buffalo skin and laced to each other with leather straps.",
+      "subjects": [
+        "wd:Q744831",
+        "wd:Q45757"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Mridangam"
+    },
+    {
+      "id": "cls-0014",
+      "tier": 5,
+      "format": "qa",
+      "q": "Assam's Sattriya classical dance began in the Ankiya Nat plays created by which saint-scholar?",
+      "a": "Sankardev",
+      "alt": [
+        "Srimanta Sankardev",
+        "Sankardeva",
+        "Srimanta Sankaradeva",
+        "Sankaradeva",
+        "Shankardev"
+      ],
+      "hint": "He also devised the Borgeet form of music.",
+      "note": "Sattriya is part of the traditions of the sattras, communities of devotees of the Ekasarana Dharma that Sankardev established.",
+      "subjects": [
+        "wd:Q3116915",
+        "wd:Q2724537"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Sattriya"
+    },
+    {
+      "id": "cls-0015",
+      "tier": 5,
+      "format": "qa",
+      "q": "Carnatic composer Tyagaraja is honoured every year at the Tyagaraja Aradhana, held mainly in which Tamil Nadu town?",
+      "a": "Thiruvaiyaru",
+      "alt": [
+        "Tiruvaiyaru",
+        "Tiruvayyaru",
+        "Thiruvaiyar"
+      ],
+      "hint": "It lies in Thanjavur district.",
+      "note": "Musicians perform his Pancharatna Kritis at the festival, held beside his memorial in the town.",
+      "subjects": [
+        "wd:Q3595866",
+        "wd:Q2229514",
+        "wd:Q2044389"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Tyagaraja_Aradhana"
+    },
+    {
+      "id": "cls-0016",
+      "tier": 4,
+      "format": "qa",
+      "q": "'The cry of the swan' is the meaning of which Carnatic raga, also borrowed into Hindustani music?",
+      "a": "Hamsadhvani",
+      "alt": [
+        "Hamsadhwani",
+        "Hansadhwani",
+        "Hamsadwani",
+        "Hansadhvani"
+      ],
+      "hint": "Muthuswami Dikshitar's kriti 'Vatapi Ganapatim' is composed in it.",
+      "note": "Ramaswami Dikshitar, Muthuswami's father, is popularly credited with creating it; Aman Ali Khan of the Bhendibazaar gharana is credited with taking it into Hindustani music.",
+      "subjects": [
+        "wd:Q3523606"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Hamsadhvani"
     }
   ]
 }

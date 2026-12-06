@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "preview": false,
-  "total": 437,
+  "total": 512,
   "cats": {
     "bollywood-retro": {
       "count": 10,
@@ -64,18 +64,18 @@
       "newest": "2026-12-06"
     },
     "emoji-movies": {
-      "count": 7,
+      "count": 17,
       "tiers": {
-        "1": 0,
-        "2": 2,
-        "3": 4,
-        "4": 0,
-        "5": 1
+        "1": 4,
+        "2": 3,
+        "3": 5,
+        "4": 3,
+        "5": 2
       },
       "files": [
         "packs/emoji-movies.json"
       ],
-      "hash": "4eb60b0c7c09",
+      "hash": "10e65fd4f798",
       "newest": "2026-12-06"
     },
     "film-titles-english": {
@@ -94,19 +94,19 @@
       "newest": "2026-12-06"
     },
     "festivals-india": {
-      "count": 8,
+      "count": 15,
       "tiers": {
-        "1": 3,
-        "2": 1,
-        "3": 2,
-        "4": 1,
-        "5": 1
+        "1": 4,
+        "2": 2,
+        "3": 4,
+        "4": 2,
+        "5": 3
       },
       "files": [
         "packs/festivals-india.json"
       ],
-      "hash": "f64d8140649d",
-      "newest": "2026-12-05"
+      "hash": "1afd5cfe8ba6",
+      "newest": "2026-12-06"
     },
     "myths-epics": {
       "count": 10,
@@ -124,18 +124,18 @@
       "newest": "2026-12-06"
     },
     "indian-food": {
-      "count": 8,
+      "count": 15,
       "tiers": {
-        "1": 1,
-        "2": 2,
-        "3": 2,
-        "4": 1,
+        "1": 3,
+        "2": 5,
+        "3": 3,
+        "4": 2,
         "5": 2
       },
       "files": [
         "packs/indian-food.json"
       ],
-      "hash": "e93dcb114be3",
+      "hash": "83a7ef30185b",
       "newest": "2026-12-06"
     },
     "cricket": {
@@ -169,18 +169,18 @@
       "newest": "2026-12-06"
     },
     "telugu-cinema": {
-      "count": 8,
+      "count": 17,
       "tiers": {
-        "1": 2,
-        "2": 2,
-        "3": 3,
-        "4": 0,
-        "5": 1
+        "1": 4,
+        "2": 4,
+        "3": 4,
+        "4": 2,
+        "5": 3
       },
       "files": [
         "packs/telugu-cinema.json"
       ],
-      "hash": "b9718b1ecc32",
+      "hash": "74bedbf44eb0",
       "newest": "2026-12-06"
     },
     "tamil-cinema": {
@@ -379,18 +379,18 @@
       "newest": "2026-12-06"
     },
     "chess": {
-      "count": 3,
+      "count": 12,
       "tiers": {
-        "1": 1,
-        "2": 0,
-        "3": 1,
-        "4": 1,
-        "5": 0
+        "1": 3,
+        "2": 2,
+        "3": 3,
+        "4": 2,
+        "5": 2
       },
       "files": [
         "packs/chess.json"
       ],
-      "hash": "b79414ebf82f",
+      "hash": "e11a49c1c701",
       "newest": "2026-12-06"
     },
     "table-tennis": {
@@ -514,30 +514,34 @@
       "newest": "2026-12-06"
     },
     "business-india": {
-      "count": 0,
+      "count": 10,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 3,
+        "3": 1,
+        "4": 2,
+        "5": 2
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/business-india.json"
+      ],
+      "hash": "2e6ea9a199fa",
+      "newest": "2026-12-06"
     },
     "ads-jingles": {
-      "count": 0,
+      "count": 7,
       "tiers": {
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "4": 0,
-        "5": 0
+        "1": 2,
+        "2": 2,
+        "3": 1,
+        "4": 1,
+        "5": 1
       },
-      "files": [],
-      "hash": null,
-      "newest": null
+      "files": [
+        "packs/ads-jingles.json"
+      ],
+      "hash": "37f35695a785",
+      "newest": "2026-12-06"
     },
     "bengali-cinema": {
       "count": 9,
@@ -600,18 +604,18 @@
       "newest": "2026-12-06"
     },
     "classical-arts": {
-      "count": 7,
+      "count": 16,
       "tiers": {
-        "1": 2,
-        "2": 1,
-        "3": 2,
-        "4": 1,
-        "5": 1
+        "1": 4,
+        "2": 2,
+        "3": 4,
+        "4": 3,
+        "5": 3
       },
       "files": [
         "packs/classical-arts.json"
       ],
-      "hash": "9889d680e807",
+      "hash": "af754f86f003",
       "newest": "2026-12-06"
     },
     "indie-pop-folk": {
@@ -675,18 +679,18 @@
       "newest": "2026-12-06"
     },
     "space-isro": {
-      "count": 7,
+      "count": 14,
       "tiers": {
-        "1": 1,
-        "2": 2,
-        "3": 2,
-        "4": 1,
-        "5": 1
+        "1": 2,
+        "2": 4,
+        "3": 3,
+        "4": 3,
+        "5": 2
       },
       "files": [
         "packs/space-isro.json"
       ],
-      "hash": "b413da0a62a1",
+      "hash": "41b4a82f4503",
       "newest": "2026-12-06"
     },
     "languages-words": {

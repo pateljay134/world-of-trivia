@@ -1,0 +1,1019 @@
+{
+  "category": "business-india",
+  "next": 11,
+  "questions": [
+    {
+      "id": "biz-0001",
+      "cat": "business-india",
+      "tier": 1,
+      "format": "qa",
+      "q": "Hyderabad-born Satya Nadella has been chief executive of which technology company since 2014?",
+      "a": "Microsoft",
+      "alt": [
+        "Microsoft Corporation",
+        "Microsoft Corp."
+      ],
+      "options": [],
+      "hint": "Before taking the top job, he ran the company's cloud and enterprise group.",
+      "note": "Nadella joined Microsoft in 1992 and was named CEO in February 2014, succeeding Steve Ballmer.",
+      "subjects": [
+        "wd:Q7426870",
+        "wd:Q2283"
+      ],
+      "angle": "Indian-born CEO of a global company",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "Current job title; Microsoft's leadership page lists him as Chairman and CEO."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Satya Nadella was born in Hyderabad.",
+          "url": "https://en.wikipedia.org/wiki/Satya_Nadella",
+          "rev": 1388470937,
+          "quote": "Satya Narayana Nadella was born on 19 August 1967 in a Telugu Hindu family in Hyderabad"
+        },
+        {
+          "field": "q",
+          "claim": "He became Microsoft's CEO in 2014.",
+          "url": "https://en.wikipedia.org/wiki/Satya_Nadella",
+          "rev": 1388470937,
+          "quote": "succeeding Steve Ballmer in 2014 as CEO"
+        },
+        {
+          "field": "q",
+          "claim": "Company source: he is Microsoft's CEO and was named CEO in February 2014.",
+          "url": "https://news.microsoft.com/exec/satya-nadella/",
+          "quote": "Satya Nadella is Chairman and Chief Executive Officer of Microsoft. Before being named CEO in February 2014"
+        },
+        {
+          "field": "a",
+          "claim": "Nadella is chief executive of Microsoft.",
+          "url": "https://en.wikipedia.org/wiki/Satya_Nadella",
+          "rev": 1388470937,
+          "quote": "He is the chairman and chief executive officer (CEO) of Microsoft"
+        },
+        {
+          "field": "hint",
+          "claim": "Before becoming CEO he led Microsoft's cloud and enterprise group.",
+          "url": "https://en.wikipedia.org/wiki/Satya_Nadella",
+          "rev": 1388470937,
+          "quote": "Before becoming CEO, he was the executive vice president of Microsoft's cloud and enterprise group"
+        },
+        {
+          "field": "hint",
+          "claim": "Company source for the same earlier role.",
+          "url": "https://news.microsoft.com/exec/satya-nadella/",
+          "quote": "Most recently, Nadella was executive vice president of Microsoft’s Cloud and Enterprise group."
+        },
+        {
+          "field": "note",
+          "claim": "He joined Microsoft in 1992.",
+          "url": "https://en.wikipedia.org/wiki/Satya_Nadella",
+          "rev": 1388470937,
+          "quote": "Nadella worked at Sun Microsystems as a member of its technology staff before joining Microsoft in 1992."
+        },
+        {
+          "field": "note",
+          "claim": "Company source: he joined Microsoft in 1992.",
+          "url": "https://news.microsoft.com/exec/satya-nadella/",
+          "quote": "Joining Microsoft in 1992, he quickly became known as a leader"
+        },
+        {
+          "field": "note",
+          "claim": "He was announced as CEO in February 2014.",
+          "url": "https://en.wikipedia.org/wiki/Satya_Nadella",
+          "rev": 1388470937,
+          "quote": "On 4 February 2014, Nadella was announced as the new CEO of Microsoft"
+        },
+        {
+          "field": "note",
+          "claim": "Microsoft's board appointed him CEO (press release of 4 February 2014).",
+          "url": "https://news.microsoft.com/2014/02/04/microsoft-board-names-satya-nadella-as-ceo/",
+          "quote": "Microsoft Corp. today announced that its Board of Directors has appointed Satya Nadella as Chief Executive Officer and member of the Board of Directors effective immediately."
+        },
+        {
+          "field": "note",
+          "claim": "He succeeded Steve Ballmer as CEO.",
+          "url": "https://en.wikipedia.org/wiki/Satya_Nadella",
+          "rev": 1388470937,
+          "quote": "succeeding Steve Ballmer in 2014 as CEO"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "0905660ec705d9e2"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "biz-0002",
+      "cat": "business-india",
+      "tier": 1,
+      "format": "qa",
+      "q": "Tata Group founder Jamsetji Tata gave his name to which steel city in Jharkhand?",
+      "a": "Jamshedpur",
+      "alt": [
+        "Tatanagar",
+        "Tata Nagar"
+      ],
+      "options": [],
+      "hint": "It stands where the Swarnarekha and Kharkai rivers meet.",
+      "note": "Viceroy Lord Chelmsford formally gave the city its name in 1919.",
+      "subjects": [
+        "wd:Q200054",
+        "wd:Q320109"
+      ],
+      "angle": "city named after a founder",
+      "time": {
+        "kind": "stable",
+        "why": "The city's naming in 1919 is a historical fact."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Jamsetji Tata founded the Tata Group.",
+          "url": "https://en.wikipedia.org/wiki/Jamsetji_Tata",
+          "rev": 1380626580,
+          "quote": "patriarch of the Tata family who founded the Tata Group"
+        },
+        {
+          "field": "q",
+          "claim": "Jamsetji Tata was the founder of the Tata Group, and the town was renamed Jamshedpur in his memory.",
+          "url": "https://www.thehindu.com/society/history-and-culture/jamshedpur-the-city-of-steel/article26341043.ece",
+          "quote": "In memory of Jamsetji Nusserwanji Tata, the founder of the Tata Group, Chelmsford renamed the town Jamshedpur."
+        },
+        {
+          "field": "q",
+          "claim": "Jamshedpur is nicknamed the Steel City.",
+          "url": "https://en.wikipedia.org/wiki/Jamshedpur",
+          "rev": 1389505143,
+          "quote": "The city has several nicknames including \"Steel City\""
+        },
+        {
+          "field": "q",
+          "claim": "Jamshedpur is in Jharkhand.",
+          "url": "https://en.wikipedia.org/wiki/Jamshedpur",
+          "rev": 1389505143,
+          "quote": "the largest city in the state of Jharkhand"
+        },
+        {
+          "field": "a",
+          "claim": "Jamshedpur was named in Jamsetji Tata's honour.",
+          "url": "https://en.wikipedia.org/wiki/Jamsetji_Tata",
+          "rev": 1380626580,
+          "quote": "Tata's legacy includes the city of Jamshedpur, named in his honour"
+        },
+        {
+          "field": "hint",
+          "claim": "The city lies at the confluence of the Swarnarekha and Kharkai rivers.",
+          "url": "https://en.wikipedia.org/wiki/Jamshedpur",
+          "rev": 1389505143,
+          "quote": "Located on the confluence of the Swarnarekha and Kharkai rivers"
+        },
+        {
+          "field": "note",
+          "claim": "Lord Chelmsford formally named the city in 1919.",
+          "url": "https://en.wikipedia.org/wiki/Jamshedpur",
+          "rev": 1389505143,
+          "quote": "the city was formally named Jamshedpur by Lord Chelmsford in 1919 in honor of Jamshedji."
+        },
+        {
+          "field": "note",
+          "claim": "Tata source: the viceroy Lord Chelmsford named the city in 1919.",
+          "url": "https://www.tata.com/newsroom/100-years-jamshedpur-2-history-heritage",
+          "quote": "Jamshedpur completes 100 years since it was named so by the then viceroy of India, Lord Chelmsford, in 1919."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "fdb7fa935ac734b2"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "biz-0003",
+      "cat": "business-india",
+      "tier": 2,
+      "format": "qa",
+      "q": "In 1978, Kiran Mazumdar-Shaw started which company in the garage of her rented house in Bengaluru?",
+      "a": "Biocon",
+      "alt": [
+        "Biocon Limited",
+        "Biocon Ltd",
+        "Biocon India"
+      ],
+      "options": [],
+      "hint": "In its early years, it extracted the enzyme papain from papaya.",
+      "note": "Biocon grew from an industrial enzyme maker into a biopharmaceutical company with a research focus on diabetes, cancer and auto-immune diseases.",
+      "subjects": [
+        "wd:Q487694",
+        "wd:Q467215"
+      ],
+      "angle": "company founded by",
+      "time": {
+        "kind": "stable",
+        "why": "A company's founding year and place do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "She started Biocon in 1978 in the garage of her rented house in Bengaluru.",
+          "url": "https://en.wikipedia.org/wiki/Kiran_Mazumdar-Shaw",
+          "rev": 1387705992,
+          "quote": "She started Biocon India in 1978 in the garage of her rented house in Bengaluru with a seed capital of Rs. 10,000."
+        },
+        {
+          "field": "q",
+          "claim": "Second source for the 1978 start.",
+          "url": "https://www.business-standard.com/article/beyond-business/kiran-majumdar-shaw-the-city-crusader-113120500581_1.html",
+          "quote": "Mazumdar-Shaw had started Biocon in 1978"
+        },
+        {
+          "field": "a",
+          "claim": "The company she started is Biocon.",
+          "url": "https://en.wikipedia.org/wiki/Kiran_Mazumdar-Shaw",
+          "rev": 1387705992,
+          "quote": "She started Biocon India in 1978 in the garage of her rented house in Bengaluru with a seed capital of Rs. 10,000."
+        },
+        {
+          "field": "hint",
+          "claim": "Its early projects included extracting the enzyme papain from papaya.",
+          "url": "https://en.wikipedia.org/wiki/Kiran_Mazumdar-Shaw",
+          "rev": 1387705992,
+          "quote": "The company's initial projects were the extraction of papain (an enzyme from papaya used to tenderize meat)"
+        },
+        {
+          "field": "note",
+          "claim": "Biocon evolved from an industrial enzyme maker into a biopharmaceutical company.",
+          "url": "https://en.wikipedia.org/wiki/Kiran_Mazumdar-Shaw",
+          "rev": 1387705992,
+          "quote": "Mazumdar spearheaded Biocon's evolution from an industrial enzymes manufacturing company to a fully integrated biopharmaceutical company"
+        },
+        {
+          "field": "note",
+          "claim": "Its research focuses on diabetes, oncology (cancer) and auto-immune diseases.",
+          "url": "https://en.wikipedia.org/wiki/Kiran_Mazumdar-Shaw",
+          "rev": 1387705992,
+          "quote": "a research focus on diabetes, oncology and auto-immune diseases"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "3412e470e85fbddf"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "biz-0004",
+      "cat": "business-india",
+      "tier": 2,
+      "format": "qa",
+      "q": "Economist Prannoy Roy and journalist Radhika Roy co-founded which Indian television news company?",
+      "a": "NDTV",
+      "alt": [
+        "New Delhi Television",
+        "New Delhi Television Ltd",
+        "New Delhi Television Limited"
+      ],
+      "options": [],
+      "hint": "Its early weekly show, The World This Week, aired on Doordarshan.",
+      "note": "NDTV began as a production house making news segments for Doordarshan, then launched its own channels, NDTV India in Hindi and NDTV 24x7 in English.",
+      "subjects": [
+        "wd:Q2985356",
+        "wd:Q12067653",
+        "wd:Q7280246"
+      ],
+      "angle": "company founders",
+      "time": {
+        "kind": "stable",
+        "why": "Who founded the company does not change. The seed's 1988 founding year was wrong (Wikipedia gives 1984; 1988 is when it became a commercial network), so the year is left out."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "NDTV was founded by economist Prannoy Roy and journalist Radhika Roy.",
+          "url": "https://en.wikipedia.org/wiki/NDTV",
+          "rev": 1388091500,
+          "quote": "founded in 1984 by economist Prannoy Roy and journalist Radhika Roy"
+        },
+        {
+          "field": "q",
+          "claim": "NDTV is an Indian news media company focused on broadcast news.",
+          "url": "https://en.wikipedia.org/wiki/NDTV",
+          "rev": 1388091500,
+          "quote": "is an Indian news media company focusing on broadcast and digital news publication"
+        },
+        {
+          "field": "a",
+          "claim": "Radhika Roy and Prannoy Roy founded New Delhi Television (NDTV).",
+          "url": "https://en.wikipedia.org/wiki/NDTV",
+          "rev": 1388091500,
+          "quote": "In 1984, the journalist Radhika Roy and her husband, economist Prannoy Roy, founded New Delhi Television."
+        },
+        {
+          "field": "hint",
+          "claim": "Doordarshan gave the network the weekly show The World This Week.",
+          "url": "https://en.wikipedia.org/wiki/NDTV",
+          "rev": 1388091500,
+          "quote": "Doordarshan gave the network a weekly broadcast, The World This Week"
+        },
+        {
+          "field": "hint",
+          "claim": "The World This Week was Prannoy Roy's show on DD National.",
+          "url": "https://indianexpress.com/article/entertainment/television/the-world-came-home-2932048/",
+          "quote": "Prannoy Roy’s The World This Week (DD National)"
+        },
+        {
+          "field": "note",
+          "claim": "NDTV began as a production house for news segments for Doordarshan.",
+          "url": "https://en.wikipedia.org/wiki/NDTV",
+          "rev": 1388091500,
+          "quote": "NDTV began as a production house for news segments, contracted by the public broadcaster Doordarshan"
+        },
+        {
+          "field": "note",
+          "claim": "It launched the Hindi channel NDTV India and the English channel NDTV 24x7.",
+          "url": "https://en.wikipedia.org/wiki/NDTV",
+          "rev": 1388091500,
+          "quote": "launch of the Hindi and English language news channels NDTV India and NDTV 24x7 (now known as simply NDTV)"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "8549f1fab713038d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "biz-0005",
+      "cat": "business-india",
+      "tier": 2,
+      "format": "qa",
+      "q": "In 1997, Sanjeev Bikhchandani launched which Indian job-search website?",
+      "a": "Naukri.com",
+      "alt": [
+        "Naukri",
+        "www.naukri.com"
+      ],
+      "options": [],
+      "hint": "The same company, Info Edge, later launched Jeevansathi.com and 99acres.com.",
+      "note": "Web addresses with the word 'job' were already taken, so Bikhchandani settled on the Hindi word 'naukri'.",
+      "subjects": [
+        "wd:Q17012148",
+        "wd:Q7418500",
+        "wd:Q96382142"
+      ],
+      "angle": "website launched by a founder",
+      "time": {
+        "kind": "stable",
+        "why": "A website's launch year and founder do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Bikhchandani started Naukri.com in 1997.",
+          "url": "https://en.wikipedia.org/wiki/Info_Edge",
+          "rev": 1389010884,
+          "quote": "In April 1997, Bikhchandani started Naukri.com with help from his brother and friends."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: Bikhchandani says Naukri launched in 1997.",
+          "url": "https://www.thehindubusinessline.com/features/naukricom-was-just-one-more-small-idea/article4017062.ece",
+          "quote": "finally in 1997, we launched Naukri as seemingly one more small idea"
+        },
+        {
+          "field": "q",
+          "claim": "The founder's full name is Sanjeev Bikhchandani.",
+          "url": "https://en.wikipedia.org/wiki/Info_Edge",
+          "rev": 1389010884,
+          "quote": "Info Edge was founded by Sanjeev Bikhchandani in 1995"
+        },
+        {
+          "field": "a",
+          "claim": "Naukri.com is an employment (job) website.",
+          "url": "https://en.wikipedia.org/wiki/Info_Edge",
+          "rev": 1389010884,
+          "quote": "the flagship employment website Naukri.com"
+        },
+        {
+          "field": "a",
+          "claim": "Third source: the naukri.com site was set up in 1997.",
+          "url": "https://www.rediff.com/money/2005/jul/23spec2.htm",
+          "quote": "The naukri.com site was set up in March 1997 as a division of InfoEdge."
+        },
+        {
+          "field": "hint",
+          "claim": "Info Edge later launched Jeevansathi.com and 99acres.com.",
+          "url": "https://en.wikipedia.org/wiki/Info_Edge",
+          "rev": 1389010884,
+          "quote": "It then launched Jeevansathi.com in 1998, 99acres.com in 2005 and Shiksha.com in 2008."
+        },
+        {
+          "field": "note",
+          "claim": "Domain names with the word 'job' were taken, so he chose the Hindi term 'naukri'.",
+          "url": "https://www.rediff.com/money/2005/jul/23spec2.htm",
+          "quote": "(all such names which had the word job were already registered) and had to settle down with the Hindi term \"naukri\""
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "14ce3e1250915340"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "biz-0006",
+      "cat": "business-india",
+      "tier": 4,
+      "format": "qa",
+      "q": "Cartoonist R. K. Laxman drew Gattu, a mascot launched in 1954, for which Indian company?",
+      "a": "Asian Paints",
+      "alt": [
+        "Asian Paints Ltd",
+        "Asian Paints Limited"
+      ],
+      "options": [],
+      "hint": "It once advertised with the line 'Don't lose your temper, use Tractor Distemper'.",
+      "note": "Asian Paints dropped Gattu in the 2000s as it moved from a mass-market image towards a more premium one.",
+      "subjects": [
+        "wd:Q28171825",
+        "wd:Q3519488"
+      ],
+      "angle": "mascot and its creator",
+      "time": {
+        "kind": "stable",
+        "why": "The mascot's launch year and creator are historical facts."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Gattu, a boy with a paint bucket, was introduced in 1954.",
+          "url": "https://en.wikipedia.org/wiki/Asian_Paints",
+          "rev": 1388917622,
+          "quote": "In 1954, \"Gattu\" – a mischievous boy with a paint bucket in his hand"
+        },
+        {
+          "field": "q",
+          "claim": "Gattu was created by R. K. Laxman.",
+          "url": "https://en.wikipedia.org/wiki/Asian_Paints",
+          "rev": 1388917622,
+          "quote": "Created by R. K. Laxman"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: cartoonist R. K. Laxman created Gattu.",
+          "url": "https://www.business-standard.com/article/management/40-years-ago-and-now-gattu-s-antics-coloured-asian-paints-future-115021201710_1.html",
+          "quote": "the late cartoonist, R K Laxman, creator of the impish Gattu"
+        },
+        {
+          "field": "a",
+          "claim": "Gattu was introduced by Asian Paints in 1954.",
+          "url": "https://www.business-standard.com/article/management/40-years-ago-and-now-gattu-s-antics-coloured-asian-paints-future-115021201710_1.html",
+          "quote": "After the introduction of Gattu in 1954, sales zoomed ten-fold at Asian Paints"
+        },
+        {
+          "field": "hint",
+          "claim": "The company promoted its Tractor Distemper brand with a slogan.",
+          "url": "https://en.wikipedia.org/wiki/Asian_Paints",
+          "rev": 1388917622,
+          "quote": "Promoting their brand Tractor Distemper, the company used"
+        },
+        {
+          "field": "hint",
+          "claim": "The slogan was 'Don't lose your temper, use Tractor Distemper'.",
+          "url": "https://en.wikipedia.org/wiki/Asian_Paints",
+          "rev": 1388917622,
+          "quote": "Don’t lose your temper, use Tractor Distemper"
+        },
+        {
+          "field": "note",
+          "claim": "The company revamped its identity in the 2000s and dropped Gattu.",
+          "url": "https://en.wikipedia.org/wiki/Asian_Paints",
+          "rev": 1388917622,
+          "quote": "The company revamped its corporate identity in 2000s and axed Gattu as their mascot"
+        },
+        {
+          "field": "note",
+          "claim": "It was moving away from a mass-market tag towards a premium appeal.",
+          "url": "https://www.business-standard.com/article/management/40-years-ago-and-now-gattu-s-antics-coloured-asian-paints-future-115021201710_1.html",
+          "quote": "It was trying to shake off its mass-market tag for a more premium appeal in the 21st century."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "0dbb650f69faf5cf"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "biz-0007",
+      "cat": "business-india",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which Jaipur-based textile and clothing label, founded by John and Faith Singh in 1970, set out to bring back Rajasthan's hand-block printing?",
+      "a": "Anokhi",
+      "alt": [],
+      "options": [],
+      "hint": "It runs a museum of hand printing in a restored haveli near Amber Fort.",
+      "note": "The name Anokhi is Hindi for 'remarkable' or 'unique'.",
+      "subjects": [
+        "wd:Q96372172"
+      ],
+      "angle": "brand founded to revive a craft",
+      "time": {
+        "kind": "stable",
+        "why": "Founding year, founders and founding aim do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Anokhi is a retailer based in Jaipur.",
+          "url": "https://en.wikipedia.org/wiki/Anokhi",
+          "rev": 1388114764,
+          "quote": "is an Indian retailer based in Jaipur"
+        },
+        {
+          "field": "q",
+          "claim": "It sells textiles and clothing.",
+          "url": "https://en.wikipedia.org/wiki/Anokhi",
+          "rev": 1388114764,
+          "quote": "which retails textiles, clothing, furnishings, and accessories"
+        },
+        {
+          "field": "q",
+          "claim": "It was founded by John and Faith Singh in 1970.",
+          "url": "https://en.wikipedia.org/wiki/Anokhi",
+          "rev": 1388114764,
+          "quote": "Anokhi was founded by John and Faith Singh in 1970, to create contemporary products that incorporated traditional Indian techniques."
+        },
+        {
+          "field": "q",
+          "claim": "Company source for the 1970 founding.",
+          "url": "https://www.anokhi.com/",
+          "quote": "Founded in 1970, Anokhi’s ethos is rooted in craft conservation"
+        },
+        {
+          "field": "q",
+          "claim": "Its aim at the start was to revive Rajasthan's hand block-printing.",
+          "url": "https://www.thehindu.com/features/metroplus/anokhi-opens-an-outlet-in-coimbatore-and-tantalises-with-its-beautifully-printed-and-dyed-offerings/article8660133.ece",
+          "quote": "The aim of Anokhi when it began was to revive Rajasthan’s traditional techniques of hand block-printing."
+        },
+        {
+          "field": "a",
+          "claim": "Anokhi focused on reviving Rajasthani hand-block printing.",
+          "url": "https://en.wikipedia.org/wiki/Anokhi",
+          "rev": 1388114764,
+          "quote": "Anokhi's focus was on reviving the hand-block printing techniques of Rajasthani craftspeople in an era of mass-produced clothing."
+        },
+        {
+          "field": "hint",
+          "claim": "The company runs a museum of hand printing.",
+          "url": "https://en.wikipedia.org/wiki/Anokhi",
+          "rev": 1388114764,
+          "quote": "The company also runs the Anokhi Museum of Hand Printing in Jaipur"
+        },
+        {
+          "field": "hint",
+          "claim": "The museum is in a restored haveli.",
+          "url": "https://en.wikipedia.org/wiki/Anokhi",
+          "rev": 1388114764,
+          "quote": "The museum is located in a restored haveli"
+        },
+        {
+          "field": "hint",
+          "claim": "The haveli is near Amber Fort.",
+          "url": "https://en.wikipedia.org/wiki/Anokhi_Museum_of_Hand_Printing",
+          "rev": 1369260343,
+          "quote": "mansion located near Amber Fort"
+        },
+        {
+          "field": "note",
+          "claim": "Anokhi is Hindi for 'remarkable' or 'unique'.",
+          "url": "https://en.wikipedia.org/wiki/Anokhi",
+          "rev": 1388114764,
+          "quote": "Anokhi (Hindi for \"remarkable\" or \"unique\")"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "45935a6e18386b9f"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "biz-0008",
+      "cat": "business-india",
+      "tier": 5,
+      "format": "qa",
+      "q": "On 8 June 1948, Air India began its first overseas service, Bombay to London. What was the aircraft named?",
+      "a": "Malabar Princess",
+      "alt": [
+        "The Malabar Princess"
+      ],
+      "options": [],
+      "hint": "Its name paired India's south-western coast with a royal title.",
+      "note": "The plane was a Lockheed Constellation L-749A, and the flight went via Cairo and Geneva.",
+      "subjects": [
+        "wd:Q69906",
+        "aircraft:malabar-princess-1948"
+      ],
+      "angle": "aircraft name on a first flight",
+      "time": {
+        "kind": "stable",
+        "why": "A 1948 first flight is a historical fact."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "On 8 June 1948 a Lockheed Constellation named Malabar Princess flew for Air India.",
+          "url": "https://en.wikipedia.org/wiki/Air_India",
+          "rev": 1389887079,
+          "quote": "On 8 June 1948, a Lockheed Constellation L-749A named Malabar Princess"
+        },
+        {
+          "field": "q",
+          "claim": "It flew from Bombay to London as the airline's first international flight.",
+          "url": "https://en.wikipedia.org/wiki/Air_India",
+          "rev": 1389887079,
+          "quote": "took off from Bombay bound for London Heathrow marking the airline's first international flight"
+        },
+        {
+          "field": "q",
+          "claim": "Second source: the flight departed on 8 June 1948.",
+          "url": "https://www.airwaysmag.com/legacy-posts/air-indias-first-international-flight",
+          "quote": "had departed a little after 11:00 pm local time two days earlier on June 8, 1948, and routed via Cairo and Geneva."
+        },
+        {
+          "field": "a",
+          "claim": "The aircraft on Air India's first international flight was named Malabar Princess.",
+          "url": "https://www.airwaysmag.com/legacy-posts/air-indias-first-international-flight",
+          "quote": "an Air India (AI) Lockheed Constellation L-749A (VT-CQP) named 'Malabar Princess' touched down at London Airport after operating its first international flight from Mumbai."
+        },
+        {
+          "field": "hint",
+          "claim": "The Malabar Coast is the south-western region of the Indian subcontinent.",
+          "url": "https://en.wikipedia.org/wiki/Malabar_Coast",
+          "rev": 1388727362,
+          "quote": "is the southwestern region of the Indian subcontinent"
+        },
+        {
+          "field": "hint",
+          "claim": "It refers to India's western coastline, covering Kerala.",
+          "url": "https://en.wikipedia.org/wiki/Malabar_Coast",
+          "rev": 1388727362,
+          "quote": "the western coastline of India covering from Kerala"
+        },
+        {
+          "field": "hint",
+          "claim": "Princess is a royal title.",
+          "url": "https://en.wikipedia.org/wiki/Princess",
+          "rev": 1326453963,
+          "quote": "Princess is a title used by a female member of a regnant monarch"
+        },
+        {
+          "field": "note",
+          "claim": "The plane was a Lockheed Constellation L-749A.",
+          "url": "https://en.wikipedia.org/wiki/Air_India",
+          "rev": 1389887079,
+          "quote": "On 8 June 1948, a Lockheed Constellation L-749A named Malabar Princess"
+        },
+        {
+          "field": "note",
+          "claim": "The flight went via Cairo and Geneva.",
+          "url": "https://www.airwaysmag.com/legacy-posts/air-indias-first-international-flight",
+          "quote": "had departed a little after 11:00 pm local time two days earlier on June 8, 1948, and routed via Cairo and Geneva."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "a7c9c28d84383e36"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "biz-0009",
+      "cat": "business-india",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which session do India's stock exchanges hold for one hour on Diwali, marking the start of the new Samvat year?",
+      "a": "Muhurat trading",
+      "alt": [
+        "Muhurat",
+        "Mahurat trading",
+        "Mohurat trading",
+        "Muhurat trading session"
+      ],
+      "options": [],
+      "hint": "Its name shares a word with the shot that marks the start of filming in Indian cinema.",
+      "note": "Brokerages decorate offices with rangoli and diyas to welcome Goddess Lakshmi, and investors place token orders, often buying shares for their children to hold long term.",
+      "subjects": [
+        "wd:Q6735005",
+        "wd:Q10244"
+      ],
+      "angle": "stock-market term",
+      "time": {
+        "kind": "stable",
+        "why": "A long-standing Diwali market tradition; its name does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Muhurat trading is stock-market trading held on Diwali.",
+          "url": "https://en.wikipedia.org/wiki/Muhurat_trading",
+          "rev": 1385194101,
+          "quote": "Muhurat trading is the trading activity in the Indian stock market on the occasion of Diwali (Deepawali)"
+        },
+        {
+          "field": "q",
+          "claim": "It is a non-scheduled trading hour announced by the exchanges.",
+          "url": "https://en.wikipedia.org/wiki/Muhurat_trading",
+          "rev": 1385194101,
+          "quote": "Usually, it is held during evening hour and is announced by the stock market exchanges notifying traders and investors of the non-scheduled trading hour."
+        },
+        {
+          "field": "q",
+          "claim": "Second source: the session runs for an hour on both exchanges.",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/muhurat-trading-will-sensex-break-the-pattern-and-make-a-mark/articleshow/61141604.cms",
+          "quote": "Muhurat trading will be conducted on both bourses for an hour between 6.30 and 7.30 pm."
+        },
+        {
+          "field": "q",
+          "claim": "The day marks the start of a new Hindu accounting year, Samvat.",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/muhurat-trading-will-sensex-break-the-pattern-and-make-a-mark/articleshow/61141604.cms",
+          "quote": "Thursday marks the beginning of a new Hindu accounting year, Samvat 2074."
+        },
+        {
+          "field": "a",
+          "claim": "The Diwali session is called Muhurat trading.",
+          "url": "https://en.wikipedia.org/wiki/Muhurat_trading",
+          "rev": 1385194101,
+          "quote": "Muhurat trading is the trading activity in the Indian stock market on the occasion of Diwali (Deepawali)"
+        },
+        {
+          "field": "hint",
+          "claim": "In Indian cinema the shot that marks the start of filming is called the muhurat shot, so it shares the word 'muhurat' with the answer.",
+          "url": "https://en.wikipedia.org/wiki/Muhurat_shot",
+          "rev": 1375993604,
+          "quote": "In the Indian film industry , the muhurat shot (also known as muhurtam shot ) is the first shot (or take ) of a film marking the commencement of the principal photography ."
+        },
+        {
+          "field": "note",
+          "claim": "Offices are decorated with rangoli and diyas to welcome Goddess Lakshmi.",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/muhurat-trading-will-sensex-break-the-pattern-and-make-a-mark/articleshow/61141604.cms",
+          "quote": "Offices of brokerages and stock exchanges are done up in distinctly ethnic look with rangoli patterns and diyas to welcome Goddess Lakshmi."
+        },
+        {
+          "field": "note",
+          "claim": "Investors place token orders and buy shares for their children to hold long term.",
+          "url": "https://en.wikipedia.org/wiki/Muhurat_trading",
+          "rev": 1385194101,
+          "quote": "Investors place token orders and buy stocks for their children, which are held for the long term and sometimes never sold."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "a0826da759e9c4bc"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "biz-0010",
+      "cat": "business-india",
+      "tier": 5,
+      "format": "qa",
+      "q": "In 2018, which public-sector company launched India's first methanol-based cooking fuel as a pilot project?",
+      "a": "Assam Petro-Chemicals",
+      "alt": [
+        "Assam Petrochemicals",
+        "Assam Petrochemicals Limited",
+        "Assam Petro-Chemicals Limited",
+        "APL"
+      ],
+      "options": [],
+      "hint": "Its methanol plant is at Namrup.",
+      "note": "NITI Aayog promoted the pilot as part of its 'methanol economy' plan, and the fuel was billed as a cheaper, cleaner substitute for LPG.",
+      "subjects": [
+        "wd:Q65090863"
+      ],
+      "angle": "industrial first",
+      "time": {
+        "kind": "stable",
+        "why": "A dated 2018 first does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "In October 2018 the company started a pilot project using methanol as cooking gas.",
+          "url": "https://en.wikipedia.org/wiki/Assam_Petro-Chemicals",
+          "rev": 1389808083,
+          "quote": "In October 2018, the company started a pilot project to use methanol as cooking gas in place of conventional liquefied petroleum gas (LPG)."
+        },
+        {
+          "field": "q",
+          "claim": "It was the first in India to offer methanol as a cooking fuel.",
+          "url": "https://en.wikipedia.org/wiki/Assam_Petro-Chemicals",
+          "rev": 1389808083,
+          "quote": "The company was the first in India to offer methanol as an alternative to traditional cooking fuel."
+        },
+        {
+          "field": "q",
+          "claim": "News source: the state-owned company rolled out India's first methanol-based cooking fuel.",
+          "url": "https://timesofindia.indiatimes.com/city/guwahati/assam-petrochemicals-ltd-to-roll-out-countrys-first-methanol-based-cooking-fuel/articleshow/65998726.cms",
+          "quote": "On October 5, state-owned Assam Petrochemicals Ltd will roll out India’s first methanol-based alternative cooking fuel"
+        },
+        {
+          "field": "q",
+          "claim": "News source: India's first methanol cooking fuel debuted in Assam.",
+          "url": "https://www.thehindu.com/news/national/other-states/indias-first-methanol-cooking-fuel-debuts-in-assam/article25137518.ece",
+          "quote": "India’s first methanol cooking fuel debuts in Assam"
+        },
+        {
+          "field": "q",
+          "claim": "The Hindu's launch report is dated 5 October 2018, confirming the 2018 launch.",
+          "url": "https://www.thehindu.com/news/national/other-states/indias-first-methanol-cooking-fuel-debuts-in-assam/article25137518.ece",
+          "quote": "Published - October 05, 2018 09:44 pm IST - NAMRUP (ASSAM)"
+        },
+        {
+          "field": "a",
+          "claim": "The company is Assam Petro-Chemicals, a public-sector undertaking.",
+          "url": "https://en.wikipedia.org/wiki/Assam_Petro-Chemicals",
+          "rev": 1389808083,
+          "quote": "Assam Petro-Chemicals Limited is a PSU which is owned by Oil India Limited and Government of Assam."
+        },
+        {
+          "field": "a",
+          "claim": "The pilot project was run by Assam Petrochemicals Limited.",
+          "url": "https://www.thehindu.com/news/national/other-states/indias-first-methanol-cooking-fuel-debuts-in-assam/article25137518.ece",
+          "quote": "as part of a pilot project by the Namrup-based Assam Petrochemicals Limited (APL)"
+        },
+        {
+          "field": "hint",
+          "claim": "Its methanol plant is at Namrup.",
+          "url": "https://en.wikipedia.org/wiki/Assam_Petro-Chemicals",
+          "rev": 1389808083,
+          "quote": "started production at their small methanol plant located at Namrup"
+        },
+        {
+          "field": "note",
+          "claim": "NITI Aayog promoted the pilot project.",
+          "url": "https://www.thehindu.com/news/national/other-states/indias-first-methanol-cooking-fuel-debuts-in-assam/article25137518.ece",
+          "quote": "The project has been promoted by NITI Aayog."
+        },
+        {
+          "field": "note",
+          "claim": "The project came under NITI Aayog's 'methanol economy' concept.",
+          "url": "https://en.wikipedia.org/wiki/Assam_Petro-Chemicals",
+          "rev": 1389808083,
+          "quote": "The project was launched in support of NITI Aayog under their concept of \"methanol economy\" to reduce the cost of importing LPG."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: the launch was a step towards NITI Aayog's Methanol Economy programme.",
+          "url": "https://timesofindia.indiatimes.com/city/guwahati/assam-petrochemicals-ltd-to-roll-out-countrys-first-methanol-based-cooking-fuel/articleshow/65998726.cms",
+          "quote": "this will be India’s first step towards NITI Aayog’s flagship programme, Methanol Economy"
+        },
+        {
+          "field": "note",
+          "claim": "The fuel was described as a cheaper, clean substitute for LPG.",
+          "url": "https://www.thehindu.com/news/national/other-states/indias-first-methanol-cooking-fuel-debuts-in-assam/article25137518.ece",
+          "quote": "It’s a cheaper clean energy substitute for LPG."
+        },
+        {
+          "field": "note",
+          "claim": "Second source: before launch the fuel was billed as cheaper and cleaner than LPG.",
+          "url": "https://timesofindia.indiatimes.com/city/guwahati/assam-petrochemicals-ltd-to-roll-out-countrys-first-methanol-based-cooking-fuel/articleshow/65998726.cms",
+          "quote": "which will be 30 per cent cheaper than the conventional LPG fuel, cleaner and greener and easily transportable"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "repair",
+        "hash": "cd23809b2e98ab8a"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    }
+  ]
+}

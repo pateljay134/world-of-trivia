@@ -144,15 +144,15 @@ Personal details (local file paths) are removed from quotes.
 - Words: "make sure not just cricket but we find famous people, scientists, other sports player famous in badminton,
   tennis, chess, tabletennis and all other big/small sports India take parts in as well as regional sports, other
   fields and everything we can cover about the country."
-- Status: in progress (49 topics in `data/categories.json`; 47 have verified questions on the live page; Business &
-  Startups and Ads, Jingles & Mascots are next)
+- Status: in progress (49 topics in `data/categories.json`, all 49 with verified questions on the live page since
+  2026-12-06)
 
 ## 23. At least 150 questions per topic, 100 to 500 for the big ones
 - Asked: 2026-12-05, after the calibration run
 - Words: "Make sure we at least have 150+ questions per category like at least 100-500 questions for cricket, or
   tennis, bollywood, the more the merrier"
-- Status: in progress (437 verified questions live after 5 runs, 3 to 18 per topic; each run adds about 100;
-  targets in `tracking/DECISIONS.md`)
+- Status: in progress (512 verified questions live after 6 runs, 7 to 18 per topic; bulk runs for 50 to 400 per
+  topic are being built under #27; targets in `tracking/DECISIONS.md`)
 
 ## 24. Every question marked easy, medium or hard, so games can be easy, medium or hard
 - Asked: 2026-12-05, after the calibration run
@@ -181,3 +181,36 @@ Personal details (local file paths) are removed from quotes.
   Free Pub Quiz (live events only, no republishing), QuizBreaker, KwizzBit, Jagran Josh, IndiaBIX, Sporcle,
   Sportstar and The Hindu, GKToday's question pages, The Trivia API, Fandom wikis. Most quiz-club blogs hold only
   event notices, or questions inside slide decks and images. KBC's questions are not published anywhere readable.
+
+## 26. Pick whole sections such as Indian Cinema, with their topics folded inside
+- Asked: 2026-12-06
+- Words: "It will be complex to select sections when we introduce world level sections to play. So we should have global
+  level selection like in Films, we can directly select Indian Cinema and it will auto select [the 12 film topics]
+  and upon selecting Indian TV/Streaming section it will auto select auto sub category of Indian TV/Streaming like
+  [Indian Web Series, Netflix Around the World, Indian TV Shows, Cartoons & Comics] so users can get any questions
+  within those sections. While In custom game, user can select Indian Cinema or can custom select only a few of sub
+  categories like [7 of the film topics] and nothing else. And those should allow to have questions from any of those
+  sub sections within that Indian Cinema category so we can have easy selection of categories instead of diving into
+  independent ones. So when we invest more in future for like Hollywood and US TV/Streaming, we can have section
+  easily like US Cinema or US TV/Streaming and vice versa. And so does the same for sports and everything which can
+  be selected based on category and sub categories can be auto selected."
+- Also: "we do not need to display all sections within Films because it will be a long page when we introduce all
+  world level categories/sub categories in future, so we can have expandable row section to see upon clicking Film
+  button which expands categories below and upon re-clicking the same Films button, it hides everything under it. So
+  we can only see primary categories like Films, TV and streaming, Music etc and upon clicking those button, we can
+  see sub categories within that."
+- Status: planned
+
+## 27. Far more questions per topic for far fewer tokens
+- Asked: 2026-12-06
+- Words: "for questions investigation for grow-bank, we spent hours and millions of tokens but end up with 10-40
+  questions which is non-sense and unnecessary spending on tokens. We should spend less and find more questions while
+  still make sure to verify and check it to confirm details on it. To note, we need more than 50-400 question per
+  section of `Bollywood Retro` or `Film Titles in English` or `Emoji Movies` so at the end we can have thousands of
+  questions to play from. Because 10 questions each gives very little room to play twice. So improve our question
+  finding mechanism. If needed save everything in memory and steps and we can spawn up a new session to start from
+  scratch to have fresh start on agents if needed."
+- Also (2026-12-06, on models): "For this, we might not need Opus for this game research, I am not sure which model
+  would be the best, but see if you can use some other model to perform better at this." Then: "If opus is best for
+  such thing, sure we can keep opus". Kept on Opus 5.5, with less effort for the easier stages (see `DECISIONS.md`).
+- Status: in progress

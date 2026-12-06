@@ -1,6 +1,6 @@
 {
   "category": "indian-food",
-  "next": 9,
+  "next": 16,
   "questions": [
     {
       "id": "fod-0001",
@@ -768,6 +768,629 @@
       },
       "added": "2026-12-06",
       "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fod-0009",
+      "cat": "indian-food",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which deep-fried potato dumpling in a soft bread bun became the go-to snack of Mumbai's mill workers?",
+      "a": "Vada pav",
+      "alt": [
+        "Wada pav",
+        "Vada pao",
+        "Wada pao",
+        "Bombay burger"
+      ],
+      "options": [],
+      "hint": "It usually comes with a fried green chilli and a garlic chutney.",
+      "note": "Pav comes from the Portuguese word pão, meaning bread, and the snack is also nicknamed the Bombay burger.",
+      "subjects": [
+        "wd:Q2985347"
+      ],
+      "angle": "street snack from its description",
+      "time": {
+        "kind": "stable",
+        "why": "What the snack is made of and its past as mill workers' food are settled."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Vada pav is a deep-fried potato dumpling inside a soft bread bun.",
+          "url": "https://en.wikipedia.org/wiki/Vada_pav",
+          "rev": 1388109547,
+          "quote": "The dish consists of a deep-fried potato dumpling placed inside a soft bread bun (pav) sliced almost in half through the middle."
+        },
+        {
+          "field": "q",
+          "claim": "It became the go-to snack of Mumbai's mill workers.",
+          "url": "https://www.thehindu.com/food/features/chennais-great-vada-pav-trail/article69597144.ece",
+          "quote": "This humble, affordable dish became the go-to snack for Mumbai’s mill workers."
+        },
+        {
+          "field": "a",
+          "claim": "The dish is vada pav, also spelt wada pao.",
+          "url": "https://en.wikipedia.org/wiki/Vada_pav",
+          "rev": 1388109547,
+          "quote": "Vada pav, alternatively spelt wada pao"
+        },
+        {
+          "field": "a",
+          "claim": "The Hindu ties vada pav to Mumbai.",
+          "url": "https://www.thehindu.com/food/features/chennais-great-vada-pav-trail/article69597144.ece",
+          "quote": "we go scouting for hot vada pavs, an off beat snack, to find bits of Mumbai in our streets"
+        },
+        {
+          "field": "hint",
+          "claim": "It is served with chutney, most often garlic-coconut, and a fried green chilli.",
+          "url": "https://en.wikipedia.org/wiki/Vada_pav",
+          "rev": 1388109547,
+          "quote": "served with one or more chutneys, most commonly a spicy lasun-khobara (garlic-coconut) chutney, along with fried green chilli."
+        },
+        {
+          "field": "hint",
+          "claim": "A vada pav comes with a fried chilli.",
+          "url": "https://www.thehindu.com/food/features/chennais-great-vada-pav-trail/article69597144.ece",
+          "quote": "pillowy pav served with a crunchy, hot vada made of gram flour and spicy mashed potato, and a perfectly fried and salted thin chilli."
+        },
+        {
+          "field": "hint",
+          "claim": "Garlic chutney is added.",
+          "url": "https://www.thehindu.com/food/features/chennais-great-vada-pav-trail/article69597144.ece",
+          "quote": "To seal the deal, zingy chutneys made of garlic and coriander are added."
+        },
+        {
+          "field": "note",
+          "claim": "Pav comes from the Portuguese pão, meaning bread.",
+          "url": "https://en.wikipedia.org/wiki/Vada_pav",
+          "rev": 1388109547,
+          "quote": "Pav is a derivative of the Portuguese word pão, which means bread."
+        },
+        {
+          "field": "note",
+          "claim": "It is also called the Bombay burger.",
+          "url": "https://en.wikipedia.org/wiki/Vada_pav",
+          "rev": 1388109547,
+          "quote": "It is also called Bombay burger in keeping with its origins and its resemblance in physical form to a burger."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "329516ab63cee4e6"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "fod-0010",
+      "cat": "indian-food",
+      "tier": 1,
+      "format": "qa",
+      "q": "In English, what do we call murgh makhani, chicken simmered in a creamy, spiced tomato gravy?",
+      "a": "Butter chicken",
+      "alt": [],
+      "options": [],
+      "hint": "It is similar to tikka masala, which uses a tomato paste.",
+      "note": "The marinated chicken is cooked in a tandoor, or grilled or pan-fried, before going into a mild sauce that includes butter.",
+      "subjects": [
+        "wd:Q1322549"
+      ],
+      "angle": "English name of a dish",
+      "time": {
+        "kind": "stable",
+        "why": "The dish's name and recipe do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Murgh makhani is butter chicken, chicken in a spiced tomato and butter gravy.",
+          "url": "https://en.wikipedia.org/wiki/Butter_chicken",
+          "rev": 1389404785,
+          "quote": "Butter chicken or murgh makhani is a curry made from chicken cooked in a spiced tomato and butter-based (makhani) gravy."
+        },
+        {
+          "field": "q",
+          "claim": "The gravy is creamy.",
+          "url": "https://en.wikipedia.org/wiki/Butter_chicken",
+          "rev": 1389404785,
+          "quote": "The gravy is known for its creamy, rich texture."
+        },
+        {
+          "field": "hint",
+          "claim": "It is similar to chicken tikka masala, which uses tomato paste.",
+          "url": "https://en.wikipedia.org/wiki/Butter_chicken",
+          "rev": 1389404785,
+          "quote": "It is similar to chicken tikka masala, which uses a tomato paste."
+        },
+        {
+          "field": "note",
+          "claim": "The marinated chicken is cooked in a tandoor, or grilled or pan-fried.",
+          "url": "https://en.wikipedia.org/wiki/Butter_chicken",
+          "rev": 1389404785,
+          "quote": "The marinated chicken is cooked in a tandoor (traditional clay oven), but may be grilled, oven-roasted, or pan-fried."
+        },
+        {
+          "field": "note",
+          "claim": "It is served in a mild sauce that includes butter.",
+          "url": "https://en.wikipedia.org/wiki/Butter_chicken",
+          "rev": 1389404785,
+          "quote": "It is served in a mild curry sauce that includes butter."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "1c104c6e547f4ade"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "fod-0011",
+      "cat": "indian-food",
+      "tier": 2,
+      "format": "qa",
+      "q": "Iranians call it zoolbia and Nepalis call it jerry. What do Indians call this deep-fried, syrup-soaked sweet?",
+      "a": "Jalebi",
+      "alt": [
+        "Jilebi",
+        "Jalibi",
+        "Jilipi",
+        "Jilapi"
+      ],
+      "options": [],
+      "hint": "In North India it is eaten with curd or rabri.",
+      "note": "In Iran it is flavoured with saffron or rose water and often served with black tea.",
+      "subjects": [
+        "wd:Q59139"
+      ],
+      "angle": "the sweet's names in other countries",
+      "time": {
+        "kind": "stable",
+        "why": "Regional names for the sweet are settled."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Jalebi is known as zoolbia in Iran.",
+          "url": "https://en.wikipedia.org/wiki/Jalebi",
+          "rev": 1389665784,
+          "quote": "It is known as zoolbia (زولبیا) in Iran"
+        },
+        {
+          "field": "q",
+          "claim": "In Nepal it is known as jerry.",
+          "url": "https://en.wikipedia.org/wiki/Jalebi",
+          "rev": 1389665784,
+          "quote": "In Nepal, it is known as Jerry, a word derived from Jangiri and the Mughal Emperor Jahangir."
+        },
+        {
+          "field": "q",
+          "claim": "It is deep-fried batter soaked in sugar syrup.",
+          "url": "https://en.wikipedia.org/wiki/Jalebi",
+          "rev": 1389665784,
+          "quote": "The south Asian variety is made by deep-frying maida flour (plain flour or all-purpose flour) batter in pretzel or circular shapes, which are then soaked in sugar syrup."
+        },
+        {
+          "field": "a",
+          "claim": "The sweet is jalebi.",
+          "url": "https://en.wikipedia.org/wiki/Jalebi",
+          "rev": 1389665784,
+          "quote": "Jalebi is a common sweet snack in South Asia, West Asia and some parts of Africa."
+        },
+        {
+          "field": "hint",
+          "claim": "In North India jalebi is eaten with curd or rabri.",
+          "url": "https://en.wikipedia.org/wiki/Jalebi",
+          "rev": 1389665784,
+          "quote": "Jalebi is eaten with curd or rabri (in North India) along with optional other flavors such as kewra (pandanus flower essence)."
+        },
+        {
+          "field": "note",
+          "claim": "In Iran it is flavoured with saffron or rose water.",
+          "url": "https://en.wikipedia.org/wiki/Jalebi",
+          "rev": 1389665784,
+          "quote": "zoolbias in Iran is also flavoured with saffron or rose water"
+        },
+        {
+          "field": "note",
+          "claim": "In Iran it is often served with black tea.",
+          "url": "https://en.wikipedia.org/wiki/Jalebi",
+          "rev": 1389665784,
+          "quote": "Often in Iran, zoolbia is served with Persian-style black tea"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "315a4dda8b49ca87"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "fod-0012",
+      "cat": "indian-food",
+      "tier": 2,
+      "format": "qa",
+      "q": "Lentils, hard ghee-coated wheat rolls and a sweet crumble make up which classic Rajasthani meal?",
+      "a": "Dal baati churma",
+      "alt": [
+        "Dal bati churma",
+        "Daal baati churma",
+        "Daal bati churma"
+      ],
+      "options": [],
+      "hint": "The wheat rolls are shaped into balls about the size of a tennis ball.",
+      "note": "Folklore says churma began when a cook accidentally poured sugarcane juice into the baati during wartime.",
+      "subjects": [
+        "wd:Q2723206"
+      ],
+      "angle": "regional meal from its components",
+      "time": {
+        "kind": "stable",
+        "why": "The meal's parts and folklore are settled."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "In Rajasthan, dal bati served with churma makes the complete meal dal bati churma.",
+          "url": "https://en.wikipedia.org/wiki/Dal_bati",
+          "rev": 1357392696,
+          "quote": "In Rajasthan and neighbouring regions, daal bati is commonly served with churma as the complete meal known as dal bati churma."
+        },
+        {
+          "field": "q",
+          "claim": "Dal baati is lentils with hard wheat rolls.",
+          "url": "https://en.wikipedia.org/wiki/Dal_bati",
+          "rev": 1357392696,
+          "quote": "Daal bati (also spelled daal baati) is an Indian dish of dal (lentils) and bati (hard wheat rolls)."
+        },
+        {
+          "field": "q",
+          "claim": "The baati is greased with ghee.",
+          "url": "https://en.wikipedia.org/wiki/Dal_bati",
+          "rev": 1357392696,
+          "quote": "When the baati becomes golden brown in colour, it is greased with ghee"
+        },
+        {
+          "field": "q",
+          "claim": "Churma is a sweet made of coarsely ground flour.",
+          "url": "https://en.wikipedia.org/wiki/Dal_bati",
+          "rev": 1357392696,
+          "quote": "Churma is a sweet dish made of coarsely grounded wheat flour, bajra (millet) flour, or semolina."
+        },
+        {
+          "field": "hint",
+          "claim": "The dough balls are the size of a tennis ball.",
+          "url": "https://en.wikipedia.org/wiki/Dal_bati",
+          "rev": 1357392696,
+          "quote": "Tennis ball-sized round balls of this dough are cooked in a well-heated traditional oven or in an earthen stove."
+        },
+        {
+          "field": "note",
+          "claim": "Folklore says churma came from sugarcane juice spilled on baati in wartime.",
+          "url": "https://en.wikipedia.org/wiki/Dal_bati",
+          "rev": 1357392696,
+          "quote": "Folklore holds that churma was discovered when a cook accidentally poured sugarcane juice into the baati during wartime."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "4c2d338afebc2abb"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "fod-0013",
+      "cat": "indian-food",
+      "tier": 3,
+      "format": "qa",
+      "q": "Traditionally coated in asafoetida and sun-dried, what kind of animal is the Bombay duck?",
+      "a": "A fish (a lizardfish)",
+      "alt": [
+        "Fish",
+        "Lizardfish",
+        "Bummalo",
+        "Bombil"
+      ],
+      "options": [],
+      "hint": "It is caught in the waters off Maharashtra and Gujarat.",
+      "note": "Also called bummalo, it is a lizardfish; fried and crumbled, it became a popular condiment in Anglo-Indian cookery.",
+      "subjects": [
+        "wd:Q311730"
+      ],
+      "angle": "what a misleadingly named food really is",
+      "time": {
+        "kind": "stable",
+        "why": "The species identity of the Bombay duck does not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The fish caught in Bombay was traditionally coated in asafoetida and dried in the sun.",
+          "url": "https://en.wikipedia.org/wiki/Bombay_duck",
+          "rev": 1362510794,
+          "quote": "The small bomelon fish caught in Bombay (now Mumbai) was traditionally coated in asafoetida and dried in the sun, becoming pungent with a strong salty taste."
+        },
+        {
+          "field": "a",
+          "claim": "The Bombay duck, or bummalo, is a lizardfish.",
+          "url": "https://en.wikipedia.org/wiki/Bombay_duck",
+          "rev": 1362510794,
+          "quote": "Harpadon nehereus, commonly known as the Bombay duck or bummalo, is a species of lizardfish."
+        },
+        {
+          "field": "a",
+          "claim": "Hindustan Times calls the Bombay duck the bombil fish.",
+          "url": "https://www.hindustantimes.com/books/reviewin-the-beginning-there-was-bombay-duck-by-pronoti-datta-101775239505032.html",
+          "quote": "the plural of Bombay duck, the bombil fish of the title, is duck or ducks"
+        },
+        {
+          "field": "hint",
+          "claim": "It is caught in the waters off Maharashtra and Gujarat.",
+          "url": "https://en.wikipedia.org/wiki/Bombay_duck",
+          "rev": 1362510794,
+          "quote": "It has traditionally been caught in the waters off Maharashtra, Gujarat in the Lakshadweep Sea, where it is an important item of the yearly catch."
+        },
+        {
+          "field": "note",
+          "claim": "It is also called bummalo and is a lizardfish.",
+          "url": "https://en.wikipedia.org/wiki/Bombay_duck",
+          "rev": 1362510794,
+          "quote": "Harpadon nehereus, commonly known as the Bombay duck or bummalo, is a species of lizardfish."
+        },
+        {
+          "field": "note",
+          "claim": "Fried and crumbled, it became a popular condiment in Anglo-Indian cookery.",
+          "url": "https://en.wikipedia.org/wiki/Bombay_duck",
+          "rev": 1362510794,
+          "quote": "Fried and crumbled, the fish preparation called Bombay duck became a popular condiment in Anglo-Indian cookery."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "0bd45cadc92f2b4a"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "fod-0014",
+      "cat": "indian-food",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Mughlai curry is named 'two onions', for onions cooked into the gravy and added again as garnish?",
+      "a": "Dopiaza",
+      "alt": [
+        "Do pyaza",
+        "Do piyaza",
+        "Dopiyaza",
+        "Do pyaaza"
+      ],
+      "options": [],
+      "hint": "Abul Fazl recorded a recipe for it in the Ain-i-Akbari.",
+      "note": "A legend says a fictional courtier of Emperor Akbar, Mulla Do-Piyaza, created it by accidentally adding onions twice.",
+      "subjects": [
+        "wd:Q3496916"
+      ],
+      "angle": "meaning of a dish's name",
+      "time": {
+        "kind": "stable",
+        "why": "The name's meaning and the historical record are fixed."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Dopiaza means 'two onions', for onions used in the gravy and as a garnish.",
+          "url": "https://en.wikipedia.org/wiki/Dopiaza",
+          "rev": 1382968481,
+          "quote": "Dopiaza (\"two onions\" in Persian), is named for its use of onions in two ways in the dish: boiled in the gravy, and raw or fried as a garnish."
+        },
+        {
+          "field": "q",
+          "claim": "Dopiaza is recorded in Mughlai cuisine.",
+          "url": "https://en.wikipedia.org/wiki/Dopiaza",
+          "rev": 1382968481,
+          "quote": "It is recorded in Mughlai cuisine in the 16th century, and occurs in both Iranian and South Asian cuisine."
+        },
+        {
+          "field": "a",
+          "claim": "Mint names dopiaza as a classic onion dish of Lucknow's cooks.",
+          "url": "https://www.livemint.com/mint-lounge/food/how-to-cut-vegetables-for-indian-cooking-111601331463436.html",
+          "quote": "The dopiaza or do pyaaza is a classic example."
+        },
+        {
+          "field": "a",
+          "claim": "Lucknow's khansamas cut onions in particular ways for prized dishes.",
+          "url": "https://www.livemint.com/mint-lounge/food/how-to-cut-vegetables-for-indian-cooking-111601331463436.html",
+          "quote": "For generations, the khansamas of Lucknow have continued the tradition of cutting onions in particular ways for some of their most prized dishes."
+        },
+        {
+          "field": "hint",
+          "claim": "Abul Fazl gave a dopiaza recipe in the Ain-i-Akbari.",
+          "url": "https://en.wikipedia.org/wiki/Dopiaza",
+          "rev": 1382968481,
+          "quote": "An actual recipe for dopiaza was however given by one of Akbar's real courtiers, Abul Fazl in a 16th-century text, the Ain-i-Akbari."
+        },
+        {
+          "field": "hint",
+          "claim": "Do pyaza features in the Ain-i-Akbari.",
+          "url": "https://www.hindustantimes.com/specials/The-Mughal-Legacy-500-Years-On-101777553545934/index.html",
+          "quote": "Mutton do pyaza, which features in the Ain-i-Akbari"
+        },
+        {
+          "field": "note",
+          "claim": "A legend credits the fictional Mulla Do-Piyaza of Akbar's court with adding onions twice by accident.",
+          "url": "https://en.wikipedia.org/wiki/Dopiaza",
+          "rev": 1382968481,
+          "quote": "A legend tells that the fictional Mulla Do-Piyaza in the Mughal emperor Akbar's court in Delhi created the dish by accident by adding onions to the dish twice."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "5fa64304d74b9226"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "fod-0015",
+      "cat": "indian-food",
+      "tier": 4,
+      "format": "qa",
+      "q": "Rice, toor dal, vegetables, tamarind pulp and a spicy masala go into which Karnataka rice dish?",
+      "a": "Bisi bele bath",
+      "alt": [
+        "Bisi bele bhath",
+        "Bisi bele bhat",
+        "Bisibelebath",
+        "Bisi bele baath"
+      ],
+      "options": [],
+      "hint": "Its Kannada name literally means 'hot lentil rice'.",
+      "note": "It is said to have originated in the Mysore Palace and is served hot, sometimes with boondi or papad.",
+      "subjects": [
+        "wd:Q4918174"
+      ],
+      "angle": "regional dish from its ingredients",
+      "time": {
+        "kind": "stable",
+        "why": "The recipe and the name's meaning do not change."
+      },
+      "origin": "reworked",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "The dish is bisi bele bath, literally 'hot lentil rice' in Kannada.",
+          "url": "https://en.wikipedia.org/wiki/Bisi_Bele_Bhat",
+          "rev": 1370148718,
+          "quote": "Bisi bele bhath (Kannada: ಬಿಸಿ ಬೇಳೆ ಭಾತ್, romanized: bisi bēl̥e bhāt, lit. 'hot lentil [boiled] rice')"
+        },
+        {
+          "field": "q",
+          "claim": "It is a spicy rice-based dish from Karnataka.",
+          "url": "https://en.wikipedia.org/wiki/Bisi_Bele_Bhat",
+          "rev": 1370148718,
+          "quote": "lit. 'hot lentil [boiled] rice') is a spicy, rice-based dish with origins in the state of Karnataka, India."
+        },
+        {
+          "field": "q",
+          "claim": "It uses a spicy masala, toor dal, rice, ghee and vegetables.",
+          "url": "https://en.wikipedia.org/wiki/Bisi_Bele_Bhat",
+          "rev": 1370148718,
+          "quote": "The traditional preparation of this dish is elaborate and involves the use of a spicy masala (huliyanna), toor dal (a type of lentil), rice, ghee and vegetables."
+        },
+        {
+          "field": "q",
+          "claim": "Tamarind pulp flavours it.",
+          "url": "https://en.wikipedia.org/wiki/Bisi_Bele_Bhat",
+          "rev": 1370148718,
+          "quote": "Spices like nutmeg, asafoetida, curry leaves and tamarind pulp contribute to its unique flavour and taste."
+        },
+        {
+          "field": "hint",
+          "claim": "The Kannada name literally means 'hot lentil rice'.",
+          "url": "https://en.wikipedia.org/wiki/Bisi_Bele_Bhat",
+          "rev": 1370148718,
+          "quote": "Bisi bele bhath (Kannada: ಬಿಸಿ ಬೇಳೆ ಭಾತ್, romanized: bisi bēl̥e bhāt, lit. 'hot lentil [boiled] rice')"
+        },
+        {
+          "field": "note",
+          "claim": "It is said to have originated in the Mysore Palace.",
+          "url": "https://en.wikipedia.org/wiki/Bisi_Bele_Bhat",
+          "rev": 1370148718,
+          "quote": "It is said to have originated in the Mysore Palace."
+        },
+        {
+          "field": "note",
+          "claim": "It is served hot, sometimes with boondi or papad.",
+          "url": "https://en.wikipedia.org/wiki/Bisi_Bele_Bhat",
+          "rev": 1370148718,
+          "quote": "It is served hot and sometimes eaten with chutney, boondi, salad, papad, or potato chips."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-wave5",
+        "date": "2026-12-06",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "1589e6fdf09612cc"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-wave5"
     }
   ]
 }

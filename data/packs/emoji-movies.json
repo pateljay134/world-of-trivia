@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cat": "emoji-movies",
-  "count": 7,
+  "count": 17,
   "questions": [
     {
       "id": "emo-0001",
@@ -117,6 +117,176 @@
       ],
       "added": "2026-12-06",
       "src": "https://en.wikipedia.org/wiki/Happy_Patel:_Khatarnak_Jasoos"
+    },
+    {
+      "id": "emo-0008",
+      "tier": 1,
+      "format": "emoji",
+      "q": "Which Hindi film do these emoji spell out? 👨‍🎓 👨‍🎓 👨‍🎓 🤪 ⚙️",
+      "a": "3 Idiots",
+      "alt": [
+        "Three Idiots"
+      ],
+      "hint": "Rajkumar Hirani directed it, with Kareena Kapoor and Boman Irani in supporting roles.",
+      "note": "The 👨‍🎓 students are the 🤪 'idiots' of the title, played by Aamir Khan, R. Madhavan and Sharman Joshi; ⚙️ they study at an Indian engineering college.",
+      "subjects": [
+        "wd:Q229633"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/3_Idiots"
+    },
+    {
+      "id": "emo-0009",
+      "tier": 1,
+      "format": "emoji",
+      "q": "Name the Hindi sports film these emoji describe: 👨 👧 👧 ✂️ 🤼‍♀️",
+      "a": "Dangal",
+      "alt": [],
+      "hint": "Aamir Khan plays Mahavir Singh Phogat.",
+      "note": "👨 👧 👧 Mahavir and his eldest daughters, Geeta and Babita; ✂️ he enforces short haircuts; 🤼‍♀️ he trains the girls in wrestling. The title means 'wrestling bout'.",
+      "subjects": [
+        "wd:Q20762668"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Dangal_(2016_film)"
+    },
+    {
+      "id": "emo-0010",
+      "tier": 2,
+      "format": "emoji",
+      "q": "Decode these emoji to name a Hindi comedy: 🏠 5️⃣ 🛳️ 🕵️",
+      "a": "Housefull 5",
+      "alt": [
+        "Housefull 5A",
+        "Housefull 5B"
+      ],
+      "hint": "Tarun Mansukhani directed an ensemble cast including Akshay Kumar, Abhishek Bachchan and Riteish Deshmukh.",
+      "note": "🏠 + 5️⃣ = Housefull 5, the fifth film in the series; 🛳️ it is set aboard a luxury cruise ship; 🕵️ it is a murder mystery comedy. It came out in two versions, 5A and 5B, each with a different climax.",
+      "subjects": [
+        "wd:Q125918989"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Housefull_5"
+    },
+    {
+      "id": "emo-0011",
+      "tier": 4,
+      "format": "emoji",
+      "q": "Which Hindi film's title and story do these emoji show? 🪁 ✂️ 🗣️ 🏏",
+      "a": "Kai Po Che!",
+      "alt": [
+        "Kai Po Che",
+        "Kai Po Chhe",
+        "Kai Po Che!: Brothers... For Life"
+      ],
+      "hint": "It is adapted from Chetan Bhagat's novel The 3 Mistakes of My Life.",
+      "note": "🪁 ✂️ 🗣️ The title is a Gujarati phrase meaning 'I have cut', yelled when one kite cuts off another; 🏏 the friends open a sports shop and cricket training academy.",
+      "subjects": [
+        "wd:Q6347476"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kai_Po_Che!"
+    },
+    {
+      "id": "emo-0012",
+      "tier": 3,
+      "format": "emoji",
+      "q": "Name the 2015 Hindi thriller these emoji describe: 📺 🎬 🗓️ 🚔",
+      "a": "Drishyam",
+      "alt": [],
+      "hint": "Ajay Devgn and Tabu star in this remake of a Malayalam film.",
+      "note": "📺 Vijay runs a cable TV business in Goa; 🎬 he borrows ideas from the films he loves; 🗓️ his family's alibi rests on a trip, with the dates changed so witnesses back them; 🚔 questioned one by one by the police, they stick to it.",
+      "subjects": [
+        "wd:Q19824636"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Drishyam_(2015_film)"
+    },
+    {
+      "id": "emo-0013",
+      "tier": 4,
+      "format": "emoji",
+      "q": "Name the Hindi horror comedy these emoji describe: 📰 🐻 💘 🧛",
+      "a": "Thamma",
+      "alt": [],
+      "hint": "Ayushmann Khurrana and Rashmika Mandanna star.",
+      "note": "📰 Alok is a struggling journalist; 🐻 a woman named Tadaka rescues him from a bear; 💘 he is instantly smitten; 🧛 he turns into a vampiric creature called a Betal.",
+      "subjects": [
+        "wd:Q135906916"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Thamma"
+    },
+    {
+      "id": "emo-0014",
+      "tier": 4,
+      "format": "emoji",
+      "q": "Name the 2015 Hindi romance these emoji describe: 🏖️ 🤐 💼 🎭",
+      "a": "Tamasha",
+      "alt": [],
+      "hint": "Imtiaz Ali wrote and directed it; Deepika Padukone co-stars.",
+      "note": "🏖️ Ved and Tara meet on holiday in Corsica; 🤐 they agree to keep their real identities secret; 💼 later Ved turns out to be a product manager; 🎭 the title means 'Scene/Drama', and the film opens as an onstage skit.",
+      "subjects": [
+        "wd:Q18387836"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Tamasha_(2015_film)"
+    },
+    {
+      "id": "emo-0015",
+      "tier": 5,
+      "format": "emoji",
+      "q": "Name the Hindi survival thriller these emoji describe: 🤳 💑 🏊 🐊",
+      "a": "Tu Yaa Main",
+      "alt": [
+        "Tu Ya Main"
+      ],
+      "hint": "Adarsh Gourav and Shanaya Kapoor play the leads.",
+      "note": "🤳 💑 A Mumbai influencer couple 🏊 get stuck in an abandoned pool at a Goa resort 🐊 when a crocodile enters it. The title means 'You or me'.",
+      "subjects": [
+        "wd:Q138018477"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Tu_Yaa_Main"
+    },
+    {
+      "id": "emo-0016",
+      "tier": 1,
+      "format": "emoji",
+      "q": "Which Hindi film title do these emoji spell out? 🚽 ❤️ 📖",
+      "a": "Toilet: Ek Prem Katha",
+      "alt": [
+        "Toilet",
+        "Toilet Ek Prem Katha",
+        "Toilet: A Love Story"
+      ],
+      "hint": "Shree Narayan Singh directed it, and Akshay Kumar and Bhumi Pednekar star in it.",
+      "note": "🚽 Toilet, ❤️ Prem (love), 📖 Katha (story): the title means 'Toilet: A Love Story'. In the film, Jaya insists on having a toilet and leaves her husband Keshav for her parents' house.",
+      "subjects": [
+        "wd:Q28180128"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Toilet:_Ek_Prem_Katha"
+    },
+    {
+      "id": "emo-0017",
+      "tier": 1,
+      "format": "emoji",
+      "q": "These emoji tell the story of a 2026 Hindi epic film. Name it. 🏹 👑 🌳 🦌",
+      "a": "Ramayana",
+      "alt": [
+        "Ramayana: Part 1",
+        "Ramayana Part 1",
+        "Ramayana: Rise of a Legend",
+        "Ramayan"
+      ],
+      "hint": "Its ensemble cast includes Ranbir Kapoor, Yash and Sai Pallavi.",
+      "note": "In the film, adapted from Valmiki's Ramayana: 🏹 Rama lifts and breaks Shiva's bow, 👑 gives up his claim to the throne, 🌳 leaves for a 14-year exile in the forest, and 🦌 the rakshasa Maricha comes disguised as a deer.",
+      "subjects": [
+        "wd:Q135196186"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
     }
   ]
 }
