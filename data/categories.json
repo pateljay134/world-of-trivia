@@ -90,7 +90,7 @@
       "name": "Myths & Epics", "subtitle": "Ramayana, Mahabharata, Puranas, folk tales",
       "blurb": "Characters and stories from India's epics, Puranas, Panchatantra and Jataka tales.",
       "domain": "culture", "regions": ["IN"],
-      "formats": ["qa"], "art": "book", "color": "#4338ca", "ink": "#ffffff",
+      "formats": ["qa"], "art": "bow-arrow", "color": "#4338ca", "ink": "#ffffff",
       "rules": [
         "Stories from named texts: Ramayana, Mahabharata, Puranas, Panchatantra, Jataka tales and folk traditions.",
         "Name the text or version when tellings differ, for example \"In Valmiki's Ramayana\".",
@@ -139,7 +139,7 @@
       "name": "Telugu Cinema", "subtitle": "Tollywood: films first made in Telugu",
       "blurb": "Telugu films, stars, directors and music.",
       "domain": "film", "regions": ["IN"], "industry": "te",
-      "formats": ["qa", "plot"], "art": "clapper", "color": "#dc2626", "ink": "#ffffff",
+      "formats": ["qa", "plot"], "art": "cinema-telugu", "color": "#dc2626", "ink": "#ffffff",
       "rules": [
         "Films whose original language is Telugu. A film shot in several languages at the same time counts for each language it was shot in. Dubbed versions never count.",
         "Give a film's year only when Wikipedia's year and its first Indian theatrical release year agree; otherwise leave the year out.",
@@ -151,7 +151,7 @@
       "name": "Tamil Cinema", "subtitle": "Kollywood: films first made in Tamil",
       "blurb": "Tamil films, stars, directors and music.",
       "domain": "film", "regions": ["IN"], "industry": "ta",
-      "formats": ["qa", "plot"], "art": "reel", "color": "#9333ea", "ink": "#ffffff",
+      "formats": ["qa", "plot"], "art": "cinema-tamil", "color": "#9333ea", "ink": "#ffffff",
       "rules": [
         "Films whose original language is Tamil. A film shot in several languages at the same time counts for each language it was shot in. Dubbed versions never count.",
         "Give a film's year only when Wikipedia's year and its first Indian theatrical release year agree; otherwise leave the year out."
@@ -162,7 +162,7 @@
       "name": "Malayalam Cinema", "subtitle": "Mollywood: films first made in Malayalam",
       "blurb": "Malayalam films, stars, directors and music.",
       "domain": "film", "regions": ["IN"], "industry": "ml",
-      "formats": ["qa", "plot"], "art": "star", "color": "#047857", "ink": "#ffffff",
+      "formats": ["qa", "plot"], "art": "cinema-malayalam", "color": "#047857", "ink": "#ffffff",
       "rules": [
         "Films whose original language is Malayalam. A film shot in several languages at the same time counts for each language it was shot in. Dubbed versions never count.",
         "Give a film's year only when Wikipedia's year and its first Indian theatrical release year agree; otherwise leave the year out."
@@ -173,7 +173,7 @@
       "name": "Kannada Cinema", "subtitle": "Sandalwood: films first made in Kannada",
       "blurb": "Kannada films, stars, directors and music.",
       "domain": "film", "regions": ["IN"], "industry": "kn",
-      "formats": ["qa", "plot"], "art": "clapper", "color": "#d97706", "ink": "#1c1000",
+      "formats": ["qa", "plot"], "art": "cinema-kannada", "color": "#d97706", "ink": "#1c1000",
       "rules": [
         "Films whose original language is Kannada. A film shot in several languages at the same time counts for each language it was shot in. Dubbed versions never count.",
         "Give a film's year only when Wikipedia's year and its first Indian theatrical release year agree; otherwise leave the year out."
@@ -184,7 +184,7 @@
       "name": "Indian Web Series", "subtitle": "Shows that premiered on streaming or YouTube",
       "blurb": "Indian scripted series from streaming services and YouTube channels.",
       "domain": "tv", "regions": ["IN"],
-      "formats": ["qa", "plot"], "art": "tv", "color": "#2563eb", "ink": "#ffffff",
+      "formats": ["qa", "plot"], "art": "phone-play", "color": "#2563eb", "ink": "#ffffff",
       "rules": [
         "Indian scripted series that premiered on a streaming service or YouTube.",
         "Name the platform where a show first premiered, and any later move."
@@ -195,7 +195,7 @@
       "name": "Netflix Around the World", "subtitle": "Netflix originals from every country",
       "blurb": "Series and films Netflix made or launched as originals, from any country.",
       "domain": "tv", "regions": ["GLOBAL", "IN"],
-      "formats": ["qa", "plot"], "art": "tv", "color": "#991b1b", "ink": "#ffffff",
+      "formats": ["qa", "plot"], "art": "globe-play", "color": "#991b1b", "ink": "#ffffff",
       "rules": [
         "Series and films that Netflix produced or released as originals, from any country.",
         "State exactly whether a title is a Netflix original or licensed."
@@ -206,7 +206,7 @@
       "name": "Olympics & More", "subtitle": "Shooting, wrestling, boxing and every other sport",
       "blurb": "India at the Olympics, Paralympics, Asian and Commonwealth Games, and every sport without its own topic.",
       "domain": "sport", "regions": ["IN"],
-      "formats": ["qa"], "art": "trophy", "color": "#166534", "ink": "#ffffff",
+      "formats": ["qa"], "art": "medal", "color": "#166534", "ink": "#ffffff",
       "rules": [
         "India at the Olympics, Paralympics, Asian Games and Commonwealth Games, and sports without their own topic: shooting, wrestling, boxing, weightlifting, archery, gymnastics, golf, squash, swimming, cycling, motorsport, polo, mountaineering and para sports.",
         "Cricket, tennis, badminton, chess, table tennis, hockey, football, kabaddi, kho kho and athletics have their own topics; use them here only for India's medal tallies and multi-sport firsts.",
@@ -241,7 +241,7 @@
       "name": "Science & Space", "subtitle": "Discoveries, inventions, the night sky",
       "blurb": "General science, inventions, Nobel prizes and space exploration around the world.",
       "domain": "knowledge", "regions": ["GLOBAL", "IN"],
-      "formats": ["qa"], "art": "rocket", "color": "#1d4ed8", "ink": "#ffffff",
+      "formats": ["qa"], "art": "planet", "color": "#1d4ed8", "ink": "#ffffff",
       "rules": [
         "General science (physics, chemistry, biology, the human body, the night sky), inventions, Nobel laureates and space exploration around the world.",
         "Indian scientists and India's space programme have their own topics (Indian Scientists, ISRO & Space); use them here only as part of a world story.",
@@ -276,7 +276,7 @@
       "name": "Tennis", "subtitle": "Grand Slams, Indian and world stars",
       "blurb": "Wimbledon to the Davis Cup: Indian players and the world stars India watches.",
       "domain": "sport", "regions": ["IN", "GLOBAL"],
-      "formats": ["qa"], "art": "trophy", "color": "#9a3412", "ink": "#ffffff",
+      "formats": ["qa"], "art": "tennis", "color": "#9a3412", "ink": "#ffffff",
       "rules": [
         "Tennis worldwide: the Grand Slams, the Davis Cup and Billie Jean King Cup, the Olympics, rules and terms, and famous players.",
         "Indian players, in singles and doubles, men and women, make up at least a third of each batch.",
@@ -288,7 +288,7 @@
       "name": "Badminton", "subtitle": "Shuttle stars, India and the world",
       "blurb": "From Prakash Padukone to Sindhu, Lakshya and the doubles champions.",
       "domain": "sport", "regions": ["IN", "GLOBAL"],
-      "formats": ["qa"], "art": "trophy", "color": "#155e75", "ink": "#ffffff",
+      "formats": ["qa"], "art": "shuttlecock", "color": "#155e75", "ink": "#ffffff",
       "rules": [
         "Badminton worldwide: the Olympics, World Championships, the All England, the Thomas and Uber Cups, rules and terms, and famous players.",
         "Indian players make up at least half of each batch.",
@@ -300,7 +300,7 @@
       "name": "Chess", "subtitle": "Grandmasters, India and the world",
       "blurb": "From chaturanga to Anand, Gukesh and India's new generation of grandmasters.",
       "domain": "sport", "regions": ["IN", "GLOBAL"],
-      "formats": ["qa"], "art": "trophy", "color": "#3f3f46", "ink": "#ffffff",
+      "formats": ["qa"], "art": "chess-knight", "color": "#3f3f46", "ink": "#ffffff",
       "rules": [
         "Chess worldwide: its history (including chaturanga), rules and terms, world champions, Olympiads, famous games and players.",
         "Indian players and events make up at least half of each batch.",
@@ -312,7 +312,7 @@
       "name": "Table Tennis", "subtitle": "Ping pong, India and the world",
       "blurb": "Sharath Kamal, Manika Batra and the world's best paddlers.",
       "domain": "sport", "regions": ["IN", "GLOBAL"],
-      "formats": ["qa"], "art": "trophy", "color": "#b45309", "ink": "#ffffff",
+      "formats": ["qa"], "art": "ping-pong", "color": "#b45309", "ink": "#ffffff",
       "rules": [
         "Table tennis worldwide: rules, equipment and terms, the Olympics, World Championships, Commonwealth and Asian Games, and famous players.",
         "Indian players make up at least half of each batch.",
@@ -324,7 +324,7 @@
       "name": "Hockey", "subtitle": "India's Olympic story",
       "blurb": "Eight Olympic golds, Dhyan Chand, and the men's and women's teams of today.",
       "domain": "sport", "regions": ["IN"],
-      "formats": ["qa"], "art": "trophy", "color": "#1e40af", "ink": "#ffffff",
+      "formats": ["qa"], "art": "hockey", "color": "#1e40af", "ink": "#ffffff",
       "rules": [
         "Field hockey: India's men's and women's teams, the Olympics, World Cups, the Hockey India League, famous players and coaches, and the rules of the game.",
         "Ice hockey is out of scope.",
@@ -336,7 +336,7 @@
       "name": "Football", "subtitle": "Indian and world football",
       "blurb": "Sunil Chhetri to Messi: the ISL, historic clubs, World Cups and the leagues India follows.",
       "domain": "sport", "regions": ["IN", "GLOBAL"],
-      "formats": ["qa"], "art": "trophy", "color": "#3f6212", "ink": "#ffffff",
+      "formats": ["qa"], "art": "football", "color": "#3f6212", "ink": "#ffffff",
       "rules": [
         "Association football: Indian football (the national teams, the ISL and I-League, the Durand Cup and Santosh Trophy, historic clubs such as Mohun Bagan and East Bengal) and the world football Indian fans follow (World Cups, the Premier League, the Champions League and famous players).",
         "Indian football makes up at least a third of each batch.",
@@ -348,7 +348,7 @@
       "name": "Kabaddi & Kho Kho", "subtitle": "India's own team sports",
       "blurb": "Pro Kabaddi raiders, World Cups, the Asian Games and the rules of the mat.",
       "domain": "sport", "regions": ["IN"],
-      "formats": ["qa"], "art": "trophy", "color": "#9f1239", "ink": "#ffffff",
+      "formats": ["qa"], "art": "kabaddi", "color": "#9f1239", "ink": "#ffffff",
       "rules": [
         "Kabaddi and kho kho: rules and terms, the Pro Kabaddi League and Ultimate Kho Kho, World Cups, the Asian Games, and famous players and teams.",
         "League records carry an as-of date and a recheck date."
@@ -359,7 +359,7 @@
       "name": "Athletics", "subtitle": "Track and field",
       "blurb": "Milkha Singh, P. T. Usha, Neeraj Chopra and the world's fastest.",
       "domain": "sport", "regions": ["IN", "GLOBAL"],
-      "formats": ["qa"], "art": "trophy", "color": "#a21caf", "ink": "#ffffff",
+      "formats": ["qa"], "art": "running-shoe", "color": "#a21caf", "ink": "#ffffff",
       "rules": [
         "Athletics (track and field, road running and race walking): Indian athletes, the Olympics, World Championships, Asian and Commonwealth Games, famous world athletes, events and rules.",
         "Indian athletes make up at least half of each batch.",
@@ -372,7 +372,7 @@
       "name": "Traditional Games", "subtitle": "Regional sports and games of India",
       "blurb": "Kalaripayattu, mallakhamb, snake-boat races, gilli-danda, pachisi and the games India gave the world.",
       "domain": "sport", "regions": ["IN"],
-      "formats": ["qa"], "art": "trophy", "color": "#854d0e", "ink": "#ffffff",
+      "formats": ["qa"], "art": "kite", "color": "#854d0e", "ink": "#ffffff",
       "rules": [
         "Traditional and regional sports and games of India: martial arts (kalaripayattu, silambam, gatka, thang-ta), mallakhamb, kushti, boat races such as vallam kali, polo and sagol kangjei, kite flying, and games such as gilli-danda, lagori, kancha, pachisi, chaupar, moksha patam and carrom.",
         "Where a game spread abroad (chess from chaturanga, Ludo from pachisi, Snakes and Ladders from moksha patam), the question may cover that history.",
@@ -385,7 +385,7 @@
       "name": "Famous Indians", "subtitle": "Achievers from every field",
       "blurb": "Reformers, artists, adventurers, founders and trailblazers who shaped India.",
       "domain": "people", "regions": ["IN"],
-      "formats": ["qa"], "art": "star", "color": "#6d28d9", "ink": "#ffffff",
+      "formats": ["qa"], "art": "bust", "color": "#6d28d9", "ink": "#ffffff",
       "rules": [
         "Indians and people of Indian origin known for their work in any field: social reform, science, the arts, literature, business, sport, exploration, public service and the armed forces.",
         "Living politicians and party roles are out of scope; historical leaders appear only for what they did, never for party politics.",
@@ -398,7 +398,7 @@
       "name": "Indian Scientists", "subtitle": "Scientists, mathematicians and inventors",
       "blurb": "Aryabhata to Ramanujan, C. V. Raman to the women behind India's missions.",
       "domain": "people", "regions": ["IN"],
-      "formats": ["qa"], "art": "rocket", "color": "#1e3a8a", "ink": "#ffffff",
+      "formats": ["qa"], "art": "atom", "color": "#1e3a8a", "ink": "#ffffff",
       "rules": [
         "Scientists, mathematicians, doctors, engineers and inventors from India or of Indian origin, from ancient times to today, and what they discovered or built.",
         "Ancient discoveries are worded as what a text or scholar described, following the scholarly view, never as an unqualified first.",
@@ -410,7 +410,7 @@
       "name": "Business & Startups", "subtitle": "Companies, founders and CEOs",
       "blurb": "From the Tatas to today's startups and the Indian-born leaders of global companies.",
       "domain": "business", "regions": ["IN"],
-      "formats": ["qa"], "art": "tag", "color": "#0c4a6e", "ink": "#ffffff",
+      "formats": ["qa"], "art": "chart", "color": "#0c4a6e", "ink": "#ffffff",
       "rules": [
         "Indian companies and business people: founders, company histories, startups and unicorns, Indian-born leaders of global companies, stock exchanges and business terms.",
         "Valuations, ownership and current job titles carry an as-of date and a recheck date.",
@@ -422,7 +422,7 @@
       "name": "Ads, Jingles & Mascots", "subtitle": "Taglines and mascots India grew up with",
       "blurb": "Name the brand from its tagline, jingle or mascot.",
       "domain": "business", "regions": ["IN"],
-      "formats": ["qa"], "art": "smile", "color": "#be123c", "ink": "#ffffff",
+      "formats": ["qa"], "art": "megaphone", "color": "#be123c", "ink": "#ffffff",
       "rules": [
         "Indian advertising: taglines, jingles, mascots and famous campaigns, and the brands behind them.",
         "Quote at most a short tagline, never more than one line of a jingle.",
@@ -434,7 +434,7 @@
       "name": "Bengali Cinema", "subtitle": "Films in Bengali",
       "blurb": "Satyajit Ray, Uttam Kumar and Tollygunge, from the classics to today.",
       "domain": "film", "regions": ["IN"], "industry": "bn",
-      "formats": ["qa", "plot"], "art": "reel", "color": "#7c2d12", "ink": "#ffffff",
+      "formats": ["qa", "plot"], "art": "cinema-bengali", "color": "#7c2d12", "ink": "#ffffff",
       "rules": [
         "Films whose original language is Bengali and that were made in India.",
         "Remakes count in their own language. Dubbed versions never count.",
@@ -446,7 +446,7 @@
       "name": "Marathi Cinema", "subtitle": "Films in Marathi",
       "blurb": "From the pioneers of Indian film to Sairat and beyond.",
       "domain": "film", "regions": ["IN"], "industry": "mr",
-      "formats": ["qa", "plot"], "art": "clapper", "color": "#4d7c0f", "ink": "#ffffff",
+      "formats": ["qa", "plot"], "art": "cinema-marathi", "color": "#4d7c0f", "ink": "#ffffff",
       "rules": [
         "Films whose original language is Marathi. Silent films count when Wikipedia describes them as Marathi productions.",
         "Remakes count in their own language. Dubbed versions never count.",
@@ -471,7 +471,7 @@
       "name": "Cartoons & Comics", "subtitle": "Kids' TV and comics India loves",
       "blurb": "Chhota Bheem, Motu Patlu, Chacha Chaudhary, Amar Chitra Katha and Tinkle.",
       "domain": "tv", "regions": ["IN"],
-      "formats": ["qa"], "art": "smile", "color": "#86198f", "ink": "#ffffff",
+      "formats": ["qa"], "art": "comic", "color": "#86198f", "ink": "#ffffff",
       "rules": [
         "Indian animated shows and films, Indian comics and their characters and creators, and the cartoons most watched by children in India, including dubbed ones.",
         "Questions suit children as well as adults."
@@ -482,7 +482,7 @@
       "name": "Classical Music & Dance", "subtitle": "Ragas, instruments, maestros and dance forms",
       "blurb": "Hindustani and Carnatic music, the great instruments and India's classical dances.",
       "domain": "music", "regions": ["IN"],
-      "formats": ["qa"], "art": "note", "color": "#9d174d", "ink": "#ffffff",
+      "formats": ["qa"], "art": "tabla", "color": "#9d174d", "ink": "#ffffff",
       "rules": [
         "Indian classical music (Hindustani and Carnatic): ragas, talas, instruments, gharanas, composers and performers; and the classical dance forms, their home states, gurus and dancers.",
         "Folk music and dance belong to Indie, Pop & Folk.",
@@ -494,7 +494,7 @@
       "name": "Indie, Pop & Folk", "subtitle": "Music beyond the films",
       "blurb": "Indipop hits, Punjabi pop, bands, folk songs and the folk dances of every state.",
       "domain": "music", "regions": ["IN"],
-      "formats": ["qa"], "art": "note", "color": "#6b21a8", "ink": "#ffffff",
+      "formats": ["qa"], "art": "guitar", "color": "#6b21a8", "ink": "#ffffff",
       "rules": [
         "Indian music outside films: Indipop, Punjabi and regional pop, bands, Coke Studio and MTV Unplugged, folk music, and folk dances from every state.",
         "No lyric lines beyond a song's title.",
@@ -507,7 +507,7 @@
       "name": "States & Cities", "subtitle": "Capitals, nicknames and what each place is known for",
       "blurb": "From the Pink City to the City of Joy: India's states, union territories and cities.",
       "domain": "knowledge", "regions": ["IN"],
-      "formats": ["qa"], "art": "compass", "color": "#075985", "ink": "#ffffff",
+      "formats": ["qa"], "art": "map-pin", "color": "#075985", "ink": "#ffffff",
       "rules": [
         "India's states, union territories and cities: capitals, nicknames, formation, official languages, state symbols, and the foods, crafts and festivals they are known for.",
         "No questions about disputed borders or statehood demands.",
@@ -519,7 +519,7 @@
       "name": "Monuments & Heritage", "subtitle": "Forts, temples, palaces and UNESCO sites",
       "blurb": "Who built it, where it stands, and the stories behind India's landmarks.",
       "domain": "knowledge", "regions": ["IN"],
-      "formats": ["qa"], "art": "scroll", "color": "#78350f", "ink": "#ffffff",
+      "formats": ["qa"], "art": "taj", "color": "#78350f", "ink": "#ffffff",
       "rules": [
         "Monuments, forts, palaces, temples, mosques, churches, gurdwaras, stepwells, caves and UNESCO World Heritage Sites in India: who built them, when, where, and what they are known for.",
         "No questions about disputes over religious sites.",
@@ -531,7 +531,7 @@
       "name": "Nature & Wildlife", "subtitle": "Animals, national parks, rivers and mountains",
       "blurb": "Tigers, rhinos and lions, the Himalayas, the Western Ghats and India's great rivers.",
       "domain": "knowledge", "regions": ["IN"],
-      "formats": ["qa"], "art": "globe", "color": "#14532d", "ink": "#ffffff",
+      "formats": ["qa"], "art": "tiger", "color": "#14532d", "ink": "#ffffff",
       "rules": [
         "India's animals, birds, plants, national parks and reserves, rivers, mountains, deserts, islands and climate.",
         "Animal counts carry the year of the census they come from.",
@@ -554,7 +554,7 @@
       "name": "Languages & Words", "subtitle": "Scripts, languages and the words India gave English",
       "blurb": "Shampoo, jungle and pyjamas: India's languages, scripts and the words they lent the world.",
       "domain": "culture", "regions": ["IN"],
-      "formats": ["qa", "translate"], "art": "translate", "color": "#134e4a", "ink": "#ffffff",
+      "formats": ["qa", "translate"], "art": "script", "color": "#134e4a", "ink": "#ffffff",
       "rules": [
         "India's languages and scripts, the Eighth Schedule, word origins (including English words from Indian languages), common sayings and their meanings, and the names of things in different Indian languages.",
         "Word origins cite a dictionary or Wikipedia's etymology section.",
@@ -579,7 +579,7 @@
       "name": "Art, Crafts & Textiles", "subtitle": "Paintings, sarees and handicrafts",
       "blurb": "Madhubani to Warli, Banarasi to Kanjeevaram: the art and crafts of every state.",
       "domain": "culture", "regions": ["IN"],
-      "formats": ["qa"], "art": "lantern", "color": "#881337", "ink": "#ffffff",
+      "formats": ["qa"], "art": "palette", "color": "#881337", "ink": "#ffffff",
       "rules": [
         "Indian painting traditions and artists, sculpture, handicrafts, textiles, sarees and weaves, embroidery, jewellery crafts and GI-tagged products, and the states they come from.",
         "Name the region a craft comes from; never rank one above another."
