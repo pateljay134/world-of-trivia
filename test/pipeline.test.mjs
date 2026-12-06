@@ -1,0 +1,153 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtemp, mkdir, copyFile, readFile, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import { precheck, judge, checksum, leaks, answersMatch, hostOf, normText } from '../tools/lib/checks.mjs';
+import { readJournal, ingestRun, spreadTiers } from '../tools/lib/runs.mjs';
+import { quoteIn, htmlToText } from '../tools/quotes.mjs';
+import { ROOT } from '../tools/bank.mjs';
+
+// Test fixtures use made-up topics and answers; they are not trivia content.
+function sample(overrides = {}) {
+  return Object.assign(
+    {
+      key: 'tst-1-1', tier: 2, tierWhy: 'test', format: 'qa',
+      q: 'Which made-up festival in this test is held beside the green lake?',
+      a: 'Alpha Fair', alt: ['Alpha'], options: [],
+      hint: 'Its name matches the Greek letter that comes before beta.',
+      note: 'The test lake is green because of the test algae.',
+      subjects: ['test:alpha-fair'], angle: 'name',
+      time: { kind: 'stable', why: 'a test fact' },
+      facts: [
+        { field: 'a', claim: 'The fair is Alpha Fair', url: 'https://example.org/alpha', quote: 'Alpha Fair is held beside the green lake' },
+        { field: 'hint', claim: 'Alpha is the first Greek letter', url: 'https://example.org/greek', quote: 'Alpha is the first letter' },
+        { field: 'note', claim: 'The lake is green', url: 'https://example.org/alpha', quote: 'the lake is green' },
+      ],
+    },
+    overrides
+  );
+}
+
+const ctx = () => ({ formats: ['qa'], avoidAnswers: new Set(), avoidSubjects: new Set(), seenAnswers: new Set(), seed: null });
+
+test('a complete, sourced item passes the prechecks', () => {
+  assert.deepEqual(precheck(sample(), ctx()), []);
+});
+
+test('prechecks catch leaks, banned sources, missing sources, length and format', () => {
+  const codes = (item, c = ctx()) => precheck(item, c).map((p) => p.code);
+  assert.ok(codes(sample({ hint: 'It is called Alpha Fair by everyone.' })).includes('leak'));
+  assert.ok(codes(sample({ q: 'Is Alpha Fair held beside the green lake in this test?' })).includes('leak'));
+  assert.ok(codes(sample({ facts: sample().facts.map((f) => Object.assign({}, f, { url: 'https://www.imdb.com/title/tt1' })) })).includes('source'));
+  assert.ok(codes(sample({ facts: sample().facts.filter((f) => f.field !== 'hint') })).includes('facts'));
+  assert.ok(codes(sample({ format: 'emoji' })).includes('format'));
+  assert.ok(codes(sample({ q: 'word '.repeat(30) + '?' })).includes('length'));
+  assert.ok(codes(sample({ hint: 'Which made-up festival in this test is held beside the lake?' })).includes('hint'));
+});
+
+test('numbers, years and records need two sources, one outside Wikipedia', () => {
+  const wikiOnly = sample({
+    q: 'Which made-up fair in this test started in 1990?',
+    facts: sample().facts.map((f) => Object.assign({}, f, { url: 'https://en.wikipedia.org/wiki/Test' })),
+  });
+  assert.ok(precheck(wikiOnly, ctx()).some((p) => p.code === 'two-sources'));
+  const twoHosts = sample({ q: 'Which made-up fair in this test started in 1990?' });
+  twoHosts.facts[0].url = 'https://en.wikipedia.org/wiki/Test';
+  assert.ok(!precheck(twoHosts, ctx()).some((p) => p.code === 'two-sources'));
+});
+
+test('facts that can change need a year or asOf and recheckBy dates', () => {
+  const dated = sample({ q: 'Which made-up fair is the current test favourite?', time: { kind: 'stable' } });
+  assert.ok(precheck(dated, ctx()).some((p) => p.code === 'dated'));
+  const anchored = sample({ q: 'Which made-up fair is the current test favourite?', time: { kind: 'asOf', asOf: '2026-12', recheckBy: '2027-06-01' } });
+  assert.ok(!precheck(anchored, ctx()).some((p) => p.code === 'dated'));
+});
+
+test('duplicates and copied seed wording are dropped', () => {
+  const c = ctx();
+  c.avoidAnswers = new Set([normText('Alpha Fair')]);
+  assert.ok(precheck(sample(), c).some((p) => p.code === 'duplicate'));
+  const s = ctx();
+  s.seed = { q: 'Which made-up festival in this test is held beside the green lake?' };
+  assert.ok(precheck(sample(), s).some((p) => p.code === 'seed-copy'));
+});
+
+test('judge accepts only clean verdicts and a matching blind answer', () => {
+  const item = sample();
+  const fact = { verdict: 'pass', answerUnique: true, blindRefuted: false, issues: [] };
+  const quality = { verdict: 'pass', categoryFit: true, tier: 2, hint: { true: true, givesAway: false, redundant: false, helpful: true }, ambiguous: false, familySafe: true, issues: [] };
+  assert.equal(judge(item, { answer: 'Alpha', confidence: 0.9 }, fact, quality).decision, 'accept');
+  assert.equal(judge(item, { answer: 'Beta Fair', confidence: 0.9 }, fact, quality).decision, 'fixable');
+  assert.equal(judge(item, { answer: 'Beta Fair', confidence: 0.9 }, Object.assign({}, fact, { blindRefuted: true }), quality).decision, 'accept');
+  assert.equal(judge(item, { answer: 'Beta Fair', confidence: 0.3 }, fact, quality).decision, 'accept');
+  assert.equal(judge(item, null, Object.assign({}, fact, { verdict: 'fail', issues: [{ text: 'wrong' }] }), quality).decision, 'reject');
+  assert.equal(judge(item, null, fact, Object.assign({}, quality, { categoryFit: false })).decision, 'reject');
+  assert.equal(judge(item, null, fact, Object.assign({}, quality, { tier: 5 })).decision, 'fixable');
+  assert.equal(judge(item, null, null, quality).decision, 'reject');
+});
+
+test('checksums change when any signed field changes', () => {
+  const a = checksum(sample());
+  assert.equal(a, checksum(sample()));
+  assert.notEqual(a, checksum(sample({ hint: 'Another hint.' })));
+  assert.notEqual(a, checksum(sample({ facts: sample().facts.slice(1) })));
+});
+
+test('answer matching and leaks use normalised whole words', () => {
+  assert.ok(answersMatch('alpha fair', sample()));
+  assert.ok(answersMatch('The Alpha Fair', sample()));
+  assert.ok(!answersMatch('Alphabet', sample()));
+  assert.ok(leaks('We love the ALPHA-FAIR!', ['Alpha Fair']));
+  assert.ok(!leaks('Alphabetical', ['Alpha']));
+  assert.equal(hostOf('https://www.thehindu.com/x'), 'thehindu.com');
+});
+
+test('tiers are spread to the thinnest tier first', () => {
+  assert.deepEqual(spreadTiers(10, {}), { 1: 2, 2: 2, 3: 2, 4: 2, 5: 2 });
+  assert.deepEqual(spreadTiers(3, { 1: 5, 2: 5, 3: 0, 4: 1, 5: 5 }), { 1: 0, 2: 0, 3: 2, 4: 1, 5: 0 });
+});
+
+test('quote matching ignores footnote marks, quote styles and spacing', () => {
+  const page = htmlToText('<p>Alpha Fair is held beside the <b>green</b> lake.<sup class="reference">[1]</sup> It is &ldquo;old&rdquo;.</p>');
+  assert.equal(quoteIn('Alpha Fair is held beside the green lake.', page), 'exact');
+  assert.equal(quoteIn('Alpha Fair is held beside the green lake', 'Alpha  Fair is held beside the green lake[2]'), 'exact');
+  assert.equal(quoteIn('alpha fair, held beside', 'Alpha Fair is held beside'), null);
+  assert.equal(quoteIn('It is "old"', 'It is “old”'), 'exact');
+});
+
+test('ingest copies accepted items from the journal, checks checksums and refuses planted errors', async () => {
+  const root = await mkdtemp(path.join(tmpdir(), 'wot-ingest-'));
+  await mkdir(path.join(root, 'data'), { recursive: true });
+  await mkdir(path.join(root, 'pipeline'), { recursive: true });
+  await copyFile(path.join(ROOT, 'data/categories.json'), path.join(root, 'data/categories.json'));
+  await copyFile(path.join(ROOT, 'pipeline/canaries.json'), path.join(root, 'pipeline/canaries.json'));
+  const canary = JSON.parse(await readFile(path.join(ROOT, 'pipeline/canaries.json'), 'utf8')).canaries[0];
+  const good = sample({ key: 'fes-1-1' });
+  const tampered = sample({ key: 'fes-1-2', a: 'Gamma Fair', alt: [] });
+  const planted = Object.assign({}, canary.item, { key: 'fes-1-3' });
+  const journal = [
+    { type: 'started', agentId: 'w1', label: 'write fes-1' },
+    { type: 'result', agentId: 'w1', result: { items: [good, tampered, planted], skipped: [] } },
+  ].map((x) => JSON.stringify(x)).join('\n');
+  const result = {
+    runId: 'test-run',
+    tasks: [{
+      id: 'fes-1', cat: 'festivals-india',
+      accepted: [
+        { key: 'fes-1-1', stage: 'write', label: 'write fes-1', tier: 2, checksum: checksum(good) },
+        { key: 'fes-1-2', stage: 'write', label: 'write fes-1', tier: 2, checksum: checksum(sample({ key: 'fes-1-2' })) },
+        { key: 'fes-1-3', stage: 'write', label: 'write fes-1', tier: 2, checksum: checksum(planted) },
+      ],
+      rejected: [], dropped: [], skipped: [], canaries: { planted: 0, caught: 0, quarantined: false },
+    }],
+  };
+  assert.deepEqual(Object.keys(readJournal(journal)), ['write fes-1']);
+  const out = await ingestRun({ root, runId: 'test-run', result, journalText: journal, today: '2026-12-05' });
+  assert.equal(out.accepted, 1);
+  assert.equal(out.problems.length, 2);
+  const saved = JSON.parse(await readFile(path.join(root, '.runs-raw/test-run/accepted.json'), 'utf8'));
+  assert.equal(saved.records[0].a, 'Alpha Fair');
+  assert.equal(saved.records[0].verify.status, 'checked');
+  await writeFile(path.join(root, 'done'), '');
+});

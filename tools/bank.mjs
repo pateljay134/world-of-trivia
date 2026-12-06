@@ -4,6 +4,9 @@
 //   node tools/bank.mjs validate [--strict]   check data/ and bank/ (strict also checks generated files are fresh)
 //   node tools/bank.mjs pack [--check]        write data/packs/*.json, data/art.json and data/catalog.json
 //   node tools/bank.mjs stats                 verified questions per category and tier
+//   node tools/bank.mjs plan --run <id> --task <category>:<new|rework>:<count> [--task ...] [--seeds <file>] [--concurrency 3]
+//   node tools/bank.mjs ingest --run <id> --journal <journal.jsonl> --result <workflow result JSON>
+//   node tools/bank.mjs merge --run <id>    (after node tools/quotes.mjs --run <id>)
 
 import { readFile, writeFile, readdir, mkdir, unlink } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
@@ -12,6 +15,8 @@ import path from 'node:path';
 import { checkTheme, CONTRAST_PAIRS } from '../src/core/theme.js';
 import { contrast } from '../src/core/color.js';
 import { FORMATS, TIERS, isLive, packQuestion, verifyHash } from './lib/question.mjs';
+import { normText } from './lib/checks.mjs';
+import { planRun, ingestRun, mergeRun } from './lib/runs.mjs';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const REGIONS = ['IN', 'US', 'UK', 'GLOBAL'];
@@ -239,11 +244,14 @@ export async function validateAll({ strict = false } = {}) {
   errors.push(...checkThemes(await readThemes()));
   const bank = await readBank();
   const seenIds = new Set();
+  const canaries = JSON.parse(await readText('pipeline/canaries.json')).canaries;
+  const planted = new Set(canaries.map((c) => normText(c.item.q)));
   for (const [catId, file] of Object.entries(bank)) {
     if (!catIds.has(catId)) errors.push(`bank/${catId}.json: no such category`);
     for (const q of file.questions || []) {
       if (seenIds.has(q.id)) errors.push(`question "${q.id}": duplicate id`);
       seenIds.add(q.id);
+      if (planted.has(normText(q.q))) errors.push(`question "${q.id}": is one of the planted errors in pipeline/canaries.json and must never be in the bank`);
       errors.push(...checkQuestion(q, catId, strict));
     }
   }
@@ -289,9 +297,58 @@ async function main() {
     }
   } else if (command === 'stats') {
     await stats();
+  } else if (command === 'plan' || command === 'ingest' || command === 'merge') {
+    await runCommand(command, rest);
   } else {
-    console.error('Usage: node tools/bank.mjs <validate [--strict] | pack [--check] | stats>');
+    console.error('Usage: node tools/bank.mjs <validate [--strict] | pack [--check] | stats | plan | ingest | merge>');
     process.exitCode = 2;
+  }
+}
+
+function option(rest, name) {
+  const i = rest.indexOf(name);
+  return i > -1 ? rest[i + 1] : undefined;
+}
+
+function options(rest, name) {
+  const out = [];
+  rest.forEach((x, i) => {
+    if (x === name && rest[i + 1]) out.push(rest[i + 1]);
+  });
+  return out;
+}
+
+const localToday = () => new Date().toLocaleDateString('en-CA');
+
+async function runCommand(command, rest) {
+  const runId = option(rest, '--run');
+  if (!runId || !/^[a-z0-9][a-z0-9-]{2,40}$/.test(runId)) throw new Error('give --run <id> (lowercase letters, digits and dashes)');
+  const today = option(rest, '--today') || localToday();
+  if (command === 'plan') {
+    const taskSpecs = options(rest, '--task').map((spec) => {
+      const [cat, mode, n] = spec.split(':');
+      if (!cat || !['new', 'rework'].includes(mode) || !(Number(n) >= 1 && Number(n) <= 12)) throw new Error(`bad --task "${spec}" (use category:new|rework:1-12)`);
+      return { cat, mode, n: Number(n) };
+    });
+    if (!taskSpecs.length) throw new Error('give at least one --task');
+    const { summary } = await planRun({
+      root: ROOT, runId, taskSpecs, today,
+      concurrency: Number(option(rest, '--concurrency') || 3),
+      seedsPath: option(rest, '--seeds'),
+    });
+    console.log(JSON.stringify(summary, null, 2));
+    console.log(`Workflow args: .runs-raw/${runId}/workflow-args.json`);
+  } else if (command === 'ingest') {
+    const journal = option(rest, '--journal');
+    const resultFile = option(rest, '--result');
+    if (!journal || !resultFile) throw new Error('give --journal <journal.jsonl> and --result <workflow result JSON>');
+    const result = JSON.parse(await readFile(resultFile, 'utf8'));
+    const out = await ingestRun({ root: ROOT, runId, result, journalText: await readFile(journal, 'utf8'), today });
+    console.log(`${out.accepted} question(s) ingested to .runs-raw/${runId}/accepted.json. Next: node tools/quotes.mjs --run ${runId}`);
+    for (const p of out.problems) console.error(`- ${p}`);
+  } else if (command === 'merge') {
+    const out = await mergeRun({ root: ROOT, runId, today });
+    console.log(`${out.added} question(s) added to bank/, ${out.quoteFailures} held back for missing quotes. Next: npm run pack`);
   }
 }
 

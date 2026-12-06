@@ -1,7 +1,21 @@
 # Question pipeline
 
-How questions get into the game. Status: being built; the first run is a three-task calibration run whose
-accepted and rejected questions are reviewed by hand before the full runs start.
+How questions get into the game. The run-by-run commands are in `.claude/skills/grow-bank/SKILL.md`; the rules every
+question follows are in `docs/content-guide.md`. The first run is a three-task calibration run whose accepted and
+rejected questions are reviewed by hand before the full runs start.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `tools/lib/grow-bank.template.js` | The workflow: write, precheck, blind solve, fact check, quality check, repair, re-check |
+| `tools/lib/checks.mjs` | Prechecks and the accept/reject rules, shared by the workflow and the Node tools |
+| `tools/gen-workflows.mjs` | Builds `.claude/workflows/grow-bank.js` from the template, the checks and the content guide |
+| `pipeline/canaries.json` | Planted wrong questions used to test the checkers; never merged |
+| `tools/lib/runs.mjs` | `plan`, `ingest` and `merge` for `tools/bank.mjs` |
+| `tools/quotes.mjs` | Re-fetches every cited page and confirms each quote |
+| `runs/<run>/` | Public plan and report for each run (counts and reasons only) |
+| `.runs-raw/<run>/` | Local only: run arguments, accepted text, rejected text, quote results |
 
 ## Steps
 

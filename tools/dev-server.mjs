@@ -156,6 +156,57 @@ async function saveNote(req, res) {
   send(res, 200, 'ok');
 }
 
+// Review page for a question run: everything accepted (with sources and the quote check) and everything rejected (with
+// reasons), read from .runs-raw/<run>/. Local only, because rejected text can contain wrong statements.
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+async function readRaw(runId, file) {
+  try {
+    return JSON.parse(await readFile(path.join(ROOT, '.runs-raw', runId, file), 'utf8'));
+  } catch (err) {
+    return null;
+  }
+}
+
+async function serveReview(runId, res) {
+  if (!/^[a-z0-9][a-z0-9-]{2,40}$/.test(runId)) return send(res, 404, 'no such run');
+  const accepted = await readRaw(runId, 'accepted.json');
+  const outcome = await readRaw(runId, 'outcome.json');
+  if (!accepted && !outcome) return send(res, 404, 'This run has not been ingested yet.');
+  const link = (u) => (/^https:\/\//.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https:\/\//, '').slice(0, 70))}</a>` : esc(u));
+  const records = (accepted && accepted.records) || [];
+  const card = (r) => `<article class="q ${r.verify.status === 'verified' ? 'ok' : 'held'}">
+    <div class="meta">${esc(r.cat)} · tier ${esc(r.tier)} · ${esc(r.format)} · ${esc(r.origin)} · ${esc(r.verify.stage)} · quotes: <b>${esc(r.verify.checks.quotes)}</b></div>
+    <p class="qq">${esc(r.q)}</p>
+    <p><b>Answer:</b> ${esc(r.a)}${r.alt && r.alt.length ? ` <span class="dim">(also ${esc(r.alt.join(', '))})</span>` : ''}</p>
+    <p><b>Hint:</b> ${esc(r.hint)}</p><p><b>Note:</b> ${esc(r.note)}</p>
+    <p class="dim">Time: ${esc(JSON.stringify(r.time))}</p>
+    <details><summary>${r.facts.length} sources</summary><ul>${r.facts.map((f) => `<li><b>${esc(f.field)}</b> ${esc(f.claim)}<br>${link(f.url)}${f.rev ? ` rev ${esc(f.rev)}` : ''}<br><q>${esc(f.quote)}</q></li>`).join('')}</ul></details>
+    ${r.verify.quoteMisses ? `<p class="bad">Missing quotes: ${r.verify.quoteMisses.map((m) => `${esc(m.field)} ${esc(m.url)}: ${esc(m.why)}`).join('; ')}</p>` : ''}
+  </article>`;
+  const tasks = (outcome && outcome.tasks) || [];
+  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Run ${esc(runId)}</title><style>
+body{margin:0;padding:24px max(16px,4vw);font:15px/1.5 system-ui,sans-serif;background:#f6f7fb;color:#14213d}
+h1{margin:0 0 6px}h2{margin:28px 0 10px}table{border-collapse:collapse;background:#fff}td,th{border:1px solid #d5dbe8;padding:6px 10px;text-align:left}
+.q{background:#fff;border:1px solid #d5dbe8;border-left:6px solid #157347;border-radius:10px;padding:12px 16px;margin:10px 0}
+.q.held{border-left-color:#c92a2a}.qq{font-size:1.15rem;font-weight:700;margin:6px 0}.meta,.dim{color:#55617f;font-size:.9rem}
+.bad{color:#c92a2a}.rej{background:#fff;border:1px solid #d5dbe8;border-radius:10px;padding:10px 14px;margin:8px 0}
+q{color:#333}li{margin:6px 0}
+</style></head><body>
+<h1>Run ${esc(runId)}</h1>
+<p class="dim">Local review page. Green = every quote found on its page; red = held back.</p>
+<table><tr><th>Task</th><th>Topic</th><th>Accepted</th><th>Rejected</th><th>Dropped by prechecks</th><th>Skipped</th><th>Planted errors caught</th></tr>
+${tasks.map((t) => `<tr><td>${esc(t.id)}</td><td>${esc(t.cat)}</td><td>${t.accepted.length}</td><td>${t.rejected.length}</td><td>${t.dropped.length}</td><td>${t.skipped.length}</td><td>${t.canaries ? `${t.canaries.caught} of ${t.canaries.planted}` : ''}</td></tr>`).join('')}
+</table>
+<h2>Accepted (${records.length})</h2>${records.map(card).join('')}
+<h2>Rejected after checks</h2>${tasks.flatMap((t) => t.rejected.map((r) => `<div class="rej"><b>${esc(r.key)}</b> ${esc(r.q)} <b>${esc(r.a)}</b><br><span class="bad">${esc(r.reasons.join(' | '))}</span></div>`)).join('') || '<p>None.</p>'}
+<h2>Dropped by prechecks</h2>${tasks.flatMap((t) => t.dropped.map((d) => `<div class="rej"><b>${esc(d.key)}</b> (${esc(d.stage)}) <span class="bad">${esc(d.reasons.join(' | '))}</span></div>`)).join('') || '<p>None.</p>'}
+<h2>Skipped by the writers</h2>${tasks.flatMap((t) => t.skipped.map((s) => `<div class="rej"><b>${esc(s.ref)}</b> ${esc(s.why)}</div>`)).join('') || '<p>None.</p>'}
+</body></html>`;
+  send(res, 200, html, TYPES['.html']);
+}
+
 // Headless Chrome will not make a window narrower than about 500 px, so phone-size screenshots load the page in
 // an iframe of the exact phone size: /__frame?w=390&h=844&route=new
 function serveFrame(url, res) {
@@ -202,6 +253,10 @@ const server = http.createServer(async (req, res) => {
   }
   if (url.pathname === '/__inbox' && req.method === 'POST') return saveNote(req, res);
   if (url.pathname === '/__frame') return serveFrame(url, res);
+  if (url.pathname.startsWith('/__review/')) {
+    if (!allowedLocal(req)) return send(res, 403, 'forbidden');
+    return serveReview(decodeURIComponent(url.pathname.slice('/__review/'.length)), res);
+  }
   if (req.method !== 'GET' && req.method !== 'HEAD') return send(res, 405, 'method not allowed');
   return serveFile(req, res, url.pathname, url.searchParams.has('shot'));
 });

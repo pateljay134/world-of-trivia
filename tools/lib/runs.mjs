@@ -1,0 +1,296 @@
+// Question pipeline runs: plan a run, ingest what the grow-bank workflow accepted, and merge verified questions into the
+// bank. Raw agent text (which can include rejected, wrong statements and reference seeds) stays in .runs-raw/, which is
+// never committed; only counts, reasons and verified questions reach the public repo.
+
+import { readFile, writeFile, mkdir, appendFile } from 'node:fs/promises';
+import path from 'node:path';
+import { checksum, normText, cyrb53 } from './checks.mjs';
+import { verifyHash, isLive, TIERS } from './question.mjs';
+
+const UA = 'WorldOfTriviaBot/1.0 (+https://github.com/pateljay134/world-of-trivia)';
+const stableJSON = (value) => JSON.stringify(value, null, 2) + '\n';
+
+async function readJSON(file, fallback) {
+  try {
+    return JSON.parse(await readFile(file, 'utf8'));
+  } catch (err) {
+    if (fallback !== undefined && err.code === 'ENOENT') return fallback;
+    throw err;
+  }
+}
+
+export function rawDir(root, runId) {
+  return path.join(root, '.runs-raw', runId);
+}
+
+export function publicDir(root, runId) {
+  return path.join(root, 'runs', runId);
+}
+
+async function loadCategories(root) {
+  return (await readJSON(path.join(root, 'data/categories.json'))).categories;
+}
+
+async function loadBankFile(root, cat) {
+  return readJSON(path.join(root, 'bank', `${cat.id}.json`), { category: cat.id, next: 1, questions: [] });
+}
+
+// Splits n new questions across tiers: each goes to the tier with the fewest questions so far (counting ones already
+// planned), easier tier first on a tie.
+export function spreadTiers(n, liveByTier) {
+  const want = { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 };
+  for (let i = 0; i < n; i++) {
+    const count = (t) => (liveByTier[t] || 0) + want[t];
+    const t = TIERS.slice().sort((x, y) => count(x) - count(y) || x - y)[0];
+    want[t] += 1;
+  }
+  return want;
+}
+
+// taskSpecs: [{ cat: 'cricket', mode: 'new' | 'rework', n: 10 }]
+export async function planRun({ root, runId, taskSpecs, concurrency = 3, today, seedsPath }) {
+  const categories = await loadCategories(root);
+  const byId = Object.fromEntries(categories.map((c) => [c.id, c]));
+  const seeds = seedsPath ? (await readJSON(seedsPath)).seeds : [];
+  const canaries = (await readJSON(path.join(root, 'pipeline/canaries.json'))).canaries;
+  const tasks = [];
+  for (const [index, spec] of taskSpecs.entries()) {
+    const cat = byId[spec.cat];
+    if (!cat) throw new Error(`unknown category "${spec.cat}"`);
+    const bank = await loadBankFile(root, cat);
+    const live = bank.questions.filter(isLive);
+    const liveByTier = {};
+    for (const q of live) liveByTier[q.tier] = (liveByTier[q.tier] || 0) + 1;
+    const taskSeeds = spec.mode === 'rework'
+      ? seeds.filter((s) => s.targets.includes(cat.id) && !s.used).slice(0, spec.n + 4)
+          .map((s) => ({ seedId: s.seedId, prompt: s.prompt, answer: s.answer, note: s.note, hint: s.hint, level: s.level }))
+      : [];
+    tasks.push({
+      id: `${cat.code}-${index + 1}`,
+      index,
+      mode: spec.mode,
+      n: spec.n,
+      want: spreadTiers(spec.n, liveByTier),
+      cat: { id: cat.id, code: cat.code, name: cat.name, subtitle: cat.subtitle, blurb: cat.blurb, rules: cat.rules, formats: cat.formats },
+      avoidAnswers: live.map((q) => q.a),
+      avoidSubjects: live.flatMap((q) => (q.subjects || []).map((s) => `${s}|${q.angle || ''}`)),
+      fresh: spec.fresh || [],
+      seeds: taskSeeds,
+    });
+  }
+  const args = { runId, today, ua: UA, concurrency, tasks, canaries };
+  await mkdir(rawDir(root, runId), { recursive: true });
+  await mkdir(publicDir(root, runId), { recursive: true });
+  await writeFile(path.join(rawDir(root, runId), 'workflow-args.json'), stableJSON(args));
+  // A copy of the workflow with this run's arguments built in, so it can be launched by path (scriptPath) without
+  // pasting the arguments.
+  const workflow = await readFile(path.join(root, '.claude/workflows/grow-bank.js'), 'utf8');
+  const parts = workflow.split('const RUN = args;');
+  if (parts.length !== 2) throw new Error('.claude/workflows/grow-bank.js must contain "const RUN = args;" exactly once');
+  await writeFile(path.join(rawDir(root, runId), 'grow-bank.run.js'), parts[0] + `const RUN = ${JSON.stringify(args)};` + parts[1]);
+  const summary = {
+    runId,
+    planned: today,
+    tasks: tasks.map((t) => ({ id: t.id, category: t.cat.id, mode: t.mode, questions: t.n, tiers: t.want, seeds: t.seeds.length, alreadyInBank: t.avoidAnswers.length })),
+  };
+  await writeFile(path.join(publicDir(root, runId), 'plan.json'), stableJSON(summary));
+  return { args, summary };
+}
+
+// Reads a workflow journal: label -> agent result.
+export function readJournal(text) {
+  const labelOf = {};
+  const results = {};
+  for (const line of text.split('\n')) {
+    if (!line.trim()) continue;
+    let entry;
+    try {
+      entry = JSON.parse(line);
+    } catch (err) {
+      continue;
+    }
+    if (entry.type === 'started' && entry.agentId) labelOf[entry.agentId] = entry.label;
+    if (entry.type === 'result' && entry.agentId) results[entry.agentId] = entry.result;
+  }
+  const byLabel = {};
+  for (const [agentId, result] of Object.entries(results)) {
+    const label = labelOf[agentId];
+    if (!label) continue;
+    byLabel[label] = typeof result === 'string' ? safeParse(result) : result;
+  }
+  return byLabel;
+}
+
+function safeParse(text) {
+  try {
+    return JSON.parse(text);
+  } catch (err) {
+    return null;
+  }
+}
+
+function findItem(byLabel, label, key) {
+  const out = byLabel[label];
+  return out && Array.isArray(out.items) ? out.items.find((x) => x.key === key) : undefined;
+}
+
+function toRecord(item, { cat, tier, runId, today, stage }) {
+  return {
+    cat,
+    tier,
+    format: item.format,
+    q: item.q,
+    a: item.a,
+    alt: item.alt || [],
+    options: item.options || [],
+    hint: item.hint,
+    note: item.note,
+    subjects: item.subjects || [],
+    angle: item.angle || '',
+    industry: item.industry || undefined,
+    time: item.time || { kind: 'stable' },
+    origin: item.seedId ? 'reworked' : 'new',
+    facts: (item.facts || []).map((f) => ({ field: f.field, claim: f.claim, url: f.url, rev: f.rev || undefined, quote: f.quote })),
+    verify: {
+      status: 'checked',
+      run: runId,
+      date: today,
+      checks: { pre: 'pass', blind: 'pass', fact: 'pass', quality: 'pass', quotes: 'pending' },
+      stage,
+      checksum: checksum(item),
+    },
+  };
+}
+
+// result: the grow-bank workflow's return value. journalText: the run's journal.jsonl.
+export async function ingestRun({ root, runId, result, journalText, today }) {
+  const byLabel = readJournal(journalText);
+  const canaries = (await readJSON(path.join(root, 'pipeline/canaries.json'))).canaries;
+  const canaryQuestions = new Set(canaries.map((c) => normText(c.item.q)));
+  const accepted = [];
+  const problems = [];
+  const outcome = { runId, tasks: [] };
+  for (const task of result.tasks || []) {
+    const taskOut = { id: task.id, cat: task.cat, accepted: [], rejected: [], dropped: task.dropped || [], skipped: task.skipped || [], canaries: task.canaries };
+    for (const a of task.accepted || []) {
+      const item = findItem(byLabel, a.label, a.key);
+      if (!item) {
+        problems.push(`${a.key}: not found in the journal output of "${a.label}"`);
+        continue;
+      }
+      if (checksum(item) !== a.checksum) {
+        problems.push(`${a.key}: the journal text does not match what the checkers accepted`);
+        continue;
+      }
+      if (/^canary-/.test(item.key) || canaryQuestions.has(normText(item.q))) {
+        problems.push(`${a.key}: matches a planted error and is never ingested`);
+        continue;
+      }
+      const record = toRecord(item, { cat: task.cat, tier: a.tier, runId, today, stage: a.stage });
+      accepted.push(record);
+      taskOut.accepted.push({ key: a.key, q: item.q, a: item.a });
+    }
+    for (const r of task.rejected || []) {
+      const label = r.stage === 'recheck' ? `repair ${task.id}` : `write ${task.id}`;
+      const item = findItem(byLabel, label, r.key) || findItem(byLabel, `write ${task.id}`, r.key);
+      taskOut.rejected.push({ key: r.key, reasons: r.reasons, q: item ? item.q : '', a: item ? item.a : '' });
+    }
+    outcome.tasks.push(taskOut);
+  }
+  const dir = rawDir(root, runId);
+  await mkdir(dir, { recursive: true });
+  await writeFile(path.join(dir, 'accepted.json'), stableJSON({ runId, records: accepted }));
+  await writeFile(path.join(dir, 'outcome.json'), stableJSON(outcome));
+  return { accepted: accepted.length, problems };
+}
+
+function reasonCode(reason) {
+  const r = reason.toLowerCase();
+  if (r.includes('topic')) return 'wrong-topic';
+  if (r.includes('tier')) return 'tier';
+  if (r.includes('hint')) return 'hint';
+  if (r.includes('ambiguous') || r.includes('only correct') || r.includes('blind solver')) return 'ambiguous-or-wrong';
+  if (r.includes('fact check failed')) return 'fact-wrong';
+  if (r.includes('fact check')) return 'fact-unsupported';
+  if (r.includes('family')) return 'family-safety';
+  if (r.includes('set aside')) return 'batch-set-aside';
+  if (r.includes('quote')) return 'quote-missing';
+  return 'other';
+}
+
+// Moves verified records into bank/, writes the public run report and the tracking row.
+export async function mergeRun({ root, runId, today }) {
+  const dir = rawDir(root, runId);
+  const { records } = await readJSON(path.join(dir, 'accepted.json'));
+  const outcome = await readJSON(path.join(dir, 'outcome.json'));
+  const categories = await loadCategories(root);
+  const byId = Object.fromEntries(categories.map((c) => [c.id, c]));
+  const banks = {};
+  const added = [];
+  const quoteFailures = [];
+  for (const rec of records) {
+    if (rec.verify.status !== 'verified') {
+      quoteFailures.push(rec);
+      continue;
+    }
+    const cat = byId[rec.cat];
+    if (!banks[cat.id]) banks[cat.id] = await loadBankFile(root, cat);
+    const bank = banks[cat.id];
+    const known = new Set(bank.questions.map((q) => normText(q.q)));
+    if (known.has(normText(rec.q))) continue;
+    const id = `${cat.code}-${String(bank.next).padStart(4, '0')}`;
+    bank.next += 1;
+    const question = Object.assign({ id }, rec, { added: today, batch: runId });
+    delete question.verify.checksum;
+    question.verify.hash = verifyHash(question);
+    bank.questions.push(question);
+    added.push(question);
+  }
+  await mkdir(path.join(root, 'bank'), { recursive: true });
+  for (const [catId, bank] of Object.entries(banks)) await writeFile(path.join(root, 'bank', `${catId}.json`), stableJSON(bank));
+
+  // Rejected questions are recorded only as fingerprints and reason codes: no unverified text reaches the public repo.
+  const indexFile = path.join(root, 'bank/rejected-index.json');
+  const index = await readJSON(indexFile, { about: 'Fingerprints of rejected candidates (no text), so later runs do not retry them.', entries: [] });
+  const rejectedRows = [];
+  for (const t of outcome.tasks) {
+    for (const r of t.rejected) {
+      const codes = Array.from(new Set(r.reasons.map(reasonCode)));
+      index.entries.push({ fp: cyrb53(normText(r.q) + '|' + normText(r.a)), cat: t.cat, run: runId, codes });
+      rejectedRows.push({ task: t.id, codes });
+    }
+  }
+  for (const rec of quoteFailures) {
+    index.entries.push({ fp: cyrb53(normText(rec.q) + '|' + normText(rec.a)), cat: rec.cat, run: runId, codes: ['quote-missing'] });
+  }
+  await writeFile(indexFile, stableJSON(index));
+
+  const totals = { written: 0, dropped: 0, accepted: added.length, rejected: rejectedRows.length + quoteFailures.length, repaired: records.filter((r) => r.verify.stage === 'repair' && r.verify.status === 'verified').length, planted: 0, caught: 0 };
+  const lines = [`# Run ${runId}`, '', `Merged ${today}. Accepted questions are in \`bank/\`; rejected candidates are listed by reason only.`, ''];
+  lines.push('| Task | Topic | Accepted | Rejected | Dropped by prechecks | Skipped | Planted errors caught |', '|---|---|---|---|---|---|---|');
+  for (const t of outcome.tasks) {
+    const acc = added.filter((q) => q.cat === t.cat).length;
+    totals.dropped += t.dropped.length;
+    totals.planted += (t.canaries && t.canaries.planted) || 0;
+    totals.caught += (t.canaries && t.canaries.caught) || 0;
+    lines.push(`| ${t.id} | ${t.cat} | ${acc} | ${t.rejected.length} | ${t.dropped.length} | ${t.skipped.length} | ${t.canaries ? `${t.canaries.caught} of ${t.canaries.planted}` : 'n/a'} |`);
+  }
+  totals.written = totals.accepted + totals.rejected + totals.dropped;
+  const codeCounts = {};
+  for (const row of rejectedRows) for (const c of row.codes) codeCounts[c] = (codeCounts[c] || 0) + 1;
+  if (quoteFailures.length) codeCounts['quote-missing'] = (codeCounts['quote-missing'] || 0) + quoteFailures.length;
+  lines.push('', '## Rejection reasons', '');
+  if (Object.keys(codeCounts).length) for (const [c, n] of Object.entries(codeCounts).sort((x, y) => y[1] - x[1])) lines.push(`- ${c}: ${n}`);
+  else lines.push('- none');
+  lines.push('', '## Added', '');
+  for (const q of added) lines.push(`- \`${q.id}\` (tier ${q.tier}) ${q.q} **${q.a}**`);
+  if (!added.length) lines.push('- none');
+  await mkdir(publicDir(root, runId), { recursive: true });
+  await writeFile(path.join(publicDir(root, runId), 'report.md'), lines.join('\n') + '\n');
+  const topics = Array.from(new Set(outcome.tasks.map((t) => t.cat))).join(', ');
+  await appendFile(path.join(root, 'tracking/QUESTION_RUNS.md'),
+    `| ${runId} | ${today} | ${topics} | ${totals.written} | ${totals.accepted} | ${totals.repaired} | ${totals.rejected} | ${totals.caught} of ${totals.planted} | [report](../runs/${runId}/report.md) |\n`);
+  return { added: added.length, quoteFailures: quoteFailures.length, totals };
+}
+
+export { UA };

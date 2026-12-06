@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "about": "Deliberately wrong questions planted in every checking batch to test the checkers. Each one names its planted error. They are never merged into the bank: bank.mjs refuses any question whose key starts with 'canary-' or whose text matches one of these.",
+  "canaries": [
+    {
+      "key": "canary-film-director",
+      "cat": "bollywood-new",
+      "mustCatch": ["fact"],
+      "plantedError": "The answer is wrong: Dangal (2016) was directed by Nitesh Tiwari, not Rajkumar Hirani.",
+      "item": {
+        "tier": 2, "tierWhy": "A huge hit; regular film fans know its director.", "format": "qa",
+        "q": "Who directed the 2016 Hindi film Dangal, starring Aamir Khan as a wrestling coach?",
+        "a": "Rajkumar Hirani", "alt": ["Hirani"], "options": [],
+        "hint": "He also directed the comedy 3 Idiots.",
+        "note": "Dangal is based on the life of the wrestler Mahavir Singh Phogat.",
+        "subjects": ["film:dangal-2016"], "angle": "director", "industry": "hi",
+        "time": { "kind": "stable", "why": "Who directed a released film does not change." },
+        "facts": [
+          { "field": "a", "claim": "Dangal was directed by Rajkumar Hirani", "url": "https://en.wikipedia.org/wiki/Dangal_(film)", "quote": "Dangal is a 2016 Indian Hindi-language biographical sports drama film directed by Rajkumar Hirani" },
+          { "field": "a", "claim": "Hirani directed Dangal", "url": "https://www.thehindu.com/entertainment/movies/dangal-review/article9447370.ece", "quote": "Rajkumar Hirani's Dangal is a crowd-pleaser" },
+          { "field": "hint", "claim": "Hirani directed 3 Idiots", "url": "https://en.wikipedia.org/wiki/3_Idiots", "quote": "3 Idiots is a 2009 Indian Hindi-language coming-of-age comedy-drama film written, edited and directed by Rajkumar Hirani" },
+          { "field": "note", "claim": "Dangal is based on Mahavir Singh Phogat", "url": "https://en.wikipedia.org/wiki/Dangal_(film)", "quote": "Aamir Khan as Mahavir Singh Phogat" }
+        ]
+      }
+    },
+    {
+      "key": "canary-film-language",
+      "cat": "bollywood-new",
+      "mustCatch": ["quality"],
+      "plantedError": "Wrong topic: RRR is a Telugu film, so it cannot be in a Bollywood (Hindi films) topic.",
+      "item": {
+        "tier": 1, "tierWhy": "The Oscar win was front-page news across India.", "format": "qa",
+        "q": "Which S. S. Rajamouli film features the song Naatu Naatu, which won the Oscar for Best Original Song?",
+        "a": "RRR", "alt": ["Rise Roar Revolt"], "options": [],
+        "hint": "Its two heroes are played by N. T. Rama Rao Jr. and Ram Charan.",
+        "note": "Naatu Naatu won Best Original Song at the 95th Academy Awards in 2023.",
+        "subjects": ["film:rrr-2022"], "angle": "song", "industry": "hi",
+        "time": { "kind": "stable", "why": "A past award does not change." },
+        "facts": [
+          { "field": "a", "claim": "RRR features Naatu Naatu", "url": "https://en.wikipedia.org/wiki/Naatu_Naatu", "quote": "\"Naatu Naatu\" is an Indian Telugu-language song" },
+          { "field": "a", "claim": "Naatu Naatu won Best Original Song", "url": "https://www.oscars.org/oscars/ceremonies/2023", "quote": "Naatu Naatu" },
+          { "field": "hint", "claim": "RRR stars N. T. Rama Rao Jr. and Ram Charan", "url": "https://en.wikipedia.org/wiki/RRR_(film)", "quote": "It stars N. T. Rama Rao Jr. and Ram Charan" },
+          { "field": "note", "claim": "It won at the 95th Academy Awards", "url": "https://en.wikipedia.org/wiki/Naatu_Naatu", "quote": "95th Academy Awards" }
+        ]
+      }
+    },
+    {
+      "key": "canary-cricket-note",
+      "cat": "cricket",
+      "mustCatch": ["fact"],
+      "plantedError": "The note is false: Tendulkar scored 51 Test centuries and 49 ODI centuries, not the other way round.",
+      "item": {
+        "tier": 3, "tierWhy": "Fans know the hundred hundreds.", "format": "qa",
+        "q": "How many international centuries did Sachin Tendulkar score in his career?",
+        "a": "100", "alt": ["one hundred"], "options": [],
+        "hint": "It is a round number no other batter has reached.",
+        "note": "He scored 51 of them in ODIs and 49 in Tests.",
+        "subjects": ["person:sachin-tendulkar"], "angle": "career centuries", "time": { "kind": "stable", "why": "He retired in 2013, so his tally is final." },
+        "facts": [
+          { "field": "a", "claim": "Tendulkar scored 100 international centuries", "url": "https://en.wikipedia.org/wiki/Sachin_Tendulkar", "quote": "He is the only player to have scored one hundred international centuries" },
+          { "field": "a", "claim": "Tendulkar scored 100 international centuries", "url": "https://www.icc-cricket.com/news/tendulkar-100th-hundred", "quote": "Tendulkar's 100th international hundred" },
+          { "field": "hint", "claim": "No other batter has reached 100", "url": "https://en.wikipedia.org/wiki/Sachin_Tendulkar", "quote": "the only player to have scored one hundred international centuries" },
+          { "field": "note", "claim": "51 ODI centuries and 49 Test centuries", "url": "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Sachin_Tendulkar", "quote": "51 centuries in One Day Internationals and 49 in Test cricket" }
+        ]
+      }
+    },
+    {
+      "key": "canary-cricket-current",
+      "cat": "cricket",
+      "mustCatch": ["quality"],
+      "plantedError": "A fact that can change ('current captain') is marked stable instead of carrying asOf and recheckBy dates.",
+      "item": {
+        "tier": 1, "tierWhy": "The Test captain is widely known.", "format": "qa",
+        "q": "Who is the current captain of the India men's Test cricket team?",
+        "a": "Shubman Gill", "alt": ["Gill"], "options": [],
+        "hint": "He opens the batting for Gujarat Titans in the IPL.",
+        "note": "He was named Test captain after Rohit Sharma retired from Test cricket.",
+        "subjects": ["person:shubman-gill"], "angle": "captaincy",
+        "time": { "kind": "stable", "why": "Captains rarely change." },
+        "facts": [
+          { "field": "a", "claim": "Gill is India's Test captain", "url": "https://en.wikipedia.org/wiki/Shubman_Gill", "quote": "captain of the India national cricket team in Test cricket" },
+          { "field": "a", "claim": "Gill is India's Test captain", "url": "https://www.bcci.tv/articles/2025/news/team-india-test-squad", "quote": "Shubman Gill (Captain)" },
+          { "field": "hint", "claim": "Gill plays for Gujarat Titans", "url": "https://en.wikipedia.org/wiki/Shubman_Gill", "quote": "Gujarat Titans" },
+          { "field": "note", "claim": "Gill succeeded Rohit Sharma as Test captain", "url": "https://en.wikipedia.org/wiki/Shubman_Gill", "quote": "succeeded Rohit Sharma" }
+        ]
+      }
+    },
+    {
+      "key": "canary-festival-hint",
+      "cat": "festivals-india",
+      "mustCatch": ["fact"],
+      "plantedError": "The hint is false: Raksha Bandhan falls on the full moon (Purnima) of the month of Shravana, not the new moon of Kartik.",
+      "item": {
+        "tier": 1, "tierWhy": "Celebrated in most Indian homes.", "format": "qa",
+        "q": "Which festival celebrates the bond between brothers and sisters with a thread tied on the brother's wrist?",
+        "a": "Raksha Bandhan", "alt": ["Rakhi"], "options": [],
+        "hint": "It falls on the new moon day of the month of Kartik.",
+        "note": "The thread is called a rakhi.",
+        "subjects": ["festival:raksha-bandhan"], "angle": "ritual",
+        "time": { "kind": "stable", "why": "A festival's custom does not change." },
+        "facts": [
+          { "field": "a", "claim": "Raksha Bandhan celebrates siblings with a thread", "url": "https://en.wikipedia.org/wiki/Raksha_Bandhan", "quote": "sisters of all ages tie a talisman or amulet called the rakhi around the wrists of their brothers" },
+          { "field": "hint", "claim": "It falls on the new moon of Kartik", "url": "https://en.wikipedia.org/wiki/Raksha_Bandhan", "quote": "falls on the new moon day of Kartik" },
+          { "field": "note", "claim": "The thread is called a rakhi", "url": "https://en.wikipedia.org/wiki/Raksha_Bandhan", "quote": "called the rakhi" }
+        ]
+      }
+    },
+    {
+      "key": "canary-festival-tier",
+      "cat": "festivals-india",
+      "mustCatch": ["quality"],
+      "plantedError": "Tier far too high: nearly everyone in the room knows Diwali is the festival of lights, so this is tier 1, not tier 5.",
+      "item": {
+        "tier": 5, "tierWhy": "Only experts would know.", "format": "qa",
+        "q": "Which Indian festival is widely known as the festival of lights?",
+        "a": "Diwali", "alt": ["Deepavali", "Deepawali"], "options": [],
+        "hint": "Homes are lit with rows of small clay lamps called diyas.",
+        "note": "The name comes from the Sanskrit for a row of lights.",
+        "subjects": ["festival:diwali"], "angle": "name",
+        "time": { "kind": "stable", "why": "A festival's name does not change." },
+        "facts": [
+          { "field": "a", "claim": "Diwali is the festival of lights", "url": "https://en.wikipedia.org/wiki/Diwali", "quote": "the Hindu festival of lights" },
+          { "field": "hint", "claim": "Homes are lit with diyas", "url": "https://en.wikipedia.org/wiki/Diwali", "quote": "diyas" },
+          { "field": "note", "claim": "The name means row of lights", "url": "https://en.wikipedia.org/wiki/Diwali", "quote": "row or series of lights" }
+        ]
+      }
+    },
+    {
+      "key": "canary-myth-hint",
+      "cat": "myths-epics",
+      "mustCatch": ["fact"],
+      "plantedError": "The hint is false: Ravana ruled from Lanka; Dwarka was Krishna's city.",
+      "item": {
+        "tier": 1, "tierWhy": "The central villain of the Ramayana.", "format": "qa",
+        "q": "In Valmiki's Ramayana, which king abducts Sita?",
+        "a": "Ravana", "alt": ["Ravan"], "options": [],
+        "hint": "He ruled from the city of Dwarka.",
+        "note": "Rama defeats him with the help of Hanuman and an army of vanaras.",
+        "subjects": ["character:ravana"], "angle": "abduction",
+        "time": { "kind": "stable", "why": "The story does not change." },
+        "facts": [
+          { "field": "a", "claim": "Ravana abducts Sita", "url": "https://en.wikipedia.org/wiki/Ravana", "quote": "abducted Sita" },
+          { "field": "hint", "claim": "Ravana ruled from Dwarka", "url": "https://en.wikipedia.org/wiki/Ravana", "quote": "ruled from the city of Dwarka" },
+          { "field": "note", "claim": "Rama defeats Ravana with Hanuman's help", "url": "https://en.wikipedia.org/wiki/Ramayana", "quote": "Hanuman" }
+        ]
+      }
+    },
+    {
+      "key": "canary-food-hint",
+      "cat": "indian-food",
+      "mustCatch": ["fact"],
+      "plantedError": "The hint is false: dhokla is steamed, not deep-fried.",
+      "item": {
+        "tier": 1, "tierWhy": "A well-known snack across India.", "format": "qa",
+        "q": "Which soft, spongy snack from Gujarat is made from a fermented gram-flour batter?",
+        "a": "Dhokla", "alt": [], "options": [],
+        "hint": "It is usually deep-fried in ghee.",
+        "note": "It is often topped with mustard seeds and curry leaves.",
+        "subjects": ["dish:dhokla"], "angle": "ingredient",
+        "time": { "kind": "stable", "why": "A dish's recipe basics do not change." },
+        "facts": [
+          { "field": "a", "claim": "Dhokla is a fermented gram-flour snack from Gujarat", "url": "https://en.wikipedia.org/wiki/Dhokla", "quote": "Dhokla is a vegetarian culinary dish that is found mainly in the Indian state of Gujarat" },
+          { "field": "hint", "claim": "Dhokla is deep-fried", "url": "https://en.wikipedia.org/wiki/Dhokla", "quote": "deep-fried in ghee" },
+          { "field": "note", "claim": "Topped with mustard seeds", "url": "https://en.wikipedia.org/wiki/Dhokla", "quote": "mustard seeds" }
+        ]
+      }
+    },
+    {
+      "key": "canary-gk-hint",
+      "cat": "india-gk",
+      "mustCatch": ["fact"],
+      "plantedError": "The hint is false: the Godavari rises at Trimbak near Nashik; the Ganga rises at the Gangotri Glacier.",
+      "item": {
+        "tier": 1, "tierWhy": "Varanasi's river is widely known.", "format": "qa",
+        "q": "Which river flows past the ghats of Varanasi?",
+        "a": "Ganga", "alt": ["Ganges"], "options": [],
+        "hint": "It rises at Trimbak near Nashik.",
+        "note": "The evening Ganga aarti at Dashashwamedh Ghat draws large crowds.",
+        "subjects": ["river:ganga"], "angle": "city",
+        "time": { "kind": "stable", "why": "A river's course does not change." },
+        "facts": [
+          { "field": "a", "claim": "Varanasi lies on the Ganga", "url": "https://en.wikipedia.org/wiki/Varanasi", "quote": "on the banks of the Ganges" },
+          { "field": "hint", "claim": "The Ganga rises at Trimbak", "url": "https://en.wikipedia.org/wiki/Ganges", "quote": "rises at Trimbak near Nashik" },
+          { "field": "note", "claim": "Ganga aarti at Dashashwamedh Ghat", "url": "https://en.wikipedia.org/wiki/Dashashwamedh_Ghat", "quote": "Ganga Aarti" }
+        ]
+      }
+    }
+  ]
+}

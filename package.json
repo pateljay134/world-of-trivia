@@ -12,7 +12,7 @@
   },
   "scripts": {
     "build": "node tools/build.mjs",
-    "check": "node tools/build.mjs --check && node tools/bank.mjs pack --check",
+    "check": "node tools/build.mjs --check && node tools/bank.mjs pack --check && node tools/gen-workflows.mjs --check",
     "dev": "node tools/dev-server.mjs",
     "pack": "node tools/bank.mjs pack",
     "validate": "node tools/bank.mjs validate --strict",

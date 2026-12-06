@@ -27,6 +27,7 @@ jobs:
       - run: node tools/bank.mjs validate --strict
       - run: node tools/build.mjs --check
       - run: node tools/bank.mjs pack --check
+      - run: node tools/gen-workflows.mjs --check
 
   deploy:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
