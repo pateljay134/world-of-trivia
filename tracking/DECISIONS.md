@@ -67,3 +67,16 @@ From Jay's asks #22 to #25 in `FEATURE_REQUESTS.md`.
   (canaries caught, quotes found again on their cited pages, `validate --strict`) and Claude has read its accepted
   questions. Each run keeps a review page (`npm run dev`, then `/__review/<run>`) and a report in `.runs-raw/`;
   Jay spot-checks any of them, and a reported question is retired.
+
+## Bulk question runs, 2026-12-06 (Jay, request #27)
+
+- **Two sources for dates and awards.** A date, year or award in a question counts as checked twice when the cited
+  Wikipedia article and the subject's Wikidata entry agree; code compares them and drops the question on any
+  mismatch. Records, firsts, "only" claims and superlatives still need a source outside Wikipedia, so bulk runs leave
+  them out. Reason: agents browsing for outside sources drove the cost. Wave 4 used 131M tokens for its 106 accepted
+  questions, 1.24M each, counting every API call once.
+- **Models and effort.** Every stage runs on Opus 5.5 (Jay: "If opus is best for such thing, sure we can keep opus").
+  The checker, which is the quality gate, runs at max effort, the writer at high and the blind solver at medium.
+- **Stopped runs keep their finished questions.** `tools/replay.mjs` re-runs a stopped run's workflow script against
+  the agent results it saved. Questions that finished every check are kept; a question whose recheck never finished is
+  left out. Jay kept wave 5's 77 finished questions this way.
