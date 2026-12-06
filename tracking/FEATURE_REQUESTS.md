@@ -61,13 +61,14 @@ Personal details (local file paths) are removed from quotes.
 - Asked: 2026-12-05
 - Words: "Make sure we create very extensive github repo called "the world of Trivia" or something creative to have
   right attension from evrryone"
-- Status: in progress (name chosen: World of Trivia)
+- Status: built (public repo https://github.com/pateljay134/world-of-trivia, created 2026-12-05, with topics and
+  issue forms)
 
 ## 11. One link, served from GitHub, all data from the repo
 - Asked: 2026-12-05
 - Words: "start with single html file, directly on github, with just click of a primary html file link, which runs
   against everything on github repo file details, and anyoen can use that file to start/play games"
-- Status: in progress (GitHub Pages; see 21)
+- Status: built (https://pateljay134.github.io/world-of-trivia/ is the repo's `index.html` served by GitHub Pages)
 
 ## 12. Works on any device and keeps a local copy
 - Asked: 2026-12-05
@@ -98,7 +99,8 @@ Personal details (local file paths) are removed from quotes.
 - Asked: 2026-12-05
 - Words: "keep the main page you create for browser open, so i can constantly see it and provide feedbacks
   continuosuly"
-- Status: in progress (live link on GitHub Pages; local preview with a Note box that writes to `inbox.md`)
+- Status: built (the live link is open in Jay's Chrome and updates about a minute after each push; the local preview
+  at http://127.0.0.1:8787 reloads on every change and has a Note box that writes to `inbox.md`)
 
 ## 17. Track every request and piece of feedback in files
 - Asked: 2026-12-05
@@ -134,4 +136,5 @@ Personal details (local file paths) are removed from quotes.
   repo or any file on machine, mobile or wherever. A single html file link can be oepned anywhere which s hould be
   served directly from github and it should be directly used by anyone and all details on that page should be
   coming from my original repo which has all the data it needs."
-- Status: in progress (the page reads `./data/` from its own Pages site; nothing else is contacted)
+- Status: built (the page reads `./data/` from its own Pages site and talks to no other host; checked after deploy by
+  `tools/pages-check.mjs`, which compares the live files with the commit byte for byte)
