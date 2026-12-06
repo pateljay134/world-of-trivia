@@ -205,6 +205,14 @@ function itemForChecker(entry) {
   return { key: entry.key, tier: x.tier, format: x.format, q: x.q, a: x.a, alt: x.alt || [], options: x.options || [], hint: x.hint, note: x.note, time: x.time, facts: x.facts };
 }
 
+// Where second sources can come from for this task, and which sites refuse the page reader.
+function sourcesBlock(task) {
+  const s = task.sources;
+  if (!s) return '';
+  return `Second sources that work for this topic with the page reader: ${s.good.join(', ')}.
+These sites refuse the page reader, so never try them: ${s.avoid.join(', ')}.`;
+}
+
 function writePrompt(task) {
   const wantText = Object.keys(task.want).filter((t) => task.want[t] > 0).map((t) => `${task.want[t]} at tier ${t}`).join(', ');
   const seedText = task.seeds && task.seeds.length
@@ -216,6 +224,7 @@ function writePrompt(task) {
 Done means: ${task.n} items (${wantText}), or fewer with every gap explained in "skipped", each meeting every rule in the content guide, with every fact sourced from a page you fetched in this session.
 
 ${topicBlock(task.cat)}
+${sourcesBlock(task)}
 ${seedText}${freshText}${avoidText}
 Rules for each item:
 - key: "${task.id}-1", "${task.id}-2", ... in order.
@@ -242,7 +251,7 @@ ${JSON.stringify(items, null, 1)}
 ${RESEARCH}`;
 }
 
-function factPrompt(entries, blindByKey) {
+function factPrompt(entries, blindByKey, task) {
   const items = entries.map((e) => Object.assign(itemForChecker(e), { blindAnswer: blindByKey[e.key] ? blindByKey[e.key].answer : '' }));
   return `Goal: find every factual error in these trivia questions before they are published. Questions that slip through get read out at family parties, so default to "fixable" or "fail" whenever a claim cannot be confirmed.
 Done means: one verdict per key.
@@ -258,6 +267,8 @@ ${JSON.stringify(items, null, 1)}
 
 CONTENT GUIDE:
 ${GUIDE}
+
+${task ? sourcesBlock(task) : ''}
 
 ${RESEARCH}`;
 }
@@ -354,7 +365,7 @@ async function checkBatch(task, items, round) {
   const blindByKey = byKey(blind.answers, 'key');
 
   const factRun = (attempt) => Promise.all(chunk(batch, FACT_ITEMS).map((part, i) =>
-    run(factPrompt(part, blindByKey), { schema: FACT, phase: 'Check facts', label: `fact ${label} ${i + 1}${attempt}` })));
+    run(factPrompt(part, blindByKey, task), { schema: FACT, phase: 'Check facts', label: `fact ${label} ${i + 1}${attempt}` })));
   const qualityRun = (attempt) => run(qualityPrompt(batch, task, blindByKey), { schema: QUALITY, phase: 'Check quality', label: `quality ${label}${attempt}` });
 
   let [factParts, quality] = await Promise.all([factRun(''), qualityRun('')]);

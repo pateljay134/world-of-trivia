@@ -114,3 +114,14 @@ Feedback on what has been built, numbered, with the date, the words, what change
   the current theme: a title, one line of detail and two buttons ("End round" / "Keep playing"). Esc or a click
   outside cancels; Delete starts on Cancel so a stray Enter cannot delete. Browser test: `dialogs`.
 - Status: fixed
+
+## 12. Each topic's icon should belong to that topic
+- Given: 2026-12-05, on the home page topic list
+- Words: "icons here should be related to the area or field ... Like Kannada Cinema should have icon of something
+  related to iconic in Kannada, and same with like Telugu so we can have those icon as close to that category as
+  possible. Sure, for a few we have to design a custom icon for those field"
+- Change: 32 new icons so every topic has its own. Each regional cinema gets a landmark of its state in a film frame
+  (Charminar, a gopuram, a Kathakali face, Mysore Palace, Howrah Bridge, the Gateway of India). Each sport gets its
+  own equipment, and People, Knowledge, Culture, TV and Business topics get matching icons. No deities, national
+  emblems, flags or maps.
+- Status: in progress

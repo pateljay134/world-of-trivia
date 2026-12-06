@@ -94,6 +94,7 @@ export async function planRun({ root, runId, taskSpecs, concurrency = 3, today, 
   const history = await seedHistory(root);
   const taken = new Set();
   const canaries = (await readJSON(path.join(root, 'pipeline/canaries.json'))).canaries;
+  const sources = await readJSON(path.join(root, 'pipeline/sources.json'), { general: [], avoid: [], byTopic: {} });
   const tasks = [];
   for (const [index, spec] of taskSpecs.entries()) {
     const cat = byId[spec.cat];
@@ -117,6 +118,7 @@ export async function planRun({ root, runId, taskSpecs, concurrency = 3, today, 
       avoidSubjects: live.flatMap((q) => (q.subjects || []).map((s) => `${s}|${q.angle || ''}`)),
       fresh: fresh ? await freshFor(cat, today) : [],
       seeds: taskSeeds,
+      sources: { good: (sources.byTopic[cat.id] || []).concat(sources.general || []), avoid: sources.avoid || [] },
     });
   }
   const args = { runId, today, ua: UA, root, concurrency, tasks, canaries };

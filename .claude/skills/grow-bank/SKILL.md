@@ -17,7 +17,7 @@ errors to test the checkers), repairs fixable ones once, re-fetches every quote,
    pointers to recent films (Wikipedia's yearly film lists for each language) and last month's most-read Wikipedia
    pages, so runs keep finding new material:
    ```sh
-   node tools/bank.mjs plan --run 2026-12-06-wave1 --fresh \
+   node tools/bank.mjs plan --run 2026-12-06-wave2 --fresh \
      --task festivals-india:new:10 --task cricket:new:10 \
      [--task cricket:rework:10 --seeds ../world-of-trivia-scratch/reference-seeds.json] \
      --concurrency 3
@@ -28,7 +28,8 @@ errors to test the checkers), repairs fixable ones once, re-fetches every quote,
 5. When it finishes, save the workflow's returned JSON to `.runs-raw/<run>/result.json`.
 6. Ingest from the run's journal (the transcript directory is printed when the workflow starts):
    `node tools/bank.mjs ingest --run <run> --journal <transcript dir>/journal.jsonl --result .runs-raw/<run>/result.json`
-7. Re-fetch every quote: `node tools/quotes.mjs --run <run>`.
+7. Re-fetch every quote: `node tools/quotes.mjs --run <run>`. Then `node tools/fame.mjs --run <run>` and look at every
+   question it flags as rated easier than its answer's fame allows.
 8. Read the review page with `npm run dev` running: http://127.0.0.1:8787/__review/<run>
 9. Merge and rebuild:
    ```sh

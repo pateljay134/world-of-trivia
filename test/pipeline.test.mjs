@@ -7,6 +7,7 @@ import { precheck, judge, checksum, leaks, answersMatch, hostOf, normText } from
 import { readJournal, ingestRun, spreadTiers, seedHistory, pickSeeds } from '../tools/lib/runs.mjs';
 import { quoteIn, htmlToText } from '../tools/quotes.mjs';
 import { passages, outline } from '../tools/snip.mjs';
+import { fameLevel, yearlyViews, tooEasy } from '../tools/fame.mjs';
 import { ROOT } from '../tools/bank.mjs';
 
 // Test fixtures use made-up topics and answers; they are not trivia content.
@@ -199,3 +200,21 @@ test('seeds: used ones and ones a topic turned down are not offered again, and n
   assert.deepEqual(pickSeeds(seeds, 'x', history, taken, 10).map((s) => s.seedId), []);
   assert.equal((await seedHistory(path.join(root, 'missing'))).used.size, 0);
 });
+
+test('answer fame: yearly views map to the easiest fair level, with a Hindi lift and room for household names', () => {
+  assert.equal(fameLevel(3243416, 155269), 1);
+  assert.equal(fameLevel(353373, 9756), 2);
+  assert.equal(fameLevel(159017, 700), 3);
+  assert.equal(fameLevel(58323, 16350), 3, 'read much more in Hindi: one level easier');
+  assert.equal(fameLevel(18789, 512), 5);
+  assert.equal(fameLevel(3720, 0), 6);
+  assert.equal(yearlyViews([10, 1000, 20, 30]), 300, 'twelve times the median month, so one spike does not count');
+  assert.equal(yearlyViews([]), 0);
+  assert.equal(tooEasy(1, 4, 'sport'), true);
+  assert.equal(tooEasy(2, 4, 'sport'), true);
+  assert.equal(tooEasy(3, 4, 'sport'), false);
+  assert.equal(tooEasy(2, 4, 'food'), false, 'household names get one more level of room');
+  assert.equal(tooEasy(5, 1, 'sport'), false, 'a famous answer can still make a hard question');
+  assert.equal(tooEasy(1, null, 'sport'), false);
+});
+

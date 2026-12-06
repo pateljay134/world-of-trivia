@@ -16,6 +16,8 @@ rejected questions are reviewed by hand before the full runs start.
 | `tools/quotes.mjs` | Re-fetches every cited page and confirms each quote |
 | `tools/snip.mjs` | How agents read pages: prints only section headings, passages around given words, or whether an exact quote is on a given revision |
 | `tools/lib/pages.mjs` | Fetching, caching (`.cache/pages/`) and text clean-up shared by `snip.mjs` and `quotes.mjs` |
+| `tools/fame.mjs` | A year of Wikipedia pageviews for each accepted answer, turned into the easiest level a question about it can fairly have; flags questions rated easier than that |
+| `pipeline/sources.json` | Per-topic second sources that work with the page reader, and sites that refuse it; shown to writers and fact checkers |
 | `.runs-raw/<run>/` | Local only, never committed: the run's plan, arguments, accepted and rejected text, quote results, `seed-outcomes.json` (which seeds it used or skipped, and why) and its report; `.runs-raw/QUESTION_RUNS.md` has one row per run |
 
 ## Steps
@@ -44,6 +46,11 @@ rejected questions are reviewed by hand before the full runs start.
 9. **Ingest and quote check** (`bank.mjs ingest`, `tools/quotes.mjs`): accepted questions are copied by code from
    the agents' recorded outputs, never retyped, and every cited page is fetched again to confirm each quote is on
    it.
+   **Fame check** (`tools/fame.mjs`): each answer's yearly Wikipedia views (English, and Hindi when there is a
+   Hindi article) give the easiest level a question about it can fairly have (1,000,000 views and up: level 1;
+   250,000: 2; 100,000: 3; 30,000: 4; 10,000: 5). A question rated two or more levels easier than that is looked at
+   before the merge; foods, festivals, brands, ads and TV characters get one more level of room, because household
+   names are seldom looked up.
 10. **Merge and pack**: questions get ids, `data/packs/` and `data/catalog.json` are rebuilt, `validate --strict`
     passes, and the run's report goes to `.runs-raw/<id>/report.md` with a row in `.runs-raw/QUESTION_RUNS.md`. The
     repo gets only the verified questions.
