@@ -145,7 +145,9 @@ function between(text, start, end) {
   return text.slice(i + start.length, text.indexOf(end, i + start.length));
 }
 
-test('the bulk workflow runs end to end with fake agents, and ingest takes its result', async () => {
+// Runs the generated bulk workflow with fake agents. Checkers fail planted errors and pass real items; a checker whose
+// label matches `nothingFor` returns nothing, as one that ran out of time does.
+async function fakeRun({ checkSize, nothingFor = null }) {
   const body = (await readFile(path.join(ROOT, '.claude/workflows/bulk.js'), 'utf8')).replace(/^export const meta/, 'const meta');
   const run = new AsyncFunction('args', 'agent', 'parallel', 'pipeline', 'phase', 'log', 'budget', body);
   const canaries = JSON.parse(await readFile(path.join(ROOT, 'pipeline/canaries.json'), 'utf8')).canaries;
@@ -177,6 +179,7 @@ test('the bulk workflow runs end to end with fake agents, and ingest takes its r
       const qs = JSON.parse(between(prompt, 'Questions:\n', '\n]') + '\n]');
       return { answers: qs.map((q) => ({ key: q.key, answer: 'Alpha Fair', confidence: 0.2, alternatives: [] })) };
     }
+    if (nothingFor && nothingFor.test(opts.label)) return null;
     const list = JSON.parse(between(prompt, 'Items:\n', '\n\nCONTENT GUIDE') );
     return {
       verdicts: list.map((x) => {
@@ -196,7 +199,7 @@ test('the bulk workflow runs end to end with fake agents, and ingest takes its r
     return v;
   }));
   const args = {
-    runId: 'fake-bulk', today: '2026-12-06', concurrency: 2, checkSize: 2, blindSize: 40, canaries,
+    runId: 'fake-bulk', today: '2026-12-06', concurrency: 2, checkSize, blindSize: 40, canaries,
     topics: [{
       code: 'tst',
       cat: { id: 'festivals-india', code: 'tst', name: 'Test Topic', subtitle: 'made up', blurb: 'made up', rules: ['Test rule.'], formats: ['qa'], industry: null },
@@ -205,6 +208,11 @@ test('the bulk workflow runs end to end with fake agents, and ingest takes its r
     }],
   };
   const out = await run(args, agent, null, pipeline, () => {}, () => {}, null);
+  return { out, labels, items };
+}
+
+test('the bulk workflow runs end to end with fake agents, and ingest takes its result', async () => {
+  const { out, labels, items } = await fakeRun({ checkSize: 2 });
   const task = out.tasks[0];
   assert.deepEqual(task.dropped.map((d) => d.key), ['tst-1-4'], 'the 40-page number is dropped by code');
   assert.deepEqual(task.accepted.map((a) => a.key).sort(), ['tst-1-1', 'tst-1-2', 'tst-1-3']);
@@ -226,4 +234,18 @@ test('the bulk workflow runs end to end with fake agents, and ingest takes its r
   const records = JSON.parse(await readFile(path.join(root, '.runs-raw', 'fake-bulk', 'accepted.json'), 'utf8')).records;
   assert.ok(records.every((r) => r.verify.pipeline === 'bulk' && r.facts.every((f) => /^https:\/\//.test(f.url))));
   assert.equal(checksum(toItem(items[0], PACKS)), task.accepted.find((a) => a.key === 'tst-1-1').checksum);
+});
+
+test('a batch whose checker returns nothing is checked again as two halves', async () => {
+  const { out, labels } = await fakeRun({ checkSize: 3, nothingFor: /^check tst 1$/ });
+  const task = out.tasks[0];
+  assert.deepEqual(labels.filter((l) => l.startsWith('check ')).sort(), ['check tst 1', 'check tst 1.1', 'check tst 1.2']);
+  assert.deepEqual(task.accepted.map((a) => a.key).sort(), ['tst-1-1', 'tst-1-2', 'tst-1-3']);
+  assert.equal(task.canaries.planted, 4, 'each half gets its own planted errors');
+  assert.equal(task.canaries.caught, 4);
+
+  const twice = await fakeRun({ checkSize: 3, nothingFor: /^check tst 1(\.2)?( retry)?$/ });
+  const t = twice.out.tasks[0];
+  assert.deepEqual(t.accepted.map((a) => a.key).sort(), ['tst-1-1', 'tst-1-2'], 'the first half passes');
+  assert.deepEqual(t.rejected.map((r) => [r.key, r.reasons[0]]), [['tst-1-3', 'the checker returned nothing twice']]);
 });

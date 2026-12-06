@@ -1,5 +1,5 @@
 {
-  "about": "Where bulk question runs find subjects, per topic: Wikipedia categories (depth = how many levels of subcategories to include) and/or a Wikidata pattern that binds ?item. skip: titles to leave out (regular expression). leadMatch: a pattern the article's first sentences must match. props: Wikidata properties added to every pack's claims for this topic. Built into a ranked list by tools/subjects.mjs.",
+  "about": "Where bulk question runs find subjects, per topic: Wikipedia categories (depth = how many levels of subcategories to include) and/or a Wikidata pattern that binds ?item. skip: titles to leave out (regular expression). leadMatch: a pattern the article's first sentences must match. props: Wikidata properties added to every pack's claims for this topic. perSubject: at most this many questions per subject, so a writer gets one subject for each perSubject questions. packChars: the most article text per pack (default 5000). Built into a ranked list by tools/subjects.mjs.",
   "topics": {
     "gujarati-cinema": {
       "categories": [{ "name": "Gujarati-language films", "depth": 2 }],
@@ -11,6 +11,8 @@
       "sparql": "?item wdt:P31 wd:Q11424; wdt:P364 wd:Q1568.",
       "sparqlLimit": 6000,
       "leadMatch": "^(?=.*Hindi-language)(?=.*(\\btransl\\.|\\blit\\.|literally|\\bmeaning\\b|translat))",
+      "perSubject": 1,
+      "packChars": 2000,
       "props": []
     },
     "hockey": {

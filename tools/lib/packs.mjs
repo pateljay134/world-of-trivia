@@ -198,9 +198,9 @@ export async function claimsFor(qid, props) {
 
 // One subject's pack, or null when the article has too little text or its first sentence fails the topic's lead test
 // (a Hindi remake of a Gujarati film sits in Gujarati categories, but its first sentence calls it a Hindi-language film).
-export async function packFor(subject, { props = [], leadMatch = null } = {}) {
+export async function packFor(subject, { props = [], leadMatch = null, maxChars = PACK_CHARS } = {}) {
   const page = await wikiCurrent('en', encodeURIComponent(subject.title.replace(/ /g, '_')));
-  const sentences = sentencesOf(page.text);
+  const sentences = sentencesOf(page.text, maxChars || PACK_CHARS);
   if (sentences.length < 4 || !page.rev) return null;
   if (leadMatch && !new RegExp(leadMatch, 'i').test(sentences[0])) return null;
   const claims = subject.qid ? await claimsFor(subject.qid, BASE_PROPS.concat(props.filter((p) => !BASE_PROPS.includes(p)))) : [];

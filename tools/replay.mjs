@@ -50,7 +50,8 @@ export function parseJournal(text) {
 export function batchOf(label) {
   const words = String(label || '').split(' ');
   if (CHECK_ROLES.has(words[0]) && words.length >= 3 && /^[a-z]$/.test(words[2])) return `${words[1]} ${words[2]}`;
-  if ((words[0] === 'check' || words[0] === 'blind') && /^\d+$/.test(words[2] || '')) return `${words[0]} ${words[1]} ${words[2]}`;
+  // bulk: "check fes 2", its halves "check fes 2.1" and "check fes 2.2", and their retries form one batch
+  if ((words[0] === 'check' || words[0] === 'blind') && /^\d+(\.\d+)?$/.test(words[2] || '')) return `${words[0]} ${words[1]} ${words[2].split('.')[0]}`;
   return null;
 }
 

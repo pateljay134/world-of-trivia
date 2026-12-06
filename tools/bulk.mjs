@@ -3,9 +3,13 @@
 // by page views), builds their packs, and writes the run's workflow with everything built in, ready to launch by path.
 //
 //   node tools/bulk.mjs plan --run <id> --topic <topic>:<n> [--topic ...] [--per-writer 16] [--subjects 5]
-//     [--concurrency 5] [--check-size 20] [--blind-size 40] [--agent-type Explore] [--today YYYY-MM-DD]
+//     [--concurrency 5] [--check-size 10] [--blind-size 40] [--agent-type Explore] [--today YYYY-MM-DD]
 // Writes .runs-raw/<id>/plan.json, packs.json (the packs by writer task, for ingest) and bulk.run.js. Launch with
 // Workflow({ scriptPath: "<repo>/.runs-raw/<id>/bulk.run.js" }).
+//
+//   node tools/bulk.mjs rebuild --run <id> [--check-size 10]
+// Rebuilds a planned run's bulk.run.js with the current workflow and the same subjects and packs, after a fix to the
+// workflow. Resumed with resumeFromRunId, agents whose prompts did not change come back from the stopped run's cache.
 
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import path from 'node:path';
@@ -50,7 +54,7 @@ async function usedSubjects() {
   return used;
 }
 
-export async function planBulk({ runId, specs, perWriter = 16, subjectsPerWriter = 5, concurrency = 5, checkSize = 20, blindSize = 40, agentType = null, today }) {
+export async function planBulk({ runId, specs, perWriter = 16, subjectsPerWriter = 5, concurrency = 5, checkSize = 10, blindSize = 40, agentType = null, today }) {
   const categories = (await readJSON(path.join(ROOT, 'data/categories.json'))).categories;
   const sources = await subjectSources();
   const canaries = (await readJSON(path.join(ROOT, 'pipeline/canaries.json'))).canaries;
@@ -65,6 +69,7 @@ export async function planBulk({ runId, specs, perWriter = 16, subjectsPerWriter
     const live = bank.questions.filter(isLive);
     const byTier = {};
     for (const q of live) byTier[q.tier] = (byTier[q.tier] || 0) + 1;
+    const source = sources[cat.id];
     const list = await buildSubjects(cat.id);
     const queue = list.subjects.filter((s) => !used.has(s.qid));
     const writers = Math.max(1, Math.ceil(spec.n / perWriter));
@@ -72,10 +77,12 @@ export async function planBulk({ runId, specs, perWriter = 16, subjectsPerWriter
     let next = 1;
     for (let w = 0; w < writers; w += 1) {
       const n = Math.round(spec.n / writers);
+      // A topic whose subjects give one question each (a film title to translate) gets one subject per question.
+      const subjectCount = source.perSubject ? Math.max(subjectsPerWriter, Math.ceil(n / source.perSubject)) : subjectsPerWriter;
       const packs = [];
-      while (packs.length < subjectsPerWriter && queue.length) {
+      while (packs.length < subjectCount && queue.length) {
         const subject = queue.shift();
-        const pack = await packFor(subject, { props: sources[cat.id].props || [], leadMatch: sources[cat.id].leadMatch || null });
+        const pack = await packFor(subject, { props: source.props || [], leadMatch: source.leadMatch || null, maxChars: source.packChars });
         if (!pack) continue;
         used.add(subject.qid);
         packs.push(Object.assign({ id: `S${next}` }, pack));
@@ -98,13 +105,7 @@ export async function planBulk({ runId, specs, perWriter = 16, subjectsPerWriter
     });
   }
   const run = { runId, today, concurrency, effort: { write: 'high', blind: 'medium', check: 'max' }, agentType, checkSize, blindSize, canaries, topics };
-  const workflow = await readFile(path.join(ROOT, '.claude/workflows/bulk.js'), 'utf8');
-  const parts = workflow.split('const RUN = args;');
-  if (parts.length !== 2) throw new Error('.claude/workflows/bulk.js must contain "const RUN = args;" exactly once');
-  const script = parts[0] + `const RUN = ${JSON.stringify(run)};` + parts[1];
-  if (Buffer.byteLength(script) > MAX_RUN_BYTES) {
-    throw new Error(`the run file would be ${(Buffer.byteLength(script) / 1024).toFixed(0)} KB, over ${MAX_RUN_BYTES / 1024} KB: plan fewer questions per run`);
-  }
+  const script = runScript(run, await readFile(path.join(ROOT, '.claude/workflows/bulk.js'), 'utf8'));
   const dir = rawDir(ROOT, runId);
   await mkdir(dir, { recursive: true });
   await writeFile(path.join(dir, 'packs.json'), JSON.stringify(packsByTask, null, 2) + '\n');
@@ -122,6 +123,32 @@ export async function planBulk({ runId, specs, perWriter = 16, subjectsPerWriter
   };
   await writeFile(path.join(dir, 'plan.json'), JSON.stringify(summary, null, 2) + '\n');
   return summary;
+}
+
+// The workflow with a run's RUN built in, on one line in place of `const RUN = args;`.
+function runScript(run, workflow) {
+  const parts = workflow.split('const RUN = args;');
+  if (parts.length !== 2) throw new Error('.claude/workflows/bulk.js must contain "const RUN = args;" exactly once');
+  const script = parts[0] + `const RUN = ${JSON.stringify(run)};` + parts[1];
+  if (Buffer.byteLength(script) > MAX_RUN_BYTES) {
+    throw new Error(`the run file would be ${(Buffer.byteLength(script) / 1024).toFixed(0)} KB, over ${MAX_RUN_BYTES / 1024} KB: plan fewer questions per run`);
+  }
+  return script;
+}
+
+// A planned run's script rebuilt with the current workflow and the same RUN. The old script is kept as bulk.run.prev.js.
+export async function rebuildRun({ runId, checkSize = null }) {
+  const dir = rawDir(ROOT, runId);
+  const file = path.join(dir, 'bulk.run.js');
+  const old = await readFile(file, 'utf8');
+  const line = old.split('\n').find((l) => l.startsWith('const RUN = {') && l.endsWith('};'));
+  if (!line) throw new Error(`${file} has no "const RUN = {...};" line`);
+  const run = JSON.parse(line.slice('const RUN = '.length, -1));
+  if (checkSize) run.checkSize = checkSize;
+  const script = runScript(run, await readFile(path.join(ROOT, '.claude/workflows/bulk.js'), 'utf8'));
+  await writeFile(path.join(dir, 'bulk.run.prev.js'), old);
+  await writeFile(file, script);
+  return { runId, checkSize: run.checkSize, sizeKB: Math.round(Buffer.byteLength(script) / 1024) };
 }
 
 function args() {
@@ -143,11 +170,21 @@ function args() {
 }
 
 async function main() {
-  if (process.argv[2] !== 'plan') {
-    console.error('Usage: node tools/bulk.mjs plan --run <id> --topic <topic>:<n> [--topic ...] [--per-writer 16] [--subjects 5] [--concurrency 5] [--check-size 20] [--blind-size 40] [--agent-type Explore]');
+  if (process.argv[2] !== 'plan' && process.argv[2] !== 'rebuild') {
+    console.error('Usage: node tools/bulk.mjs plan --run <id> --topic <topic>:<n> [--topic ...] [--per-writer 16] [--subjects 5] [--concurrency 5] [--check-size 10] [--blind-size 40] [--agent-type Explore]');
+    console.error('       node tools/bulk.mjs rebuild --run <id> [--check-size 10]');
     process.exit(2);
   }
   const a = args();
+  if (process.argv[2] === 'rebuild') {
+    if (!a.run) {
+      console.error('rebuild needs --run <id>');
+      process.exit(2);
+    }
+    const done = await rebuildRun({ runId: a.run, checkSize: Number(a.checkSize) || null });
+    console.log(`Rebuilt .runs-raw/${done.runId}/bulk.run.js (${done.sizeKB} KB, check batches of ${done.checkSize}); the old one is bulk.run.prev.js.`);
+    return;
+  }
   if (!a.run || !a.specs.length) {
     console.error('plan needs --run <id> and at least one --topic <topic>:<n>');
     process.exit(2);
@@ -158,7 +195,7 @@ async function main() {
     perWriter: Number(a.perWriter) || 16,
     subjectsPerWriter: Number(a.subjects) || 5,
     concurrency: Number(a.concurrency) || 5,
-    checkSize: Number(a.checkSize) || 20,
+    checkSize: Number(a.checkSize) || 10,
     blindSize: Number(a.blindSize) || 40,
     agentType: a.agentType || null,
     today: a.today || new Date().toISOString().slice(0, 10),

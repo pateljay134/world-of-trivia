@@ -72,17 +72,20 @@ questions (1.24M each). In a bulk run every agent answers in one step with no to
    subjects by page views, and for each a pack of numbered sentences (lead and key sections, about 5,000 characters,
    at one revision) and Wikidata claims with English labels. The pack text is the same extract `tools/quotes.mjs`
    checks quotes against.
-2. **Write**: one agent per about 16 questions, from 5 subjects' packs. Each fact cites a sentence id with an exact
-   span, or a Wikidata claim id.
+2. **Write**: one agent per about 16 questions, from 5 subjects' packs. A topic whose subjects give one question each
+   (`perSubject` in `pipeline/subjects.json`, such as film titles to translate) gets one subject per question, with
+   shorter packs (`packChars`). Each fact cites a sentence id with an exact span, or a Wikidata claim id.
 3. **Code checks**: every span is in its sentence; a cited sentence or claim names the answer; every year appears in
    a cited sentence and equals a cited Wikidata date, and a full date equals one exactly; an award, medal or win
    cites a Wikidata award, winner or victory claim; other numbers, records, firsts, "only", "never" and superlatives
    are left out; then the usual prechecks and duplicates across the run.
 4. **Blind solve**: 40 questions per agent, question and hint only.
-5. **Check**: about 20 items per agent, each with its cited sentences, Wikidata claims and blind answer, plus two
-   planted errors made by code from real candidates of another batch (a year moved, an answer swapped, a level moved
-   three steps). The verdict has the research run's fact and quality parts, so the same accept rules apply. There is
-   no repair stage: a failure is dropped, because subjects are plentiful.
+5. **Check**: 10 items per agent, each with its cited sentences, Wikidata claims and blind answer, plus two planted
+   errors made by code from real candidates of another batch (a year moved, an answer swapped, a level moved three
+   steps). The verdict has the research run's fact and quality parts, so the same accept rules apply. There is no
+   repair stage: a failure is dropped, because subjects are plentiful. At max effort a checker given 20 items could
+   think for more than 10 minutes before its first reply, the client gave up, and every retry did the same work (pilot,
+   2026-12-06); so batches hold 10, and a batch whose checker returns nothing is checked again as two halves.
 6. Then the same ingest (which converts the cited ids back with the run's `packs.json`), quote re-check, fame check,
    read-through and merge as research runs. Each record's `verify.pipeline` says which pipeline checked it.
 

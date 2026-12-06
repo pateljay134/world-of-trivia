@@ -97,6 +97,9 @@ test('labels map to their check batch, and the meta block is dropped', () => {
   assert.equal(batchOf('quality fes-8 a'), 'fes-8 a');
   assert.equal(batchOf('write fes-8'), null);
   assert.equal(batchOf('repair fes-8'), null);
+  assert.equal(batchOf('check fes 2'), 'check fes 2');
+  assert.equal(batchOf('check fes 2.1 retry'), 'check fes 2', 'a half belongs to the batch it was split from');
+  assert.equal(batchOf('blind hoc 1 retry'), 'blind hoc 1');
   assert.equal(scriptBody('export const meta = {\n  name: "x",\n}\nreturn 1;'), 'return 1;');
   assert.throws(() => scriptBody('return 1;'));
 });

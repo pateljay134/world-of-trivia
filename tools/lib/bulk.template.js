@@ -26,7 +26,7 @@ const RUN = args;
 const POOL = Math.max(1, Math.min(5, RUN.concurrency || 5));
 const EFFORT = Object.assign({ write: 'high', blind: 'medium', check: 'max' }, RUN.effort || {});
 const BLIND_SIZE = RUN.blindSize || 40;
-const CHECK_SIZE = RUN.checkSize || 20;
+const CHECK_SIZE = RUN.checkSize || 10;
 const PHASES = { write: 'Write', blind: 'Blind solve', check: 'Check' };
 
 // Our own limit on agents running at once (the Mac's process cap). Checks go ahead of writers in the queue, so a
@@ -332,7 +332,11 @@ function handWritten(topic) {
   });
 }
 
-async function checkBatch(topic, topicIndex, batch, b, batches, fixed) {
+// Checks one batch with its planted errors and returns a list of checked parts. A checker that returns nothing has
+// usually run out of time: at max effort a long batch can think past the 10-minute wait for a first reply, and a retry
+// does the same work again. So that batch is checked again as two halves. A planted error that passes gets one more
+// checker on the same batch.
+async function checkBatch(topic, topicIndex, batch, b, batches, fixed, part = '') {
   const others = batches.length > 1 ? batches[(b + 1) % batches.length] : [];
   let planted = plantErrors(others);
   if (planted.length < 2) planted = planted.concat(fixed.filter((f) => !planted.some((p) => p.mustCatch[0] === f.mustCatch[0])).slice(0, 2 - planted.length));
@@ -341,9 +345,17 @@ async function checkBatch(topic, topicIndex, batch, b, batches, fixed) {
     const at = Math.min(mixed.length, ((topicIndex + b + 1) * (i + 3)) % (mixed.length + 1));
     mixed.splice(at, 0, { e: p.entry, planted: p });
   });
-  const keyed = mixed.map((m, i) => Object.assign({ key: `${topic.code}${b + 1}-${i + 1}` }, m));
-  const label = `check ${topic.code} ${b + 1}`;
+  const id = `${b + 1}${part}`;
+  const keyed = mixed.map((m, i) => Object.assign({ key: `${topic.code}${id}-${i + 1}` }, m));
+  const label = `check ${topic.code} ${id}`;
   let out = await ask('check', checkPrompt(topic, keyed), CHECK, label);
+  if (!out && !part && batch.length > 1) {
+    log(`${label}: the checker returned nothing; checking it again as two halves`);
+    const half = Math.ceil(batch.length / 2);
+    const halves = [batch.slice(0, half), batch.slice(half)];
+    const parts = await Promise.all(halves.map((h, i) => checkBatch(topic, topicIndex, h, b, batches, fixed, `.${i + 1}`)));
+    return parts.reduce((all, p) => all.concat(p), []);
+  }
   let verdicts = byKey(out && out.verdicts);
   const missed = () => keyed.filter((k) => k.planted && !k.planted.mustCatch.every((lens) => caught(verdicts[k.key] && verdicts[k.key][lens === 'fact' ? 'fact' : 'quality'])));
   let why = '';
@@ -355,7 +367,7 @@ async function checkBatch(topic, topicIndex, batch, b, batches, fixed) {
     else if (missed().length) why = 'batch set aside: a checker missed a planted error twice';
   }
   const plantedCount = keyed.filter((k) => k.planted).length;
-  return { label, keyed, verdicts, why, planted: plantedCount, caught: out ? plantedCount - missed().length : 0 };
+  return [{ label, keyed, verdicts, why, planted: plantedCount, caught: out ? plantedCount - missed().length : 0 }];
 }
 
 async function runTopic(topic, topicIndex) {
@@ -387,7 +399,8 @@ async function runTopic(topic, topicIndex) {
   const unsolved = entries.filter((e) => !e.blind);
 
   const batches = chunk(solved, CHECK_SIZE);
-  const checked = await Promise.all(batches.map((batch, b) => checkBatch(topic, topicIndex, batch, b, batches, fixed)));
+  const parts = await Promise.all(batches.map((batch, b) => checkBatch(topic, topicIndex, batch, b, batches, fixed)));
+  const checked = parts.reduce((all, p) => all.concat(p), []);
 
   const results = topic.tasks.map((task) => ({ id: task.id, cat: topic.cat.id, accepted: [], rejected: [], dropped: [], skipped: [], canaries: { planted: 0, caught: 0, quarantined: false } }));
   const taskOf = (id) => results.find((r) => r.id === id);
