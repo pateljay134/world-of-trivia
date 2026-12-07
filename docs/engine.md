@@ -48,10 +48,10 @@ A round's column id is a topic id, or the id of a pooled column in `columns` (Ja
 shows a section's name, icon and colours, and its questions come from any of its `topics`. `topicsOf(config, id)`
 gives a column's topics. Sections live in `data/categories.json` (`sections: [{ id, group, name, art, color, ink,
 topics }]`, every topic in exactly one; `tools/bank.mjs` checks them). A quick start may name a section in a round; the
-session turns it into a pooled column with all of the section's topics. Custom setup builds columns with
-`boardColumns` (`src/core/columns.js`): with 3 or more sections picked, each section with 2 or more picked topics is
-one pooled column; with fewer, every picked topic is its own column. Each round shows up to 6, taking turns through
-more (`roundColumns`).
+session turns it into a pooled column with all of the section's topics. In custom setup each round picks its own 3 to
+6 columns (Jay's request #30): a whole section, a section with only some of its topics, or a single topic.
+`pickedColumns` (`src/core/columns.js`) turns them into config ids: one topic gives its own id, a section its id, and
+a different choice of the same section's topics in another round gets `<section>-2`, `<section>-3`.
 
 Row to tier: row `i` of `rows` maps to `round(lo + i * (hi - lo) / (rows - 1))`. Row points: `(i + 1) * 100 * mult`.
 All awarded values are rounded to the nearest 50, with a minimum of 50 when the unrounded value is above 0.

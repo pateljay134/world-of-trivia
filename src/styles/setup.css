@@ -191,3 +191,71 @@
 .round-columns {
   margin: 4px 0 10px;
 }
+
+/* A round's topics (Jay's request #30): each chip has an x, a section's name opens the choice of its topics, and
+   "+ Add topics" opens the picker below the chips. */
+.col-chip {
+  gap: 6px;
+  padding-right: 4px;
+}
+
+.col-chip.editing {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.col-chip-name {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 2px 4px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+}
+
+button.col-chip-name {
+  cursor: pointer;
+  text-decoration: underline dotted;
+  text-underline-offset: 4px;
+}
+
+.col-chip-name small {
+  font-weight: 600;
+}
+
+.col-chip-x {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--surface-hi);
+  color: var(--text);
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.col-chip-x:hover,
+.col-chip-x:focus-visible {
+  color: var(--bad);
+  box-shadow: inset 0 0 0 1.5px var(--bad);
+}
+
+.add-column {
+  min-height: 36px;
+  border-style: dashed;
+}
+
+.add-panel,
+.col-editor {
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface-2);
+}

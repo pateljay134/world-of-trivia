@@ -362,43 +362,91 @@
     // For the screenshot only: without the hero, the cards and the open tree fit in one screen.
     one('.hero').style.display = 'none';
   };
+  // Custom setup (Jay's request #30): each round has its own topics, with an x on each, "+ Add topics" for whole
+  // sections or single topics, a section's topics chosen by clicking its name, and Shuffle per round.
+  function roundCard(i) { return all('.setup-round')[i]; }
+  function roundChips(i) { return Array.prototype.slice.call(roundCard(i).querySelectorAll('.round-columns .col-chip')); }
+  function chipNamed(i, name) {
+    return roundChips(i).filter(function (c) { return c.querySelector('.col-chip-name .cat-chip-name').textContent === name; })[0];
+  }
+  function openAddGroup(i, group) {
+    var details = Array.prototype.slice.call(roundCard(i).querySelectorAll('.add-panel details.cat-group')).filter(function (g) {
+      return g.querySelector('.cat-group-name').textContent === group;
+    })[0];
+    details.open = true;
+    return details;
+  }
   scenarios['custom-sections'] = async function () {
-    await step('the custom setup starts with 5 sections as 5 columns', async function () {
+    await step('each round starts with 5 sections, and an x takes one out', async function () {
       location.hash = '#/setup';
-      await wait('the setup', function () { return one('.setup-round .round-columns'); });
-      var chips = one('.setup-round .round-columns').querySelectorAll('.cat-chip').length;
-      expect('round 1 shows 5 columns', chips === 5, String(chips));
-      return chips + ' columns';
+      await wait('the setup', function () { return one('.setup-round .round-columns .col-chip'); });
+      expect('round 1 has 5 topics', roundChips(0).length === 5, String(roundChips(0).length));
+      chipNamed(0, 'Know India').querySelector('.col-chip-x').click();
+      expect('round 1 has 4 topics', roundChips(0).length === 4, String(roundChips(0).length));
+      expect('Know India is gone', !chipNamed(0, 'Know India'));
+      return roundChips(0).map(function (c) { return c.textContent; }).join(', ');
     });
-    await step("the game's columns are the sections, and a tile names its own topic", async function () {
+    await step('+ Add topics adds a whole section as one column', async function () {
+      button('+ Add topics', '.setup-round').click();
+      await wait('the add panel', function () { return roundCard(0).querySelector('.add-panel'); });
+      var music = openAddGroup(0, 'Music');
+      music.querySelector('.section-toggle').click();
+      expect('round 1 has 5 topics again', roundChips(0).length === 5, String(roundChips(0).length));
+      expect('Indian Music is in round 1', Boolean(chipNamed(0, 'Indian Music')));
+      button('Done', '.add-panel').click();
+    });
+    await step("clicking a section's name chooses its topics: Indian TV & Streaming without Indian TV Shows", async function () {
+      chipNamed(0, 'Indian TV & Streaming').querySelector('button.col-chip-name').click();
+      await wait('the topic choice', function () { return roundCard(0).querySelector('.col-editor'); });
+      var shows = Array.prototype.slice.call(roundCard(0).querySelectorAll('.col-editor .cat-toggle')).filter(function (b) {
+        return b.querySelector('.cat-toggle-name').textContent === 'Indian TV Shows';
+      })[0];
+      shows.click();
+      var part = chipNamed(0, 'Indian TV & Streaming').querySelector('small').textContent;
+      expect('the chip says 3 of 4', part === '3 of 4', part);
+      button('Done', '.col-editor').click();
+      return part;
+    });
+    await step('Shuffle gives round 2 a new set of sections', async function () {
+      var before = roundChips(1).map(function (c) { return c.textContent; }).join(', ');
+      button('Shuffle', '.setup-round:nth-child(2)').click();
+      var after = roundChips(1).map(function (c) { return c.textContent; });
+      expect('round 2 still has 5 topics', after.length === 5, after.join(', '));
+      return before + ' -> ' + after.join(', ');
+    });
+    await step("the game's columns are round 1's sections, and a tile names its own topic", async function () {
       button('Start game').click();
       await wait('the board', function () { return one('.game .board .tile'); }, 15000);
       var heads = all('.game .col-head b').map(function (b) { return b.textContent; });
-      expect('the first column is Indian Cinema', heads[0] === 'Indian Cinema', heads.join(', '));
+      expect('Indian Music and Indian TV & Streaming are columns', heads.indexOf('Indian Music') !== -1 && heads.indexOf('Indian TV & Streaming') !== -1, heads.join(', '));
+      expect('Know India is not', heads.indexOf('Know India') === -1, heads.join(', '));
       all('.game .board-col')[0].querySelectorAll('.tile')[1].click();
       await wait('the question card', function () { return one('.clue-card'); });
       var topic = one('.clue-card .clue-cat').textContent;
-      expect('the card names a film topic, not the section', topic && topic !== 'Indian Cinema', topic);
+      expect('the card names a topic, not the section', topic && topic !== heads[0], topic);
       return heads.join(', ') + '; the tile is from ' + topic;
     });
   };
   scenarios['custom-topics'] = async function () {
-    await step('7 film topics and nothing else make topic columns, 6 to a round, taking turns', async function () {
+    await step('a round with fewer than 3 topics cannot start', async function () {
       location.hash = '#/setup';
-      await wait('the setup', function () { return one('.setup-pick'); });
-      // Drop every picked section (a partly picked one is picked whole first, then dropped).
-      for (var guard = 0; guard < 40; guard++) {
-        var on = all('.setup-pick .section-toggle').filter(function (b) { return b.getAttribute('aria-pressed') !== 'false'; })[0];
-        if (!on) break;
-        on.click();
+      await wait('the setup', function () { return one('.setup-round .round-columns .col-chip'); });
+      for (var guard = 0; guard < 10 && roundChips(0).length; guard++) roundChips(0)[0].querySelector('.col-chip-x').click();
+      expect('round 1 is empty', roundChips(0).length === 0);
+      expect('Start waits', !button('Start game') && /Round 1 needs at least 3 topics/.test(one('.start-bar').textContent));
+    });
+    await step('single film topics are columns of their own, at most 6 in a round', async function () {
+      button('+ Add topics', '.setup-round').click();
+      await wait('the add panel', function () { return roundCard(0).querySelector('.add-panel'); });
+      var films = openAddGroup(0, 'Films');
+      for (var i = 0; i < 7; i++) {
+        var b = films.querySelectorAll('.section-pick .cat-toggles .cat-toggle')[i];
+        if (!b.disabled) b.click();
+        films = openAddGroup(0, 'Films');
       }
-      var cinema = function () {
-        return all('.setup-pick .section-pick').filter(function (p) { return p.querySelector('.section-toggle .cat-toggle-name').textContent === 'Indian Cinema'; })[0];
-      };
-      for (var i = 0; i < 7; i++) cinema().querySelectorAll('.cat-toggles .cat-toggle')[i].click();
-      var rounds = all('.setup-round .round-columns').map(function (r) { return r.querySelectorAll('.cat-chip').length; });
-      expect('each round shows 6 of the 7 columns', rounds.every(function (n) { return n === 6; }), rounds.join(', '));
-      expect('the setup says rounds take turns', /taking turns/.test(one('.setup-rounds').textContent));
+      expect('round 1 has 6 topics', roundChips(0).length === 6, String(roundChips(0).length));
+      expect('the panel says the round is full', /the most a board holds/.test(roundCard(0).querySelector('.add-panel').textContent));
+      button('Done', '.add-panel').click();
       button('Start game').click();
       await wait('the board', function () { return one('.game .board .tile'); }, 15000);
       var heads = all('.game .col-head b').map(function (b) { return b.textContent; });
@@ -409,6 +457,19 @@
   scenarios['pose-setup'] = async function () {
     location.hash = '#/setup';
     await wait('the setup', function () { return one('.setup-round'); });
+  };
+  scenarios['pose-setup-add'] = async function () {
+    await scenarios['pose-setup']();
+    chipNamed(0, 'Indian TV & Streaming').querySelector('button.col-chip-name').click();
+    await wait('the topic choice', function () { return roundCard(0).querySelector('.col-editor'); });
+    roundCard(0).scrollIntoView({ block: 'start' });
+  };
+  scenarios['pose-setup-picker'] = async function () {
+    await scenarios['pose-setup']();
+    button('+ Add topics', '.setup-round').click();
+    await wait('the add panel', function () { return roundCard(0).querySelector('.add-panel'); });
+    openAddGroup(0, 'TV and streaming');
+    roundCard(0).querySelector('.add-panel').scrollIntoView({ block: 'start' });
   };
   scenarios['pose-saves'] = async function () {
     await startIndiaMix();
