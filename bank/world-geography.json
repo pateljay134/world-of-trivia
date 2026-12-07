@@ -1,6 +1,6 @@
 {
   "category": "world-geography",
-  "next": 9,
+  "next": 27,
   "questions": [
     {
       "id": "wgo-0001",
@@ -741,6 +741,1369 @@
       },
       "added": "2026-12-06",
       "batch": "2026-12-06-wave3"
+    },
+    {
+      "id": "wgo-0009",
+      "cat": "world-geography",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which country is made up of England, Scotland, Wales and Northern Ireland?",
+      "a": "United Kingdom",
+      "alt": [
+        "UK",
+        "Britain",
+        "United Kingdom of Great Britain and Northern Ireland"
+      ],
+      "options": [],
+      "hint": "Its capital is London.",
+      "note": "Its full name is the United Kingdom of Great Britain and Northern Ireland.",
+      "subjects": [
+        "wd:Q145"
+      ],
+      "angle": "country from its parts",
+      "time": {
+        "kind": "stable",
+        "why": "The UK's make-up is a settled fact."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The UK comprises England, Scotland, Wales and Northern Ireland",
+          "url": "https://en.wikipedia.org/wiki/United_Kingdom",
+          "rev": 1388269819,
+          "quote": "It comprises England, Scotland, Wales and Northern Ireland"
+        },
+        {
+          "field": "a",
+          "claim": "The country is commonly known as the United Kingdom or Britain",
+          "url": "https://en.wikipedia.org/wiki/United_Kingdom",
+          "rev": 1388269819,
+          "quote": "commonly known as the United Kingdom (UK) or Britain"
+        },
+        {
+          "field": "hint",
+          "claim": "United Kingdom on Wikidata: capital: London",
+          "url": "https://www.wikidata.org/wiki/Q145",
+          "quote": "Q84"
+        },
+        {
+          "field": "hint",
+          "claim": "London is the UK's capital",
+          "url": "https://en.wikipedia.org/wiki/United_Kingdom",
+          "rev": 1388269819,
+          "quote": "The capital and largest city of England and the UK is London"
+        },
+        {
+          "field": "note",
+          "claim": "Full name is the United Kingdom of Great Britain and Northern Ireland",
+          "url": "https://en.wikipedia.org/wiki/United_Kingdom",
+          "rev": 1388269819,
+          "quote": "The United Kingdom of Great Britain and Northern Ireland, commonly known as the United Kingdom (UK) or Britain"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e31232a2fb351e1d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "wgo-0010",
+      "cat": "world-geography",
+      "tier": 1,
+      "format": "qa",
+      "q": "What is the capital of the United States?",
+      "a": "Washington, D.C.",
+      "alt": [
+        "Washington",
+        "Washington DC",
+        "DC"
+      ],
+      "options": [],
+      "hint": "It is a federal capital district rather than one of the states.",
+      "note": "The United States is a federal republic located mainly in North America.",
+      "subjects": [
+        "wd:Q30"
+      ],
+      "angle": "capital",
+      "time": {
+        "kind": "stable",
+        "why": "The US capital is a settled fact."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Washington, D.C. is the federal capital district",
+          "url": "https://en.wikipedia.org/wiki/United_States",
+          "rev": 1389730331,
+          "quote": "It is a federal republic consisting of 50 states and a federal capital district, Washington, D.C."
+        },
+        {
+          "field": "a",
+          "claim": "United States on Wikidata: capital: Washington, D.C. (start time: 17 November 1800)",
+          "url": "https://www.wikidata.org/wiki/Q30",
+          "quote": "Q61"
+        },
+        {
+          "field": "a",
+          "claim": "United States on Wikidata: capital: Washington, D.C. (start time: 17 November 1800)",
+          "url": "https://www.wikidata.org/wiki/Q30",
+          "quote": "+1800-11-17T00:00:00Z"
+        },
+        {
+          "field": "hint",
+          "claim": "The capital is a federal district, separate from the states",
+          "url": "https://en.wikipedia.org/wiki/United_States",
+          "rev": 1389730331,
+          "quote": "It is a federal republic consisting of 50 states and a federal capital district, Washington, D.C."
+        },
+        {
+          "field": "note",
+          "claim": "The US is a country primarily located in North America",
+          "url": "https://en.wikipedia.org/wiki/United_States",
+          "rev": 1389730331,
+          "quote": "is a country primarily located in North America"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "ca15a251e51cae45"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "wgo-0011",
+      "cat": "world-geography",
+      "tier": 2,
+      "format": "qa",
+      "q": "What is the capital city of Canada?",
+      "a": "Ottawa",
+      "alt": [],
+      "options": [],
+      "hint": "It is not Toronto, Montreal or Vancouver, the country's big cities.",
+      "note": "Canada is officially bilingual in English and French at the federal level.",
+      "subjects": [
+        "wd:Q16"
+      ],
+      "angle": "capital",
+      "time": {
+        "kind": "stable",
+        "why": "Ottawa's status as capital is long settled."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Canada's capital is Ottawa",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "rev": 1389645936,
+          "quote": "Its capital is Ottawa and its three largest metropolitan areas are Toronto, Montreal, and Vancouver."
+        },
+        {
+          "field": "a",
+          "claim": "Canada on Wikidata: capital: Ottawa (start time: 15 May 1867)",
+          "url": "https://www.wikidata.org/wiki/Q16",
+          "quote": "Q1930"
+        },
+        {
+          "field": "a",
+          "claim": "Canada on Wikidata: capital: Ottawa (start time: 15 May 1867)",
+          "url": "https://www.wikidata.org/wiki/Q16",
+          "quote": "+1867-05-15T00:00:00Z"
+        },
+        {
+          "field": "hint",
+          "claim": "Toronto, Montreal and Vancouver are Canada's biggest metropolitan areas, not the capital",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "rev": 1389645936,
+          "quote": "Its capital is Ottawa and its three largest metropolitan areas are Toronto, Montreal, and Vancouver."
+        },
+        {
+          "field": "note",
+          "claim": "Canada is officially bilingual in English and French federally",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "rev": 1389645936,
+          "quote": "is officially bilingual (English and French) in the federal jurisdiction"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "779c7424e32657fe"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "wgo-0012",
+      "cat": "world-geography",
+      "tier": 2,
+      "format": "qa",
+      "q": "Across the Straits of Johor, which country lies to the north of Singapore?",
+      "a": "Malaysia",
+      "alt": [],
+      "options": [],
+      "hint": "Singapore was part of this country's federation for a short time before it became independent.",
+      "note": "Singapore is an island city-state off the southern tip of the Malay Peninsula.",
+      "subjects": [
+        "wd:Q334"
+      ],
+      "angle": "neighbouring country",
+      "time": {
+        "kind": "stable",
+        "why": "The geography of the border does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The Straits of Johor and the Malaysian state of Johor lie to Singapore's north",
+          "url": "https://en.wikipedia.org/wiki/Singapore",
+          "rev": 1389390520,
+          "quote": "the Straits of Johor along with the State of Johor in Malaysia to the north"
+        },
+        {
+          "field": "a",
+          "claim": "Singapore on Wikidata: shares border with: Malaysia",
+          "url": "https://www.wikidata.org/wiki/Q334",
+          "quote": "Q833"
+        },
+        {
+          "field": "hint",
+          "claim": "Singapore became part of the federation of Malaysia",
+          "url": "https://en.wikipedia.org/wiki/Singapore",
+          "rev": 1389390520,
+          "quote": "became part of the new federation of Malaysia"
+        },
+        {
+          "field": "hint",
+          "claim": "Singapore was expelled from the federation and became independent",
+          "url": "https://en.wikipedia.org/wiki/Singapore",
+          "rev": 1389390520,
+          "quote": "Ideological differences led to Singapore's expulsion from the federation two years later; it became an independent sovereign country in 1965."
+        },
+        {
+          "field": "note",
+          "claim": "Singapore is an island city-state",
+          "url": "https://en.wikipedia.org/wiki/Singapore",
+          "rev": 1389390520,
+          "quote": "is an island country and city-state in Southeast Asia"
+        },
+        {
+          "field": "note",
+          "claim": "Singapore lies off the southern tip of the Malay Peninsula",
+          "url": "https://en.wikipedia.org/wiki/Singapore",
+          "rev": 1389390520,
+          "quote": "off the southern tip of the Malay Peninsula"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "7506956527882a97"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "wgo-0013",
+      "cat": "world-geography",
+      "tier": 2,
+      "format": "qa",
+      "q": "The name Singapore comes from the Sanskrit 'Simhapura'. What does that mean in English?",
+      "a": "Lion city",
+      "alt": [
+        "City of lions",
+        "Lion City"
+      ],
+      "options": [],
+      "hint": "Simha names a big cat, and pura can also mean fortress.",
+      "note": "'Singapore' is the English form of the Malay name Singapura.",
+      "subjects": [
+        "wd:Q334"
+      ],
+      "angle": "name meaning",
+      "time": {
+        "kind": "stable",
+        "why": "The origin of a name does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Singapura derives from Sanskrit Simhapura",
+          "url": "https://en.wikipedia.org/wiki/Singapore",
+          "rev": 1389390520,
+          "quote": "which was in turn derived from the Sanskrit word for 'lion city'"
+        },
+        {
+          "field": "a",
+          "claim": "The Sanskrit word means lion city",
+          "url": "https://en.wikipedia.org/wiki/Singapore",
+          "rev": 1389390520,
+          "quote": "literally \"lion city\""
+        },
+        {
+          "field": "hint",
+          "claim": "Simha means lion; pura means city or fortress",
+          "url": "https://en.wikipedia.org/wiki/Singapore",
+          "rev": 1389390520,
+          "quote": "siṃha means 'lion', pura means 'city' or 'fortress'"
+        },
+        {
+          "field": "note",
+          "claim": "Singapore is an anglicisation of the Malay name Singapura",
+          "url": "https://en.wikipedia.org/wiki/Singapore",
+          "rev": 1389390520,
+          "quote": "The English name of \"Singapore\" is an anglicisation of the native Malay name for the country, Singapura"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "006d4d715a3b1600"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "wgo-0014",
+      "cat": "world-geography",
+      "tier": 5,
+      "format": "qa",
+      "q": "In its early history, Singapore was a maritime trading hub known by which name, possibly meaning 'Sea Town'?",
+      "a": "Temasek",
+      "alt": [
+        "Tumasik"
+      ],
+      "options": [],
+      "hint": "The Chinese traveller Wang Dayuan may have written it as Danmaxi.",
+      "note": "It is also spelt Tumasik and appears in the Nagarakretagama, a Javanese eulogy.",
+      "subjects": [
+        "wd:Q334"
+      ],
+      "angle": "historic name",
+      "time": {
+        "kind": "stable",
+        "why": "A historic name does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Singapore was a maritime emporium known as Temasek",
+          "url": "https://en.wikipedia.org/wiki/Singapore",
+          "rev": 1389390520,
+          "quote": "In its early history, Singapore was a maritime emporium known as Temasek"
+        },
+        {
+          "field": "q",
+          "claim": "The name possibly means Sea Town",
+          "url": "https://en.wikipedia.org/wiki/Singapore",
+          "rev": 1389390520,
+          "quote": "The name possibly means Sea Town"
+        },
+        {
+          "field": "a",
+          "claim": "The early name was Temasek",
+          "url": "https://en.wikipedia.org/wiki/Singapore",
+          "rev": 1389390520,
+          "quote": "Singapore was a maritime emporium known as Temasek"
+        },
+        {
+          "field": "hint",
+          "claim": "Wang Dayuan visited a place named Danmaxi",
+          "url": "https://en.wikipedia.org/wiki/Singapore",
+          "rev": 1389390520,
+          "quote": "The Chinese traveller Wang Dayuan visited a place around 1330 named Danmaxi"
+        },
+        {
+          "field": "hint",
+          "claim": "Danmaxi may be a transcription of Temasek",
+          "url": "https://en.wikipedia.org/wiki/Singapore",
+          "rev": 1389390520,
+          "quote": "this may be a transcription of Temasek"
+        },
+        {
+          "field": "note",
+          "claim": "Temasek or Tumasik appears in the Nagarakretagama, a Javanese eulogy",
+          "url": "https://en.wikipedia.org/wiki/Singapore",
+          "rev": 1389390520,
+          "quote": "Early references to the name Temasek (or Tumasik) are found in the Nagarakretagama, a Javanese eulogy"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "dcd822d355113133"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "wgo-0015",
+      "cat": "world-geography",
+      "tier": 5,
+      "format": "qa",
+      "q": "Canada's name is accepted as coming from the Iroquoian word 'kanata'. What does it mean?",
+      "a": "Village",
+      "alt": [
+        "Settlement"
+      ],
+      "options": [],
+      "hint": "Local people used the word to direct the explorer Jacques Cartier to Stadacona.",
+      "note": "Cartier later used the word for the whole area around Stadacona, not just the one place.",
+      "subjects": [
+        "wd:Q16"
+      ],
+      "angle": "name meaning",
+      "time": {
+        "kind": "stable",
+        "why": "The origin of a name does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Canada's name comes from the St. Lawrence Iroquoian word kanata",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "rev": 1389645936,
+          "quote": "the name is now accepted as coming from the St. Lawrence Iroquoian word kanata, meaning 'village' or 'settlement'"
+        },
+        {
+          "field": "a",
+          "claim": "Kanata means village or settlement",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "rev": 1389645936,
+          "quote": "kanata, meaning 'village' or 'settlement'"
+        },
+        {
+          "field": "hint",
+          "claim": "Indigenous inhabitants used the word to direct Jacques Cartier to Stadacona",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "rev": 1389645936,
+          "quote": "used the word to direct French explorer Jacques Cartier to the village of Stadacona"
+        },
+        {
+          "field": "note",
+          "claim": "Cartier used the word for the whole area, not only the village",
+          "url": "https://en.wikipedia.org/wiki/Canada",
+          "rev": 1389645936,
+          "quote": "Cartier later used the word Canada to refer not only to that particular village but to the entire area subject to Donnacona"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "326de20f4914eb52"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "wgo-0016",
+      "cat": "world-geography",
+      "tier": 2,
+      "format": "qa",
+      "q": "What is the capital city of Australia?",
+      "a": "Canberra",
+      "alt": [],
+      "options": [],
+      "hint": "It is neither Sydney nor Melbourne.",
+      "note": "Australia's colonies federated in 1901 to form the Commonwealth of Australia.",
+      "subjects": [
+        "wd:Q408"
+      ],
+      "angle": "capital",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06"
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Canberra is Australia's capital",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "rev": 1389955034,
+          "quote": "Canberra is the nation's capital"
+        },
+        {
+          "field": "a",
+          "claim": "Australia on Wikidata: capital: Canberra (start time: 9 May 1927)",
+          "url": "https://www.wikidata.org/wiki/Q408",
+          "quote": "Q3114"
+        },
+        {
+          "field": "a",
+          "claim": "Australia on Wikidata: capital: Canberra (start time: 9 May 1927)",
+          "url": "https://www.wikidata.org/wiki/Q408",
+          "quote": "+1927-05-09T00:00:00Z"
+        },
+        {
+          "field": "hint",
+          "claim": "Sydney and Melbourne are the most populous cities, not the capital",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "rev": 1389955034,
+          "quote": "Canberra is the nation's capital, while its most populous cities are Sydney and Melbourne"
+        },
+        {
+          "field": "note",
+          "claim": "The colonies federated in 1901 to form the Commonwealth of Australia",
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "rev": 1389955034,
+          "quote": "The colonies federated in 1901, forming the Commonwealth of Australia."
+        },
+        {
+          "field": "note",
+          "claim": "Australia on Wikidata: inception: 1 January 1901",
+          "url": "https://www.wikidata.org/wiki/Q408",
+          "quote": "+1901-01-01T00:00:00Z"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "93e0ddf1aee44f5c"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "wgo-0017",
+      "cat": "world-geography",
+      "tier": 2,
+      "format": "qa",
+      "q": "What is the official language of Brazil?",
+      "a": "Portuguese",
+      "alt": [
+        "Brazilian Portuguese"
+      ],
+      "options": [],
+      "hint": "It is the language of the European country that claimed and settled Brazil.",
+      "note": "Prince Pedro of Braganza declared Brazilian independence in 1822.",
+      "subjects": [
+        "wd:Q155"
+      ],
+      "angle": "official language",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06"
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Portuguese is Brazil's official language",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "rev": 1389403150,
+          "quote": "is the only Portuguese-speaking country in the Americas, where it is the official language"
+        },
+        {
+          "field": "a",
+          "claim": "Brazil on Wikidata: official language: Portuguese",
+          "url": "https://www.wikidata.org/wiki/Q155",
+          "quote": "Q5146"
+        },
+        {
+          "field": "hint",
+          "claim": "Portugal claimed and settled Brazil",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "rev": 1389403150,
+          "quote": "The territory was subsequently claimed and settled by Portugal"
+        },
+        {
+          "field": "note",
+          "claim": "Prince Pedro declared independence in 1822",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "rev": 1389403150,
+          "quote": "Prince Pedro of Braganza declared Brazilian independence in 1822"
+        },
+        {
+          "field": "note",
+          "claim": "Brazil on Wikidata: inception: 7 September 1822",
+          "url": "https://www.wikidata.org/wiki/Q155",
+          "quote": "+1822-09-07T00:00:00Z"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "03a1b653df813f83"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "wgo-0018",
+      "cat": "world-geography",
+      "tier": 3,
+      "format": "qa",
+      "q": "Japan's name in Japanese can be pronounced Nihon. What is the other pronunciation?",
+      "a": "Nippon",
+      "alt": [],
+      "options": [],
+      "hint": "This form is used on Japanese banknotes and postage stamps.",
+      "note": "Nihon is the form usually used in everyday speech.",
+      "subjects": [
+        "wd:Q17"
+      ],
+      "angle": "alternative name",
+      "time": {
+        "kind": "stable",
+        "why": "The pronunciations of the country's name are fixed facts about the language."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Japan's name is pronounced Nihon or Nippon",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "rev": 1389674667,
+          "quote": "The name for Japan in Japanese is written using the kanji 日本 and is pronounced Nihon or Nippon."
+        },
+        {
+          "field": "a",
+          "claim": "Nippon is one pronunciation of Japan's name",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "rev": 1389674667,
+          "quote": "is pronounced Nihon or Nippon"
+        },
+        {
+          "field": "hint",
+          "claim": "Nippon is used on banknotes and postage stamps",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "rev": 1389674667,
+          "quote": "Nippon, the original Sino-Japanese reading of the characters, is favored for official uses, including on Japanese banknotes and postage stamps."
+        },
+        {
+          "field": "note",
+          "claim": "Nihon is typically used in everyday speech",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "rev": 1389674667,
+          "quote": "Nihon is typically used in everyday speech"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "92b29d36aab89494"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "wgo-0019",
+      "cat": "world-geography",
+      "tier": 2,
+      "format": "qa",
+      "q": "What is the capital city of Brazil?",
+      "a": "Brasília",
+      "alt": [
+        "Brasilia"
+      ],
+      "options": [],
+      "hint": "The capital is in the country's Federal District.",
+      "note": "Rio de Janeiro once hosted the Portuguese royal court after it moved from Portugal.",
+      "subjects": [
+        "wd:Q155"
+      ],
+      "angle": "capital",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06"
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Brasília is the capital of Brazil",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "rev": 1389403150,
+          "quote": "Brazil is a federation composed of 26 states and a Federal District, which hosts the capital, Brasília."
+        },
+        {
+          "field": "a",
+          "claim": "Brazil on Wikidata: capital: Brasília (start time: 22 April 1960)",
+          "url": "https://www.wikidata.org/wiki/Q155",
+          "quote": "Q2844"
+        },
+        {
+          "field": "a",
+          "claim": "Brazil on Wikidata: capital: Brasília (start time: 22 April 1960)",
+          "url": "https://www.wikidata.org/wiki/Q155",
+          "quote": "+1960-04-22T00:00:00Z"
+        },
+        {
+          "field": "hint",
+          "claim": "The Federal District hosts the capital",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "rev": 1389403150,
+          "quote": "a Federal District, which hosts the capital, Brasília"
+        },
+        {
+          "field": "note",
+          "claim": "The Portuguese court was transferred to Rio de Janeiro",
+          "url": "https://en.wikipedia.org/wiki/Brazil",
+          "rev": 1389403150,
+          "quote": "after the transfer of the Portuguese court to Rio de Janeiro"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "f0c21088f8c40e09"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "wgo-0020",
+      "cat": "world-geography",
+      "tier": 5,
+      "format": "qa",
+      "q": "Before the characters for 'Nihon' were adopted, what native name did people in Japan use for their country?",
+      "a": "Yamato",
+      "alt": [],
+      "options": [],
+      "hint": "Around that time, China knew the country as Wa.",
+      "note": "The name 'Japan' itself comes from Chinese pronunciations and reached European languages through early trade.",
+      "subjects": [
+        "wd:Q17"
+      ],
+      "angle": "historical name",
+      "time": {
+        "kind": "stable",
+        "why": "A historical name does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The characters 日本 were adopted later; before that Japan used another name",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "rev": 1389674667,
+          "quote": "Before 日本 was adopted in the early 8th century"
+        },
+        {
+          "field": "a",
+          "claim": "In Japan the country was known by the endonym Yamato",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "rev": 1389674667,
+          "quote": "and in Japan by the endonym Yamato"
+        },
+        {
+          "field": "hint",
+          "claim": "China knew the country as Wa",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "rev": 1389674667,
+          "quote": "the country was known in China as Wa"
+        },
+        {
+          "field": "note",
+          "claim": "The name Japan comes from Chinese pronunciations and reached Europe through trade",
+          "url": "https://en.wikipedia.org/wiki/Japan",
+          "rev": 1389674667,
+          "quote": "The name \"Japan\" is based on Min or Wu Chinese pronunciations of 日本 and was introduced to European languages through early trade."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "9918e5c4519d0bd6"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "wgo-0021",
+      "cat": "world-geography",
+      "tier": 1,
+      "format": "qa",
+      "q": "Madrid is the capital of which European country?",
+      "a": "Spain",
+      "alt": [
+        "Kingdom of Spain",
+        "España"
+      ],
+      "options": [],
+      "hint": "Barcelona, Valencia and Seville are among its other major cities.",
+      "note": "Its name comes from Hispania, the name the Ancient Romans used for the Iberian Peninsula.",
+      "subjects": [
+        "wd:Q29"
+      ],
+      "angle": "country from capital",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "A capital can be moved."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Spain on Wikidata: capital: Madrid",
+          "url": "https://www.wikidata.org/wiki/Q29",
+          "quote": "Q2807"
+        },
+        {
+          "field": "a",
+          "claim": "Spain is a country in Southern and Western Europe.",
+          "url": "https://en.wikipedia.org/wiki/Spain",
+          "rev": 1389919883,
+          "quote": "Spain, officially the Kingdom of Spain, is a country in Southern and Western Europe"
+        },
+        {
+          "field": "hint",
+          "claim": "Spain's other major urban areas include Barcelona, Valencia and Seville.",
+          "url": "https://en.wikipedia.org/wiki/Spain",
+          "rev": 1389919883,
+          "quote": "other major urban areas include Barcelona, Valencia, Zaragoza, Seville"
+        },
+        {
+          "field": "note",
+          "claim": "The name Spain comes from Hispania, the Roman name for the Iberian Peninsula.",
+          "url": "https://en.wikipedia.org/wiki/Spain",
+          "rev": 1389919883,
+          "quote": "The name of Spain (España) comes from Hispania, the name used by the Ancient Romans for the Iberian Peninsula"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "b6607ccb8007d098"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "wgo-0022",
+      "cat": "world-geography",
+      "tier": 1,
+      "format": "qa",
+      "q": "Jakarta is the capital of which country?",
+      "a": "Indonesia",
+      "alt": [
+        "Republic of Indonesia"
+      ],
+      "options": [],
+      "hint": "Its islands include Sumatra, Java and Sulawesi.",
+      "note": "The name is usually explained as 'Indian islands', from India plus the Greek word nesos.",
+      "subjects": [
+        "wd:Q252"
+      ],
+      "angle": "country from capital",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "Indonesia plans to move its capital, so this can change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Indonesia on Wikidata: capital: Jakarta (start time: 17 August 1950)",
+          "url": "https://www.wikidata.org/wiki/Q252",
+          "quote": "Q3630"
+        },
+        {
+          "field": "q",
+          "claim": "Indonesia on Wikidata: capital: Jakarta (start time: 17 August 1950)",
+          "url": "https://www.wikidata.org/wiki/Q252",
+          "quote": "+1950-08-17T00:00:00Z"
+        },
+        {
+          "field": "a",
+          "claim": "Indonesia is a country in Southeast Asia and Oceania.",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "rev": 1389951918,
+          "quote": "Indonesia, officially the Republic of Indonesia, is a country in Southeast Asia and Oceania"
+        },
+        {
+          "field": "hint",
+          "claim": "Indonesia's islands include Sumatra, Java and Sulawesi.",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "rev": 1389951918,
+          "quote": "including Sumatra, Java, Sulawesi, and parts of Borneo and New Guinea"
+        },
+        {
+          "field": "note",
+          "claim": "The name combines India and the Greek nesos, meaning 'Indian islands'.",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "rev": 1389951918,
+          "quote": "The name Indonesia is usually explained as a combination of India and the Greek word nesos, together meaning 'Indian islands'."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "25daaa3cf3324abb"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "wgo-0023",
+      "cat": "world-geography",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Turkish city was once called Constantinople?",
+      "a": "Istanbul",
+      "alt": [
+        "İstanbul"
+      ],
+      "options": [],
+      "hint": "It is Turkey's economic centre.",
+      "note": "Constantinople was conquered by Mehmed II, and the Ottoman Empire later became a global power.",
+      "subjects": [
+        "wd:Q43"
+      ],
+      "angle": "former name",
+      "time": {
+        "kind": "stable",
+        "why": "A historical name does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Constantinople is modern-day Istanbul.",
+          "url": "https://en.wikipedia.org/wiki/Turkey",
+          "rev": 1389542193,
+          "quote": "Constantinople (modern-day Istanbul) was conquered in 1453 by Mehmed II"
+        },
+        {
+          "field": "a",
+          "claim": "Istanbul is a Turkish city, formerly Constantinople.",
+          "url": "https://en.wikipedia.org/wiki/Turkey",
+          "rev": 1389542193,
+          "quote": "Constantinople (modern-day Istanbul)"
+        },
+        {
+          "field": "hint",
+          "claim": "Istanbul is Turkey's economic center.",
+          "url": "https://en.wikipedia.org/wiki/Turkey",
+          "rev": 1389542193,
+          "quote": "Istanbul is its largest city and economic center."
+        },
+        {
+          "field": "note",
+          "claim": "Mehmed II conquered Constantinople.",
+          "url": "https://en.wikipedia.org/wiki/Turkey",
+          "rev": 1389542193,
+          "quote": "was conquered in 1453 by Mehmed II"
+        },
+        {
+          "field": "note",
+          "claim": "The Ottoman Empire became a global power.",
+          "url": "https://en.wikipedia.org/wiki/Turkey",
+          "rev": 1389542193,
+          "quote": "the Ottoman Empire became a global power"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "c7ba5f306624d155"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "wgo-0024",
+      "cat": "world-geography",
+      "tier": 4,
+      "format": "qa",
+      "q": "What does Indonesia's national motto, Bhinneka Tunggal Ika, mean in English?",
+      "a": "Unity in diversity",
+      "alt": [
+        "Unity in Diversity"
+      ],
+      "options": [],
+      "hint": "It reflects the country's many ethnic groups, languages and regional cultures.",
+      "note": "Indonesian, a standardised variety of Malay, is the official and national language.",
+      "subjects": [
+        "wd:Q252"
+      ],
+      "angle": "national motto",
+      "time": {
+        "kind": "stable",
+        "why": "The meaning of a motto does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Indonesia's national motto is Bhinneka Tunggal Ika.",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "rev": 1389951918,
+          "quote": "the national motto, Bhinneka Tunggal Ika, meaning 'unity in diversity'"
+        },
+        {
+          "field": "a",
+          "claim": "The motto means 'unity in diversity'.",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "rev": 1389951918,
+          "quote": "meaning 'unity in diversity'"
+        },
+        {
+          "field": "hint",
+          "claim": "Indonesia has many ethnic groups, languages and diverse regional cultures.",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "rev": 1389951918,
+          "quote": "as well as diverse regional cultures"
+        },
+        {
+          "field": "hint",
+          "claim": "This diversity is reflected in the national motto.",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "rev": 1389951918,
+          "quote": "This diversity is reflected in the national motto"
+        },
+        {
+          "field": "note",
+          "claim": "Indonesian, a standardised variety of Malay, is the official and national language.",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "rev": 1389951918,
+          "quote": "Indonesian, a standardised variety of Malay, is the official and national language"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "0d740e5705fb9280"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "wgo-0025",
+      "cat": "world-geography",
+      "tier": 5,
+      "format": "qa",
+      "q": "In which year did the Philippines become independent, after the United States retook it from Japan?",
+      "a": "1946",
+      "alt": [],
+      "options": [],
+      "hint": "It was the year after Indonesia proclaimed its independence.",
+      "note": "Independence came on 4 July 1946. Spain had earlier ceded the islands to the United States.",
+      "subjects": [
+        "wd:Q928",
+        "wd:Q252"
+      ],
+      "angle": "independence year",
+      "time": {
+        "kind": "stable",
+        "why": "A historical date does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "After the US retook the Philippines from Japan, it became independent.",
+          "url": "https://en.wikipedia.org/wiki/Philippines",
+          "rev": 1389750130,
+          "quote": "After the United States retook the Philippines from the Japanese, the Philippines became independent in 1946."
+        },
+        {
+          "field": "a",
+          "claim": "The Philippines became independent in 1946.",
+          "url": "https://en.wikipedia.org/wiki/Philippines",
+          "rev": 1389750130,
+          "quote": "the Philippines became independent in 1946"
+        },
+        {
+          "field": "a",
+          "claim": "Philippines on Wikidata: inception: 4 July 1946",
+          "url": "https://www.wikidata.org/wiki/Q928",
+          "quote": "+1946-07-04T00:00:00Z"
+        },
+        {
+          "field": "hint",
+          "claim": "Indonesia proclaimed independence in 1945.",
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "rev": 1389951918,
+          "quote": "Indonesia proclaimed independence in 1945"
+        },
+        {
+          "field": "hint",
+          "claim": "Indonesia on Wikidata: inception: 17 August 1945",
+          "url": "https://www.wikidata.org/wiki/Q252",
+          "quote": "+1945-08-17T00:00:00Z"
+        },
+        {
+          "field": "note",
+          "claim": "Philippines on Wikidata: inception: 4 July 1946",
+          "url": "https://www.wikidata.org/wiki/Q928",
+          "quote": "+1946-07-04T00:00:00Z"
+        },
+        {
+          "field": "note",
+          "claim": "Spain ceded the territory to the United States.",
+          "url": "https://en.wikipedia.org/wiki/Philippines",
+          "rev": 1389750130,
+          "quote": "Spain ceded the territory to the United States"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "912f16db46b288e4"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "wgo-0026",
+      "cat": "world-geography",
+      "tier": 5,
+      "format": "qa",
+      "q": "Turkey is mainly located in which region of West Asia?",
+      "a": "Anatolia",
+      "alt": [
+        "Anatolian Peninsula",
+        "Asia Minor"
+      ],
+      "options": [],
+      "hint": "Its ancient peoples included the Hittites.",
+      "note": "Turkey's smaller part in Southeast Europe is called East Thrace.",
+      "subjects": [
+        "wd:Q43"
+      ],
+      "angle": "region",
+      "time": {
+        "kind": "stable",
+        "why": "Geography does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Turkey is mainly located in Anatolia in West Asia.",
+          "url": "https://en.wikipedia.org/wiki/Turkey",
+          "rev": 1389542193,
+          "quote": "a country mainly located in Anatolia in West Asia"
+        },
+        {
+          "field": "a",
+          "claim": "The region is Anatolia.",
+          "url": "https://en.wikipedia.org/wiki/Turkey",
+          "rev": 1389542193,
+          "quote": "mainly located in Anatolia in West Asia"
+        },
+        {
+          "field": "hint",
+          "claim": "The Hittites were among the Anatolian peoples.",
+          "url": "https://en.wikipedia.org/wiki/Turkey",
+          "rev": 1389542193,
+          "quote": "The Hattians were assimilated by the Hittites and other Anatolian peoples."
+        },
+        {
+          "field": "note",
+          "claim": "Turkey's smaller part, East Thrace, is in Southeast Europe.",
+          "url": "https://en.wikipedia.org/wiki/Turkey",
+          "rev": 1389542193,
+          "quote": "with a smaller part called East Thrace in Southeast Europe"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "fa987c7bd1d141d6"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
     }
   ]
 }

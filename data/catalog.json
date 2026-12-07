@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "preview": false,
-  "total": 530,
+  "total": 603,
   "cats": {
     "bollywood-retro": {
       "count": 10,
@@ -79,33 +79,33 @@
       "newest": "2026-12-06"
     },
     "film-titles-english": {
-      "count": 8,
+      "count": 20,
       "tiers": {
-        "1": 2,
-        "2": 2,
-        "3": 3,
-        "4": 1,
-        "5": 0
+        "1": 6,
+        "2": 4,
+        "3": 6,
+        "4": 3,
+        "5": 1
       },
       "files": [
         "packs/film-titles-english.json"
       ],
-      "hash": "91cc01c9d6ab",
+      "hash": "ea2cc0b395c2",
       "newest": "2026-12-06"
     },
     "festivals-india": {
-      "count": 15,
+      "count": 32,
       "tiers": {
-        "1": 4,
-        "2": 2,
-        "3": 4,
-        "4": 2,
+        "1": 9,
+        "2": 5,
+        "3": 9,
+        "4": 6,
         "5": 3
       },
       "files": [
         "packs/festivals-india.json"
       ],
-      "hash": "1afd5cfe8ba6",
+      "hash": "301d42a02f69",
       "newest": "2026-12-06"
     },
     "myths-epics": {
@@ -334,18 +334,18 @@
       "newest": "2026-12-06"
     },
     "world-geography": {
-      "count": 8,
+      "count": 26,
       "tiers": {
-        "1": 2,
-        "2": 2,
-        "3": 1,
-        "4": 2,
-        "5": 1
+        "1": 6,
+        "2": 9,
+        "3": 2,
+        "4": 3,
+        "5": 6
       },
       "files": [
         "packs/world-geography.json"
       ],
-      "hash": "f9b1c0f87b0b",
+      "hash": "4b6082349c4c",
       "newest": "2026-12-06"
     },
     "tennis": {
@@ -409,18 +409,18 @@
       "newest": "2026-12-06"
     },
     "hockey": {
-      "count": 8,
+      "count": 14,
       "tiers": {
         "1": 2,
-        "2": 1,
+        "2": 5,
         "3": 3,
-        "4": 0,
-        "5": 2
+        "4": 1,
+        "5": 3
       },
       "files": [
         "packs/hockey.json"
       ],
-      "hash": "6b71365e8661",
+      "hash": "c14819e1c951",
       "newest": "2026-12-06"
     },
     "football": {
@@ -574,18 +574,18 @@
       "newest": "2026-12-06"
     },
     "gujarati-cinema": {
-      "count": 18,
+      "count": 38,
       "tiers": {
-        "1": 4,
-        "2": 4,
-        "3": 2,
-        "4": 2,
-        "5": 6
+        "1": 6,
+        "2": 9,
+        "3": 7,
+        "4": 8,
+        "5": 8
       },
       "files": [
         "packs/gujarati-cinema.json"
       ],
-      "hash": "46e382271595",
+      "hash": "4111a3044dd9",
       "newest": "2026-12-06"
     },
     "indian-tv": {

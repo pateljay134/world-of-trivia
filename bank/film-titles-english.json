@@ -1,6 +1,6 @@
 {
   "category": "film-titles-english",
-  "next": 9,
+  "next": 21,
   "questions": [
     {
       "id": "fte-0001",
@@ -819,6 +819,1081 @@
       },
       "added": "2026-12-06",
       "batch": "2026-12-05-wave1"
+    },
+    {
+      "id": "fte-0009",
+      "cat": "film-titles-english",
+      "tier": 1,
+      "format": "translate",
+      "q": "Translated word for word, which 2001 Hindi film is called 'Sometimes Happiness, Sometimes Sadness'?",
+      "a": "Kabhi Khushi Kabhie Gham...",
+      "alt": [
+        "Kabhi Khushi Kabhie Gham",
+        "Kabhi Khushi Kabhi Gham",
+        "K3G"
+      ],
+      "options": [],
+      "hint": "Karan Johar directed it, with Shah Rukh Khan and Kajol.",
+      "note": "It is often shortened to K3G, and Amitabh Bachchan and Jaya Bachchan also star.",
+      "subjects": [
+        "wd:Q466443"
+      ],
+      "angle": "title translation",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A film's title and its literal meaning do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The title translates as Sometimes Happiness Sometimes Sadness",
+          "url": "https://en.wikipedia.org/wiki/Kabhi_Khushi_Kabhie_Gham",
+          "rev": 1388059550,
+          "quote": "Kabhi Khushi Kabhie Gham... (transl. Sometimes Happiness Sometimes Sadness...)"
+        },
+        {
+          "field": "q",
+          "claim": "It is a 2001 Hindi-language film",
+          "url": "https://en.wikipedia.org/wiki/Kabhi_Khushi_Kabhie_Gham",
+          "rev": 1388059550,
+          "quote": "is a 2001 Indian Hindi-language family drama film"
+        },
+        {
+          "field": "q",
+          "claim": "Kabhi Khushi Kabhie Gham on Wikidata: publication date: 2001",
+          "url": "https://www.wikidata.org/wiki/Q466443",
+          "quote": "+2001-01-01T00:00:00Z"
+        },
+        {
+          "field": "a",
+          "claim": "The answer is Kabhi Khushi Kabhie Gham...",
+          "url": "https://en.wikipedia.org/wiki/Kabhi_Khushi_Kabhie_Gham",
+          "rev": 1388059550,
+          "quote": "Kabhi Khushi Kabhie Gham... (transl. Sometimes Happiness Sometimes Sadness...), also abbreviated as K3G"
+        },
+        {
+          "field": "hint",
+          "claim": "Karan Johar wrote and directed it",
+          "url": "https://en.wikipedia.org/wiki/Kabhi_Khushi_Kabhie_Gham",
+          "rev": 1388059550,
+          "quote": "written and directed by Karan Johar"
+        },
+        {
+          "field": "hint",
+          "claim": "Shah Rukh Khan and Kajol star",
+          "url": "https://en.wikipedia.org/wiki/Kabhi_Khushi_Kabhie_Gham",
+          "rev": 1388059550,
+          "quote": "It stars Amitabh Bachchan, Jaya Bachchan, Shah Rukh Khan, Kajol, Hrithik Roshan, and Kareena Kapoor"
+        },
+        {
+          "field": "note",
+          "claim": "It is abbreviated as K3G",
+          "url": "https://en.wikipedia.org/wiki/Kabhi_Khushi_Kabhie_Gham",
+          "rev": 1388059550,
+          "quote": "also abbreviated as K3G"
+        },
+        {
+          "field": "note",
+          "claim": "Amitabh and Jaya Bachchan star",
+          "url": "https://en.wikipedia.org/wiki/Kabhi_Khushi_Kabhie_Gham",
+          "rev": 1388059550,
+          "quote": "It stars Amitabh Bachchan, Jaya Bachchan, Shah Rukh Khan, Kajol, Hrithik Roshan, and Kareena Kapoor"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "acfea08f988c1df5"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fte-0010",
+      "cat": "film-titles-english",
+      "tier": 1,
+      "format": "translate",
+      "q": "Translated word for word, which 2015 Hindi film is called 'Brother Bajrangi'?",
+      "a": "Bajrangi Bhaijaan",
+      "alt": [],
+      "options": [],
+      "hint": "Salman Khan and Kareena Kapoor Khan star in it.",
+      "note": "Kabir Khan directed it, and Nawazuddin Siddiqui and Harshaali Malhotra also star.",
+      "subjects": [
+        "wd:Q18603021"
+      ],
+      "angle": "title translation",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A film's title and its literal meaning do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The title translates as Brother Bajrangi",
+          "url": "https://en.wikipedia.org/wiki/Bajrangi_Bhaijaan",
+          "rev": 1379834583,
+          "quote": "Bajrangi Bhaijaan (transl. Brother Bajrangi)"
+        },
+        {
+          "field": "q",
+          "claim": "It is a 2015 Hindi-language film",
+          "url": "https://en.wikipedia.org/wiki/Bajrangi_Bhaijaan",
+          "rev": 1379834583,
+          "quote": "is a 2015 Indian Hindi-language comedy drama musical film"
+        },
+        {
+          "field": "q",
+          "claim": "Bajrangi Bhaijaan on Wikidata: publication date: 17 July 2015",
+          "url": "https://www.wikidata.org/wiki/Q18603021",
+          "quote": "+2015-07-17T00:00:00Z"
+        },
+        {
+          "field": "a",
+          "claim": "The answer is Bajrangi Bhaijaan",
+          "url": "https://en.wikipedia.org/wiki/Bajrangi_Bhaijaan",
+          "rev": 1379834583,
+          "quote": "Bajrangi Bhaijaan (transl. Brother Bajrangi)"
+        },
+        {
+          "field": "hint",
+          "claim": "Salman Khan and Kareena Kapoor Khan star",
+          "url": "https://en.wikipedia.org/wiki/Bajrangi_Bhaijaan",
+          "rev": 1379834583,
+          "quote": "The film stars Salman with debutante Harshaali Malhotra, Kareena Kapoor Khan and Nawazuddin Siddiqui"
+        },
+        {
+          "field": "note",
+          "claim": "Kabir Khan directed it",
+          "url": "https://en.wikipedia.org/wiki/Bajrangi_Bhaijaan",
+          "rev": 1379834583,
+          "quote": "co-written and directed by Kabir Khan"
+        },
+        {
+          "field": "note",
+          "claim": "Nawazuddin Siddiqui and Harshaali Malhotra star",
+          "url": "https://en.wikipedia.org/wiki/Bajrangi_Bhaijaan",
+          "rev": 1379834583,
+          "quote": "The film stars Salman with debutante Harshaali Malhotra, Kareena Kapoor Khan and Nawazuddin Siddiqui"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "8a0153e8d0fdb99d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fte-0011",
+      "cat": "film-titles-english",
+      "tier": 2,
+      "format": "translate",
+      "q": "Translated word for word, which 2022 Hindi film is called 'Visual 2'?",
+      "a": "Drishyam 2",
+      "alt": [
+        "Drishyam 2 (2022 film)"
+      ],
+      "options": [],
+      "hint": "Ajay Devgn, Tabu and Akshaye Khanna star in this crime thriller sequel.",
+      "note": "Abhishek Pathak directed it, and it remakes the Malayalam film of the same name.",
+      "subjects": [
+        "wd:Q112665700"
+      ],
+      "angle": "title translation",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A film's title and its literal meaning do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The title translates as Visual 2",
+          "url": "https://en.wikipedia.org/wiki/Drishyam_2_(2022_film)",
+          "rev": 1387441372,
+          "quote": "Drishyam 2 (transl. Visual 2)"
+        },
+        {
+          "field": "q",
+          "claim": "It is a 2022 Hindi-language film",
+          "url": "https://en.wikipedia.org/wiki/Drishyam_2_(2022_film)",
+          "rev": 1387441372,
+          "quote": "is a 2022 Indian Hindi-language crime thriller film"
+        },
+        {
+          "field": "q",
+          "claim": "Drishyam 2 (2022 film) on Wikidata: publication date: 18 November 2022",
+          "url": "https://www.wikidata.org/wiki/Q112665700",
+          "quote": "+2022-11-18T00:00:00Z"
+        },
+        {
+          "field": "a",
+          "claim": "The answer is Drishyam 2",
+          "url": "https://en.wikipedia.org/wiki/Drishyam_2_(2022_film)",
+          "rev": 1387441372,
+          "quote": "Drishyam 2 (transl. Visual 2)"
+        },
+        {
+          "field": "hint",
+          "claim": "Ajay Devgn, Akshaye Khanna and Tabu star",
+          "url": "https://en.wikipedia.org/wiki/Drishyam_2_(2022_film)",
+          "rev": 1387441372,
+          "quote": "The film stars Ajay Devgn, Akshaye Khanna, Tabu"
+        },
+        {
+          "field": "hint",
+          "claim": "It is a crime thriller and a sequel",
+          "url": "https://en.wikipedia.org/wiki/Drishyam_2_(2022_film)",
+          "rev": 1387441372,
+          "quote": "it is a remake of the 2021 Malayalam film of the same name and sequel to the 2015 film Drishyam"
+        },
+        {
+          "field": "note",
+          "claim": "Abhishek Pathak directed it",
+          "url": "https://en.wikipedia.org/wiki/Drishyam_2_(2022_film)",
+          "rev": 1387441372,
+          "quote": "co-written, directed, and produced by Abhishek Pathak"
+        },
+        {
+          "field": "note",
+          "claim": "It remakes the Malayalam film of the same name",
+          "url": "https://en.wikipedia.org/wiki/Drishyam_2_(2022_film)",
+          "rev": 1387441372,
+          "quote": "it is a remake of the 2021 Malayalam film of the same name"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "0f020ff218574ba6"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fte-0012",
+      "cat": "film-titles-english",
+      "tier": 3,
+      "format": "translate",
+      "q": "Translated word for word, which 2019 Hindi film is called 'Frivolous'?",
+      "a": "Chhichhore",
+      "alt": [
+        "Chhichore"
+      ],
+      "options": [],
+      "hint": "Sushant Singh Rajput and Shraddha Kapoor star in this college-hostel comedy-drama.",
+      "note": "Nitesh Tiwari directed it, drawing on his own student days at IIT Bombay.",
+      "subjects": [
+        "wd:Q59725641"
+      ],
+      "angle": "title translation",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A film's title and its literal meaning do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The title translates as Frivolous",
+          "url": "https://en.wikipedia.org/wiki/Chhichhore",
+          "rev": 1387674828,
+          "quote": "Chhichhore (transl. Frivolous)"
+        },
+        {
+          "field": "q",
+          "claim": "It is a 2019 Hindi-language film",
+          "url": "https://en.wikipedia.org/wiki/Chhichhore",
+          "rev": 1387674828,
+          "quote": "is a 2019 Indian Hindi-language coming-of-age comedy-drama"
+        },
+        {
+          "field": "q",
+          "claim": "Chhichhore on Wikidata: publication date: 2019",
+          "url": "https://www.wikidata.org/wiki/Q59725641",
+          "quote": "+2019-00-00T00:00:00Z"
+        },
+        {
+          "field": "a",
+          "claim": "The answer is Chhichhore",
+          "url": "https://en.wikipedia.org/wiki/Chhichhore",
+          "rev": 1387674828,
+          "quote": "Chhichhore (transl. Frivolous)"
+        },
+        {
+          "field": "hint",
+          "claim": "Sushant Singh Rajput and Shraddha Kapoor star",
+          "url": "https://en.wikipedia.org/wiki/Chhichhore",
+          "rev": 1387674828,
+          "quote": "the film stars Sushant Singh Rajput, Shraddha Kapoor, Varun Sharma"
+        },
+        {
+          "field": "hint",
+          "claim": "The story is set in a college hostel",
+          "url": "https://en.wikipedia.org/wiki/Chhichhore",
+          "rev": 1387674828,
+          "quote": "a young Anni joins the prestigious National College of Technology and is assigned to Hostel 4 (H4)"
+        },
+        {
+          "field": "note",
+          "claim": "Nitesh Tiwari directed it",
+          "url": "https://en.wikipedia.org/wiki/Chhichhore",
+          "rev": 1387674828,
+          "quote": "directed by Nitesh Tiwari"
+        },
+        {
+          "field": "note",
+          "claim": "It drew on Tiwari's student days at IIT Bombay",
+          "url": "https://en.wikipedia.org/wiki/Chhichhore",
+          "rev": 1387674828,
+          "quote": "Based on Tiwari's experiences as a student of the Indian Institute of Technology, Bombay"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "d90f8b4a5fad66b9"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fte-0013",
+      "cat": "film-titles-english",
+      "tier": 4,
+      "format": "translate",
+      "q": "Translated word for word, which 2011 Hindi family comedy is called 'Children's Party'?",
+      "a": "Chillar Party",
+      "alt": [],
+      "options": [],
+      "hint": "A gang of young friends fights to save their beloved street dog.",
+      "note": "Nitesh Tiwari and Vikas Bahl directed it, Salman Khan co-produced it, and Ranbir Kapoor appears in a dance song.",
+      "subjects": [
+        "wd:Q3878243"
+      ],
+      "angle": "title translation",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A film's title and its literal meaning do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The title translates as Children's party",
+          "url": "https://en.wikipedia.org/wiki/Chillar_Party",
+          "rev": 1387444707,
+          "quote": "Chillar Party (transl. Children's party)"
+        },
+        {
+          "field": "q",
+          "claim": "It is a 2011 Hindi-language family comedy",
+          "url": "https://en.wikipedia.org/wiki/Chillar_Party",
+          "rev": 1387444707,
+          "quote": "is a 2011 Indian Hindi-language family comedy film"
+        },
+        {
+          "field": "q",
+          "claim": "Chillar Party on Wikidata: publication date: 2011",
+          "url": "https://www.wikidata.org/wiki/Q3878243",
+          "quote": "+2011-01-01T00:00:00Z"
+        },
+        {
+          "field": "a",
+          "claim": "The answer is Chillar Party",
+          "url": "https://en.wikipedia.org/wiki/Chillar_Party",
+          "rev": 1387444707,
+          "quote": "Chillar Party (transl. Children's party)"
+        },
+        {
+          "field": "hint",
+          "claim": "Youngsters try to save their beloved street dog",
+          "url": "https://en.wikipedia.org/wiki/Chillar_Party",
+          "rev": 1387444707,
+          "quote": "The storyline revolves around a cohort of savvy youngsters"
+        },
+        {
+          "field": "hint",
+          "claim": "The dog is the children's beloved street dog",
+          "url": "https://en.wikipedia.org/wiki/Chillar_Party",
+          "rev": 1387444707,
+          "quote": "the children's beloved street dog"
+        },
+        {
+          "field": "note",
+          "claim": "Directed by Nitesh Tiwari and Vikas Bahl and co-produced by Salman Khan",
+          "url": "https://en.wikipedia.org/wiki/Chillar_Party",
+          "rev": 1387444707,
+          "quote": "conceived and directed by Nitesh Tiwari and Vikas Bahl, produced by Ronnie Screwvala and Salman Khan"
+        },
+        {
+          "field": "note",
+          "claim": "Ranbir Kapoor features in a dance song",
+          "url": "https://en.wikipedia.org/wiki/Chillar_Party",
+          "rev": 1387444707,
+          "quote": "Ranbir Kapoor features in a dance song."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "0446639de0cc5db1"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fte-0014",
+      "cat": "film-titles-english",
+      "tier": 1,
+      "format": "translate",
+      "q": "Translated word for word, a 2014 Hindi film title means 'Lord of Ghosts Returns'. Name the film.",
+      "a": "Bhoothnath Returns",
+      "alt": [
+        "Bhootnath Returns"
+      ],
+      "options": [],
+      "hint": "Amitabh Bachchan plays the title role.",
+      "note": "Nitesh Tiwari directed this sequel to the film Bhoothnath.",
+      "subjects": [
+        "wd:Q16291648"
+      ],
+      "angle": "title translation",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A film title and its meaning do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Bhoothnath Returns translates as Lord of ghosts returns and is a 2014 Hindi film",
+          "url": "https://en.wikipedia.org/wiki/Bhoothnath_Returns",
+          "rev": 1386008190,
+          "quote": "Bhoothnath Returns (transl. Lord of ghosts returns) is a 2014 Indian Hindi-language supernatural political comedy film"
+        },
+        {
+          "field": "q",
+          "claim": "Bhoothnath Returns on Wikidata: publication date: 10 April 2014",
+          "url": "https://www.wikidata.org/wiki/Q16291648",
+          "quote": "+2014-04-10T00:00:00Z"
+        },
+        {
+          "field": "a",
+          "claim": "Bhoothnath Returns on Wikidata: original language: Hindi",
+          "url": "https://www.wikidata.org/wiki/Q16291648",
+          "quote": "Q1568"
+        },
+        {
+          "field": "hint",
+          "claim": "Amitabh Bachchan plays Bhoothnath",
+          "url": "https://en.wikipedia.org/wiki/Bhoothnath_Returns",
+          "rev": 1386008190,
+          "quote": "Bhoothnath (Amitabh Bachchan)"
+        },
+        {
+          "field": "note",
+          "claim": "Directed by Nitesh Tiwari",
+          "url": "https://en.wikipedia.org/wiki/Bhoothnath_Returns",
+          "rev": 1386008190,
+          "quote": "directed by Nitesh Tiwari and produced by Bhushan Kumar"
+        },
+        {
+          "field": "note",
+          "claim": "It is a sequel to Bhoothnath",
+          "url": "https://en.wikipedia.org/wiki/Bhoothnath_Returns",
+          "rev": 1386008190,
+          "quote": "A sequel to the 2008 film Bhoothnath"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "4c1575cddd8007da"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fte-0015",
+      "cat": "film-titles-english",
+      "tier": 3,
+      "format": "translate",
+      "q": "Which 2007 Hindi film's title translates into English as 'Vagrancy'?",
+      "a": "Awarapan",
+      "alt": [
+        "Aawarapan"
+      ],
+      "options": [],
+      "hint": "Emraan Hashmi plays a gangster in this Mohit Suri film.",
+      "note": "It is an uncredited remake of the South Korean film A Bittersweet Life.",
+      "subjects": [
+        "wd:Q4829827"
+      ],
+      "angle": "title translation",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A film title and its meaning do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Awarapan translates as Vagrancy and is a 2007 Hindi film directed by Mohit Suri",
+          "url": "https://en.wikipedia.org/wiki/Awarapan",
+          "rev": 1389820580,
+          "quote": "Awarapan (transl. Vagrancy) is a 2007 Indian Hindi-language romantic crime action film directed by Mohit Suri"
+        },
+        {
+          "field": "q",
+          "claim": "Awarapan on Wikidata: publication date: 29 June 2007",
+          "url": "https://www.wikidata.org/wiki/Q4829827",
+          "quote": "+2007-06-29T00:00:00Z"
+        },
+        {
+          "field": "hint",
+          "claim": "Stars Emraan Hashmi",
+          "url": "https://en.wikipedia.org/wiki/Awarapan",
+          "rev": 1389820580,
+          "quote": "it stars Emraan Hashmi, Shriya Saran, Mrinalini Sharma, and Ashutosh Rana"
+        },
+        {
+          "field": "hint",
+          "claim": "Hashmi plays a gangster",
+          "url": "https://en.wikipedia.org/wiki/Awarapan",
+          "rev": 1389820580,
+          "quote": "gangster Shivam Pandit (Hashmi)"
+        },
+        {
+          "field": "note",
+          "claim": "Uncredited remake of A Bittersweet Life",
+          "url": "https://en.wikipedia.org/wiki/Awarapan",
+          "rev": 1389820580,
+          "quote": "An uncredited remake of the South Korean film A Bittersweet Life"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "75da95575837d254"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fte-0016",
+      "cat": "film-titles-english",
+      "tier": 4,
+      "format": "translate",
+      "q": "Which 1989 Hindi film starring Jackie Shroff and Anil Kapoor has a title that means 'Bird'?",
+      "a": "Parinda",
+      "alt": [],
+      "options": [],
+      "hint": "Vidhu Vinod Chopra directed it, with Nana Patekar as the gangster Anna.",
+      "note": "Chopra later remade it as an American film called Broken Horses.",
+      "subjects": [
+        "wd:Q1241447"
+      ],
+      "angle": "title translation",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A film title and its meaning do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Parinda translates as Bird and is a 1989 Hindi film",
+          "url": "https://en.wikipedia.org/wiki/Parinda",
+          "rev": 1389126691,
+          "quote": "Parinda (transl. Bird) is a 1989 Indian Hindi-language crime drama film directed, produced and distributed by Vidhu Vinod Chopra."
+        },
+        {
+          "field": "q",
+          "claim": "Parinda on Wikidata: publication date: 1989",
+          "url": "https://www.wikidata.org/wiki/Q1241447",
+          "quote": "+1989-01-01T00:00:00Z"
+        },
+        {
+          "field": "q",
+          "claim": "Stars Jackie Shroff and Anil Kapoor",
+          "url": "https://en.wikipedia.org/wiki/Parinda",
+          "rev": 1389126691,
+          "quote": "The film stars Jackie Shroff, Anil Kapoor, Nana Patekar and Madhuri Dixit."
+        },
+        {
+          "field": "hint",
+          "claim": "Nana Patekar plays the gangster Anna",
+          "url": "https://en.wikipedia.org/wiki/Parinda",
+          "rev": 1389126691,
+          "quote": "Parinda follows Kishan (Shroff), who works for the underworld chieftain Anna (Patekar)."
+        },
+        {
+          "field": "note",
+          "claim": "Chopra remade it as Broken Horses",
+          "url": "https://en.wikipedia.org/wiki/Parinda",
+          "rev": 1389126691,
+          "quote": "Chopra remade Parinda as an American film titled Broken Horses."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "5fede4217affc45b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fte-0017",
+      "cat": "film-titles-english",
+      "tier": 5,
+      "format": "translate",
+      "q": "Which 1991 Hindi film, written and directed by Nana Patekar, has a title meaning 'Attack'?",
+      "a": "Prahaar: The Final Attack",
+      "alt": [
+        "Prahaar"
+      ],
+      "options": [],
+      "hint": "Its story centres on Chavan, a tough Army officer who trains commandos.",
+      "note": "Laxmikant–Pyarelal composed the film's music.",
+      "subjects": [
+        "wd:Q7237709"
+      ],
+      "angle": "title translation",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A film title and its meaning do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Prahaar translates as Attack and is a 1991 Hindi film written and directed by Nana Patekar",
+          "url": "https://en.wikipedia.org/wiki/Prahaar%3A_The_Final_Attack",
+          "rev": 1387176016,
+          "quote": "Prahaar (transl. Attack) is a 1991 Indian Hindi-language action drama film, written and directed by Nana Patekar."
+        },
+        {
+          "field": "q",
+          "claim": "Prahaar: The Final Attack on Wikidata: publication date: 29 November 1991",
+          "url": "https://www.wikidata.org/wiki/Q7237709",
+          "quote": "+1991-11-29T00:00:00Z"
+        },
+        {
+          "field": "hint",
+          "claim": "Chavan leads commando training",
+          "url": "https://en.wikipedia.org/wiki/Prahaar%3A_The_Final_Attack",
+          "rev": 1387176016,
+          "quote": "Under his leadership, cadets get exhausted in commando training."
+        },
+        {
+          "field": "hint",
+          "claim": "Chavan is a Major who gives army training",
+          "url": "https://en.wikipedia.org/wiki/Prahaar%3A_The_Final_Attack",
+          "rev": 1387176016,
+          "quote": "Major Chavan giving army training"
+        },
+        {
+          "field": "note",
+          "claim": "Music by Laxmikant–Pyarelal",
+          "url": "https://en.wikipedia.org/wiki/Prahaar%3A_The_Final_Attack",
+          "rev": 1387176016,
+          "quote": "The music of the film was composed by Laxmikant–Pyarelal."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "24d9652de4f8915b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fte-0018",
+      "cat": "film-titles-english",
+      "tier": 1,
+      "format": "translate",
+      "q": "Translated word for word from Hindi, which 1998 film's title means 'Something Happens'?",
+      "a": "Kuch Kuch Hota Hai",
+      "alt": [
+        "KKHH",
+        "Kuchh Kuchh Hota Hai"
+      ],
+      "options": [],
+      "hint": "It stars Shah Rukh Khan, Kajol and Rani Mukerji.",
+      "note": "Karan Johar wrote and directed this 1998 romantic comedy-drama, and Jatin–Lalit composed the soundtrack.",
+      "subjects": [
+        "wd:Q623336"
+      ],
+      "angle": "title meaning",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A film title's meaning and release year do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Kuch Kuch Hota Hai translates as Something Happens",
+          "url": "https://en.wikipedia.org/wiki/Kuch_Kuch_Hota_Hai",
+          "rev": 1389126430,
+          "quote": "Kuch Kuch Hota Hai (transl. Something Happens)"
+        },
+        {
+          "field": "q",
+          "claim": "It is a 1998 Hindi-language film",
+          "url": "https://en.wikipedia.org/wiki/Kuch_Kuch_Hota_Hai",
+          "rev": 1389126430,
+          "quote": "is a 1998 Indian Hindi-language romantic comedy-drama film"
+        },
+        {
+          "field": "q",
+          "claim": "Kuch Kuch Hota Hai on Wikidata: publication date: 1998",
+          "url": "https://www.wikidata.org/wiki/Q623336",
+          "quote": "+1998-01-01T00:00:00Z"
+        },
+        {
+          "field": "a",
+          "claim": "The film is Kuch Kuch Hota Hai",
+          "url": "https://en.wikipedia.org/wiki/Kuch_Kuch_Hota_Hai",
+          "rev": 1389126430,
+          "quote": "Kuch Kuch Hota Hai (transl. Something Happens) is a 1998 Indian Hindi-language romantic comedy-drama film written and directed by Karan Johar"
+        },
+        {
+          "field": "hint",
+          "claim": "Stars Shah Rukh Khan, Kajol and Rani Mukerji",
+          "url": "https://en.wikipedia.org/wiki/Kuch_Kuch_Hota_Hai",
+          "rev": 1389126430,
+          "quote": "It stars Shah Rukh Khan, Kajol, Rani Mukerji, Salman Khan and Sana Saeed."
+        },
+        {
+          "field": "note",
+          "claim": "Written and directed by Karan Johar",
+          "url": "https://en.wikipedia.org/wiki/Kuch_Kuch_Hota_Hai",
+          "rev": 1389126430,
+          "quote": "written and directed by Karan Johar"
+        },
+        {
+          "field": "note",
+          "claim": "Soundtrack composed by Jatin–Lalit",
+          "url": "https://en.wikipedia.org/wiki/Kuch_Kuch_Hota_Hai",
+          "rev": 1389126430,
+          "quote": "The soundtrack was composed by Jatin–Lalit, with lyrics by Sameer"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "9332f66f219134de"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fte-0019",
+      "cat": "film-titles-english",
+      "tier": 2,
+      "format": "translate",
+      "q": "Translated word for word from Hindi, which 1999 family drama's title means 'We Are Together'?",
+      "a": "Hum Saath-Saath Hain",
+      "alt": [
+        "Hum Saath Saath Hain",
+        "HSSH"
+      ],
+      "options": [],
+      "hint": "A joint-family drama starring Salman Khan, Saif Ali Khan, Tabu and Karisma Kapoor.",
+      "note": "Sooraj Barjatya wrote and directed it for Rajshri Productions, and Raamlaxman composed the music.",
+      "subjects": [
+        "wd:Q1636437"
+      ],
+      "angle": "title meaning",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A film title's meaning and release year do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Hum Saath-Saath Hain translates as We are together",
+          "url": "https://en.wikipedia.org/wiki/Hum_Saath-Saath_Hain",
+          "rev": 1384183534,
+          "quote": "Hum Saath-Saath Hain (transl. We are together)"
+        },
+        {
+          "field": "q",
+          "claim": "It is a 1999 Hindi-language family drama",
+          "url": "https://en.wikipedia.org/wiki/Hum_Saath-Saath_Hain",
+          "rev": 1384183534,
+          "quote": "is a 1999 Indian Hindi-language family drama film"
+        },
+        {
+          "field": "q",
+          "claim": "Hum Saath-Saath Hain on Wikidata: publication date: 1999",
+          "url": "https://www.wikidata.org/wiki/Q1636437",
+          "quote": "+1999-01-01T00:00:00Z"
+        },
+        {
+          "field": "a",
+          "claim": "The film is Hum Saath-Saath Hain",
+          "url": "https://en.wikipedia.org/wiki/Hum_Saath-Saath_Hain",
+          "rev": 1384183534,
+          "quote": "Hum Saath-Saath Hain (transl. We are together), also abbreviated as HSSH"
+        },
+        {
+          "field": "hint",
+          "claim": "Stars Salman Khan, Karisma Kapoor, Saif Ali Khan and Tabu",
+          "url": "https://en.wikipedia.org/wiki/Hum_Saath-Saath_Hain",
+          "rev": 1384183534,
+          "quote": "The film stars an ensemble cast with Salman Khan, Karisma Kapoor, Saif Ali Khan, Tabu"
+        },
+        {
+          "field": "hint",
+          "claim": "The story centres on a joint family",
+          "url": "https://en.wikipedia.org/wiki/Hum_Saath-Saath_Hain",
+          "rev": 1384183534,
+          "quote": "The story centers on a joint family and its values and togetherness"
+        },
+        {
+          "field": "note",
+          "claim": "Written and directed by Sooraj Barjatya for Rajshri Productions",
+          "url": "https://en.wikipedia.org/wiki/Hum_Saath-Saath_Hain",
+          "rev": 1384183534,
+          "quote": "written and directed by Sooraj Barjatya under the production and distribution of Rajshri Productions"
+        },
+        {
+          "field": "note",
+          "claim": "Raamlaxman composed the music",
+          "url": "https://en.wikipedia.org/wiki/Hum_Saath-Saath_Hain",
+          "rev": 1384183534,
+          "quote": "Raamlaxman composed its music"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "543abd61c8756896"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fte-0020",
+      "cat": "film-titles-english",
+      "tier": 3,
+      "format": "translate",
+      "q": "Translated word for word from Hindi, which 1994 action film's title means 'Brave Revolutionary'?",
+      "a": "Krantiveer",
+      "alt": [
+        "Kranti Veer"
+      ],
+      "options": [],
+      "hint": "Nana Patekar leads, alongside Dimple Kapadia.",
+      "note": "Mehul Kumar directed and produced the film, and Anand–Milind composed the music.",
+      "subjects": [
+        "wd:Q6436130"
+      ],
+      "angle": "title meaning",
+      "industry": "hi",
+      "time": {
+        "kind": "stable",
+        "why": "A film title's meaning and release year do not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Krantiveer translates as Brave Revolutionary",
+          "url": "https://en.wikipedia.org/wiki/Krantiveer",
+          "rev": 1389126422,
+          "quote": "Krantiveer (transl. Brave Revolutionary)"
+        },
+        {
+          "field": "q",
+          "claim": "It is a 1994 Hindi-language action film",
+          "url": "https://en.wikipedia.org/wiki/Krantiveer",
+          "rev": 1389126422,
+          "quote": "is a 1994 Indian Hindi-language action crime film"
+        },
+        {
+          "field": "q",
+          "claim": "Krantiveer on Wikidata: publication date: 1994",
+          "url": "https://www.wikidata.org/wiki/Q6436130",
+          "quote": "+1994-01-01T00:00:00Z"
+        },
+        {
+          "field": "a",
+          "claim": "The film is Krantiveer",
+          "url": "https://en.wikipedia.org/wiki/Krantiveer",
+          "rev": 1389126422,
+          "quote": "Krantiveer (transl. Brave Revolutionary) is a 1994 Indian Hindi-language action crime film directed and produced by Mehul Kumar."
+        },
+        {
+          "field": "hint",
+          "claim": "Stars Nana Patekar and Dimple Kapadia",
+          "url": "https://en.wikipedia.org/wiki/Krantiveer",
+          "rev": 1389126422,
+          "quote": "The film stars Nana Patekar, Dimple Kapadia, Atul Agnihotri, Mamta Kulkarni in the lead roles."
+        },
+        {
+          "field": "note",
+          "claim": "Directed and produced by Mehul Kumar",
+          "url": "https://en.wikipedia.org/wiki/Krantiveer",
+          "rev": 1389126422,
+          "quote": "directed and produced by Mehul Kumar"
+        },
+        {
+          "field": "note",
+          "claim": "Music composed by Anand–Milind",
+          "url": "https://en.wikipedia.org/wiki/Krantiveer",
+          "rev": 1389126422,
+          "quote": "The music is composed by Anand–Milind"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "2b02395a1712aa3d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
     }
   ]
 }

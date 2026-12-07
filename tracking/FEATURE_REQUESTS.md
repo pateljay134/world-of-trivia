@@ -151,7 +151,7 @@ Personal details (local file paths) are removed from quotes.
 - Asked: 2026-12-05, after the calibration run
 - Words: "Make sure we at least have 150+ questions per category like at least 100-500 questions for cricket, or
   tennis, bollywood, the more the merrier"
-- Status: in progress (530 verified questions live after 8 runs, 7 to 18 per topic; bulk runs for 50 to 400 per
+- Status: in progress (603 verified questions live after 9 runs, 7 to 38 per topic; bulk runs for 50 to 400 per
   topic are being built under #27; targets in `tracking/DECISIONS.md`)
 
 ## 24. Every question marked easy, medium or hard, so games can be easy, medium or hard
@@ -219,15 +219,17 @@ Personal details (local file paths) are removed from quotes.
   such thing, sure we can keep opus". Kept on Opus 5.5, with less effort for the easier stages (see `DECISIONS.md`).
 - Also (2026-12-06, on stuck runs): "For agents if you think they are stuck, Check which has been stuck, and try to
   pause/unpause or try to rerun it. Make sure progress done for the running agents so far is not lost."
-- Status: in progress: the bulk pipeline is built (`docs/pipeline.md`, "Bulk runs"). Its first probe gave 13 Gujarati
-  questions at about 25k tokens each, against 1.24M in wave 4; a 5-topic pilot is running.
+- Status: in progress: the bulk pipeline is built (`docs/pipeline.md`, "Bulk runs"). The pilot (2026-12-06) added 73
+  questions in 5 topics for 2.8M tokens, about 38k each (35k without 203k repeated by a resume), against 1.24M each
+  in wave 4; checkers at max effort were 64% of it, and they caught all 32 planted errors. Next: scale, busiest
+  topics first.
 
 ## 28. Add Gujarati cinema
 - Asked: 2026-12-06
 - Words: "To note, it has Telugu cinema, tamil, kannada, then why it does not have Gujarati movies upscale which is big
   screen now and getting famous?"
-- Status: in progress: the topic is live with 18 verified questions from the two bulk probes (2026-12-06), more are
-  coming from the bulk pilot, and its icon shows dandiya sticks (feedback #15).
+- Status: in progress: the topic is live with 38 verified questions from the two bulk probes and the pilot
+  (2026-12-06), and its icon shows dandiya sticks (feedback #15).
 
 ## 29. A fun, animated World of Trivia logo
 - Asked: 2026-12-06
@@ -237,3 +239,13 @@ Personal details (local file paths) are removed from quotes.
 - Status: built (2026-12-06): a globe whose meridians turn, a question mark that wobbles every few seconds, and a
   spark in orbit; on the home page also an orbit track and two twinkling stars. Colours follow the theme, and it holds
   still when the device asks for reduced motion.
+
+## 30. Pick and shuffle topics per round, with X to remove and + to add
+- Asked: 2026-12-06, on custom setup, with screenshots of a round card and the Topics block
+- Words: "If I want to have custom selection of Topics, why cannot I select manually? Also, why don't we provide shuffle
+  section per round instead of common above as a big block? Can we have shuffle per round + custom selection of topics
+  as I want per round so If I want `Indian Cinema, Indian Sport, Indian Culture & Food, Business & Brands` but do not
+  want `World Geography` I can click with small X button and add more topics with + button which opens selection to
+  choose topics or larger topic selection and their sub categories like you can select `Indian TV & Streaming` or sub
+  topics individually like Indian Web Series, Netflix Around the World and Cartoons & Comics only."
+- Status: planned

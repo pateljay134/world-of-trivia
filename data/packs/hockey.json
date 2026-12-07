@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cat": "hockey",
-  "count": 8,
+  "count": 14,
   "questions": [
     {
       "id": "hoc-0001",
@@ -152,6 +152,112 @@
       ],
       "added": "2026-12-06",
       "src": "https://en.wikipedia.org/wiki/India_men's_national_field_hockey_team"
+    },
+    {
+      "id": "hoc-0009",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which defender and penalty-corner specialist captains India's men's field hockey team?",
+      "a": "Harmanpreet Singh",
+      "alt": [
+        "Harmanpreet"
+      ],
+      "hint": "He led India's team at the Paris Olympics.",
+      "note": "He also tried volleyball, football, cricket and athletics.",
+      "subjects": [
+        "wd:Q26132281"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Harmanpreet_Singh"
+    },
+    {
+      "id": "hoc-0010",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which national body governs India's women's field hockey team?",
+      "a": "Hockey India",
+      "alt": [],
+      "hint": "The franchise league in which Sandeep Singh played for Mumbai Magicians carries its name.",
+      "note": "Salima Tete was named captain of the team.",
+      "subjects": [
+        "wd:Q1661520",
+        "wd:Q7416087",
+        "wd:Q107419962"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/India_women's_national_field_hockey_team"
+    },
+    {
+      "id": "hoc-0011",
+      "tier": 2,
+      "format": "qa",
+      "q": "In which playing position did Mir Ranjan Negi represent India's men's hockey team?",
+      "a": "Goalkeeper",
+      "alt": [
+        "Goalie",
+        "Keeper"
+      ],
+      "hint": "After his playing days he coached this specialist role for India's women's team.",
+      "note": "He later came back to the game as a goalkeeping coach at an Asian Games.",
+      "subjects": [
+        "wd:Q6872138"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Mir_Ranjan_Negi"
+    },
+    {
+      "id": "hoc-0012",
+      "tier": 4,
+      "format": "qa",
+      "q": "K. D. Singh captained India's hockey team at the Helsinki Olympics. Against which country did he score in that final?",
+      "a": "Netherlands",
+      "alt": [
+        "The Netherlands",
+        "Holland"
+      ],
+      "hint": "He had also scored against them in a semi-final at the previous Olympics.",
+      "note": "He had been vice-captain at the previous Olympics and later coached India at the Munich Olympics.",
+      "subjects": [
+        "wd:Q1813284"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/K._D._Singh_(field_hockey)"
+    },
+    {
+      "id": "hoc-0013",
+      "tier": 5,
+      "format": "qa",
+      "q": "Indian hockey great K. D. Singh 'Babu' was born in which town in Uttar Pradesh?",
+      "a": "Barabanki",
+      "alt": [
+        "Bara Banki"
+      ],
+      "hint": "He went to school there before attending college in Lucknow.",
+      "note": "As a young player he turned out for the LYA Club of Lucknow.",
+      "subjects": [
+        "wd:Q1813284"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/K._D._Singh_(field_hockey)"
+    },
+    {
+      "id": "hoc-0014",
+      "tier": 2,
+      "format": "qa",
+      "q": "Indian women's hockey star Savita Punia was born in a village in which state?",
+      "a": "Haryana",
+      "alt": [],
+      "hint": "She trained at the Sports Authority of India centre in Hisar.",
+      "note": "She was born in Jodhkan village in Sirsa district.",
+      "subjects": [
+        "wd:Q20643167"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Savita_Punia"
     }
   ]
 }

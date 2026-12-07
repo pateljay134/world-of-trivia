@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cat": "world-geography",
-  "count": 8,
+  "count": 26,
   "questions": [
     {
       "id": "wgo-0001",
@@ -155,6 +155,318 @@
       "asOf": "2026-12",
       "recheckBy": "2027-12-06",
       "src": "https://www.bbc.co.uk/news/world-south-asia-12480707"
+    },
+    {
+      "id": "wgo-0009",
+      "tier": 1,
+      "format": "qa",
+      "q": "Which country is made up of England, Scotland, Wales and Northern Ireland?",
+      "a": "United Kingdom",
+      "alt": [
+        "UK",
+        "Britain",
+        "United Kingdom of Great Britain and Northern Ireland"
+      ],
+      "hint": "Its capital is London.",
+      "note": "Its full name is the United Kingdom of Great Britain and Northern Ireland.",
+      "subjects": [
+        "wd:Q145"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/United_Kingdom"
+    },
+    {
+      "id": "wgo-0010",
+      "tier": 1,
+      "format": "qa",
+      "q": "What is the capital of the United States?",
+      "a": "Washington, D.C.",
+      "alt": [
+        "Washington",
+        "Washington DC",
+        "DC"
+      ],
+      "hint": "It is a federal capital district rather than one of the states.",
+      "note": "The United States is a federal republic located mainly in North America.",
+      "subjects": [
+        "wd:Q30"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/United_States"
+    },
+    {
+      "id": "wgo-0011",
+      "tier": 2,
+      "format": "qa",
+      "q": "What is the capital city of Canada?",
+      "a": "Ottawa",
+      "alt": [],
+      "hint": "It is not Toronto, Montreal or Vancouver, the country's big cities.",
+      "note": "Canada is officially bilingual in English and French at the federal level.",
+      "subjects": [
+        "wd:Q16"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Canada"
+    },
+    {
+      "id": "wgo-0012",
+      "tier": 2,
+      "format": "qa",
+      "q": "Across the Straits of Johor, which country lies to the north of Singapore?",
+      "a": "Malaysia",
+      "alt": [],
+      "hint": "Singapore was part of this country's federation for a short time before it became independent.",
+      "note": "Singapore is an island city-state off the southern tip of the Malay Peninsula.",
+      "subjects": [
+        "wd:Q334"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.wikidata.org/wiki/Q334"
+    },
+    {
+      "id": "wgo-0013",
+      "tier": 2,
+      "format": "qa",
+      "q": "The name Singapore comes from the Sanskrit 'Simhapura'. What does that mean in English?",
+      "a": "Lion city",
+      "alt": [
+        "City of lions",
+        "Lion City"
+      ],
+      "hint": "Simha names a big cat, and pura can also mean fortress.",
+      "note": "'Singapore' is the English form of the Malay name Singapura.",
+      "subjects": [
+        "wd:Q334"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Singapore"
+    },
+    {
+      "id": "wgo-0014",
+      "tier": 5,
+      "format": "qa",
+      "q": "In its early history, Singapore was a maritime trading hub known by which name, possibly meaning 'Sea Town'?",
+      "a": "Temasek",
+      "alt": [
+        "Tumasik"
+      ],
+      "hint": "The Chinese traveller Wang Dayuan may have written it as Danmaxi.",
+      "note": "It is also spelt Tumasik and appears in the Nagarakretagama, a Javanese eulogy.",
+      "subjects": [
+        "wd:Q334"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Singapore"
+    },
+    {
+      "id": "wgo-0015",
+      "tier": 5,
+      "format": "qa",
+      "q": "Canada's name is accepted as coming from the Iroquoian word 'kanata'. What does it mean?",
+      "a": "Village",
+      "alt": [
+        "Settlement"
+      ],
+      "hint": "Local people used the word to direct the explorer Jacques Cartier to Stadacona.",
+      "note": "Cartier later used the word for the whole area around Stadacona, not just the one place.",
+      "subjects": [
+        "wd:Q16"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Canada"
+    },
+    {
+      "id": "wgo-0016",
+      "tier": 2,
+      "format": "qa",
+      "q": "What is the capital city of Australia?",
+      "a": "Canberra",
+      "alt": [],
+      "hint": "It is neither Sydney nor Melbourne.",
+      "note": "Australia's colonies federated in 1901 to form the Commonwealth of Australia.",
+      "subjects": [
+        "wd:Q408"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Australia"
+    },
+    {
+      "id": "wgo-0017",
+      "tier": 2,
+      "format": "qa",
+      "q": "What is the official language of Brazil?",
+      "a": "Portuguese",
+      "alt": [
+        "Brazilian Portuguese"
+      ],
+      "hint": "It is the language of the European country that claimed and settled Brazil.",
+      "note": "Prince Pedro of Braganza declared Brazilian independence in 1822.",
+      "subjects": [
+        "wd:Q155"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Brazil"
+    },
+    {
+      "id": "wgo-0018",
+      "tier": 3,
+      "format": "qa",
+      "q": "Japan's name in Japanese can be pronounced Nihon. What is the other pronunciation?",
+      "a": "Nippon",
+      "alt": [],
+      "hint": "This form is used on Japanese banknotes and postage stamps.",
+      "note": "Nihon is the form usually used in everyday speech.",
+      "subjects": [
+        "wd:Q17"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Japan"
+    },
+    {
+      "id": "wgo-0019",
+      "tier": 2,
+      "format": "qa",
+      "q": "What is the capital city of Brazil?",
+      "a": "Brasília",
+      "alt": [
+        "Brasilia"
+      ],
+      "hint": "The capital is in the country's Federal District.",
+      "note": "Rio de Janeiro once hosted the Portuguese royal court after it moved from Portugal.",
+      "subjects": [
+        "wd:Q155"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Brazil"
+    },
+    {
+      "id": "wgo-0020",
+      "tier": 5,
+      "format": "qa",
+      "q": "Before the characters for 'Nihon' were adopted, what native name did people in Japan use for their country?",
+      "a": "Yamato",
+      "alt": [],
+      "hint": "Around that time, China knew the country as Wa.",
+      "note": "The name 'Japan' itself comes from Chinese pronunciations and reached European languages through early trade.",
+      "subjects": [
+        "wd:Q17"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Japan"
+    },
+    {
+      "id": "wgo-0021",
+      "tier": 1,
+      "format": "qa",
+      "q": "Madrid is the capital of which European country?",
+      "a": "Spain",
+      "alt": [
+        "Kingdom of Spain",
+        "España"
+      ],
+      "hint": "Barcelona, Valencia and Seville are among its other major cities.",
+      "note": "Its name comes from Hispania, the name the Ancient Romans used for the Iberian Peninsula.",
+      "subjects": [
+        "wd:Q29"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Spain"
+    },
+    {
+      "id": "wgo-0022",
+      "tier": 1,
+      "format": "qa",
+      "q": "Jakarta is the capital of which country?",
+      "a": "Indonesia",
+      "alt": [
+        "Republic of Indonesia"
+      ],
+      "hint": "Its islands include Sumatra, Java and Sulawesi.",
+      "note": "The name is usually explained as 'Indian islands', from India plus the Greek word nesos.",
+      "subjects": [
+        "wd:Q252"
+      ],
+      "added": "2026-12-06",
+      "asOf": "2026-12",
+      "recheckBy": "2027-12-06",
+      "src": "https://en.wikipedia.org/wiki/Indonesia"
+    },
+    {
+      "id": "wgo-0023",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which Turkish city was once called Constantinople?",
+      "a": "Istanbul",
+      "alt": [
+        "İstanbul"
+      ],
+      "hint": "It is Turkey's economic centre.",
+      "note": "Constantinople was conquered by Mehmed II, and the Ottoman Empire later became a global power.",
+      "subjects": [
+        "wd:Q43"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Turkey"
+    },
+    {
+      "id": "wgo-0024",
+      "tier": 4,
+      "format": "qa",
+      "q": "What does Indonesia's national motto, Bhinneka Tunggal Ika, mean in English?",
+      "a": "Unity in diversity",
+      "alt": [
+        "Unity in Diversity"
+      ],
+      "hint": "It reflects the country's many ethnic groups, languages and regional cultures.",
+      "note": "Indonesian, a standardised variety of Malay, is the official and national language.",
+      "subjects": [
+        "wd:Q252"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Indonesia"
+    },
+    {
+      "id": "wgo-0025",
+      "tier": 5,
+      "format": "qa",
+      "q": "In which year did the Philippines become independent, after the United States retook it from Japan?",
+      "a": "1946",
+      "alt": [],
+      "hint": "It was the year after Indonesia proclaimed its independence.",
+      "note": "Independence came on 4 July 1946. Spain had earlier ceded the islands to the United States.",
+      "subjects": [
+        "wd:Q928",
+        "wd:Q252"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Philippines"
+    },
+    {
+      "id": "wgo-0026",
+      "tier": 5,
+      "format": "qa",
+      "q": "Turkey is mainly located in which region of West Asia?",
+      "a": "Anatolia",
+      "alt": [
+        "Anatolian Peninsula",
+        "Asia Minor"
+      ],
+      "hint": "Its ancient peoples included the Hittites.",
+      "note": "Turkey's smaller part in Southeast Europe is called East Thrace.",
+      "subjects": [
+        "wd:Q43"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Turkey"
     }
   ]
 }

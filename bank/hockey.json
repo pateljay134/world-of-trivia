@@ -1,6 +1,6 @@
 {
   "category": "hockey",
-  "next": 9,
+  "next": 15,
   "questions": [
     {
       "id": "hoc-0001",
@@ -855,6 +855,456 @@
       },
       "added": "2026-12-06",
       "batch": "2026-12-06-wave2"
+    },
+    {
+      "id": "hoc-0009",
+      "cat": "hockey",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which defender and penalty-corner specialist captains India's men's field hockey team?",
+      "a": "Harmanpreet Singh",
+      "alt": [
+        "Harmanpreet"
+      ],
+      "options": [],
+      "hint": "He led India's team at the Paris Olympics.",
+      "note": "He also tried volleyball, football, cricket and athletics.",
+      "subjects": [
+        "wd:Q26132281"
+      ],
+      "angle": "captain",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "The captaincy can change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Harmanpreet Singh is captain of India's national hockey team",
+          "url": "https://en.wikipedia.org/wiki/Harmanpreet_Singh",
+          "rev": 1388007621,
+          "quote": "Harmanpreet Singh (born 6 January 1996) is an Indian field hockey player and captain of the national hockey team."
+        },
+        {
+          "field": "q",
+          "claim": "He is a defender and penalty corner specialist",
+          "url": "https://en.wikipedia.org/wiki/Harmanpreet_Singh",
+          "rev": 1388007621,
+          "quote": "He plays as a defender, is a penalty corner specialist"
+        },
+        {
+          "field": "hint",
+          "claim": "He led the team at the Paris Olympics",
+          "url": "https://en.wikipedia.org/wiki/Harmanpreet_Singh",
+          "rev": 1388007621,
+          "quote": "He led the team to clinch the bronze medal at the 2024 Paris Olympics."
+        },
+        {
+          "field": "note",
+          "claim": "He tried volleyball, football, cricket and athletics",
+          "url": "https://en.wikipedia.org/wiki/Harmanpreet_Singh",
+          "rev": 1388007621,
+          "quote": "tried several of them including volleyball, football, cricket, and athletics"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "747ffc13e285a430"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "hoc-0010",
+      "cat": "hockey",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which national body governs India's women's field hockey team?",
+      "a": "Hockey India",
+      "alt": [],
+      "options": [],
+      "hint": "The franchise league in which Sandeep Singh played for Mumbai Magicians carries its name.",
+      "note": "Salima Tete was named captain of the team.",
+      "subjects": [
+        "wd:Q1661520",
+        "wd:Q7416087",
+        "wd:Q107419962"
+      ],
+      "angle": "governing body",
+      "time": {
+        "kind": "asOf",
+        "asOf": "2026-12",
+        "recheckBy": "2027-12-06",
+        "why": "Governance and captaincy can change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "The women's team is governed by Hockey India",
+          "url": "https://en.wikipedia.org/wiki/India_women's_national_field_hockey_team",
+          "rev": 1389240423,
+          "quote": "The Indian women's national field hockey team represents India in international field hockey, and is governed by Hockey India."
+        },
+        {
+          "field": "hint",
+          "claim": "Sandeep Singh played in the Hockey India League for the Mumbai franchise",
+          "url": "https://en.wikipedia.org/wiki/Sandeep_Singh",
+          "rev": 1387751159,
+          "quote": "at the inaugural Hockey India League as the Mumbai franchise bought him"
+        },
+        {
+          "field": "hint",
+          "claim": "The Mumbai team is Mumbai Magicians",
+          "url": "https://en.wikipedia.org/wiki/Sandeep_Singh",
+          "rev": 1387751159,
+          "quote": "The Mumbai team has been named Mumbai Magicians."
+        },
+        {
+          "field": "note",
+          "claim": "Salima Tete is an Indian field hockey player",
+          "url": "https://en.wikipedia.org/wiki/Salima_Tete",
+          "rev": 1388670097,
+          "quote": "Salima Tete (born 26 December 2001) is an Indian field hockey player."
+        },
+        {
+          "field": "note",
+          "claim": "She was named captain of the Indian team",
+          "url": "https://en.wikipedia.org/wiki/Salima_Tete",
+          "rev": 1388670097,
+          "quote": "she was named as the captain of the Indian hockey team"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "cf377916cb8dc17d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "hoc-0011",
+      "cat": "hockey",
+      "tier": 2,
+      "format": "qa",
+      "q": "In which playing position did Mir Ranjan Negi represent India's men's hockey team?",
+      "a": "Goalkeeper",
+      "alt": [
+        "Goalie",
+        "Keeper"
+      ],
+      "options": [],
+      "hint": "After his playing days he coached this specialist role for India's women's team.",
+      "note": "He later came back to the game as a goalkeeping coach at an Asian Games.",
+      "subjects": [
+        "wd:Q6872138"
+      ],
+      "angle": "playing position",
+      "time": {
+        "kind": "stable",
+        "why": "His playing career is over."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Negi played for the India men's national team",
+          "url": "https://en.wikipedia.org/wiki/Mir_Ranjan_Negi",
+          "rev": 1376793882,
+          "quote": "former goalkeeper of the India men's national field hockey team"
+        },
+        {
+          "field": "a",
+          "claim": "Negi was a goalkeeper",
+          "url": "https://en.wikipedia.org/wiki/Mir_Ranjan_Negi",
+          "rev": 1376793882,
+          "quote": "Mir Ranjan Negi is a field hockey player and former goalkeeper of the India men's national field hockey team."
+        },
+        {
+          "field": "hint",
+          "claim": "Negi became goalkeeping coach of the India women's team",
+          "url": "https://en.wikipedia.org/wiki/Mir_Ranjan_Negi",
+          "rev": 1376793882,
+          "quote": "Negi was hired to be the goalkeeping coach of the India women's national field hockey team"
+        },
+        {
+          "field": "note",
+          "claim": "Negi returned as a goalkeeping coach for an Asian Games",
+          "url": "https://en.wikipedia.org/wiki/Mir_Ranjan_Negi",
+          "rev": 1376793882,
+          "quote": "He returned as a goalkeeping coach for the 1998 Asian Games"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "67f5067570bb158c"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "hoc-0012",
+      "cat": "hockey",
+      "tier": 4,
+      "format": "qa",
+      "q": "K. D. Singh captained India's hockey team at the Helsinki Olympics. Against which country did he score in that final?",
+      "a": "Netherlands",
+      "alt": [
+        "The Netherlands",
+        "Holland"
+      ],
+      "options": [],
+      "hint": "He had also scored against them in a semi-final at the previous Olympics.",
+      "note": "He had been vice-captain at the previous Olympics and later coached India at the Munich Olympics.",
+      "subjects": [
+        "wd:Q1813284"
+      ],
+      "angle": "final opponent",
+      "time": {
+        "kind": "stable",
+        "why": "A past Olympic final."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "K. D. Singh was India's captain at the Helsinki Olympic Games",
+          "url": "https://en.wikipedia.org/wiki/K._D._Singh_(field_hockey)",
+          "rev": 1378593696,
+          "quote": "He was the captain of the Indian team, which won the gold medal at the 1952 Helsinki Olympic Games"
+        },
+        {
+          "field": "q",
+          "claim": "K. D. Singh (field hockey) on Wikidata: participant in: 1952 Summer Olympics",
+          "url": "https://www.wikidata.org/wiki/Q1813284",
+          "quote": "Q8407"
+        },
+        {
+          "field": "a",
+          "claim": "He scored in the final against Netherlands",
+          "url": "https://en.wikipedia.org/wiki/K._D._Singh_(field_hockey)",
+          "rev": 1378593696,
+          "quote": "one in the final against Netherlands"
+        },
+        {
+          "field": "hint",
+          "claim": "At the earlier Olympics he scored in the semi-final against Netherlands",
+          "url": "https://en.wikipedia.org/wiki/K._D._Singh_(field_hockey)",
+          "rev": 1378593696,
+          "quote": "including one in the semi-final against Netherlands"
+        },
+        {
+          "field": "hint",
+          "claim": "K. D. Singh (field hockey) on Wikidata: participant in: 1948 Summer Olympics",
+          "url": "https://www.wikidata.org/wiki/Q1813284",
+          "quote": "Q8403"
+        },
+        {
+          "field": "note",
+          "claim": "He was vice-captain at the 1948 Olympic Games",
+          "url": "https://en.wikipedia.org/wiki/K._D._Singh_(field_hockey)",
+          "rev": 1378593696,
+          "quote": "He played in the capacity of vice-captain in the 1948 Olympic Games."
+        },
+        {
+          "field": "note",
+          "claim": "He later coached India at the Munich Olympics",
+          "url": "https://en.wikipedia.org/wiki/K._D._Singh_(field_hockey)",
+          "rev": 1378593696,
+          "quote": "Singh later served as the coach for Indian hockey team for the 1972 Munich Olympics."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "b401bf7d17f668aa"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "hoc-0013",
+      "cat": "hockey",
+      "tier": 5,
+      "format": "qa",
+      "q": "Indian hockey great K. D. Singh 'Babu' was born in which town in Uttar Pradesh?",
+      "a": "Barabanki",
+      "alt": [
+        "Bara Banki"
+      ],
+      "options": [],
+      "hint": "He went to school there before attending college in Lucknow.",
+      "note": "As a young player he turned out for the LYA Club of Lucknow.",
+      "subjects": [
+        "wd:Q1813284"
+      ],
+      "angle": "birthplace",
+      "time": {
+        "kind": "stable",
+        "why": "A birthplace cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "K. D. Singh was known as Babu and was an Indian field hockey player",
+          "url": "https://en.wikipedia.org/wiki/K._D._Singh_(field_hockey)",
+          "rev": 1378593696,
+          "quote": "popularly known as \"Babu\", was an Indian field hockey player"
+        },
+        {
+          "field": "a",
+          "claim": "He was born in Barabanki, Uttar Pradesh",
+          "url": "https://en.wikipedia.org/wiki/K._D._Singh_(field_hockey)",
+          "rev": 1378593696,
+          "quote": "He was born in Barabanki, Uttar Pradesh."
+        },
+        {
+          "field": "hint",
+          "claim": "He studied at a school in Barabanki and a college in Lucknow",
+          "url": "https://en.wikipedia.org/wiki/K._D._Singh_(field_hockey)",
+          "rev": 1378593696,
+          "quote": "Singh received his early education at the Government High School, Barabanki and Kanyakubj Inter College, Lucknow."
+        },
+        {
+          "field": "note",
+          "claim": "He played for the LYA Club, Lucknow",
+          "url": "https://en.wikipedia.org/wiki/K._D._Singh_(field_hockey)",
+          "rev": 1378593696,
+          "quote": "he played for the LYA Club, Lucknow at the Traders Cup Tournament in Delhi"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "2536141de6815e70"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "hoc-0014",
+      "cat": "hockey",
+      "tier": 2,
+      "format": "qa",
+      "q": "Indian women's hockey star Savita Punia was born in a village in which state?",
+      "a": "Haryana",
+      "alt": [],
+      "options": [],
+      "hint": "She trained at the Sports Authority of India centre in Hisar.",
+      "note": "She was born in Jodhkan village in Sirsa district.",
+      "subjects": [
+        "wd:Q20643167"
+      ],
+      "angle": "birth state",
+      "time": {
+        "kind": "stable",
+        "why": "A birthplace cannot change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Savita Punia is an Indian women's field hockey player",
+          "url": "https://en.wikipedia.org/wiki/Savita_Punia",
+          "rev": 1388157558,
+          "quote": "is an Indian field hockey player and a member of the India women's national team"
+        },
+        {
+          "field": "a",
+          "claim": "She was born in Jodhkan village, Sirsa district, Haryana",
+          "url": "https://en.wikipedia.org/wiki/Savita_Punia",
+          "rev": 1388157558,
+          "quote": "Savita Punia was born in Jodhkan village of Sirsa district in Haryana."
+        },
+        {
+          "field": "hint",
+          "claim": "She joined the SAI centre at Hisar",
+          "url": "https://en.wikipedia.org/wiki/Savita_Punia",
+          "rev": 1388157558,
+          "quote": "joined the Sports Authority of India center at Hisar"
+        },
+        {
+          "field": "note",
+          "claim": "Her birthplace is Jodhkan village in Sirsa district",
+          "url": "https://en.wikipedia.org/wiki/Savita_Punia",
+          "rev": 1388157558,
+          "quote": "Savita Punia was born in Jodhkan village of Sirsa district in Haryana."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "cd8affaa2d77748b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
     }
   ]
 }

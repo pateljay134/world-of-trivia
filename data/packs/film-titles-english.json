@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cat": "film-titles-english",
-  "count": 8,
+  "count": 20,
   "questions": [
     {
       "id": "fte-0001",
@@ -147,6 +147,205 @@
       ],
       "added": "2026-12-06",
       "src": "https://en.wikipedia.org/wiki/Tu_Yaa_Main"
+    },
+    {
+      "id": "fte-0009",
+      "tier": 1,
+      "format": "translate",
+      "q": "Translated word for word, which 2001 Hindi film is called 'Sometimes Happiness, Sometimes Sadness'?",
+      "a": "Kabhi Khushi Kabhie Gham...",
+      "alt": [
+        "Kabhi Khushi Kabhie Gham",
+        "Kabhi Khushi Kabhi Gham",
+        "K3G"
+      ],
+      "hint": "Karan Johar directed it, with Shah Rukh Khan and Kajol.",
+      "note": "It is often shortened to K3G, and Amitabh Bachchan and Jaya Bachchan also star.",
+      "subjects": [
+        "wd:Q466443"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kabhi_Khushi_Kabhie_Gham"
+    },
+    {
+      "id": "fte-0010",
+      "tier": 1,
+      "format": "translate",
+      "q": "Translated word for word, which 2015 Hindi film is called 'Brother Bajrangi'?",
+      "a": "Bajrangi Bhaijaan",
+      "alt": [],
+      "hint": "Salman Khan and Kareena Kapoor Khan star in it.",
+      "note": "Kabir Khan directed it, and Nawazuddin Siddiqui and Harshaali Malhotra also star.",
+      "subjects": [
+        "wd:Q18603021"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Bajrangi_Bhaijaan"
+    },
+    {
+      "id": "fte-0011",
+      "tier": 2,
+      "format": "translate",
+      "q": "Translated word for word, which 2022 Hindi film is called 'Visual 2'?",
+      "a": "Drishyam 2",
+      "alt": [
+        "Drishyam 2 (2022 film)"
+      ],
+      "hint": "Ajay Devgn, Tabu and Akshaye Khanna star in this crime thriller sequel.",
+      "note": "Abhishek Pathak directed it, and it remakes the Malayalam film of the same name.",
+      "subjects": [
+        "wd:Q112665700"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Drishyam_2_(2022_film)"
+    },
+    {
+      "id": "fte-0012",
+      "tier": 3,
+      "format": "translate",
+      "q": "Translated word for word, which 2019 Hindi film is called 'Frivolous'?",
+      "a": "Chhichhore",
+      "alt": [
+        "Chhichore"
+      ],
+      "hint": "Sushant Singh Rajput and Shraddha Kapoor star in this college-hostel comedy-drama.",
+      "note": "Nitesh Tiwari directed it, drawing on his own student days at IIT Bombay.",
+      "subjects": [
+        "wd:Q59725641"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Chhichhore"
+    },
+    {
+      "id": "fte-0013",
+      "tier": 4,
+      "format": "translate",
+      "q": "Translated word for word, which 2011 Hindi family comedy is called 'Children's Party'?",
+      "a": "Chillar Party",
+      "alt": [],
+      "hint": "A gang of young friends fights to save their beloved street dog.",
+      "note": "Nitesh Tiwari and Vikas Bahl directed it, Salman Khan co-produced it, and Ranbir Kapoor appears in a dance song.",
+      "subjects": [
+        "wd:Q3878243"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Chillar_Party"
+    },
+    {
+      "id": "fte-0014",
+      "tier": 1,
+      "format": "translate",
+      "q": "Translated word for word, a 2014 Hindi film title means 'Lord of Ghosts Returns'. Name the film.",
+      "a": "Bhoothnath Returns",
+      "alt": [
+        "Bhootnath Returns"
+      ],
+      "hint": "Amitabh Bachchan plays the title role.",
+      "note": "Nitesh Tiwari directed this sequel to the film Bhoothnath.",
+      "subjects": [
+        "wd:Q16291648"
+      ],
+      "added": "2026-12-06",
+      "src": "https://www.wikidata.org/wiki/Q16291648"
+    },
+    {
+      "id": "fte-0015",
+      "tier": 3,
+      "format": "translate",
+      "q": "Which 2007 Hindi film's title translates into English as 'Vagrancy'?",
+      "a": "Awarapan",
+      "alt": [
+        "Aawarapan"
+      ],
+      "hint": "Emraan Hashmi plays a gangster in this Mohit Suri film.",
+      "note": "It is an uncredited remake of the South Korean film A Bittersweet Life.",
+      "subjects": [
+        "wd:Q4829827"
+      ],
+      "added": "2026-12-06"
+    },
+    {
+      "id": "fte-0016",
+      "tier": 4,
+      "format": "translate",
+      "q": "Which 1989 Hindi film starring Jackie Shroff and Anil Kapoor has a title that means 'Bird'?",
+      "a": "Parinda",
+      "alt": [],
+      "hint": "Vidhu Vinod Chopra directed it, with Nana Patekar as the gangster Anna.",
+      "note": "Chopra later remade it as an American film called Broken Horses.",
+      "subjects": [
+        "wd:Q1241447"
+      ],
+      "added": "2026-12-06"
+    },
+    {
+      "id": "fte-0017",
+      "tier": 5,
+      "format": "translate",
+      "q": "Which 1991 Hindi film, written and directed by Nana Patekar, has a title meaning 'Attack'?",
+      "a": "Prahaar: The Final Attack",
+      "alt": [
+        "Prahaar"
+      ],
+      "hint": "Its story centres on Chavan, a tough Army officer who trains commandos.",
+      "note": "Laxmikant–Pyarelal composed the film's music.",
+      "subjects": [
+        "wd:Q7237709"
+      ],
+      "added": "2026-12-06"
+    },
+    {
+      "id": "fte-0018",
+      "tier": 1,
+      "format": "translate",
+      "q": "Translated word for word from Hindi, which 1998 film's title means 'Something Happens'?",
+      "a": "Kuch Kuch Hota Hai",
+      "alt": [
+        "KKHH",
+        "Kuchh Kuchh Hota Hai"
+      ],
+      "hint": "It stars Shah Rukh Khan, Kajol and Rani Mukerji.",
+      "note": "Karan Johar wrote and directed this 1998 romantic comedy-drama, and Jatin–Lalit composed the soundtrack.",
+      "subjects": [
+        "wd:Q623336"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kuch_Kuch_Hota_Hai"
+    },
+    {
+      "id": "fte-0019",
+      "tier": 2,
+      "format": "translate",
+      "q": "Translated word for word from Hindi, which 1999 family drama's title means 'We Are Together'?",
+      "a": "Hum Saath-Saath Hain",
+      "alt": [
+        "Hum Saath Saath Hain",
+        "HSSH"
+      ],
+      "hint": "A joint-family drama starring Salman Khan, Saif Ali Khan, Tabu and Karisma Kapoor.",
+      "note": "Sooraj Barjatya wrote and directed it for Rajshri Productions, and Raamlaxman composed the music.",
+      "subjects": [
+        "wd:Q1636437"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Hum_Saath-Saath_Hain"
+    },
+    {
+      "id": "fte-0020",
+      "tier": 3,
+      "format": "translate",
+      "q": "Translated word for word from Hindi, which 1994 action film's title means 'Brave Revolutionary'?",
+      "a": "Krantiveer",
+      "alt": [
+        "Kranti Veer"
+      ],
+      "hint": "Nana Patekar leads, alongside Dimple Kapadia.",
+      "note": "Mehul Kumar directed and produced the film, and Anand–Milind composed the music.",
+      "subjects": [
+        "wd:Q6436130"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Krantiveer"
     }
   ]
 }

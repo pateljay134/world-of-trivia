@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cat": "festivals-india",
-  "count": 15,
+  "count": 32,
   "questions": [
     {
       "id": "fes-0001",
@@ -325,6 +325,329 @@
       ],
       "added": "2026-12-06",
       "src": "https://en.wikipedia.org/wiki/Khairatabad_Ganesh"
+    },
+    {
+      "id": "fes-0016",
+      "tier": 1,
+      "format": "qa",
+      "q": "On Dussehra, towering effigies of which demon king are burnt with fireworks?",
+      "a": "Ravana",
+      "alt": [
+        "Ravan",
+        "Raavan",
+        "Raavana"
+      ],
+      "hint": "In the Ramayana, he carried Sita away to his kingdom of Lanka.",
+      "note": "The burning depicts Rama's victory over Ravana and concludes the Ramlila enactments.",
+      "subjects": [
+        "wd:Q10274"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Vijayadashami"
+    },
+    {
+      "id": "fes-0017",
+      "tier": 1,
+      "format": "qa",
+      "q": "On which festival do married Hindu women in north India fast from sunrise to moonrise for their husbands' long life?",
+      "a": "Karva Chauth",
+      "alt": [
+        "Karwa Chauth",
+        "Karaka Chaturthi",
+        "Karva Chouth"
+      ],
+      "hint": "Its name joins a word for an earthen pot with the word for 'fourth'.",
+      "note": "It is also celebrated in Nepal, and Andhra Pradesh marks it a day earlier as Atla Tadde.",
+      "subjects": [
+        "wd:Q2667872"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Karva_Chauth"
+    },
+    {
+      "id": "fes-0018",
+      "tier": 2,
+      "format": "qa",
+      "q": "Chhath Puja, celebrated widely in Bihar, is dedicated to which Hindu god?",
+      "a": "Surya",
+      "alt": [
+        "Sun God",
+        "Surya Dev",
+        "Suryadev",
+        "the Sun",
+        "Surya Devta"
+      ],
+      "hint": "His sister, Chhathi Maiya, is worshipped during the festival too.",
+      "note": "Chhath is also observed in Nepal, and diaspora communities celebrate it in cities such as Delhi, Mumbai and Kolkata.",
+      "subjects": [
+        "wd:Q2671645"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Chhath"
+    },
+    {
+      "id": "fes-0019",
+      "tier": 2,
+      "format": "qa",
+      "q": "Durga Puja commemorates the goddess Durga's victory over which demon?",
+      "a": "Mahishasura",
+      "alt": [
+        "Mahishasur",
+        "Mahisasura"
+      ],
+      "hint": "In Shakta tradition, he had terrorised the devas and seized their abode, Svarga.",
+      "note": "In eastern and southern India, Vijayadashami marks the end of Durga Puja, when the images are immersed in water.",
+      "subjects": [
+        "wd:Q1145922",
+        "wd:Q10379695",
+        "wd:Q10274"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Durga_Puja"
+    },
+    {
+      "id": "fes-0020",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which crispy, deep-fried sweet made of wheat flour, jaggery and ghee is a key offering at Chhath Puja?",
+      "a": "Thekua",
+      "alt": [
+        "Thekuwa",
+        "Thokwa"
+      ],
+      "hint": "Families make it at home alongside kasar and rice laddus, then offer it in small bamboo baskets.",
+      "note": "Chhath dishes are sattvic and cooked without onion or garlic.",
+      "subjects": [
+        "wd:Q2671645"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Chhath"
+    },
+    {
+      "id": "fes-0021",
+      "tier": 3,
+      "format": "qa",
+      "q": "In the festival name Karva Chauth, what kind of object is a 'karva'?",
+      "a": "An earthen pot",
+      "alt": [
+        "Pot",
+        "Earthen pot",
+        "Clay pot",
+        "Water pot",
+        "Pitcher"
+      ],
+      "hint": "Women traditionally painted them with designs and filled them with bangles, ribbons and sweets to exchange.",
+      "note": "In Sanskrit scriptures the festival is called Karaka Chaturthi, karaka meaning an earthen water pitcher.",
+      "subjects": [
+        "wd:Q2667872"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Karva_Chauth"
+    },
+    {
+      "id": "fes-0022",
+      "tier": 4,
+      "format": "qa",
+      "q": "In Bengal, what is the spring-time Durga Puja called?",
+      "a": "Basanti Puja",
+      "alt": [
+        "Basanti Pujo",
+        "Basanti Durga Puja",
+        "Vasanti Puja"
+      ],
+      "hint": "Other traditions observe the same spring festival as Chaitra Navaratri.",
+      "note": "Some versions of the Puranas place Durga Puja in spring, while the Devi-Bhagavata Purana calls it an autumn festival.",
+      "subjects": [
+        "wd:Q1145922"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Durga_Puja"
+    },
+    {
+      "id": "fes-0023",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which key Hindu text associated with Durga Puja is recited during the festival?",
+      "a": "Devi Mahatmya",
+      "alt": [
+        "Devi Mahatmyam",
+        "Durga Saptashati",
+        "Saptashati",
+        "Chandi Path",
+        "Chandi"
+      ],
+      "hint": "It portrays the evil symbolised by Mahishasura as shape-shifting and deceptive.",
+      "note": "Scholars say Durga was likely already a well-established deity when this text was composed.",
+      "subjects": [
+        "wd:Q1145922"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Durga_Puja"
+    },
+    {
+      "id": "fes-0024",
+      "tier": 1,
+      "format": "qa",
+      "q": "Guru Nanak Jayanti celebrates the birth of Guru Nanak, the founder of which religion?",
+      "a": "Sikhism",
+      "alt": [
+        "Sikhi",
+        "Sikh religion",
+        "Sikh faith"
+      ],
+      "hint": "Its holy book is the Guru Granth Sahib.",
+      "note": "The festival is also called Guru Nanak Gurpurab or Prakash Utsav, and it is a gazetted holiday in India.",
+      "subjects": [
+        "wd:Q12174361"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Guru_Nanak_Gurpurab"
+    },
+    {
+      "id": "fes-0025",
+      "tier": 2,
+      "format": "qa",
+      "q": "Bathukamma, a flower festival in which women worship Goddess Gauramma, represents the cultural spirit of which Indian state?",
+      "a": "Telangana",
+      "alt": [],
+      "hint": "Bonalu is another festival of this region that became a marker of its cultural identity.",
+      "note": "A bathukamma is a stack of seasonal flowers arranged in the shape of a temple gopuram.",
+      "subjects": [
+        "wd:Q931282"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Bathukamma"
+    },
+    {
+      "id": "fes-0026",
+      "tier": 4,
+      "format": "qa",
+      "q": "Bandi Chhor Divas marks which Sikh Guru's release from Gwalior Fort, where the Mughal Emperor Jahangir had held him?",
+      "a": "Guru Hargobind",
+      "alt": [
+        "Hargobind",
+        "Guru Hargobind Sahib"
+      ],
+      "hint": "He was the son of Guru Arjan Dev.",
+      "note": "Sikhs believe he also freed Rajput rajas held with him, who held on to his robe as he left.",
+      "subjects": [
+        "wd:Q4854576"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Bandi_Chhor_Divas"
+    },
+    {
+      "id": "fes-0027",
+      "tier": 3,
+      "format": "qa",
+      "q": "In the Shiva Purana story behind Karthika Deepam, Vishnu took the form of which animal to find the bottom of Shiva's column of light?",
+      "a": "Boar",
+      "alt": [
+        "A boar",
+        "Wild boar",
+        "Varaha"
+      ],
+      "hint": "Brahma became a swan to search for the top.",
+      "note": "Vishnu came back honest about failing, while Brahma had a ketaki flower lie for him.",
+      "subjects": [
+        "wd:Q6373539"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Karthika_Deepam"
+    },
+    {
+      "id": "fes-0028",
+      "tier": 1,
+      "format": "qa",
+      "q": "Ayudha Puja, when people worship the weapons, tools and books of their trade, is popularly part of which Hindu festival?",
+      "a": "Navaratri",
+      "alt": [
+        "Navratri",
+        "Navarathri",
+        "Dasara",
+        "Dussehra"
+      ],
+      "hint": "South Indian homes set up golu doll displays during this festival.",
+      "note": "In Hindu tradition it commemorates goddess Durga's victory over Mahishasura, or Rama's conquest of Lanka.",
+      "subjects": [
+        "wd:Q4831786",
+        "wd:Q4167950"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Ayudha_Puja"
+    },
+    {
+      "id": "fes-0029",
+      "tier": 1,
+      "format": "qa",
+      "q": "On Sharad Purnima in northern and central India, which sweet dish of rice and milk is left under the moonlight overnight?",
+      "a": "Kheer",
+      "alt": [
+        "Khir"
+      ],
+      "hint": "In Maharashtra, people keep masala milk out under the moon in the same way.",
+      "note": "It is eaten as prasad the next day. Temple deities are often dressed in white that day for the moon's brightness.",
+      "subjects": [
+        "wd:Q3325016"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Sharada_Purnima"
+    },
+    {
+      "id": "fes-0030",
+      "tier": 3,
+      "format": "qa",
+      "q": "What is the South Indian Navaratri tradition of displaying dolls and figurines on tiered steps called?",
+      "a": "Golu",
+      "alt": [
+        "Kolu",
+        "Bommai Golu",
+        "Bommala Koluvu",
+        "Gombe Habba"
+      ],
+      "hint": "Families and neighbours visit each other's homes to view it, sharing gifts and festive food.",
+      "note": "The dolls are usually made by rural artisans from clay and wood, then brightly painted.",
+      "subjects": [
+        "wd:Q4167950"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Golu_(festival)"
+    },
+    {
+      "id": "fes-0031",
+      "tier": 3,
+      "format": "qa",
+      "q": "Sharad Purnima is also celebrated as the birth anniversary of which epic poet?",
+      "a": "Valmiki",
+      "alt": [
+        "Maharishi Valmiki"
+      ],
+      "hint": "He composed the Ramayana.",
+      "note": "The day is also known as Valmiki Jayanti.",
+      "subjects": [
+        "wd:Q3325016"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Sharada_Purnima"
+    },
+    {
+      "id": "fes-0032",
+      "tier": 4,
+      "format": "qa",
+      "q": "In Odisha, what is Sharad Purnima called, when unmarried women fast and worship the moon hoping for a suitable groom?",
+      "a": "Kumara Purnima",
+      "alt": [
+        "Kumar Purnima",
+        "Kumara Punein",
+        "Kumar Punei"
+      ],
+      "hint": "Its first word is the term for the groom the women hope for.",
+      "note": "They break their fast with a dish of fried paddy, fruit, curd and jaggery offered to the moon god.",
+      "subjects": [
+        "wd:Q3325016"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Sharada_Purnima"
     }
   ]
 }

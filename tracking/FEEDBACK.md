@@ -181,7 +181,7 @@ Feedback on what has been built, numbered, with the date, the words, what change
 - Change: "Finish the game" stays disabled, with a line saying why, until every team in the final is marked Right or
   Wrong (teams with no points sit out and need no mark). The game engine refuses a finish with a mark missing; games
   saved before the change still open as they ended.
-- Status: in progress
+- Status: fixed
 
 ## 19. What is the Note button?
 - Given: 2026-12-06, on the local preview, with a screenshot (first asked earlier that day: "what does this note
@@ -191,4 +191,4 @@ Feedback on what has been built, numbered, with the date, the words, what change
   you give me answer or remove it?"
 - Change: it was a box on the local preview only (never on the live page) that saved typed notes to
   `tracking/inbox.md` for the next session. Players never saw it, and feedback comes in the chat, so it is removed.
-- Status: in progress
+- Status: fixed

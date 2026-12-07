@@ -1,6 +1,6 @@
 {
   "category": "festivals-india",
-  "next": 16,
+  "next": 33,
   "questions": [
     {
       "id": "fes-0001",
@@ -1459,6 +1459,1377 @@
       },
       "added": "2026-12-06",
       "batch": "2026-12-06-wave5"
+    },
+    {
+      "id": "fes-0016",
+      "cat": "festivals-india",
+      "tier": 1,
+      "format": "qa",
+      "q": "On Dussehra, towering effigies of which demon king are burnt with fireworks?",
+      "a": "Ravana",
+      "alt": [
+        "Ravan",
+        "Raavan",
+        "Raavana"
+      ],
+      "options": [],
+      "hint": "In the Ramayana, he carried Sita away to his kingdom of Lanka.",
+      "note": "The burning depicts Rama's victory over Ravana and concludes the Ramlila enactments.",
+      "subjects": [
+        "wd:Q10274"
+      ],
+      "angle": "custom",
+      "time": {
+        "kind": "stable",
+        "why": "A long-standing festival custom and epic story."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Dussehra is another name for Vijayadashami",
+          "url": "https://en.wikipedia.org/wiki/Vijayadashami",
+          "rev": 1388086353,
+          "quote": "more commonly known as Dasara, or Dassahra, or Dussehra"
+        },
+        {
+          "field": "a",
+          "claim": "Towering effigies of Ravana are burnt with fireworks",
+          "url": "https://en.wikipedia.org/wiki/Vijayadashami",
+          "rev": 1388086353,
+          "quote": "towering effigies of Ravana, symbolising evil, are burnt with fireworks"
+        },
+        {
+          "field": "hint",
+          "claim": "The festival is founded in the Ramayana",
+          "url": "https://en.wikipedia.org/wiki/Vijayadashami",
+          "rev": 1388086353,
+          "quote": "The celebration of this festival is founded in the epic Ramayana."
+        },
+        {
+          "field": "hint",
+          "claim": "Ravana took Sita to his kingdom in Lanka",
+          "url": "https://en.wikipedia.org/wiki/Vijayadashami",
+          "rev": 1388086353,
+          "quote": "Ravana kidnaps Sita and takes her to his kingdom in Lanka"
+        },
+        {
+          "field": "note",
+          "claim": "The effigy burning depicts Rama's victory over Ravana",
+          "url": "https://en.wikipedia.org/wiki/Vijayadashami",
+          "rev": 1388086353,
+          "quote": "depicting the victory of Lord Rama over Ravana or the victory of good over evil"
+        },
+        {
+          "field": "note",
+          "claim": "It concludes the Ramlila enactment",
+          "url": "https://en.wikipedia.org/wiki/Vijayadashami",
+          "rev": 1388086353,
+          "quote": "concluding the enactment of Ramlila based on the Ramayana epic"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "7a848070de57985b"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fes-0017",
+      "cat": "festivals-india",
+      "tier": 1,
+      "format": "qa",
+      "q": "On which festival do married Hindu women in north India fast from sunrise to moonrise for their husbands' long life?",
+      "a": "Karva Chauth",
+      "alt": [
+        "Karwa Chauth",
+        "Karaka Chaturthi",
+        "Karva Chouth"
+      ],
+      "options": [],
+      "hint": "Its name joins a word for an earthen pot with the word for 'fourth'.",
+      "note": "It is also celebrated in Nepal, and Andhra Pradesh marks it a day earlier as Atla Tadde.",
+      "subjects": [
+        "wd:Q2667872"
+      ],
+      "angle": "festival from custom",
+      "time": {
+        "kind": "stable",
+        "why": "A long-standing festival custom."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "On Karva Chauth women fast from sunrise to moonrise for their husbands",
+          "url": "https://en.wikipedia.org/wiki/Karva_Chauth",
+          "rev": 1389662941,
+          "quote": "On Karva Chauth women observe a fast from sunrise to moonrise for the safety and longevity of their husbands."
+        },
+        {
+          "field": "q",
+          "claim": "Karva Chauth is mostly celebrated in Northern India",
+          "url": "https://en.wikipedia.org/wiki/Karva_Chauth",
+          "rev": 1389662941,
+          "quote": "Karva Chauth is mostly celebrated in Northern India."
+        },
+        {
+          "field": "q",
+          "claim": "The fast is kept by married women for their husbands",
+          "url": "https://en.wikipedia.org/wiki/Karva_Chauth",
+          "rev": 1389662941,
+          "quote": "The observance of fasting by married women for the well-being of their husbands"
+        },
+        {
+          "field": "hint",
+          "claim": "Karva means pot and chauth means fourth",
+          "url": "https://en.wikipedia.org/wiki/Karva_Chauth",
+          "rev": 1389662941,
+          "quote": "Karva is another word for 'pot' (a small earthen pot of water) and chauth means 'fourth' in Sanskrit"
+        },
+        {
+          "field": "note",
+          "claim": "It is celebrated in Nepal too",
+          "url": "https://en.wikipedia.org/wiki/Karva_Chauth",
+          "rev": 1389662941,
+          "quote": "celebrated by Hindu women of Northern India, Western India and Nepal"
+        },
+        {
+          "field": "note",
+          "claim": "In Andhra Pradesh it is Atla Tadde, a day earlier",
+          "url": "https://en.wikipedia.org/wiki/Karva_Chauth",
+          "rev": 1389662941,
+          "quote": "It is celebrated as Atla Tadde in Andhra Pradesh, but it is one day before."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "635d5c804e060db8"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fes-0018",
+      "cat": "festivals-india",
+      "tier": 2,
+      "format": "qa",
+      "q": "Chhath Puja, celebrated widely in Bihar, is dedicated to which Hindu god?",
+      "a": "Surya",
+      "alt": [
+        "Sun God",
+        "Surya Dev",
+        "Suryadev",
+        "the Sun",
+        "Surya Devta"
+      ],
+      "options": [],
+      "hint": "His sister, Chhathi Maiya, is worshipped during the festival too.",
+      "note": "Chhath is also observed in Nepal, and diaspora communities celebrate it in cities such as Delhi, Mumbai and Kolkata.",
+      "subjects": [
+        "wd:Q2671645"
+      ],
+      "angle": "deity",
+      "time": {
+        "kind": "stable",
+        "why": "A long-standing religious observance."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Chhath Puja is dedicated to Surya, the Sun God",
+          "url": "https://en.wikipedia.org/wiki/Chhath",
+          "rev": 1389539058,
+          "quote": "Chhath Puja is dedicated to Surya, the Sun God"
+        },
+        {
+          "field": "q",
+          "claim": "Chhath is celebrated mainly in Bihar",
+          "url": "https://en.wikipedia.org/wiki/Chhath",
+          "rev": 1389539058,
+          "quote": "It is primarily celebrated in the Indian state of Bihar"
+        },
+        {
+          "field": "hint",
+          "claim": "Chhathi Maiya is Surya's sister",
+          "url": "https://en.wikipedia.org/wiki/Chhath",
+          "rev": 1389539058,
+          "quote": "Surya's sister"
+        },
+        {
+          "field": "hint",
+          "claim": "Chhathi Maiya is also worshipped",
+          "url": "https://en.wikipedia.org/wiki/Chhath",
+          "rev": 1389539058,
+          "quote": "Chhathi Maiya (or Chhathi Mata) is also worshipped on this day."
+        },
+        {
+          "field": "note",
+          "claim": "Chhath is observed in regions of Nepal",
+          "url": "https://en.wikipedia.org/wiki/Chhath",
+          "rev": 1389539058,
+          "quote": "Terai-Madhesh and Mithila regions of Nepal"
+        },
+        {
+          "field": "note",
+          "claim": "Diaspora celebrates in Delhi, Mumbai and Kolkata",
+          "url": "https://en.wikipedia.org/wiki/Chhath",
+          "rev": 1389539058,
+          "quote": "In major urban centres like Delhi, Mumbai, Kolkata, Janakpur, and Kathmandu, the diaspora celebrates Chhath"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "57c1cfa59dbef8d8"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fes-0019",
+      "cat": "festivals-india",
+      "tier": 2,
+      "format": "qa",
+      "q": "Durga Puja commemorates the goddess Durga's victory over which demon?",
+      "a": "Mahishasura",
+      "alt": [
+        "Mahishasur",
+        "Mahisasura"
+      ],
+      "options": [],
+      "hint": "In Shakta tradition, he had terrorised the devas and seized their abode, Svarga.",
+      "note": "In eastern and southern India, Vijayadashami marks the end of Durga Puja, when the images are immersed in water.",
+      "subjects": [
+        "wd:Q1145922",
+        "wd:Q10379695",
+        "wd:Q10274"
+      ],
+      "angle": "story",
+      "time": {
+        "kind": "stable",
+        "why": "A traditional religious story."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Durga Puja commemorates Durga's victory over Mahishasura",
+          "url": "https://en.wikipedia.org/wiki/Durga_Puja",
+          "rev": 1388922723,
+          "quote": "honouring the goddess Durga and commemorating her victory over Mahishasura"
+        },
+        {
+          "field": "hint",
+          "claim": "For followers of Shaktism, Durga defeated Mahishasura",
+          "url": "https://en.wikipedia.org/wiki/Dashain",
+          "rev": 1387084361,
+          "quote": "For followers of Shaktism, Dashain represents the victory of Durga over Mahishasura"
+        },
+        {
+          "field": "hint",
+          "claim": "Mahishasura terrorised the devas and usurped Svarga",
+          "url": "https://en.wikipedia.org/wiki/Dashain",
+          "rev": 1387084361,
+          "quote": "Mahishasura (who had terrorised the devas and usurped their abode, Svarga)"
+        },
+        {
+          "field": "note",
+          "claim": "Vijayadashami marks the end of Durga Puja in southern and eastern states",
+          "url": "https://en.wikipedia.org/wiki/Vijayadashami",
+          "rev": 1388086353,
+          "quote": "In the southern, eastern, northeastern, and some northern states of India, Vijayadashami marks the end of Durga Puja"
+        },
+        {
+          "field": "note",
+          "claim": "The images are immersed in water",
+          "url": "https://en.wikipedia.org/wiki/Vijayadashami",
+          "rev": 1388086353,
+          "quote": "after which the images are immersed in the water for dissolution and farewell"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "6ca6ea0fdfc3d8da"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fes-0020",
+      "cat": "festivals-india",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which crispy, deep-fried sweet made of wheat flour, jaggery and ghee is a key offering at Chhath Puja?",
+      "a": "Thekua",
+      "alt": [
+        "Thekuwa",
+        "Thokwa"
+      ],
+      "options": [],
+      "hint": "Families make it at home alongside kasar and rice laddus, then offer it in small bamboo baskets.",
+      "note": "Chhath dishes are sattvic and cooked without onion or garlic.",
+      "subjects": [
+        "wd:Q2671645"
+      ],
+      "angle": "food",
+      "time": {
+        "kind": "stable",
+        "why": "A traditional festival food."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Thekua is a crispy sweet snack of wheat flour, jaggery and ghee, deep-fried",
+          "url": "https://en.wikipedia.org/wiki/Chhath",
+          "rev": 1389539058,
+          "quote": "Thekua – A crispy, sweet snack made from wheat flour, jaggery, and ghee, then deep-fried."
+        },
+        {
+          "field": "q",
+          "claim": "Thekua is an offering at Chhath Puja",
+          "url": "https://en.wikipedia.org/wiki/Chhath",
+          "rev": 1389539058,
+          "quote": "Thekua is the most iconic offering of Chhath Puja."
+        },
+        {
+          "field": "hint",
+          "claim": "Prasada made at home includes thekua, rice laddus and kasar",
+          "url": "https://en.wikipedia.org/wiki/Chhath",
+          "rev": 1389539058,
+          "quote": "preparing the prasada (food offerings) at home, which often consist of thekua (cookies), rice laddu sweets, khajuria, tikri, kasar"
+        },
+        {
+          "field": "hint",
+          "claim": "Offerings are placed in small bamboo baskets",
+          "url": "https://en.wikipedia.org/wiki/Chhath",
+          "rev": 1389539058,
+          "quote": "offered in small bamboo baskets"
+        },
+        {
+          "field": "note",
+          "claim": "Chhath dishes are sattvic and cooked without onion or garlic",
+          "url": "https://en.wikipedia.org/wiki/Chhath",
+          "rev": 1389539058,
+          "quote": "traditional and sattvic (pure and vegetarian) dishes that are cooked without onion or garlic"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "4e28a580375b849e"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fes-0021",
+      "cat": "festivals-india",
+      "tier": 3,
+      "format": "qa",
+      "q": "In the festival name Karva Chauth, what kind of object is a 'karva'?",
+      "a": "An earthen pot",
+      "alt": [
+        "Pot",
+        "Earthen pot",
+        "Clay pot",
+        "Water pot",
+        "Pitcher"
+      ],
+      "options": [],
+      "hint": "Women traditionally painted them with designs and filled them with bangles, ribbons and sweets to exchange.",
+      "note": "In Sanskrit scriptures the festival is called Karaka Chaturthi, karaka meaning an earthen water pitcher.",
+      "subjects": [
+        "wd:Q2667872"
+      ],
+      "angle": "name meaning",
+      "time": {
+        "kind": "stable",
+        "why": "A word meaning does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Karva means a small earthen pot of water",
+          "url": "https://en.wikipedia.org/wiki/Karva_Chauth",
+          "rev": 1389662941,
+          "quote": "Karva is another word for 'pot' (a small earthen pot of water)"
+        },
+        {
+          "field": "hint",
+          "claim": "Women painted the karvas with designs",
+          "url": "https://en.wikipedia.org/wiki/Karva_Chauth",
+          "rev": 1389662941,
+          "quote": "paint them on the outside with beautiful designs"
+        },
+        {
+          "field": "hint",
+          "claim": "They filled them with bangles, ribbons and sweets",
+          "url": "https://en.wikipedia.org/wiki/Karva_Chauth",
+          "rev": 1389662941,
+          "quote": "Inside, they would put bangles and ribbons, home-made candy and sweets"
+        },
+        {
+          "field": "hint",
+          "claim": "Women exchanged the karvas",
+          "url": "https://en.wikipedia.org/wiki/Karva_Chauth",
+          "rev": 1389662941,
+          "quote": "exchange these karvas"
+        },
+        {
+          "field": "note",
+          "claim": "Sanskrit scriptures call it Karaka Chaturthi, karaka meaning an earthen water pitcher",
+          "url": "https://en.wikipedia.org/wiki/Karva_Chauth",
+          "rev": 1389662941,
+          "quote": "In Sanskrit scriptures, the festival is referred to as Karaka Chaturthi, karaka meaning an earthen water pitcher"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "5d96fdcfd0aade70"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fes-0022",
+      "cat": "festivals-india",
+      "tier": 4,
+      "format": "qa",
+      "q": "In Bengal, what is the spring-time Durga Puja called?",
+      "a": "Basanti Puja",
+      "alt": [
+        "Basanti Pujo",
+        "Basanti Durga Puja",
+        "Vasanti Puja"
+      ],
+      "options": [],
+      "hint": "Other traditions observe the same spring festival as Chaitra Navaratri.",
+      "note": "Some versions of the Puranas place Durga Puja in spring, while the Devi-Bhagavata Purana calls it an autumn festival.",
+      "subjects": [
+        "wd:Q1145922"
+      ],
+      "angle": "regional name",
+      "time": {
+        "kind": "stable",
+        "why": "A traditional festival name."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "The spring festival is celebrated as Basanti Puja",
+          "url": "https://en.wikipedia.org/wiki/Durga_Puja",
+          "rev": 1388922723,
+          "quote": "observed as Chaitra Navaratri across other traditions and celebrated as Basanti Puja"
+        },
+        {
+          "field": "q",
+          "claim": "Basanti Puja is the spring Durga Puja in Bengal",
+          "url": "https://en.wikipedia.org/wiki/Durga_Puja",
+          "rev": 1388922723,
+          "quote": "Basanti Puja (\"Basant\" meaning spring) in Bengal"
+        },
+        {
+          "field": "hint",
+          "claim": "Other traditions observe it as Chaitra Navaratri",
+          "url": "https://en.wikipedia.org/wiki/Durga_Puja",
+          "rev": 1388922723,
+          "quote": "observed as Chaitra Navaratri across other traditions and celebrated as Basanti Puja"
+        },
+        {
+          "field": "note",
+          "claim": "Some Purana versions call Durga Puja a spring festival",
+          "url": "https://en.wikipedia.org/wiki/Durga_Puja",
+          "rev": 1388922723,
+          "quote": "Some versions of the Puranas mention Durga Puja to be a spring festival"
+        },
+        {
+          "field": "note",
+          "claim": "The Devi-Bhagavata Purana calls it an autumn festival",
+          "url": "https://en.wikipedia.org/wiki/Durga_Puja",
+          "rev": 1388922723,
+          "quote": "According to Devi-Bhagavata Purana and two other Shakta Puranas mentions it to be an autumn festival."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "23160a534986a448"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fes-0023",
+      "cat": "festivals-india",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which key Hindu text associated with Durga Puja is recited during the festival?",
+      "a": "Devi Mahatmya",
+      "alt": [
+        "Devi Mahatmyam",
+        "Durga Saptashati",
+        "Saptashati",
+        "Chandi Path",
+        "Chandi"
+      ],
+      "options": [],
+      "hint": "It portrays the evil symbolised by Mahishasura as shape-shifting and deceptive.",
+      "note": "Scholars say Durga was likely already a well-established deity when this text was composed.",
+      "subjects": [
+        "wd:Q1145922"
+      ],
+      "angle": "scripture",
+      "time": {
+        "kind": "stable",
+        "why": "A traditional religious practice."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Devi Mahatmya is a key text recited during Durga Puja",
+          "url": "https://en.wikipedia.org/wiki/Durga_Puja",
+          "rev": 1388922723,
+          "quote": "A key text associated with Durga Puja is Devi Mahatmya, which is recited during the festival."
+        },
+        {
+          "field": "hint",
+          "claim": "The Devi Mahatmya describes evil symbolised by Mahishasura as shape-shifting and deceptive",
+          "url": "https://en.wikipedia.org/wiki/Durga_Puja",
+          "rev": 1388922723,
+          "quote": "The Devi Mahatmya scripture describes the nature of evil forces symbolised by Mahishasura as shape-shifting, deceptive"
+        },
+        {
+          "field": "note",
+          "claim": "Durga was likely well established by the time the text was composed",
+          "url": "https://en.wikipedia.org/wiki/Durga_Puja",
+          "rev": 1388922723,
+          "quote": "Durga was likely a well-established deity by the time this Hindu text was composed"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "fc0239cb56878d34"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fes-0024",
+      "cat": "festivals-india",
+      "tier": 1,
+      "format": "qa",
+      "q": "Guru Nanak Jayanti celebrates the birth of Guru Nanak, the founder of which religion?",
+      "a": "Sikhism",
+      "alt": [
+        "Sikhi",
+        "Sikh religion",
+        "Sikh faith"
+      ],
+      "options": [],
+      "hint": "Its holy book is the Guru Granth Sahib.",
+      "note": "The festival is also called Guru Nanak Gurpurab or Prakash Utsav, and it is a gazetted holiday in India.",
+      "subjects": [
+        "wd:Q12174361"
+      ],
+      "angle": "founder's religion",
+      "time": {
+        "kind": "stable",
+        "why": "A historical fact."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The festival celebrates the birth of Guru Nanak",
+          "url": "https://en.wikipedia.org/wiki/Guru_Nanak_Gurpurab",
+          "rev": 1387582163,
+          "quote": "celebrates the birth of the first Sikh guru, Guru Nanak"
+        },
+        {
+          "field": "a",
+          "claim": "Guru Nanak founded Sikhism",
+          "url": "https://en.wikipedia.org/wiki/Guru_Nanak_Gurpurab",
+          "rev": 1387582163,
+          "quote": "the founder of Sikhism, Guru Nanak is highly revered"
+        },
+        {
+          "field": "hint",
+          "claim": "The Guru Granth Sahib is the holy book of the Sikhs",
+          "url": "https://en.wikipedia.org/wiki/Guru_Nanak_Gurpurab",
+          "rev": 1387582163,
+          "quote": "the Guru Granth Sahib, the holy book of the Sikhs"
+        },
+        {
+          "field": "note",
+          "claim": "It is also known as Guru Nanak Prakash Utsav",
+          "url": "https://en.wikipedia.org/wiki/Guru_Nanak_Gurpurab",
+          "rev": 1387582163,
+          "quote": "also known as Guru Nanak Prakash Utsav"
+        },
+        {
+          "field": "note",
+          "claim": "It is a gazetted holiday in India",
+          "url": "https://en.wikipedia.org/wiki/Guru_Nanak_Gurpurab",
+          "rev": 1387582163,
+          "quote": "It is a Gazetted holiday in India."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "765b1fe98dc39e33"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fes-0025",
+      "cat": "festivals-india",
+      "tier": 2,
+      "format": "qa",
+      "q": "Bathukamma, a flower festival in which women worship Goddess Gauramma, represents the cultural spirit of which Indian state?",
+      "a": "Telangana",
+      "alt": [],
+      "options": [],
+      "hint": "Bonalu is another festival of this region that became a marker of its cultural identity.",
+      "note": "A bathukamma is a stack of seasonal flowers arranged in the shape of a temple gopuram.",
+      "subjects": [
+        "wd:Q931282"
+      ],
+      "angle": "state",
+      "time": {
+        "kind": "stable",
+        "why": "The festival's regional link does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Bathukamma is a flower festival in which women worship Goddess Gauramma",
+          "url": "https://en.wikipedia.org/wiki/Bathukamma",
+          "rev": 1387668601,
+          "quote": "Bathukamma is a flower-festival celebrated by Telugu Hindu women to worship Goddess Gauramma in Telangana"
+        },
+        {
+          "field": "a",
+          "claim": "Bathukamma represents the cultural spirit of Telangana",
+          "url": "https://en.wikipedia.org/wiki/Bathukamma",
+          "rev": 1387668601,
+          "quote": "Bathukamma represents cultural spirit of Telangana."
+        },
+        {
+          "field": "hint",
+          "claim": "Bonalu is named alongside Bathukamma",
+          "url": "https://en.wikipedia.org/wiki/Bathukamma",
+          "rev": 1387668601,
+          "quote": "along with the festivals of Bonalu"
+        },
+        {
+          "field": "hint",
+          "claim": "These festivals became a marker of the region's cultural identity",
+          "url": "https://en.wikipedia.org/wiki/Bathukamma",
+          "rev": 1387668601,
+          "quote": "as a marker of the region's separate cultural identity"
+        },
+        {
+          "field": "note",
+          "claim": "Seasonal flowers are stacked in the shape of a temple gopuram",
+          "url": "https://en.wikipedia.org/wiki/Bathukamma",
+          "rev": 1387668601,
+          "quote": "in the shape of a temple gopuram"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "74932e205ee3c91d"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fes-0026",
+      "cat": "festivals-india",
+      "tier": 4,
+      "format": "qa",
+      "q": "Bandi Chhor Divas marks which Sikh Guru's release from Gwalior Fort, where the Mughal Emperor Jahangir had held him?",
+      "a": "Guru Hargobind",
+      "alt": [
+        "Hargobind",
+        "Guru Hargobind Sahib"
+      ],
+      "options": [],
+      "hint": "He was the son of Guru Arjan Dev.",
+      "note": "Sikhs believe he also freed Rajput rajas held with him, who held on to his robe as he left.",
+      "subjects": [
+        "wd:Q4854576"
+      ],
+      "angle": "person commemorated",
+      "time": {
+        "kind": "stable",
+        "why": "A historical commemoration."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "He was released from Gwalior Fort",
+          "url": "https://en.wikipedia.org/wiki/Bandi_Chhor_Divas",
+          "rev": 1384713100,
+          "quote": "Guru Hargobind were released from Gwalior Fort"
+        },
+        {
+          "field": "q",
+          "claim": "He had been imprisoned by Mughal Emperor Jahangir",
+          "url": "https://en.wikipedia.org/wiki/Bandi_Chhor_Divas",
+          "rev": 1384713100,
+          "quote": "who had been imprisoned by Mughal Emperor Jahangir"
+        },
+        {
+          "field": "a",
+          "claim": "The guru released was Guru Hargobind",
+          "url": "https://en.wikipedia.org/wiki/Bandi_Chhor_Divas",
+          "rev": 1384713100,
+          "quote": "Guru Hargobind were released from Gwalior Fort"
+        },
+        {
+          "field": "hint",
+          "claim": "Guru Arjan Dev was Guru Hargobind's father",
+          "url": "https://en.wikipedia.org/wiki/Bandi_Chhor_Divas",
+          "rev": 1384713100,
+          "quote": "Guru Hargobind Sahib's father Guru Arjan Dev"
+        },
+        {
+          "field": "note",
+          "claim": "Sikhs believe he also freed Rajput rajas",
+          "url": "https://en.wikipedia.org/wiki/Bandi_Chhor_Divas",
+          "rev": 1384713100,
+          "quote": "whom Sikhs believe also freed fifty-two Rajput rajas"
+        },
+        {
+          "field": "note",
+          "claim": "The prisoners held on to his robe",
+          "url": "https://en.wikipedia.org/wiki/Bandi_Chhor_Divas",
+          "rev": 1384713100,
+          "quote": "holding on to his robe or cape"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "591d9766249e1b04"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fes-0027",
+      "cat": "festivals-india",
+      "tier": 3,
+      "format": "qa",
+      "q": "In the Shiva Purana story behind Karthika Deepam, Vishnu took the form of which animal to find the bottom of Shiva's column of light?",
+      "a": "Boar",
+      "alt": [
+        "A boar",
+        "Wild boar",
+        "Varaha"
+      ],
+      "options": [],
+      "hint": "Brahma became a swan to search for the top.",
+      "note": "Vishnu came back honest about failing, while Brahma had a ketaki flower lie for him.",
+      "subjects": [
+        "wd:Q6373539"
+      ],
+      "angle": "legend",
+      "time": {
+        "kind": "stable",
+        "why": "A fixed story from the Shiva Purana."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "The story is from the Shiva Purana",
+          "url": "https://en.wikipedia.org/wiki/Karthika_Deepam",
+          "rev": 1389958677,
+          "quote": "According to the Shiva Purana"
+        },
+        {
+          "field": "q",
+          "claim": "Shiva took the form of a column of fire or light",
+          "url": "https://en.wikipedia.org/wiki/Karthika_Deepam",
+          "rev": 1389958677,
+          "quote": "Shiva took the form of jyotirlinga, a huge column of fire or light"
+        },
+        {
+          "field": "a",
+          "claim": "Vishnu took the form of a boar to find the bottom",
+          "url": "https://en.wikipedia.org/wiki/Karthika_Deepam",
+          "rev": 1389958677,
+          "quote": "Vishnu took the form of a boar and descended to locate the bottom of the column"
+        },
+        {
+          "field": "hint",
+          "claim": "Brahma became a swan to find the top",
+          "url": "https://en.wikipedia.org/wiki/Karthika_Deepam",
+          "rev": 1389958677,
+          "quote": "Brahma assumed the form of a swan to locate its top"
+        },
+        {
+          "field": "note",
+          "claim": "Vishnu returned honest about the outcome",
+          "url": "https://en.wikipedia.org/wiki/Karthika_Deepam",
+          "rev": 1389958677,
+          "quote": "Vishnu failed in his search and returned, honest about the outcome of his quest."
+        },
+        {
+          "field": "note",
+          "claim": "Brahma came across a ketaki flower",
+          "url": "https://en.wikipedia.org/wiki/Karthika_Deepam",
+          "rev": 1389958677,
+          "quote": "Brahma chanced upon a ketaki flower"
+        },
+        {
+          "field": "note",
+          "claim": "Brahma asked the flower to lie for him",
+          "url": "https://en.wikipedia.org/wiki/Karthika_Deepam",
+          "rev": 1389958677,
+          "quote": "He bade the flower to lie to Vishnu that he had seen the top of the column."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "92cb660b23b84cf8"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fes-0028",
+      "cat": "festivals-india",
+      "tier": 1,
+      "format": "qa",
+      "q": "Ayudha Puja, when people worship the weapons, tools and books of their trade, is popularly part of which Hindu festival?",
+      "a": "Navaratri",
+      "alt": [
+        "Navratri",
+        "Navarathri",
+        "Dasara",
+        "Dussehra"
+      ],
+      "options": [],
+      "hint": "South Indian homes set up golu doll displays during this festival.",
+      "note": "In Hindu tradition it commemorates goddess Durga's victory over Mahishasura, or Rama's conquest of Lanka.",
+      "subjects": [
+        "wd:Q4831786",
+        "wd:Q4167950"
+      ],
+      "angle": "parent festival",
+      "time": {
+        "kind": "stable",
+        "why": "The festival's place in Navaratri does not change."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Ayudha Puja is popularly a part of Navaratri",
+          "url": "https://en.wikipedia.org/wiki/Ayudha_Puja",
+          "rev": 1381040115,
+          "quote": "popularly a part of the Navaratri festival"
+        },
+        {
+          "field": "q",
+          "claim": "Weapons, tools and books are venerated",
+          "url": "https://en.wikipedia.org/wiki/Ayudha_Puja",
+          "rev": 1381040115,
+          "quote": "the weapons of a soldier, tools of an artisan, and the books of a student"
+        },
+        {
+          "field": "hint",
+          "claim": "Golu doll displays are set up in South India around Navaratri",
+          "url": "https://en.wikipedia.org/wiki/Golu_(festival)",
+          "rev": 1387442111,
+          "quote": "Golu is the festive display of dolls and figurines in South India during the autumn festive season, particularly around the multiday Navaratri"
+        },
+        {
+          "field": "note",
+          "claim": "It commemorates Durga's victory over Mahishasura or Rama's conquest of Lanka",
+          "url": "https://en.wikipedia.org/wiki/Ayudha_Puja",
+          "rev": 1381040115,
+          "quote": "The religious significance of this occasion is to commemorate the victory of the goddess Durga over Mahishasura, or the conquest of Lanka by Rama."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e48281c27be38a62"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fes-0029",
+      "cat": "festivals-india",
+      "tier": 1,
+      "format": "qa",
+      "q": "On Sharad Purnima in northern and central India, which sweet dish of rice and milk is left under the moonlight overnight?",
+      "a": "Kheer",
+      "alt": [
+        "Khir"
+      ],
+      "options": [],
+      "hint": "In Maharashtra, people keep masala milk out under the moon in the same way.",
+      "note": "It is eaten as prasad the next day. Temple deities are often dressed in white that day for the moon's brightness.",
+      "subjects": [
+        "wd:Q3325016"
+      ],
+      "angle": "food",
+      "time": {
+        "kind": "stable",
+        "why": "A traditional custom of the festival."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "q",
+          "claim": "Custom is in northern and central states of India",
+          "url": "https://en.wikipedia.org/wiki/Sharada_Purnima",
+          "rev": 1383451056,
+          "quote": "In northern and central states of India, such as Uttar Pradesh"
+        },
+        {
+          "field": "a",
+          "claim": "Kheer is prepared and kept under the moonlight overnight",
+          "url": "https://en.wikipedia.org/wiki/Sharada_Purnima",
+          "rev": 1383451056,
+          "quote": "kheer is prepared during the night and kept under the moonlight in an open roofed space overnight"
+        },
+        {
+          "field": "q",
+          "claim": "Kheer is a sweet dish of rice and milk",
+          "url": "https://en.wikipedia.org/wiki/Sharada_Purnima",
+          "rev": 1383451056,
+          "quote": "kheer (sweet dish made of rice and milk)"
+        },
+        {
+          "field": "hint",
+          "claim": "Maharashtra calls the day Kojagiri Paurnima",
+          "url": "https://en.wikipedia.org/wiki/Sharada_Purnima",
+          "rev": 1383451056,
+          "quote": "In Maharashtra, it is popularly known as Kojagiri Paurnima."
+        },
+        {
+          "field": "hint",
+          "claim": "Masala milk is kept outside under the moonlight",
+          "url": "https://en.wikipedia.org/wiki/Sharada_Purnima",
+          "rev": 1383451056,
+          "quote": "People make masala milk and keep it outside under the moonlight"
+        },
+        {
+          "field": "note",
+          "claim": "The kheer is eaten as prasad the next day",
+          "url": "https://en.wikipedia.org/wiki/Sharada_Purnima",
+          "rev": 1383451056,
+          "quote": "The kheer is then eaten as a prasad on the next day."
+        },
+        {
+          "field": "note",
+          "claim": "Deities are dressed in white",
+          "url": "https://en.wikipedia.org/wiki/Sharada_Purnima",
+          "rev": 1383451056,
+          "quote": "Deities in temples are usually dressed in white color signifying the brightness of moon."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "f20ed667cd567949"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fes-0030",
+      "cat": "festivals-india",
+      "tier": 3,
+      "format": "qa",
+      "q": "What is the South Indian Navaratri tradition of displaying dolls and figurines on tiered steps called?",
+      "a": "Golu",
+      "alt": [
+        "Kolu",
+        "Bommai Golu",
+        "Bommala Koluvu",
+        "Gombe Habba"
+      ],
+      "options": [],
+      "hint": "Families and neighbours visit each other's homes to view it, sharing gifts and festive food.",
+      "note": "The dolls are usually made by rural artisans from clay and wood, then brightly painted.",
+      "subjects": [
+        "wd:Q4167950"
+      ],
+      "angle": "name of custom",
+      "time": {
+        "kind": "stable",
+        "why": "A traditional custom of the festival."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "Golu is the display of dolls and figurines in South India",
+          "url": "https://en.wikipedia.org/wiki/Golu_(festival)",
+          "rev": 1387442111,
+          "quote": "Golu is the festive display of dolls and figurines in South India"
+        },
+        {
+          "field": "q",
+          "claim": "It is held around Navaratri",
+          "url": "https://en.wikipedia.org/wiki/Golu_(festival)",
+          "rev": 1387442111,
+          "quote": "particularly around the multiday Navaratri"
+        },
+        {
+          "field": "q",
+          "claim": "Dolls are arranged on tiers or steps",
+          "url": "https://en.wikipedia.org/wiki/Golu_(festival)",
+          "rev": 1387442111,
+          "quote": "padis (tiers or steps)"
+        },
+        {
+          "field": "hint",
+          "claim": "Families and neighbours visit to view it and share food",
+          "url": "https://en.wikipedia.org/wiki/Golu_(festival)",
+          "rev": 1387442111,
+          "quote": "families and neighbors visit each other with gifts to view and chit-chat over the golu display, share festive foods"
+        },
+        {
+          "field": "note",
+          "claim": "Dolls are made by rural artisans from clay and wood",
+          "url": "https://en.wikipedia.org/wiki/Golu_(festival)",
+          "rev": 1387442111,
+          "quote": "These are typically made by rural artisans from clay and wooden materials then brightly painted."
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "d5f769173d1beced"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fes-0031",
+      "cat": "festivals-india",
+      "tier": 3,
+      "format": "qa",
+      "q": "Sharad Purnima is also celebrated as the birth anniversary of which epic poet?",
+      "a": "Valmiki",
+      "alt": [
+        "Maharishi Valmiki"
+      ],
+      "options": [],
+      "hint": "He composed the Ramayana.",
+      "note": "The day is also known as Valmiki Jayanti.",
+      "subjects": [
+        "wd:Q3325016"
+      ],
+      "angle": "birth anniversary",
+      "time": {
+        "kind": "stable",
+        "why": "A traditional observance."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "The day is Valmiki's birth anniversary",
+          "url": "https://en.wikipedia.org/wiki/Sharada_Purnima",
+          "rev": 1383451056,
+          "quote": "This day is also known as Valmiki Jayanti or the birth anniversary of Valmiki"
+        },
+        {
+          "field": "hint",
+          "claim": "Valmiki composed the Ramayana",
+          "url": "https://en.wikipedia.org/wiki/Sharada_Purnima",
+          "rev": 1383451056,
+          "quote": "Valmiki, who composed the Ramayana."
+        },
+        {
+          "field": "note",
+          "claim": "The day is also known as Valmiki Jayanti",
+          "url": "https://en.wikipedia.org/wiki/Sharada_Purnima",
+          "rev": 1383451056,
+          "quote": "This day is also known as Valmiki Jayanti"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "e187b167fb78cd9a"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
+    },
+    {
+      "id": "fes-0032",
+      "cat": "festivals-india",
+      "tier": 4,
+      "format": "qa",
+      "q": "In Odisha, what is Sharad Purnima called, when unmarried women fast and worship the moon hoping for a suitable groom?",
+      "a": "Kumara Purnima",
+      "alt": [
+        "Kumar Purnima",
+        "Kumara Punein",
+        "Kumar Punei"
+      ],
+      "options": [],
+      "hint": "Its first word is the term for the groom the women hope for.",
+      "note": "They break their fast with a dish of fried paddy, fruit, curd and jaggery offered to the moon god.",
+      "subjects": [
+        "wd:Q3325016"
+      ],
+      "angle": "regional name",
+      "time": {
+        "kind": "stable",
+        "why": "A traditional regional name."
+      },
+      "origin": "new",
+      "facts": [
+        {
+          "field": "a",
+          "claim": "In Odisha the day is known as Kumara Purnima",
+          "url": "https://en.wikipedia.org/wiki/Sharada_Purnima",
+          "rev": 1383451056,
+          "quote": "In Odisha, this auspicious day is known as Kumāra punein/Kumāra purnimā"
+        },
+        {
+          "field": "a",
+          "claim": "Sharada Purnima is also known as Kumara Purnima",
+          "url": "https://en.wikipedia.org/wiki/Sharada_Purnima",
+          "rev": 1383451056,
+          "quote": "also known as Kumara Purnima"
+        },
+        {
+          "field": "q",
+          "claim": "Unmarried women fast hoping for a suitable groom",
+          "url": "https://en.wikipedia.org/wiki/Sharada_Purnima",
+          "rev": 1383451056,
+          "quote": "on this day unmarried women fast, with the popular belief of getting their suitable groom (kumara)"
+        },
+        {
+          "field": "q",
+          "claim": "Unmarried women worship the moon",
+          "url": "https://en.wikipedia.org/wiki/Sharada_Purnima",
+          "rev": 1383451056,
+          "quote": "Unmarried women worship the moon on the occasion of this festival."
+        },
+        {
+          "field": "hint",
+          "claim": "Kumara means groom",
+          "url": "https://en.wikipedia.org/wiki/Sharada_Purnima",
+          "rev": 1383451056,
+          "quote": "getting their suitable groom (kumara)"
+        },
+        {
+          "field": "note",
+          "claim": "Fast is broken with fried paddy, fruit, curd and jaggery offered to the moon god",
+          "url": "https://en.wikipedia.org/wiki/Sharada_Purnima",
+          "rev": 1383451056,
+          "quote": "worshippers break their fast by preparing a dish containing the fried paddy and fruits from the kula, along with curd and jaggery and offer it to the moon god"
+        }
+      ],
+      "verify": {
+        "status": "verified",
+        "run": "2026-12-06-bulk3",
+        "date": "2026-12-06",
+        "pipeline": "bulk",
+        "checks": {
+          "pre": "pass",
+          "blind": "pass",
+          "fact": "pass",
+          "quality": "pass",
+          "quotes": "pass"
+        },
+        "stage": "write",
+        "hash": "4b8d4fc9d7413112"
+      },
+      "added": "2026-12-06",
+      "batch": "2026-12-06-bulk3"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cat": "gujarati-cinema",
-  "count": 18,
+  "count": 38,
   "questions": [
     {
       "id": "guj-0001",
@@ -311,6 +311,352 @@
       ],
       "added": "2026-12-06",
       "src": "https://en.wikipedia.org/wiki/Hellaro"
+    },
+    {
+      "id": "guj-0019",
+      "tier": 1,
+      "format": "qa",
+      "q": "In Desh Re Joya Dada Pardesh Joya (1998), Radha marries Deepak and flies off to which country?",
+      "a": "United States",
+      "alt": [
+        "America",
+        "USA",
+        "US",
+        "United States of America"
+      ],
+      "hint": "Her sister-in-law Rita has just come back from there.",
+      "note": "Hiten Kumar and Roma Manek play the childhood sweethearts Ram and Radha.",
+      "subjects": [
+        "wd:Q24905598"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Desh_Re_Joya_Dada_Pardesh_Joya"
+    },
+    {
+      "id": "guj-0020",
+      "tier": 1,
+      "format": "qa",
+      "q": "In the 2023 Gujarati film Shubh Yatra, Mohan leaves his village for which city to get papers for America?",
+      "a": "Ahmedabad",
+      "alt": [
+        "Amdavad"
+      ],
+      "hint": "Wrong Side Raju is also set and shot in this city.",
+      "note": "When his visa is rejected, he stays on as an accountant with a drama troupe there.",
+      "subjects": [
+        "wd:Q119439834",
+        "wd:Q26683704"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Shubh_Yatra"
+    },
+    {
+      "id": "guj-0021",
+      "tier": 2,
+      "format": "qa",
+      "q": "Which playback singer sang Satrangi Re, a song from the 2016 Gujarati film Wrong Side Raju?",
+      "a": "Arijit Singh",
+      "alt": [
+        "Arijit"
+      ],
+      "hint": "Sachin–Jigar composed it, with lyrics by Niren Bhatt.",
+      "note": "The film is set and shot in Ahmedabad.",
+      "subjects": [
+        "wd:Q26683704"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Wrong_Side_Raju"
+    },
+    {
+      "id": "guj-0022",
+      "tier": 3,
+      "format": "qa",
+      "q": "Under the Rowdy Pictures banner, Vignesh Shivan co-produced the 2023 Gujarati film Shubh Yatra with whom?",
+      "a": "Nayanthara",
+      "alt": [
+        "Nayantara"
+      ],
+      "hint": "The film is a remake of the Tamil film Aandavan Kattalai.",
+      "note": "Malhar Thakar and Monal Gajjar lead the cast.",
+      "subjects": [
+        "wd:Q119439834"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Shubh_Yatra"
+    },
+    {
+      "id": "guj-0023",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which 2016 Gujarati film starring Pratik Gandhi won the National Film Award for Best Feature Film in Gujarati?",
+      "a": "Wrong Side Raju",
+      "alt": [
+        "Wrong Side Rāju"
+      ],
+      "hint": "Pratik Gandhi's character is a driver by day in Ahmedabad.",
+      "note": "Directed by Mikhil Musale, it was inspired by a hit-and-run case in Ahmedabad.",
+      "subjects": [
+        "wd:Q26683704"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Wrong_Side_Raju"
+    },
+    {
+      "id": "guj-0024",
+      "tier": 4,
+      "format": "plot",
+      "q": "Name the Gujarati comedy: a man rekindles romance with his long-lost college crush, now a divorcee, while his son meets the girl of his dreams, and father and son prepare for a double wedding.",
+      "a": "Hu ane Tu",
+      "alt": [
+        "Hu Ane Tu",
+        "Hun Ane Tu"
+      ],
+      "hint": "Siddharth Randeria plays the father.",
+      "note": "Directed by Manan Sagar, it also stars Sonali Lele Desai and Puja Joshi.",
+      "subjects": [
+        "wd:Q121366330"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Hu_ane_Tu"
+    },
+    {
+      "id": "guj-0025",
+      "tier": 3,
+      "format": "qa",
+      "q": "Which actress plays Baiji, the outspoken mother-in-law who leads the village women, in the 2023 Gujarati film Kutch Express?",
+      "a": "Ratna Pathak Shah",
+      "alt": [
+        "Ratna Pathak"
+      ],
+      "hint": "Manasi Parekh and Darsheel Safary are her co-stars.",
+      "note": "Viral Shah directed the film, which is set in Bhuj, Kutch.",
+      "subjects": [
+        "wd:Q115907858"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kutch_Express_(film)"
+    },
+    {
+      "id": "guj-0026",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which Bollywood superstar launched the trailer of the 2023 Gujarati comedy Hu ane Tu in Mumbai?",
+      "a": "Ajay Devgn",
+      "alt": [
+        "Ajay Devgan",
+        "Ajay"
+      ],
+      "hint": "The film was produced by Kumar Mangat Pathak and Abhishek Pathak.",
+      "note": "Siddharth Randeria stars, and Panorama Studios distributed the film.",
+      "subjects": [
+        "wd:Q121366330"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Hu_ane_Tu"
+    },
+    {
+      "id": "guj-0027",
+      "tier": 2,
+      "format": "plot",
+      "q": "Plot: a movie-mad village boy in Gujarat bribes the projectionist of a rundown cinema so he can spend a whole summer watching films from the booth, and decides to become a filmmaker. Name the film.",
+      "a": "Last Film Show",
+      "alt": [
+        "Chhello Show",
+        "The Last Film Show"
+      ],
+      "hint": "It was India's entry for Best International Feature Film at the Academy Awards.",
+      "note": "Pan Nalin directed it. The film is semi-autobiographical: Nalin grew up in a village in Saurashtra.",
+      "subjects": [
+        "wd:Q107259079"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Last_Film_Show"
+    },
+    {
+      "id": "guj-0028",
+      "tier": 3,
+      "format": "qa",
+      "q": "In Last Film Show, young Samay's home village of Chalala lies in which region of Gujarat?",
+      "a": "Saurashtra",
+      "alt": [
+        "Saurashtra region",
+        "Kathiawar"
+      ],
+      "hint": "Director Pan Nalin grew up in Adtala village in the same region.",
+      "note": "The film was shot in villages and at a railway station in Saurashtra.",
+      "subjects": [
+        "wd:Q107259079"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Last_Film_Show"
+    },
+    {
+      "id": "guj-0029",
+      "tier": 4,
+      "format": "qa",
+      "q": "Which 2026 Gujarati thriller by Abhishek Jain won the National Film Award for Best Feature Film in Gujarati?",
+      "a": "Maaran",
+      "alt": [
+        "Maaran (2026 film)"
+      ],
+      "hint": "Yash Soni and Deeksha Joshi star in it.",
+      "note": "Rahul Desai of The Hollywood Reporter called it a potent and well-performed examination of patriarchy.",
+      "subjects": [
+        "wd:Q140700539"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Maaran_(2026_film)"
+    },
+    {
+      "id": "guj-0030",
+      "tier": 4,
+      "format": "qa",
+      "q": "Who plays Dev, the groom whose ex returns as his wedding planner, in the Gujarati film Vaanki Chuki Love Story?",
+      "a": "Parikshit Tamaliya",
+      "alt": [
+        "Parikshit"
+      ],
+      "hint": "His other films include Auntypreneur, Pappa No Insurance and Aavaa De.",
+      "note": "Puja Joshi, Bhavin Bhanushali, Miloni Jhonsa and Dharmesh Vyas also play lead roles.",
+      "subjects": [
+        "wd:Q138718937"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Vaanki_Chuki_Love_Story"
+    },
+    {
+      "id": "guj-0031",
+      "tier": 4,
+      "format": "plot",
+      "q": "Plot: after a painful breakup, a man agrees to marry another woman, but their carefully planned destination wedding takes an unexpected turn when his ex returns as the wedding planner. Name this Gujarati film.",
+      "a": "Vaanki Chuki Love Story",
+      "alt": [
+        "Vanki Chuki Love Story"
+      ],
+      "hint": "It was directed by Dhwani Gautam.",
+      "note": "Puja Joshi and Parikshit Tamaliya lead the cast, and the wedding is set in Kutch.",
+      "subjects": [
+        "wd:Q138718937"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Vaanki_Chuki_Love_Story"
+    },
+    {
+      "id": "guj-0032",
+      "tier": 5,
+      "format": "qa",
+      "q": "Which child actor plays Samay, the movie-mad village boy, in Last Film Show?",
+      "a": "Bhavin Rabari",
+      "alt": [],
+      "hint": "Like the film's other young actors, he was cast from village communities in the area where it was made.",
+      "note": "Bhavesh Shrimali plays Fazal, the projectionist Samay bribes to watch films.",
+      "subjects": [
+        "wd:Q107259079"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Last_Film_Show"
+    },
+    {
+      "id": "guj-0033",
+      "tier": 2,
+      "format": "qa",
+      "q": "In the Gujarati family comedy Umbarro, women from rural Gujarat set off on an international trip to which city?",
+      "a": "London",
+      "alt": [],
+      "hint": "The film's overseas box-office takings were reported from the UK.",
+      "note": "Abhishek Shah directed the film, which was shot mainly in London.",
+      "subjects": [
+        "wd:Q132531433"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Umbarro"
+    },
+    {
+      "id": "guj-0034",
+      "tier": 2,
+      "format": "qa",
+      "q": "In the 2017 Gujarati film Love Ni Bhavai, what is heroine Antara's job in Ahmedabad?",
+      "a": "Radio jockey",
+      "alt": [
+        "RJ",
+        "FM radio disc jockey",
+        "Radio DJ",
+        "Disc jockey"
+      ],
+      "hint": "In the finale, she goes back to her station and asks the whole city to help her find Sagar.",
+      "note": "Aarohi Patel plays Antara, and Malhar Thakar plays Sagar Desai, the man she falls for.",
+      "subjects": [
+        "wd:Q48671245"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Love_Ni_Bhavai"
+    },
+    {
+      "id": "guj-0035",
+      "tier": 2,
+      "format": "qa",
+      "q": "Impressed by the Gujarati film Dariya Chhoru, which director hired its writer, Prakash Kapadia, for one of his own films?",
+      "a": "Sanjay Leela Bhansali",
+      "alt": [
+        "Bhansali",
+        "SLB"
+      ],
+      "hint": "The film he hired the writer for was Devdas.",
+      "note": "Bhansali was especially impressed by the film's dialogue.",
+      "subjects": [
+        "wd:Q111962858"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Dariya_Chhoru"
+    },
+    {
+      "id": "guj-0036",
+      "tier": 3,
+      "format": "qa",
+      "q": "Who directed Dariya Chhoru, the Gujarati love story set along the seacoast of Saurashtra?",
+      "a": "Vipul Amrutlal Shah",
+      "alt": [
+        "Vipul Shah"
+      ],
+      "hint": "He shares his surname with the film's leading lady, Shefali.",
+      "note": "The film was a box-office success.",
+      "subjects": [
+        "wd:Q111962858"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Dariya_Chhoru"
+    },
+    {
+      "id": "guj-0037",
+      "tier": 4,
+      "format": "plot",
+      "q": "During an invasion of Gujarat, a village chief leads a small band of warriors to protect the Palitana Jain temples on Shatrunjaya hill from destruction. Name this Gujarati historical drama.",
+      "a": "Kasoombo",
+      "alt": [
+        "Kasumbo"
+      ],
+      "hint": "It released in 2024, and a Hindi-dubbed version followed later.",
+      "note": "Directed by Vijaygiri Bava, it stars Dharmendra Gohil as the chief, Dadu Barot.",
+      "subjects": [
+        "wd:Q124415512"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kasoombo"
+    },
+    {
+      "id": "guj-0038",
+      "tier": 5,
+      "format": "qa",
+      "q": "The 2024 Gujarati historical drama Kasoombo is adapted from which novel?",
+      "a": "Amar Balidan",
+      "alt": [],
+      "hint": "The novel was written by Vimalkumar Dhami.",
+      "note": "Raunaq Kamdar plays Amar Barot in the film.",
+      "subjects": [
+        "wd:Q124415512"
+      ],
+      "added": "2026-12-06",
+      "src": "https://en.wikipedia.org/wiki/Kasoombo"
     }
   ]
 }

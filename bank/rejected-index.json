@@ -480,6 +480,664 @@
       "codes": [
         "tier"
       ]
+    },
+    {
+      "fp": "011e2d2bdbf0a3",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "ambiguous-or-wrong"
+      ]
+    },
+    {
+      "fp": "1ceec49a193eba",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "hint"
+      ]
+    },
+    {
+      "fp": "10054d7c9ac80b",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "wrong-topic"
+      ]
+    },
+    {
+      "fp": "0995f3f5d24266",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "other",
+        "ambiguous-or-wrong"
+      ]
+    },
+    {
+      "fp": "1672e12b6dbfb4",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "wrong-topic"
+      ]
+    },
+    {
+      "fp": "11caf6e548abe8",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "hint"
+      ]
+    },
+    {
+      "fp": "0b5388c53d058c",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "hint"
+      ]
+    },
+    {
+      "fp": "10a884117b8a2f",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "wrong-topic"
+      ]
+    },
+    {
+      "fp": "0bd2a79cfcc611",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "tier"
+      ]
+    },
+    {
+      "fp": "14aacf4fcdcdb0",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "wrong-topic"
+      ]
+    },
+    {
+      "fp": "053079639340ba",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "hint"
+      ]
+    },
+    {
+      "fp": "19d98f4dfeea65",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "tier"
+      ]
+    },
+    {
+      "fp": "0d5501dda262b5",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "hint"
+      ]
+    },
+    {
+      "fp": "0cf40d1c4aa5ad",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "ambiguous-or-wrong",
+        "other"
+      ]
+    },
+    {
+      "fp": "05045a6356be48",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "other",
+        "hint"
+      ]
+    },
+    {
+      "fp": "1e7fa6a3dfbe57",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "hint"
+      ]
+    },
+    {
+      "fp": "127169b3b2abb7",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "hint"
+      ]
+    },
+    {
+      "fp": "0af9833959fa62",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "ambiguous-or-wrong"
+      ]
+    },
+    {
+      "fp": "13d2e0dd9ed849",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "hint"
+      ]
+    },
+    {
+      "fp": "1704cb4c5914b4",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "other",
+        "hint"
+      ]
+    },
+    {
+      "fp": "1be478d58fa2f9",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "ambiguous-or-wrong",
+        "hint"
+      ]
+    },
+    {
+      "fp": "19f59d49212cb4",
+      "cat": "festivals-india",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "other",
+        "hint",
+        "ambiguous-or-wrong"
+      ]
+    },
+    {
+      "fp": "02468e89c5d1d7",
+      "cat": "film-titles-english",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "wrong-topic"
+      ]
+    },
+    {
+      "fp": "124daf74bc0a82",
+      "cat": "film-titles-english",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported"
+      ]
+    },
+    {
+      "fp": "00e3da3fa3d7e9",
+      "cat": "film-titles-english",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "wrong-topic"
+      ]
+    },
+    {
+      "fp": "11debb932318fa",
+      "cat": "hockey",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "other",
+        "wrong-topic"
+      ]
+    },
+    {
+      "fp": "19e0329432bd14",
+      "cat": "hockey",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "tier",
+        "wrong-topic"
+      ]
+    },
+    {
+      "fp": "047ff954b619f7",
+      "cat": "hockey",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported"
+      ]
+    },
+    {
+      "fp": "0014a2d430ca1f",
+      "cat": "hockey",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "tier"
+      ]
+    },
+    {
+      "fp": "0585703f1e5bc7",
+      "cat": "hockey",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported"
+      ]
+    },
+    {
+      "fp": "0475f53a0395c0",
+      "cat": "hockey",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "ambiguous-or-wrong",
+        "hint"
+      ]
+    },
+    {
+      "fp": "08cd7ba001c54c",
+      "cat": "hockey",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported"
+      ]
+    },
+    {
+      "fp": "1ddda5ebc5f156",
+      "cat": "hockey",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "other"
+      ]
+    },
+    {
+      "fp": "077976ab914e13",
+      "cat": "hockey",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "other"
+      ]
+    },
+    {
+      "fp": "0c26173b5d650c",
+      "cat": "hockey",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "hint"
+      ]
+    },
+    {
+      "fp": "080a5d0a162894",
+      "cat": "hockey",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "ambiguous-or-wrong"
+      ]
+    },
+    {
+      "fp": "08448902476ffc",
+      "cat": "hockey",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "other",
+        "hint"
+      ]
+    },
+    {
+      "fp": "182cd5d37358b5",
+      "cat": "hockey",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "hint"
+      ]
+    },
+    {
+      "fp": "03fc30b4eef5ff",
+      "cat": "hockey",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "other",
+        "wrong-topic",
+        "hint"
+      ]
+    },
+    {
+      "fp": "08174460e822f0",
+      "cat": "hockey",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "other",
+        "wrong-topic"
+      ]
+    },
+    {
+      "fp": "1cc8a103c9333e",
+      "cat": "hockey",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "hint"
+      ]
+    },
+    {
+      "fp": "1084efc378d58f",
+      "cat": "hockey",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "hint",
+        "other"
+      ]
+    },
+    {
+      "fp": "12cb99e2dc2554",
+      "cat": "hockey",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported"
+      ]
+    },
+    {
+      "fp": "116e92de2f4b02",
+      "cat": "hockey",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "other"
+      ]
+    },
+    {
+      "fp": "07ffe7d63049aa",
+      "cat": "hockey",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "tier"
+      ]
+    },
+    {
+      "fp": "1f2cc33aecc7f9",
+      "cat": "world-geography",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "hint"
+      ]
+    },
+    {
+      "fp": "022f99f950f37d",
+      "cat": "world-geography",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported"
+      ]
+    },
+    {
+      "fp": "18a846ad9ee4bc",
+      "cat": "world-geography",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "tier",
+        "hint"
+      ]
+    },
+    {
+      "fp": "04497193d56b77",
+      "cat": "world-geography",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported"
+      ]
+    },
+    {
+      "fp": "069ce91cc10d29",
+      "cat": "world-geography",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "hint"
+      ]
+    },
+    {
+      "fp": "0bf64b0c62567c",
+      "cat": "world-geography",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported"
+      ]
+    },
+    {
+      "fp": "1a078a363c8253",
+      "cat": "world-geography",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "other"
+      ]
+    },
+    {
+      "fp": "0bf913708e6de0",
+      "cat": "world-geography",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "tier"
+      ]
+    },
+    {
+      "fp": "1e69045ef40ff3",
+      "cat": "world-geography",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported"
+      ]
+    },
+    {
+      "fp": "10e51b3b80ed8f",
+      "cat": "world-geography",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "hint"
+      ]
+    },
+    {
+      "fp": "0464c2525419f9",
+      "cat": "world-geography",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported"
+      ]
+    },
+    {
+      "fp": "1fade8b75090da",
+      "cat": "world-geography",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported"
+      ]
+    },
+    {
+      "fp": "1bcb72cd0a0672",
+      "cat": "world-geography",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "other",
+        "hint"
+      ]
+    },
+    {
+      "fp": "1db1d7178990cd",
+      "cat": "world-geography",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "hint"
+      ]
+    },
+    {
+      "fp": "02f0675bb82a6d",
+      "cat": "world-geography",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "ambiguous-or-wrong",
+        "other",
+        "hint"
+      ]
+    },
+    {
+      "fp": "056bad76ee7535",
+      "cat": "world-geography",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported"
+      ]
+    },
+    {
+      "fp": "03aaf3a40004d5",
+      "cat": "world-geography",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "hint"
+      ]
+    },
+    {
+      "fp": "08486802662ec8",
+      "cat": "world-geography",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "ambiguous-or-wrong",
+        "hint"
+      ]
+    },
+    {
+      "fp": "0490a509ae7a4c",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "hint"
+      ]
+    },
+    {
+      "fp": "0c9ac30ce1e49c",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "hint"
+      ]
+    },
+    {
+      "fp": "14be799daee64e",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "wrong-topic",
+        "tier"
+      ]
+    },
+    {
+      "fp": "074115e1b367c7",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "tier"
+      ]
+    },
+    {
+      "fp": "148e4e3dd32e09",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "other",
+        "hint"
+      ]
+    },
+    {
+      "fp": "02e920213ad1bf",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "other"
+      ]
+    },
+    {
+      "fp": "11c33efbe5abd9",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "ambiguous-or-wrong",
+        "other"
+      ]
+    },
+    {
+      "fp": "181640ba9410a0",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "hint"
+      ]
+    },
+    {
+      "fp": "0f0032f2ba8279",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "hint"
+      ]
+    },
+    {
+      "fp": "0869e4a1497bb1",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported"
+      ]
+    },
+    {
+      "fp": "19a63f4d42f5dc",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported"
+      ]
+    },
+    {
+      "fp": "0df736dfef21f9",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "hint"
+      ]
+    },
+    {
+      "fp": "0d5dd228ac8264",
+      "cat": "gujarati-cinema",
+      "run": "2026-12-06-bulk3",
+      "codes": [
+        "fact-unsupported",
+        "other"
+      ]
     }
   ]
 }
