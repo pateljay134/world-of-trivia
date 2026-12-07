@@ -1,33 +1,33 @@
-// Custom game: rounds, each with its own topics (Jay's request #30): a whole section as one column, a section with only
-// some of its topics, or a single topic as its own column; then each round's board size, difficulty and points, the
-// final, teams, rules and look. Every choice has a default, and the Start bar stays in reach at the bottom.
+// Custom game: rounds, each with 2 to 4 categories (Jay's feedback #21). A category is a section such as Indian Cinema
+// with the topics picked inside it, and it is one column on the board. The picker shows the sections as tiles; a tile
+// adds its section with all of its topics and opens them below it, where each topic goes out or comes back with a click
+// (feedback #22). Then each round's board size, difficulty and points, the final, teams, rules and look. Every choice
+// has a default, and the Start bar stays in reach at the bottom.
 
 import { h, clear } from '../dom.js';
 import { go } from '../router.js';
 import { t, plural } from '../strings.js';
 import { state, theme, themes, setTheme, questionCount, category, section } from '../state.js';
 import { page, notReady } from '../components/chrome.js';
-import { catBubble, groupTopics } from '../components/cats.js';
+import { catBubble } from '../components/cats.js';
 import { teamEditor, defaultTeams } from '../components/teams.js';
 import { startGame } from '../game/session.js';
-import { pickedColumns, MIN_COLUMNS, MAX_COLUMNS } from '../../core/columns.js';
+import { pickedColumns, MIN_COLUMNS } from '../../core/columns.js';
 
 const LEVELS = { easy: [1, 3], medium: [2, 4], hard: [3, 5], full: [1, 5] };
 const MAX_ROUNDS = 4;
+const MAX_CATEGORIES = 4;
 const MINUTES_PER_TILE = 1.5;
-const ROUND_SIZE = 5;
-// A new custom game starts with India Mix's two rounds of sections.
+// A new custom game starts with four of India Mix's sections in each round.
 const STARTING_ROUNDS = [
-  ['indian-cinema', 'indian-sport', 'know-india', 'indian-culture-food', 'indian-tv-streaming'],
-  ['indian-cinema', 'indian-music', 'people-of-india', 'business-brands', 'indian-culture-food'],
+  ['indian-cinema', 'indian-sport', 'know-india', 'indian-culture-food'],
+  ['indian-cinema', 'indian-music', 'people-of-india', 'business-brands'],
 ];
 
 let draft = null;
 
-// A round's column is a section with all or some of its topics ({ section, topics }), or one topic on its own
-// ({ section: null, topics: [id] }).
+// A round's category: a section and the topics picked inside it, { section, topics }.
 const sectionCol = (s) => ({ section: s.id, topics: s.topics.slice() });
-const topicCol = (id) => ({ section: null, topics: [id] });
 const hasQuestions = (s) => s.topics.some((id) => questionCount(id) > 0);
 
 // n whole sections with verified questions, at random, preferring sections that no other round uses.
@@ -43,20 +43,20 @@ function randomSections(n, avoid) {
 function sectionsElsewhere(d, round) {
   const used = new Set();
   d.rounds.forEach((r) => {
-    if (r !== round) r.cols.forEach((c) => { if (c.section) used.add(c.section); });
+    if (r !== round) r.cols.forEach((c) => used.add(c.section));
   });
   return used;
 }
 
 function newRound(index, cols) {
-  return { rows: 5, level: 'full', mult: index + 1, doubles: index === 0 ? 1 : 2, cols, adding: false, editing: -1 };
+  return { rows: 5, level: 'full', mult: index + 1, doubles: index === 0 ? 1 : 2, cols, picking: false, open: null };
 }
 
 function ensureDraft() {
   if (!draft) {
     const rounds = STARTING_ROUNDS.map((ids, i) => {
       const cols = ids.map(section).filter(Boolean).map(sectionCol);
-      return newRound(i, cols.length >= MIN_COLUMNS ? cols : randomSections(ROUND_SIZE, new Set()));
+      return newRound(i, cols.length >= MIN_COLUMNS ? cols : randomSections(MAX_CATEGORIES, new Set()));
     });
     draft = {
       name: '',
@@ -64,13 +64,13 @@ function ensureDraft() {
       final: { on: true, cat: 'auto' },
       teams: defaultTeams(3),
       rules: { timer: 45, hint: 'half', swaps: 1, steal: 0, negative: false, turns: 'rotate' },
-      open: {},
     };
   }
   return draft;
 }
 
-// How a column shows: one topic as that topic, otherwise its section, with "3 of 4" when only some topics are in.
+// How a category shows: with one topic picked, as that topic; otherwise as its section, with "5 of 13" when only some
+// of its topics are in.
 function colLook(c) {
   return c.topics.length === 1 ? category(c.topics[0]) : section(c.section);
 }
@@ -81,7 +81,7 @@ function colName(c) {
 }
 
 function colPart(c) {
-  const s = c.section ? section(c.section) : null;
+  const s = section(c.section);
   return s && c.topics.length > 1 && c.topics.length < s.topics.length ? t('custom.partial', { n: c.topics.length, all: s.topics.length }) : '';
 }
 
@@ -149,98 +149,100 @@ function topicCount(id) {
   return n ? t('cat.count', { n }) : t('custom.samples');
 }
 
-// A column in a round: a section's name opens the choice of its topics, and the x takes the column out.
+// A category in a round: its name opens the picker at its topics, and the x takes it out of the round.
 function columnChip(r, c, k, changed) {
   const look = colLook(c);
   const part = colPart(c);
-  const label = [h('span', { class: 'cat-chip-name', text: colName(c) }), part ? h('small', { class: 'muted', text: part }) : null];
-  return h('span', { class: 'cat-chip col-chip' + (r.editing === k ? ' editing' : '') },
+  return h('span', { class: 'cat-chip col-chip' + (r.picking && r.open === c.section ? ' editing' : '') },
     look ? catBubble(look, 26) : null,
-    c.section
-      ? h('button', {
-        class: 'col-chip-name',
-        type: 'button',
-        'aria-expanded': String(r.editing === k),
-        title: t('custom.editColumn', { name: colName(c) }),
-        onClick: () => { r.editing = r.editing === k ? -1 : k; r.adding = false; changed(); },
-      }, label)
-      : h('span', { class: 'col-chip-name' }, label),
+    h('button', {
+      class: 'col-chip-name',
+      type: 'button',
+      title: t('custom.editColumn', { name: colName(c) }),
+      onClick: () => { r.picking = true; r.open = c.section; changed(); },
+    }, h('span', { class: 'cat-chip-name', text: colName(c) }), part ? h('small', { class: 'muted', text: part }) : null),
     h('button', {
       class: 'col-chip-x',
       type: 'button',
       'aria-label': t('custom.removeColumn', { name: colName(c) }),
       title: t('custom.removeColumn', { name: colName(c) }),
-      onClick: () => { r.cols.splice(k, 1); r.editing = -1; changed(); },
+      onClick: () => {
+        r.cols.splice(k, 1);
+        if (r.open === c.section) r.open = null;
+        changed();
+      },
     }, '×'));
 }
 
-// Topics that other columns of the round already cover.
-function coveredElsewhere(r, except) {
-  const used = new Set();
-  r.cols.forEach((c) => { if (c !== except) c.topics.forEach((id) => used.add(id)); });
-  return used;
-}
-
-// Which of a section's topics its column uses; at least one stays in.
-function columnEditor(r, c, changed) {
-  const s = section(c.section);
-  const elsewhere = coveredElsewhere(r, c);
-  return h('div', { class: 'setup-pick col-editor' },
-    h('div', { class: 'setup-round-head' },
-      h('b', { text: t('custom.editColumn', { name: s.name }) }),
-      h('button', { class: 'btn small', type: 'button', onClick: () => { r.editing = -1; changed(); } }, t('custom.done'))),
-    h('p', { class: 'muted small', text: t('custom.editHelp') }),
+// The open section's topics, below its tile. A picked topic goes out with a click and comes back with another; with no
+// topic left the section leaves the round, and a click on a topic brings it back if the round has room.
+function sectionTopics(r, s, changed) {
+  const col = r.cols.find((c) => c.section === s.id) || null;
+  const room = Boolean(col) || r.cols.length < MAX_CATEGORIES;
+  const setTopics = (ids) => {
+    if (col && ids.length) col.topics = ids;
+    else if (col) r.cols.splice(r.cols.indexOf(col), 1);
+    else if (ids.length) r.cols.push({ section: s.id, topics: ids });
+    changed();
+  };
+  return h('div', { class: 'pick-tree', role: 'region', 'aria-label': s.name },
+    h('div', { class: 'pick-tree-head' },
+      h('button', { class: 'btn small', type: 'button', disabled: !room || Boolean(col && col.topics.length === s.topics.length), onClick: () => setTopics(s.topics.slice()) }, t('custom.all')),
+      h('button', { class: 'btn small', type: 'button', disabled: !col, onClick: () => setTopics([]) }, t('custom.none')),
+      h('button', { class: 'btn small pick-fold', type: 'button', onClick: () => { r.open = null; changed(); } }, t('custom.fold', { name: s.name }))),
     h('div', { class: 'cat-toggles' }, s.topics.map(category).filter(Boolean).map((cat) => {
-      const on = c.topics.indexOf(cat.id) !== -1;
-      const taken = !on && elsewhere.has(cat.id);
+      const on = Boolean(col && col.topics.indexOf(cat.id) !== -1);
       return h('button', {
         class: 'cat-toggle' + (on ? ' on' : ''),
         type: 'button',
         'aria-pressed': String(on),
-        disabled: (on && c.topics.length === 1) || taken,
+        disabled: !on && !room,
         onClick: () => {
-          c.topics = on ? c.topics.filter((id) => id !== cat.id) : s.topics.filter((id) => id === cat.id || c.topics.indexOf(id) !== -1);
-          changed();
+          const now = col ? col.topics : [];
+          setTopics(on ? now.filter((id) => id !== cat.id) : s.topics.filter((id) => id === cat.id || now.indexOf(id) !== -1));
         },
-      }, catBubble(cat, 28), h('span', { class: 'cat-toggle-name', text: cat.name }), h('small', { class: 'muted', text: taken ? t('custom.inRound') : topicCount(cat.id) }));
+      }, catBubble(cat, 28), h('span', { class: 'cat-toggle-name', text: cat.name }), h('small', { class: 'muted', text: topicCount(cat.id) }));
     })));
 }
 
-// Adds whole sections or single topics to a round, group by group.
-function addPanel(d, r, i, changed) {
-  const full = r.cols.length >= MAX_COLUMNS;
-  const used = coveredElsewhere(r, null);
-  const add = (col) => { r.cols.push(col); changed(); };
-  const topicButton = (cat) => h('button', {
-    class: 'cat-toggle',
-    type: 'button',
-    disabled: full || used.has(cat.id),
-    onClick: () => add(topicCol(cat.id)),
-  }, catBubble(cat, 28), h('span', { class: 'cat-toggle-name', text: cat.name }), h('small', { class: 'muted', text: used.has(cat.id) ? t('custom.inRound') : topicCount(cat.id) }));
-  const inSections = new Set(state.data.sections.reduce((all, s) => all.concat(s.topics), []));
+// Every section as a tile. A tile not in the round adds its section with all of its topics and opens them below it,
+// folding the one that was open; the open tile folds with a second click.
+function categoryPicker(r, i, changed) {
+  const full = r.cols.length >= MAX_CATEGORIES;
+  const grid = h('div', { class: 'pick-grid' });
+  state.data.sections.forEach((s) => {
+    const col = r.cols.find((c) => c.section === s.id) || null;
+    const isOpen = r.open === s.id;
+    grid.appendChild(h('button', {
+      class: 'cat-card group-card pick-card' + (col ? ' in' : '') + (isOpen ? ' open' : ''),
+      type: 'button',
+      'aria-expanded': String(isOpen),
+      'aria-pressed': String(Boolean(col)),
+      disabled: !col && !isOpen && full,
+      dataset: { section: s.id },
+      onClick: () => {
+        if (isOpen) r.open = null;
+        else {
+          if (!col && !full) r.cols.push(sectionCol(s));
+          r.open = s.id;
+        }
+        changed();
+      },
+    },
+    catBubble(s, 40),
+    h('div', { class: 'cat-text' },
+      h('b', { text: s.name }),
+      h('small', { text: !col ? t('custom.pickTopics', { n: s.topics.length }) : col.topics.length === s.topics.length ? t('custom.pickAll', { n: s.topics.length }) : t('custom.pickIn', { n: col.topics.length, all: s.topics.length }) })),
+    h('span', { class: 'group-caret', 'aria-hidden': 'true', text: isOpen ? '▾' : '▸' })));
+    if (isOpen) grid.appendChild(sectionTopics(r, s, changed));
+  });
   return h('div', { class: 'setup-pick add-panel' },
     h('div', { class: 'setup-round-head' },
-      h('b', { text: t('custom.addTitle', { n: i + 1 }) }),
-      h('button', { class: 'btn small', type: 'button', onClick: () => { r.adding = false; changed(); } }, t('custom.done'))),
-    h('p', { class: full ? 'bad small' : 'muted small', text: full ? t('custom.roundFull', { max: MAX_COLUMNS }) : t('custom.addHelp') }),
-    h('div', { class: 'cat-groups' }, groupTopics(state.data.categories).map((g) => {
-      const group = h('details', { class: 'cat-group', open: Boolean(d.open[g.id]) },
-        h('summary', null, h('span', { class: 'cat-group-name', text: t('group.' + g.id) }), h('small', { class: 'muted', text: t('custom.groupCount', { n: g.cats.length }) })),
-        state.data.sections.filter((s) => s.group === g.id).map((s) => {
-          const inRound = s.topics.some((id) => used.has(id));
-          return h('div', { class: 'section-pick' },
-            h('button', {
-              class: 'cat-toggle section-toggle',
-              type: 'button',
-              disabled: full || inRound,
-              onClick: () => add(sectionCol(s)),
-            }, catBubble(s, 28), h('span', { class: 'cat-toggle-name', text: s.name }), h('small', { class: 'muted', text: inRound ? t('custom.inRound') : t('custom.sectionAll', { n: s.topics.length }) })),
-            h('div', { class: 'cat-toggles' }, s.topics.map(category).filter(Boolean).map(topicButton)));
-        }),
-        h('div', { class: 'cat-toggles' }, g.cats.filter((cat) => !inSections.has(cat.id)).map(topicButton)));
-      group.addEventListener('toggle', () => { d.open[g.id] = group.open; });
-      return group;
-    })));
+      h('b', { text: t('custom.addTitle', { n: i + 1, k: r.cols.length, max: MAX_CATEGORIES }) }),
+      h('button', { class: 'btn small', type: 'button', onClick: () => { r.picking = false; r.open = null; changed(); } }, t('custom.done'))),
+    h('p', { class: 'muted small', text: t('custom.addHelp') }),
+    full ? h('p', { class: 'muted small', text: t('custom.roundFull', { max: MAX_CATEGORIES }) }) : null,
+    grid);
 }
 
 function roundSection(d, i, refresh) {
@@ -255,8 +257,8 @@ function roundSection(d, i, refresh) {
         class: 'btn small',
         type: 'button',
         onClick: () => {
-          r.cols = randomSections(Math.max(MIN_COLUMNS, Math.min(MAX_COLUMNS, r.cols.length || ROUND_SIZE)), sectionsElsewhere(d, r));
-          r.editing = -1;
+          r.cols = randomSections(Math.max(MIN_COLUMNS, Math.min(MAX_CATEGORIES, r.cols.length || MAX_CATEGORIES)), sectionsElsewhere(d, r));
+          r.open = null;
           changed();
         },
       }, t('custom.shuffle')),
@@ -266,11 +268,10 @@ function roundSection(d, i, refresh) {
       h('button', {
         class: 'chip add-column',
         type: 'button',
-        'aria-expanded': String(Boolean(r.adding)),
-        onClick: () => { r.adding = !r.adding; r.editing = -1; changed(); },
+        'aria-expanded': String(Boolean(r.picking)),
+        onClick: () => { r.picking = !r.picking; r.open = null; changed(); },
       }, t('custom.addColumn'))));
-    if (r.editing >= 0 && r.cols[r.editing] && r.cols[r.editing].section) box.appendChild(columnEditor(r, r.cols[r.editing], changed));
-    if (r.adding) box.appendChild(addPanel(d, r, i, changed));
+    if (r.picking) box.appendChild(categoryPicker(r, i, changed));
     box.appendChild(segmented(t('custom.rows'), [3, 4, 5].map((v) => ({ value: v, label: String(v) })), r.rows, (v) => { r.rows = v; changed(); }));
     box.appendChild(segmented(t('custom.level'), [
       { value: 'easy', label: t('custom.easy') },
@@ -296,7 +297,7 @@ export function custom() {
   const waiting = notReady();
   if (waiting) return waiting;
   const d = ensureDraft();
-  d.rounds.forEach((r) => { r.adding = false; r.editing = -1; });
+  d.rounds.forEach((r) => { r.picking = false; r.open = null; });
   const rounds = h('div', { class: 'setup-rounds' });
   const bar = h('div', { class: 'start-bar' });
   const finalBox = h('div', { class: 'setup-final' });
@@ -340,8 +341,7 @@ export function custom() {
     d.rounds.forEach((_, i) => rounds.appendChild(roundSection(d, i, (structural) => { if (structural) drawRounds(); drawFinal(); drawBar(); })));
     if (d.rounds.length < MAX_ROUNDS) {
       rounds.appendChild(h('button', { class: 'btn', type: 'button', onClick: () => {
-        const avoid = sectionsElsewhere(d, null);
-        d.rounds.push(newRound(d.rounds.length, randomSections(ROUND_SIZE, avoid)));
+        d.rounds.push(newRound(d.rounds.length, randomSections(MAX_CATEGORIES, sectionsElsewhere(d, null))));
         drawRounds(true);
         drawFinal();
         drawBar();

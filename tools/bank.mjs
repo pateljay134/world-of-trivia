@@ -15,6 +15,7 @@ import path from 'node:path';
 import { checkTheme, CONTRAST_PAIRS } from '../src/core/theme.js';
 import { contrast } from '../src/core/color.js';
 import { GROUPS, DOMAINS } from '../src/core/groups.js';
+import { MIN_COLUMNS, MAX_COLUMNS } from '../src/core/columns.js';
 import { FORMATS, TIERS, isLive, packQuestion, verifyHash } from './lib/question.mjs';
 import { normText } from './lib/checks.mjs';
 import { planRun, ingestRun, mergeRun } from './lib/runs.mjs';
@@ -208,7 +209,7 @@ function checkEditions(data, catIds) {
     if (!Array.isArray(p.rounds) || p.rounds.length < 1 || p.rounds.length > 4) errors.push(`${where}: needs 1 to 4 rounds`);
     (p.rounds || []).forEach((r, i) => {
       const rw = `${where} round ${i + 1}`;
-      if (!Array.isArray(r.cats) || r.cats.length < 3 || r.cats.length > 6) errors.push(`${rw}: needs 3 to 6 categories`);
+      if (!Array.isArray(r.cats) || r.cats.length < MIN_COLUMNS || r.cats.length > MAX_COLUMNS) errors.push(`${rw}: needs ${MIN_COLUMNS} to ${MAX_COLUMNS} categories`);
       else if (new Set(r.cats).size !== r.cats.length) errors.push(`${rw}: a category appears twice`);
       for (const id of r.cats || []) if (!catIds.has(id)) errors.push(`${rw}: unknown category "${id}"`);
       if (![3, 4, 5].includes(r.rows)) errors.push(`${rw}: rows must be 3, 4 or 5`);

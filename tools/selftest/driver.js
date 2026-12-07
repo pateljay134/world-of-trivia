@@ -362,96 +362,82 @@
     // For the screenshot only: without the hero, the cards and the open tree fit in one screen.
     one('.hero').style.display = 'none';
   };
-  // Custom setup (Jay's request #30): each round has its own topics, with an x on each, "+ Add topics" for whole
-  // sections or single topics, a section's topics chosen by clicking its name, and Shuffle per round.
+  // Custom setup (Jay's feedback #21 and #22): each round has 2 to 4 categories. A category is a section with the topics
+  // picked inside it; the picker shows sections as tiles, and a tile opens its topics below it.
   function roundCard(i) { return all('.setup-round')[i]; }
   function roundChips(i) { return Array.prototype.slice.call(roundCard(i).querySelectorAll('.round-columns .col-chip')); }
   function chipNamed(i, name) {
     return roundChips(i).filter(function (c) { return c.querySelector('.col-chip-name .cat-chip-name').textContent === name; })[0];
   }
-  function openAddGroup(i, group) {
-    var details = Array.prototype.slice.call(roundCard(i).querySelectorAll('.add-panel details.cat-group')).filter(function (g) {
-      return g.querySelector('.cat-group-name').textContent === group;
-    })[0];
-    details.open = true;
-    return details;
+  function pickTile(i, name) {
+    return Array.prototype.slice.call(roundCard(i).querySelectorAll('.pick-card')).filter(function (b) { return b.querySelector('.cat-text b').textContent === name; })[0];
   }
+  function treeTopic(i, name) {
+    return Array.prototype.slice.call(roundCard(i).querySelectorAll('.pick-tree .cat-toggle')).filter(function (b) { return b.querySelector('.cat-toggle-name').textContent === name; })[0];
+  }
+  function startBlocked() { return !button('Start game'); }
   scenarios['custom-sections'] = async function () {
-    await step('each round starts with 5 sections, and an x takes one out', async function () {
+    await step('each round starts with 4 categories; 2 are enough to start', async function () {
       location.hash = '#/setup';
       await wait('the setup', function () { return one('.setup-round .round-columns .col-chip'); });
-      expect('round 1 has 5 topics', roundChips(0).length === 5, String(roundChips(0).length));
+      expect('round 1 has 4 categories', roundChips(0).length === 4, String(roundChips(0).length));
       chipNamed(0, 'Know India').querySelector('.col-chip-x').click();
-      expect('round 1 has 4 topics', roundChips(0).length === 4, String(roundChips(0).length));
-      expect('Know India is gone', !chipNamed(0, 'Know India'));
-      return roundChips(0).map(function (c) { return c.textContent; }).join(', ');
+      chipNamed(0, 'Indian Culture & Food').querySelector('.col-chip-x').click();
+      expect('round 1 has 2 categories', roundChips(0).length === 2, String(roundChips(0).length));
+      expect('Start is ready', !startBlocked());
     });
-    await step('+ Add topics adds a whole section as one column', async function () {
-      button('+ Add topics', '.setup-round').click();
-      await wait('the add panel', function () { return roundCard(0).querySelector('.add-panel'); });
-      var music = openAddGroup(0, 'Music');
-      music.querySelector('.section-toggle').click();
-      expect('round 1 has 5 topics again', roundChips(0).length === 5, String(roundChips(0).length));
-      expect('Indian Music is in round 1', Boolean(chipNamed(0, 'Indian Music')));
-      button('Done', '.add-panel').click();
+    await step("Indian Cinema keeps only 4 of its topics and still counts as 1 category", async function () {
+      chipNamed(0, 'Indian Cinema').querySelector('button.col-chip-name').click();
+      await wait('its topics below its tile', function () { return roundCard(0).querySelector('.pick-tree'); });
+      expect('every film topic starts picked', Array.prototype.slice.call(roundCard(0).querySelectorAll('.pick-tree .cat-toggle')).every(function (b) { return b.classList.contains('on'); }));
+      button('No topics', '.pick-tree').click();
+      expect('with no topic, Indian Cinema leaves the round', roundChips(0).length === 1 && startBlocked());
+      ['Bollywood Retro', 'Bollywood 90s & 2000s', 'Emoji Movies', 'Gujarati Cinema'].forEach(function (name) { treeTopic(0, name).click(); });
+      var chip = chipNamed(0, 'Indian Cinema');
+      expect('the chip says 4 of 13', chip && chip.querySelector('small').textContent === '4 of 13', chip ? chip.textContent : 'no chip');
+      expect('still 2 categories', roundChips(0).length === 2);
+      return chip.textContent;
     });
-    await step("clicking a section's name chooses its topics: Indian TV & Streaming without Indian TV Shows", async function () {
-      chipNamed(0, 'Indian TV & Streaming').querySelector('button.col-chip-name').click();
-      await wait('the topic choice', function () { return roundCard(0).querySelector('.col-editor'); });
-      var shows = Array.prototype.slice.call(roundCard(0).querySelectorAll('.col-editor .cat-toggle')).filter(function (b) {
-        return b.querySelector('.cat-toggle-name').textContent === 'Indian TV Shows';
-      })[0];
-      shows.click();
-      var part = chipNamed(0, 'Indian TV & Streaming').querySelector('small').textContent;
-      expect('the chip says 3 of 4', part === '3 of 4', part);
-      button('Done', '.col-editor').click();
+    await step('a click on Indian Sport folds Indian Cinema and opens its topics: Cricket, Tennis and Olympics only', async function () {
+      pickTile(0, 'Indian Sport').click();
+      expect('one open tree', roundCard(0).querySelectorAll('.pick-tree').length === 1 && roundCard(0).querySelector('.pick-tree').getAttribute('aria-label') === 'Indian Sport');
+      button('No topics', '.pick-tree').click();
+      ['Cricket', 'Tennis', 'Olympics & More'].forEach(function (name) { treeTopic(0, name).click(); });
+      var part = chipNamed(0, 'Indian Sport').querySelector('small').textContent;
+      expect('the chip says 3 of 11', part === '3 of 11', part);
       return part;
     });
-    await step('Shuffle gives round 2 a new set of sections', async function () {
-      var before = roundChips(1).map(function (c) { return c.textContent; }).join(', ');
-      button('Shuffle', '.setup-round:nth-child(2)').click();
-      var after = roundChips(1).map(function (c) { return c.textContent; });
-      expect('round 2 still has 5 topics', after.length === 5, after.join(', '));
-      return before + ' -> ' + after.join(', ');
+    await step('new tiles come in with all of their topics, up to 4 categories', async function () {
+      pickTile(0, 'Indian Music').click();
+      pickTile(0, 'World').click();
+      expect('round 1 has 4 categories', roundChips(0).length === 4, String(roundChips(0).length));
+      expect('a fifth tile is blocked', pickTile(0, 'People of India').disabled);
+      expect('the picker says the round is full', /the most a round can have/.test(roundCard(0).querySelector('.add-panel').textContent));
+      button('Done', '.add-panel').click();
     });
-    await step("the game's columns are round 1's sections, and a tile names its own topic", async function () {
+    await step('the board has the 4 categories, and Indian Cinema only uses its 4 film topics', async function () {
       button('Start game').click();
       await wait('the board', function () { return one('.game .board .tile'); }, 15000);
       var heads = all('.game .col-head b').map(function (b) { return b.textContent; });
-      expect('Indian Music and Indian TV & Streaming are columns', heads.indexOf('Indian Music') !== -1 && heads.indexOf('Indian TV & Streaming') !== -1, heads.join(', '));
-      expect('Know India is not', heads.indexOf('Know India') === -1, heads.join(', '));
-      all('.game .board-col')[0].querySelectorAll('.tile')[1].click();
+      expect('4 columns', heads.length === 4, heads.join(', '));
+      expect('Indian Cinema and Indian Sport are columns', heads.indexOf('Indian Cinema') !== -1 && heads.indexOf('Indian Sport') !== -1, heads.join(', '));
+      all('.game .board-col')[heads.indexOf('Indian Cinema')].querySelectorAll('.tile')[1].click();
       await wait('the question card', function () { return one('.clue-card'); });
       var topic = one('.clue-card .clue-cat').textContent;
-      expect('the card names a topic, not the section', topic && topic !== heads[0], topic);
+      expect('the tile is from a picked film topic', /Bollywood Retro|Bollywood 90s|Emoji Movies|Gujarati Cinema/.test(topic), topic);
       return heads.join(', ') + '; the tile is from ' + topic;
     });
   };
   scenarios['custom-topics'] = async function () {
-    await step('a round with fewer than 3 topics cannot start', async function () {
+    await step('a round with 1 category cannot start, and Shuffle refills it', async function () {
       location.hash = '#/setup';
       await wait('the setup', function () { return one('.setup-round .round-columns .col-chip'); });
-      for (var guard = 0; guard < 10 && roundChips(0).length; guard++) roundChips(0)[0].querySelector('.col-chip-x').click();
-      expect('round 1 is empty', roundChips(0).length === 0);
-      expect('Start waits', !button('Start game') && /Round 1 needs at least 3 topics/.test(one('.start-bar').textContent));
-    });
-    await step('single film topics are columns of their own, at most 6 in a round', async function () {
-      button('+ Add topics', '.setup-round').click();
-      await wait('the add panel', function () { return roundCard(0).querySelector('.add-panel'); });
-      var films = openAddGroup(0, 'Films');
-      for (var i = 0; i < 7; i++) {
-        var b = films.querySelectorAll('.section-pick .cat-toggles .cat-toggle')[i];
-        if (!b.disabled) b.click();
-        films = openAddGroup(0, 'Films');
-      }
-      expect('round 1 has 6 topics', roundChips(0).length === 6, String(roundChips(0).length));
-      expect('the panel says the round is full', /the most a board holds/.test(roundCard(0).querySelector('.add-panel').textContent));
-      button('Done', '.add-panel').click();
-      button('Start game').click();
-      await wait('the board', function () { return one('.game .board .tile'); }, 15000);
-      var heads = all('.game .col-head b').map(function (b) { return b.textContent; });
-      expect('6 topic columns, none of them the section', heads.length === 6 && heads.indexOf('Indian Cinema') === -1, heads.join(', '));
-      return heads.join(', ');
+      while (roundChips(1).length > 1) roundChips(1)[0].querySelector('.col-chip-x').click();
+      expect('Start waits', startBlocked() && /Round 2 needs at least 2 categories/.test(one('.start-bar').textContent));
+      button('Shuffle', '.setup-round:nth-child(2)').click();
+      expect('round 2 has 2 categories again', roundChips(1).length === 2, String(roundChips(1).length));
+      expect('Start is ready', !startBlocked());
+      return roundChips(1).map(function (c) { return c.textContent; }).join(', ');
     });
   };
   scenarios['pose-setup'] = async function () {
@@ -464,18 +450,22 @@
     one('.setup-rounds').style.display = 'none';
     one('.setup-final select').focus();
   };
+  // Screenshots capture the top of the page, so the poses below hide what sits above the picker.
+  function pickerOnTop() {
+    all('.page > h1, .page > .section:first-of-type, .section-head p').forEach(function (el) { el.style.display = 'none'; });
+  }
   scenarios['pose-setup-add'] = async function () {
     await scenarios['pose-setup']();
-    chipNamed(0, 'Indian TV & Streaming').querySelector('button.col-chip-name').click();
-    await wait('the topic choice', function () { return roundCard(0).querySelector('.col-editor'); });
-    roundCard(0).scrollIntoView({ block: 'start' });
+    chipNamed(0, 'Indian Cinema').querySelector('button.col-chip-name').click();
+    await wait('its topics', function () { return roundCard(0).querySelector('.pick-tree'); });
+    pickerOnTop();
+    roundCard(0).querySelector('.round-columns').style.display = 'none';
+    all('.add-panel > p').forEach(function (el) { el.style.display = 'none'; });
   };
   scenarios['pose-setup-picker'] = async function () {
     await scenarios['pose-setup']();
-    button('+ Add topics', '.setup-round').click();
-    await wait('the add panel', function () { return roundCard(0).querySelector('.add-panel'); });
-    openAddGroup(0, 'TV and streaming');
-    roundCard(0).querySelector('.add-panel').scrollIntoView({ block: 'start' });
+    button('+ Add categories', '.setup-round').click();
+    await wait('the picker', function () { return roundCard(0).querySelector('.pick-grid'); });
   };
   scenarios['pose-saves'] = async function () {
     await startIndiaMix();

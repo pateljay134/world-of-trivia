@@ -4,6 +4,7 @@
 import { apply, derive } from './engine.js';
 import { CURRENT_SCHEMA, migrate } from './migrate.js';
 import { normalizeConfig } from './rules.js';
+import { MIN_COLUMNS } from './columns.js';
 
 const KIND = 'world-of-trivia-save';
 const ID_CHARS = '0123456789abcdefghijklmnopqrstuvwxyz';
@@ -148,7 +149,7 @@ export function validateSave(save) {
     problems.push('it has no rounds');
   } else {
     config.rounds.forEach((round, r) => {
-      if (round.cats.length < 3) problems.push(`round ${r + 1} has fewer than 3 topics`);
+      if (round.cats.length < MIN_COLUMNS) problems.push(`round ${r + 1} has fewer than ${MIN_COLUMNS} topics`);
     });
   }
   checkTeams(save.teams, problems);

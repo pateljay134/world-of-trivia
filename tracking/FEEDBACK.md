@@ -199,3 +199,34 @@ Feedback on what has been built, numbered, with the date, the words, what change
 - Change: the final's settings get their own block, with 18 px between its rows and 20 px above it, so the topic
   list's focus ring no longer runs into the On and Off buttons; both controls now start at the same line.
 - Status: fixed
+
+## 21. A whole section should count as one category, with its topics picked inside it
+- Given: 2026-12-06, on custom setup, with screenshots of a round and its "+ Add topics" panel
+- Words: "Each round counts it to be 3 to 6 topics. Where counter counts `Bollywood Retro` as 1 topic. But if I remove
+  it and add entire `Indian Cinema`, it still counts it as 1 topic. So this is incorrect. What if i want to include
+  questions from Bollywood, Retro, 90's, Emoji Movies, and Gujarati movies and want to avoid Telugu and Marathi, Tamil,
+  and still want to add Cricket, Tennis, and Olympic in the same round? It would count as total topic more than 6 and
+  does not allow. But if I count Indian cinema and Sports, it would allow as counting 2 topic where I might not know
+  about Telugu and Tamil movies questions at all if that comes up and that's what I wanted to avoid. So we should
+  basically count Films as 1 category/topic in total as long as we are adding multiple sub categories within it. And we
+  can allow at max 4 such large categories while having multiple sub topics within it could be added/removed."
+- Change: a round now has 2 to 4 categories. A category is a section such as Indian Cinema with the topics picked
+  inside it, and it counts as one whatever is picked: Indian Cinema with Bollywood Retro, Bollywood 90s & 2000s, Emoji
+  Movies and Gujarati Cinema plus Indian Sport with Cricket, Tennis and Olympics & More is a round of 2 categories, and
+  its board has those 2 columns. Boards may now have 2 columns (saved games and quick starts take 2 to 6).
+- Status: fixed
+
+## 22. The add panel's folded rows hide how to add topics
+- Given: 2026-12-06, on custom setup, with screenshots of the "+ Add topics" panel
+- Words: "Also, when I click on `Add Topics`, it opens this dialog but it's hard to determine how to add because it shows
+  up as expandable rows here so untul user clicks it, it's hard to determine how to add topics. So instead, can we apply
+  same as home page that each of these section shows up as a tile in small button like tiles, when we click them, it
+  opens up entire sub category topic like sections below (while all selected upon click of films), but upon clicking
+  certain sub topics we can add or remove those topics from selection and then close entire film section with small
+  collapse like button. Or if we click any other category like Music, it will collapse Films topics, and open Music's
+  topics, all selected because we clicked Music, and then it can select or remove topic by clicking their smaller tiles
+  which gets added/remove upon clicking same tiles."
+- Change: "+ Add categories" shows every section as a tile, like the home page. A click on a tile adds it with all of
+  its topics and opens them below it, folding the one that was open; a click on a topic leaves it out or brings it back,
+  with All topics, No topics and a Close button above them. A chip's name opens its topics too.
+- Status: fixed

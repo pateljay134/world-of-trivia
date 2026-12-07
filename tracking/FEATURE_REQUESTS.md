@@ -248,7 +248,8 @@ Personal details (local file paths) are removed from quotes.
   want `World Geography` I can click with small X button and add more topics with + button which opens selection to
   choose topics or larger topic selection and their sub categories like you can select `Indian TV & Streaming` or sub
   topics individually like Indian Web Series, Netflix Around the World and Cartoons & Comics only."
-- Status: built (2026-12-06): each round in custom setup has its own topics. Each chip has an x to remove it; "+ Add
-  topics" opens the groups, where a whole section is added as one column or a single topic as a column of its own;
-  clicking a section's name chooses which of its topics it uses (Indian TV & Streaming with only 3 of its 4 topics);
-  each round has its own Shuffle. The shared Topics block is gone. A round needs 3 to 6 topics.
+- Status: built (2026-12-06), then reshaped by feedback #21 and #22 the same day: each round in custom setup has its
+  own 2 to 4 categories. A category is a section with the topics picked inside it and is one column on the board. Each
+  chip has an x; "+ Add categories" shows the sections as tiles, and a tile adds its section with all of its topics
+  and opens them below it, where a click leaves a topic out or brings it back; clicking a chip's name opens its
+  topics. Each round has its own Shuffle, and the shared Topics block is gone.

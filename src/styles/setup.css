@@ -28,42 +28,6 @@
   font-size: 1.25rem;
 }
 
-.cat-groups {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.cat-group summary {
-  display: flex;
-  align-items: baseline;
-  gap: 10px;
-  padding: 6px 2px;
-  list-style: none;
-  cursor: pointer;
-}
-
-.cat-group summary::-webkit-details-marker {
-  display: none;
-}
-
-.cat-group summary::before {
-  content: '\25B8';
-  color: var(--muted);
-}
-
-.cat-group[open] > summary::before {
-  content: '\25BE';
-}
-
-.cat-group-name {
-  font-weight: 800;
-}
-
-.cat-group[open] > summary {
-  margin-bottom: 6px;
-}
-
 .cat-toggles {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
@@ -178,28 +142,6 @@
   color: var(--bad);
 }
 
-/* Custom setup: a section's switch sits above its topics (Jay's request #26). */
-.section-pick {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  margin: 4px 0 14px;
-}
-
-.section-toggle {
-  max-width: 360px;
-  border-width: 2px;
-}
-
-.section-toggle .cat-toggle-name {
-  font-weight: 800;
-}
-
-.section-toggle.some {
-  border-color: var(--accent);
-  border-style: dashed;
-}
-
 .round-columns {
   margin: 4px 0 10px;
 }
@@ -264,10 +206,51 @@ button.col-chip-name {
   border-style: dashed;
 }
 
-.add-panel,
-.col-editor {
+.add-panel {
   padding: 12px 14px;
   border: 1px solid var(--line);
   border-radius: 14px;
   background: var(--surface-2);
+}
+
+/* The category picker (feedback #22): sections as tiles, like the home page's group cards; the open tile's topics span
+   the row below it. A tile in the round has the accent border. */
+.pick-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  grid-auto-flow: row dense;
+  gap: 10px;
+}
+
+.pick-card {
+  padding: 8px 12px 8px 8px;
+}
+
+.pick-card.in {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1.5px var(--accent);
+}
+
+.pick-card:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.pick-tree {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 4px 0 8px 14px;
+  border-left: 3px solid var(--accent);
+}
+
+.pick-tree-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pick-fold {
+  margin-left: auto;
 }

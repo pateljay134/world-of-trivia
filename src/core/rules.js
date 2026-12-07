@@ -130,7 +130,7 @@ function normalizeSeed(seed) {
 }
 
 // Fills every missing field with its default and pulls every number back inside its range. A round keeps at most 6
-// topics; fewer than 3 cannot be made up here, so validateSave reports that instead.
+// topics; fewer than 2 cannot be made up here, so validateSave reports that instead.
 export function normalizeConfig(partial) {
   const p = isObject(partial) ? partial : {};
   const final = isObject(p.final) ? p.final : {};
