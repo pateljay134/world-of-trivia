@@ -139,6 +139,18 @@
   gap: 12px;
 }
 
+/* The final's switch and topic list, below the rounds; room for the list's focus ring (feedback #20). */
+.setup-final {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.setup-final .seg-label {
+  min-width: 220px;
+}
+
 .start-bar {
   position: sticky;
   bottom: 0;

@@ -299,7 +299,7 @@ export function custom() {
   d.rounds.forEach((r) => { r.adding = false; r.editing = -1; });
   const rounds = h('div', { class: 'setup-rounds' });
   const bar = h('div', { class: 'start-bar' });
-  const finalBox = h('div');
+  const finalBox = h('div', { class: 'setup-final' });
 
   function drawBar() {
     clear(bar);

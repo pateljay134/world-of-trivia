@@ -192,3 +192,10 @@ Feedback on what has been built, numbered, with the date, the words, what change
 - Change: it was a box on the local preview only (never on the live page) that saved typed notes to
   `tracking/inbox.md` for the next session. Players never saw it, and feedback comes in the chat, so it is removed.
 - Status: fixed
+
+## 20. The final's two rows in custom setup crowd each other
+- Given: 2026-12-06, on custom setup, with a screenshot of "Final question with wagers" above "Final topic"
+- Words: "overall looks good. But this look too overlapping so we might want to add some space"
+- Change: the final's settings get their own block, with 18 px between its rows and 20 px above it, so the topic
+  list's focus ring no longer runs into the On and Off buttons; both controls now start at the same line.
+- Status: fixed

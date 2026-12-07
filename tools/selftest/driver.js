@@ -458,6 +458,12 @@
     location.hash = '#/setup';
     await wait('the setup', function () { return one('.setup-round'); });
   };
+  scenarios['pose-setup-final'] = async function () {
+    await scenarios['pose-setup']();
+    // Screenshots capture the top of the page, so the round cards above the final are hidden rather than scrolled past.
+    one('.setup-rounds').style.display = 'none';
+    one('.setup-final select').focus();
+  };
   scenarios['pose-setup-add'] = async function () {
     await scenarios['pose-setup']();
     chipNamed(0, 'Indian TV & Streaming').querySelector('button.col-chip-name').click();
