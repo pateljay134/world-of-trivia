@@ -362,7 +362,7 @@
     // For the screenshot only: without the hero, the cards and the open tree fit in one screen.
     one('.hero').style.display = 'none';
   };
-  // Custom setup (Jay's feedback #21 and #22): each round has 2 to 4 categories. A category is a section with the topics
+  // Custom setup (Jay's feedback #21, #22 and #23): each round has 2 to 5 categories. A category is a section with the topics
   // picked inside it; the picker shows sections as tiles, and a tile opens its topics below it.
   function roundCard(i) { return all('.setup-round')[i]; }
   function roundChips(i) { return Array.prototype.slice.call(roundCard(i).querySelectorAll('.round-columns .col-chip')); }
@@ -407,19 +407,20 @@
       expect('the chip says 3 of 11', part === '3 of 11', part);
       return part;
     });
-    await step('new tiles come in with all of their topics, up to 4 categories', async function () {
+    await step('new tiles come in with all of their topics, up to 5 categories', async function () {
       pickTile(0, 'Indian Music').click();
       pickTile(0, 'World').click();
-      expect('round 1 has 4 categories', roundChips(0).length === 4, String(roundChips(0).length));
-      expect('a fifth tile is blocked', pickTile(0, 'People of India').disabled);
+      pickTile(0, 'People of India').click();
+      expect('round 1 has 5 categories', roundChips(0).length === 5, String(roundChips(0).length));
+      expect('a sixth tile is blocked', pickTile(0, 'Business & Brands').disabled);
       expect('the picker says the round is full', /the most a round can have/.test(roundCard(0).querySelector('.add-panel').textContent));
       button('Done', '.add-panel').click();
     });
-    await step('the board has the 4 categories, and Indian Cinema only uses its 4 film topics', async function () {
+    await step('the board has the 5 categories, and Indian Cinema only uses its 4 film topics', async function () {
       button('Start game').click();
       await wait('the board', function () { return one('.game .board .tile'); }, 15000);
       var heads = all('.game .col-head b').map(function (b) { return b.textContent; });
-      expect('4 columns', heads.length === 4, heads.join(', '));
+      expect('5 columns', heads.length === 5, heads.join(', '));
       expect('Indian Cinema and Indian Sport are columns', heads.indexOf('Indian Cinema') !== -1 && heads.indexOf('Indian Sport') !== -1, heads.join(', '));
       all('.game .board-col')[heads.indexOf('Indian Cinema')].querySelectorAll('.tile')[1].click();
       await wait('the question card', function () { return one('.clue-card'); });

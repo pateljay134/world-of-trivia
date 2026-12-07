@@ -2,7 +2,7 @@
 // under Indian Cinema; a column can pool a section's topics, and its questions then come from any of them. Pure
 // functions, shared by the custom setup and the quick starts, and tested in test/core/columns.test.mjs.
 
-// A board has 2 to 6 columns. Custom setup allows at most 4 categories a round (Jay's feedback #21); quick starts may
+// A board has 2 to 6 columns. Custom setup allows at most 5 categories a round (Jay's feedback #23); quick starts may
 // have more.
 export const MIN_COLUMNS = 2;
 export const MAX_COLUMNS = 6;

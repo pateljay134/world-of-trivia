@@ -230,3 +230,10 @@ Feedback on what has been built, numbered, with the date, the words, what change
   its topics and opens them below it, folding the one that was open; a click on a topic leaves it out or brings it back,
   with All topics, No topics and a Close button above them. A chip's name opens its topics too.
 - Status: fixed
+
+## 23. Up to 5 categories a round
+- Given: 2026-12-06, after the 2 to 4 categories change (#21)
+- Words: "We can have it support at max 5 categories instead of 4"
+- Change: a custom round now takes up to 5 categories; a new game still starts with 4 a round, so one more can be
+  added without taking one out.
+- Status: fixed

@@ -1,4 +1,4 @@
-// Custom game: rounds, each with 2 to 4 categories (Jay's feedback #21). A category is a section such as Indian Cinema
+// Custom game: rounds, each with 2 to 5 categories (Jay's feedback #21 and #23). A category is a section such as Indian Cinema
 // with the topics picked inside it, and it is one column on the board. The picker shows the sections as tiles; a tile
 // adds its section with all of its topics and opens them below it, where each topic goes out or comes back with a click
 // (feedback #22). Then each round's board size, difficulty and points, the final, teams, rules and look. Every choice
@@ -16,7 +16,7 @@ import { pickedColumns, MIN_COLUMNS } from '../../core/columns.js';
 
 const LEVELS = { easy: [1, 3], medium: [2, 4], hard: [3, 5], full: [1, 5] };
 const MAX_ROUNDS = 4;
-const MAX_CATEGORIES = 4;
+const MAX_CATEGORIES = 5;
 const MINUTES_PER_TILE = 1.5;
 // A new custom game starts with four of India Mix's sections in each round.
 const STARTING_ROUNDS = [

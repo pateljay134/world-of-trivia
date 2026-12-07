@@ -249,7 +249,7 @@ Personal details (local file paths) are removed from quotes.
   choose topics or larger topic selection and their sub categories like you can select `Indian TV & Streaming` or sub
   topics individually like Indian Web Series, Netflix Around the World and Cartoons & Comics only."
 - Status: built (2026-12-06), then reshaped by feedback #21 and #22 the same day: each round in custom setup has its
-  own 2 to 4 categories. A category is a section with the topics picked inside it and is one column on the board. Each
+  own 2 to 5 categories (feedback #23). A category is a section with the topics picked inside it and is one column on the board. Each
   chip has an x; "+ Add categories" shows the sections as tiles, and a tile adds its section with all of its topics
   and opens them below it, where a click leaves a topic out or brings it back; clicking a chip's name opens its
   topics. Each round has its own Shuffle, and the shared Topics block is gone.

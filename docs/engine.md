@@ -49,7 +49,7 @@ shows a section's name, icon and colours, and its questions come from any of its
 gives a column's topics. Sections live in `data/categories.json` (`sections: [{ id, group, name, art, color, ink,
 topics }]`, every topic in exactly one; `tools/bank.mjs` checks them). A quick start may name a section in a round; the
 session turns it into a pooled column with all of the section's topics. A round has 2 to 6 columns. In custom setup
-each round has 2 to 4 categories (Jay's request #30, feedback #21): a category is a section with the topics picked
+each round has 2 to 5 categories (Jay's request #30, feedback #21 and #23): a category is a section with the topics picked
 inside it, one column on the board. `pickedColumns` (`src/core/columns.js`) turns them into config ids: one topic gives
 its own id, a section its id, and a different choice of the same section's topics in another round gets
 `<section>-2`, `<section>-3`.

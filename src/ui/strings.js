@@ -169,7 +169,7 @@ const EN = {
   'custom.name': 'Game name',
   'custom.namePlaceholder': 'Game night',
   'custom.defaultName': 'Game night, {date}',
-  'custom.roundsHelp': 'Each round has 2 to 4 categories, and each category is one column on the board. A category comes in with all of its topics; leave out the ones you do not want.',
+  'custom.roundsHelp': 'Each round has 2 to 5 categories, and each category is one column on the board. A category comes in with all of its topics; leave out the ones you do not want.',
   'custom.roundColumns': 'Categories in this round',
   'custom.roundNeedsColumns': 'Round {n} needs at least {min} categories.',
   'custom.needTeams': 'Name at least two teams.',
